@@ -123,6 +123,31 @@ plugins:
             Lektion 18 - Alles über Geld: الدرس 18 - Alles über Geld
             Lektion 19 - Unterwegs: الدرس 19 - Unterwegs
             Lektion 20 - Erinnerungen und Wünsche: الدرس 20 - Erinnerungen und Wünsche
+            ## B1 Kursbuch + Übungsbuch
+            Level B1: المستوى B1
+            B1 Overview: نظرة عامة على B1
+            Coursebook Overview: فهرس دروس B1
+            Exercise Book Overview: فهرس تمارين B1
+            Lektion 1 - Beziehungen: الدرس 1 - العلاقات
+            Lektion 2 - Auf der Arbeit: الدرس 2 - في العمل
+            Lektion 3 - Nachrichten aus aller Welt: الدرس 3 - أخبار من حول العالم
+            Lektion 4 - Zusammenleben: الدرس 4 - العيش معاً
+            Lektion 5 - Klima und Umwelt: الدرس 5 - المناخ والبيئة
+            Lektion 6 - Gut versichert!: الدرس 6 - تأمين جيد!
+            Lektion 7 - Konsum: الدرس 7 - الاستهلاك
+            Lektion 8 - Gesundheit: الدرس 8 - الصحة
+            Lektion 9 - Engagement: الدرس 9 - الالتزام والتطوع
+            Lektion 10 - Wünsche: الدرس 10 - الأمنيات
+            Lektion 11 - Sprache und Kommunikation: الدرس 11 - اللغة والاتصال
+            Lektion 12 - Meine Bewerbung: الدرس 12 - طلبي للتوظيف
+            Lektion 13 - Aus dem Leben: الدرس 13 - من الحياة
+            Lektion 14 - Digitale Welt: الدرس 14 - العالم الرقمي
+            Lektion 15 - Rund ums Wohnen: الدرس 15 - حول السكن
+            Lektion 16 - Arbeit und Mobilität: الدرس 16 - العمل والتنقل
+            Lektion 17 - Politik und Gesellschaft: الدرس 17 - السياسة والمجتمع
+            Lektion 18 - Zusammenarbeit: الدرس 18 - التعاون
+            Lektion 19 - Ämter und Behörden: الدرس 19 - المكاتب الحكومية
+            Lektion 20 - Veränderungen: الدرس 20 - التغييرات
         - locale: en
           name: English
           build: true
@@ -159,6 +184,31 @@ plugins:
             '11. Sätze & Satzverbindungen 2 — الجمل والروابط 2': '11. Sätze & Satzverbindungen 2 — Clauses and Conjunctions 2'
             '12. Präpositionen 2 — حروف الجر 2': '12. Präpositionen 2 — Prepositions 2'
             '13. Adjektive 2 — الصفات 2': '13. Adjektive 2 — Adjectives 2'
+            ## B1 Kursbuch + Übungsbuch
+            Level B1: Level B1
+            B1 Overview: B1 Overview
+            Coursebook Overview: Coursebook Overview
+            Exercise Book Overview: Exercise Book Overview
+            Lektion 1 - Beziehungen: Lesson 1 - Relationships
+            Lektion 2 - Auf der Arbeit: Lesson 2 - At Work
+            Lektion 3 - Nachrichten aus aller Welt: Lesson 3 - News from Around the World
+            Lektion 4 - Zusammenleben: Lesson 4 - Living Together
+            Lektion 5 - Klima und Umwelt: Lesson 5 - Climate and Environment
+            Lektion 6 - Gut versichert!: Lesson 6 - Well Insured!
+            Lektion 7 - Konsum: Lesson 7 - Consumption
+            Lektion 8 - Gesundheit: Lesson 8 - Health
+            Lektion 9 - Engagement: Lesson 9 - Commitment
+            Lektion 10 - Wünsche: Lesson 10 - Wishes
+            Lektion 11 - Sprache und Kommunikation: Lesson 11 - Language and Communication
+            Lektion 12 - Meine Bewerbung: Lesson 12 - My Application
+            Lektion 13 - Aus dem Leben: Lesson 13 - From Life
+            Lektion 14 - Digitale Welt: Lesson 14 - Digital World
+            Lektion 15 - Rund ums Wohnen: Lesson 15 - Around Living
+            Lektion 16 - Arbeit und Mobilität: Lesson 16 - Work and Mobility
+            Lektion 17 - Politik und Gesellschaft: Lesson 17 - Politics and Society
+            Lektion 18 - Zusammenarbeit: Lesson 18 - Cooperation
+            Lektion 19 - Ämter und Behörden: Lesson 19 - Government Offices
+            Lektion 20 - Veränderungen: Lesson 20 - Changes
 
 markdown_extensions:
   - pymdownx.highlight:
@@ -270,6 +320,52 @@ nav:
       - 'Lektion 18 - Alles über Geld': a2/ubungsbuch/lektion-18.md
       - 'Lektion 19 - Unterwegs': a2/ubungsbuch/lektion-19.md
       - 'Lektion 20 - Erinnerungen und Wünsche': a2/ubungsbuch/lektion-20.md
+  - Level B1:
+    - B1 Overview: b1/index.md
+    - Coursebook:
+      - Coursebook Overview: b1/kursbuch/index.md
+      - 'Lektion 1 - Beziehungen': b1/kursbuch/lektion-01.md
+      - 'Lektion 2 - Auf der Arbeit': b1/kursbuch/lektion-02.md
+      - 'Lektion 3 - Nachrichten aus aller Welt': b1/kursbuch/lektion-03.md
+      - 'Lektion 4 - Zusammenleben': b1/kursbuch/lektion-04.md
+      - 'Lektion 5 - Klima und Umwelt': b1/kursbuch/lektion-05.md
+      - 'Lektion 6 - Gut versichert!': b1/kursbuch/lektion-06.md
+      - 'Lektion 7 - Konsum': b1/kursbuch/lektion-07.md
+      - 'Lektion 8 - Gesundheit': b1/kursbuch/lektion-08.md
+      - 'Lektion 9 - Engagement': b1/kursbuch/lektion-09.md
+      - 'Lektion 10 - Wünsche': b1/kursbuch/lektion-10.md
+      - 'Lektion 11 - Sprache und Kommunikation': b1/kursbuch/lektion-11.md
+      - 'Lektion 12 - Meine Bewerbung': b1/kursbuch/lektion-12.md
+      - 'Lektion 13 - Aus dem Leben': b1/kursbuch/lektion-13.md
+      - 'Lektion 14 - Digitale Welt': b1/kursbuch/lektion-14.md
+      - 'Lektion 15 - Rund ums Wohnen': b1/kursbuch/lektion-15.md
+      - 'Lektion 16 - Arbeit und Mobilität': b1/kursbuch/lektion-16.md
+      - 'Lektion 17 - Politik und Gesellschaft': b1/kursbuch/lektion-17.md
+      - 'Lektion 18 - Zusammenarbeit': b1/kursbuch/lektion-18.md
+      - 'Lektion 19 - Ämter und Behörden': b1/kursbuch/lektion-19.md
+      - 'Lektion 20 - Veränderungen': b1/kursbuch/lektion-20.md
+    - Exercise Book:
+      - Exercise Book Overview: b1/ubungsbuch/index.md
+      - 'Lektion 1 - Beziehungen': b1/ubungsbuch/lektion-01.md
+      - 'Lektion 2 - Auf der Arbeit': b1/ubungsbuch/lektion-02.md
+      - 'Lektion 3 - Nachrichten aus aller Welt': b1/ubungsbuch/lektion-03.md
+      - 'Lektion 4 - Zusammenleben': b1/ubungsbuch/lektion-04.md
+      - 'Lektion 5 - Klima und Umwelt': b1/ubungsbuch/lektion-05.md
+      - 'Lektion 6 - Gut versichert!': b1/ubungsbuch/lektion-06.md
+      - 'Lektion 7 - Konsum': b1/ubungsbuch/lektion-07.md
+      - 'Lektion 8 - Gesundheit': b1/ubungsbuch/lektion-08.md
+      - 'Lektion 9 - Engagement': b1/ubungsbuch/lektion-09.md
+      - 'Lektion 10 - Wünsche': b1/ubungsbuch/lektion-10.md
+      - 'Lektion 11 - Sprache und Kommunikation': b1/ubungsbuch/lektion-11.md
+      - 'Lektion 12 - Meine Bewerbung': b1/ubungsbuch/lektion-12.md
+      - 'Lektion 13 - Aus dem Leben': b1/ubungsbuch/lektion-13.md
+      - 'Lektion 14 - Digitale Welt': b1/ubungsbuch/lektion-14.md
+      - 'Lektion 15 - Rund ums Wohnen': b1/ubungsbuch/lektion-15.md
+      - 'Lektion 16 - Arbeit und Mobilität': b1/ubungsbuch/lektion-16.md
+      - 'Lektion 17 - Politik und Gesellschaft': b1/ubungsbuch/lektion-17.md
+      - 'Lektion 18 - Zusammenarbeit': b1/ubungsbuch/lektion-18.md
+      - 'Lektion 19 - Ämter und Behörden': b1/ubungsbuch/lektion-19.md
+      - 'Lektion 20 - Veränderungen': b1/ubungsbuch/lektion-20.md
   - 📘 Grammar:
     - 📖 Grammar Overview: grammatik/index.md
     - '1. Verben 1 — الأفعال 1':
