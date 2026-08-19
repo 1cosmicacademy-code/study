@@ -1,0 +1,172 @@
+# 📕 Lektion 7: Konsum — Consumption
+
+> 🛒 **Welcome!** In this lesson you'll learn shopping and purchasing vocabulary in Germany — comparing prices and quality, online shopping versus stores, and consumer rights. We'll use Komparison (comparative and superlative) to express differences.
+
+---
+
+## 🎬 Video
+
+---
+
+## 1. 🎯 New Vocabulary — Shopping and Purchasing
+
+| German | Pronunciation | English |
+|--------|---------------|---------|
+| der Kauf, ..-e | kauf | the purchase |
+| der Einkauf, ..-e | ain-kauf | the shopping |
+| das Angebot, ..-e | an-geh-bawt | the offer / deal |
+| der Preis, -e | praiss | the price |
+| die Qualität | kwa-lee-tayt | the quality |
+| das Produkt, -e | pro-dookt | the product |
+| der Laden, ..-e | lah-den | the shop / store |
+| das Geschäft, -e | geh-sheft | the business / shop |
+| das Kaufhaus, ..-er | kauf-hauss | the department store |
+| der Supermarkt, ..-e | zoo-per-markt | the supermarket |
+| der Markt, ..-e | markt | the market |
+| die Drogerie, -n | dro-geh-ree | the drugstore |
+| vergleichen | fer-glai-khen | to compare |
+| sparen | shpah-ren | to save |
+| anbieten | an-bee-ten | to offer |
+| kosten | kos-ten | to cost |
+| bezahlen | be-tsah-len | to pay |
+| billiger | bi-li-ger | cheaper |
+| teurer | toy-rer | more expensive |
+| besser | bes-ser | better |
+| schlechter | shlekht-er | worse |
+| das billigste | — | the cheapest |
+| das teuerste | — | the most expensive |
+
+---
+
+## 2. 📖 Reading Passage
+
+Heute gibt es zwei Möglichkeiten zum **Einkaufen**: im **Laden** oder im **Internet**. Beide haben Vor- und Nachteile.
+
+Im **Geschäft** kann man die **Produkte** ansehen und anfassen. Man kann die **Qualität** prüfen und **Fragen stellen**. Das **Personal** berät einen oft gut. Aber die **Preise** sind manchmal **höher** als im Internet, weil der Laden teurer ist.
+
+Im **Internet** findet man oft **billigere Angebote**. Man kann **Preise vergleichen** und Bewertungen anderer Kunden lesen. Aber man kann das Produkt nicht anfassen. Manchmal kommt das Paket **später**, als man es erwartet.
+
+Experten empfehlen: **Vergleichen Sie die Preise!** Manchmal ist der **Supermarkt** vor Ort **günstiger** als der Online-Shop. Und wenn man etwas Gutes finden will, sollte man nicht nur auf den Preis achten, sondern auch auf die **Qualität**.
+
+**Important vocabulary from the text:**
+- **die Möglichkeit** (die Möglichkeiten) — the possibility / option
+- **Vor- und Nachteile** — advantages and disadvantages
+- **die Qualität prüfen** — to check quality
+- **Preise vergleichen** — to compare prices
+- **das Personal** — the staff
+- **das Paket** — the package
+- **günstiger als** — cheaper than (comparison)
+
+---
+
+## 3. 📝 Related Grammar — Komparison (Comparative and Superlative)
+
+**Comparing nouns and adjectives (Komparison)**
+
+In German, we use Komparison to compare two or more things. There are three degrees: Grundstufe (base), Vergleichsstufe (comparative), and Superlativ (superlative).
+
+**Formation rules:**
+
+| Degree | Rule | Example |
+|--------|------|---------|
+| **Grundstufe** (base) | base adjective | groß (big) |
+| **Vergleichsstufe** (comparative) | + er | gr**ö**ßer (bigger) |
+| **Superlativ** (superlative) | am + am +sten | am gr**ö**ßten (the biggest) |
+
+**Full comparison table:**
+
+| Base | Comparative | Superlative | Meaning |
+|------|------------|-------------|---------|
+| billig | billiger | am billigsten | cheapest |
+| teuer | teurer | am teuersten | most expensive |
+| gut | besser | am besten | best |
+| schlecht | schlechter | am schlechtesten | worst |
+| groß | größer | am größten | biggest |
+| klein | kleiner | am kleinsten | smallest |
+| schnell | schneller | am schnellsten | fastest |
+| langsam | langsamer | am langsamsten | slowest |
+
+**Examples:**
+
+| German | English |
+|--------|---------|
+| Das Brot ist **billiger als** der Kuchen. | The bread is cheaper than the cake. |
+| Dieser Laden ist **der billigste** in der Stadt. | This store is the cheapest in the city. |
+| Qualität ist **besser als** Quantität. | Quality is better than quantity. |
+| Das ist **das beste Angebot**! | This is the best offer! |
+
+**💡 Tip:** Vowel changes occur in short adjectives (a → ä, o → ö, u → ü):
+- groß → gr**ö**ßer
+- gut → b**e**sser
+
+---
+
+## 4. 🏋️ Interactive Exercises
+
+### Exercise 1: Multiple Choice
+
+<div class="exercise" data-type="choice" data-answers='["C","A","B","C"]'>
+
+| # | Question | A | B | C |
+|---|----------|---|---|---|
+| 1 | What's the difference between Vergleichsstufe and Superlativ? | No difference | Vergleichsstufe compares two things, Superlativ identifies the best | Superlativ compares two things |
+| 2 | What's the correct form of "most expensive" in comparison? | teuerster | teuerste | teurer |
+| 3 | Which sentence is grammatically correct? | Das ist das guteste Produkt. | Das ist das beste Produkt. | Das ist gutes Produkt. |
+| 4 | What's the superlative of "schnell"? | am schnellsten | am schnelleren | am schnellst |
+
+</div>
+
+✅ **Answer:**
+1. C — **Vergleichsstufe compares two things, Superlativ identifies the best** — this is the fundamental difference
+2. C — **teurer** — the correct comparative form (Vergleichsstufe)
+3. B — **Das ist das beste Produkt.** — "gut" becomes "beste" in superlative
+4. A — **am schnellsten** — the correct superlative form with "am"
+
+### Exercise 2: Fill in the Blanks
+
+<div class="exercise" data-type="text" data-answers='["billiger","bessere","teurer","schlechter"]'>
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Das Internet ist oft _______ als der Laden. | billiger |
+| 2 | Die Qualität hier ist _______ als dort. | bessere |
+| 3 | Im Kaufhaus ist alles _______ als auf dem Markt. | teurer |
+| 4 | Die Bewertung war _______ als erwartet. | schlechter |
+
+</div>
+
+✅ **Answer:**
+1. **billiger** — the internet is often cheaper than the store
+2. **bessere** — the quality here is better than there
+3. **teurer** — in the department store everything is more expensive than at the market
+4. **schlechter** — the rating was worse than expected
+
+### Exercise 3: Match
+
+<div class="exercise" data-type="match" data-answers='["c","a","d","b"]'>
+
+| # | German | English |
+|---|--------|---------|
+| 1 | das Angebot | a. the quality |
+| 2 | die Qualität | b. the product |
+| 3 | der Einkauf | c. the offer / deal |
+| 4 | das Produkt | d. the shopping |
+
+</div>
+
+✅ **Answer:**
+1. **c** — das Angebot = the offer / deal
+2. **a** — die Qualität = the quality
+3. **d** — der Einkauf = the shopping
+4. **b** — das Produkt = the product
+
+---
+
+## 📚 Related Grammar
+
+<div class="grammar-links">
+
+<a href="/grammatik/vergleiche/" class="grammar-btn">🔤 Komparison — Comparative and Superlative</a>
+<a href="/grammatik/adjektivdeklination/" class="grammar-btn">🔤 Adjektivdeklination — Adjective Declension</a>
+<a href="../" class="back-btn">🔙 Back to B1</a>
+</div>
