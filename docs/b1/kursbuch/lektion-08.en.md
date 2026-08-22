@@ -12,8 +12,8 @@
 
 | German | Pronunciation | English |
 |--------|---------------|---------|
-| die Gesundheit | geh-zoont-haйт | health |
-| die Krankheit, -en | krank-haйт | illness / disease |
+| die Gesundheit | geh-zoont-hait | health |
+| die Krankheit, -en | krank-hait | illness / disease |
 | die Symptome | zümpto-muh | symptoms |
 | die Diagnose, -n | dee-ag-noh-zuh | diagnosis |
 | der Arzt, ..-e | artst | doctor (male) |
@@ -30,8 +30,8 @@
 | die Erkältung, -en | air-kehlt-oong | common cold |
 | der Kopfschmerz, -en | kopf-shmerts | headache |
 | die Bauchschmerz, -en | bow-shmerts | stomachache |
-| die Übelkeit | yoo-bel-kaйт | nausea |
-| die Müdigkeit | myy-dih-kaйт | tiredness / fatigue |
+| die Übelkeit | yoo-bel-kait | nausea |
+| die Müdigkeit | myy-dih-kait | tiredness / fatigue |
 | sich fühlen | zikh fyoo-len | to feel |
 | krank sein | krank zaın | to be sick |
 | gesund sein | geh-zoont zaın | to be healthy |

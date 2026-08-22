@@ -127,7 +127,7 @@ Letzten Monat war ich sehr krank. Ich hatte Kopfschmerzen, Fieber und fühlte mi
 
 | German | Pronunciation | English |
 |--------|---------------|---------|
-| die Krankheit | krank-haйт | illness |
+| die Krankheit | krank-hait | illness |
 | die Symptome | zümpto-muh | symptoms |
 | die Diagnose | dee-ag-noh-zuh | diagnosis |
 | der Arzt | artst | doctor |

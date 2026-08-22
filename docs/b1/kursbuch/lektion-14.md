@@ -14,7 +14,7 @@
 | das Smartphone | [ˈsmaːʁtfoːn] | الهاتف الذكي |
 | die App | [ap] | التطبيق |
 | der Laptop | [ˈlæptɔp] | الحاسوب المحمول |
-| die Website | [ˈwɛbsaɪт] | الموقع الإلكتروني |
+| die Website | [ˈwɛbsaɪt] | الموقع الإلكتروني |
 | die App | [ap] | التطبيق |
 | der Download | [ˈdaʊnloːd] | التنزيل / التحميل |
 | das Passwort | [ˈpasvɔʁت] | كلمة المرور |
@@ -64,7 +64,7 @@ Ich denke, dass Technologie unser Leben einfacher gemacht hat. Aber manchmal mus
 
 ### القاعدة الأساسية
 
-نستخدم "als" (عندما / حين) للتعبير عن أحداث过去了 في الماضي. الجملة الثانوية مع "als" تصف زمناً مختلفاً عن الحاضر.
+نستخدم "als" (عندما / حين) للتعبير عن أحداث وقعت في الماضي. الجملة الثانوية مع "als" تصف زمناً مختلفاً عن الحاضر.
 
 ### مثال
 
