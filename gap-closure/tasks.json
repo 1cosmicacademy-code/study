@@ -1,0 +1,1732 @@
+{
+  "meta": {
+    "created": "2026-08-22",
+    "branch": "feat/gap-closure",
+    "source_report": "تقرير الفجوة الشامل - 2026-08-22.md",
+    "validator": "gap-closure/validate_exercises.py",
+    "rules": [
+      "الوكلاء لا يعدلون tasks.json — المنسق وحده بين الموجات",
+      "verified تُمنح آلياً بتنفيذ verify_cmd (exit 0) أو ببوابة موجة موثقة في notes",
+      "كل مهمة إصلاح = الزوج md + en.md كبند واحد",
+      "الحالات: pending/in_progress/done/verified/blocked/deferred"
+    ],
+    "waves": {
+      "M0": "التأسيس: git + أدوات المراقبة والمدقق",
+      "M1": "إعادة توليد المصادر الموثوقة (Content.md)",
+      "P0-A": "إصلاح data-answers وعيوب التمارين الحرجة",
+      "P0-B": "درس Perfekt لبداية A2",
+      "P0-C": "تنظيف الآثار التحريرية",
+      "P1-A": "إعادة كتابة K17",
+      "P1-B": "إعادة تموضع القواعد الرسمية",
+      "P1-C": "تناقضات المستويات والترجمات والروابط",
+      "P1-D": "div المبتلعة + حوارات B1 التفاعلية",
+      "P1-E": "فيديوهات B1 وقواعد",
+      "P1-F": "تجريبي تفاعلية A2",
+      "P2-A": "Magazin 30 صفحة",
+      "P2-B": "12 موضوع قواعد مفقود",
+      "P2-C": "المواضيع الجزئية",
+      "P2-D": "مراجع جامعة + Phonetik",
+      "P2-E": "اختبارات مرحلية + Alles klar",
+      "P2-F": "rebalance وبيانات وصفية",
+      "P2-H": "استكمال تفاعلية A2",
+      "V": "التحقق النهائي والإغلاق",
+      "DEFERRED": "بنود مؤجلة بقرار صريح (خارج النسب)"
+    },
+    "last_updated": "2026-08-22 16:39"
+  },
+  "tasks": [
+    {
+      "id": "p0-a-a1-kb-l12",
+      "wave": "P0-A",
+      "files": [
+        "docs/a1/kursbuch/lektion-12.md",
+        "docs/a1/kursbuch/lektion-12.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x2",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/kursbuch/lektion-12.md docs/a1/kursbuch/lektion-12.en.md"
+    },
+    {
+      "id": "p0-a-a1-kb-l14",
+      "wave": "P0-A",
+      "files": [
+        "docs/a1/kursbuch/lektion-14.md"
+      ],
+      "defect": "عيوب تمارين: E04x2",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/kursbuch/lektion-14.md"
+    },
+    {
+      "id": "p0-a-a1-ub-l05",
+      "wave": "P0-A",
+      "files": [
+        "docs/a1/ubungsbuch/lektion-05.md"
+      ],
+      "defect": "عيوب تمارين: E07x8",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-05.md"
+    },
+    {
+      "id": "p0-a-a1-ub-l06",
+      "wave": "P0-A",
+      "files": [
+        "docs/a1/ubungsbuch/lektion-06.md",
+        "docs/a1/ubungsbuch/lektion-06.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x2 E06x6 E07x7",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-06.md docs/a1/ubungsbuch/lektion-06.en.md"
+    },
+    {
+      "id": "p0-a-a1-ub-l07",
+      "wave": "P0-A",
+      "files": [
+        "docs/a1/ubungsbuch/lektion-07.md",
+        "docs/a1/ubungsbuch/lektion-07.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x10 E08x14",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-07.md docs/a1/ubungsbuch/lektion-07.en.md"
+    },
+    {
+      "id": "p0-a-a1-ub-l09",
+      "wave": "P0-A",
+      "files": [
+        "docs/a1/ubungsbuch/lektion-09.md",
+        "docs/a1/ubungsbuch/lektion-09.en.md"
+      ],
+      "defect": "عيوب تمارين: E06x10",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-09.md docs/a1/ubungsbuch/lektion-09.en.md"
+    },
+    {
+      "id": "p0-a-a1-ub-l10",
+      "wave": "P0-A",
+      "files": [
+        "docs/a1/ubungsbuch/lektion-10.md",
+        "docs/a1/ubungsbuch/lektion-10.en.md"
+      ],
+      "defect": "عيوب تمارين: E01x1 E06x10",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-10.md docs/a1/ubungsbuch/lektion-10.en.md"
+    },
+    {
+      "id": "p0-a-a1-ub-l11",
+      "wave": "P0-A",
+      "files": [
+        "docs/a1/ubungsbuch/lektion-11.md"
+      ],
+      "defect": "عيوب تمارين: E07x7",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-11.md"
+    },
+    {
+      "id": "p0-a-a1-ub-l12",
+      "wave": "P0-A",
+      "files": [
+        "docs/a1/ubungsbuch/lektion-12.md"
+      ],
+      "defect": "عيوب تمارين: E07x8",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-12.md"
+    },
+    {
+      "id": "p0-a-a1-ub-l13",
+      "wave": "P0-A",
+      "files": [
+        "docs/a1/ubungsbuch/lektion-13.md",
+        "docs/a1/ubungsbuch/lektion-13.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x2 E05x16 E07x16",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-13.md docs/a1/ubungsbuch/lektion-13.en.md"
+    },
+    {
+      "id": "p0-a-a1-ub-l14",
+      "wave": "P0-A",
+      "files": [
+        "docs/a1/ubungsbuch/lektion-14.md",
+        "docs/a1/ubungsbuch/lektion-14.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x2 E05x16 E07x8",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-14.md docs/a1/ubungsbuch/lektion-14.en.md"
+    },
+    {
+      "id": "p0-a-a1-ub-l15",
+      "wave": "P0-A",
+      "files": [
+        "docs/a1/ubungsbuch/lektion-15.md",
+        "docs/a1/ubungsbuch/lektion-15.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x6 E07x10",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-15.md docs/a1/ubungsbuch/lektion-15.en.md"
+    },
+    {
+      "id": "p0-a-a1-ub-l16",
+      "wave": "P0-A",
+      "files": [
+        "docs/a1/ubungsbuch/lektion-16.md",
+        "docs/a1/ubungsbuch/lektion-16.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x1 E05x3 E06x16 E07x20",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-16.md docs/a1/ubungsbuch/lektion-16.en.md"
+    },
+    {
+      "id": "p0-a-a1-ub-l17",
+      "wave": "P0-A",
+      "files": [
+        "docs/a1/ubungsbuch/lektion-17.md",
+        "docs/a1/ubungsbuch/lektion-17.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x2 E05x20 E06x10 E07x10",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-17.md docs/a1/ubungsbuch/lektion-17.en.md"
+    },
+    {
+      "id": "p0-a-a1-ub-l18",
+      "wave": "P0-A",
+      "files": [
+        "docs/a1/ubungsbuch/lektion-18.md",
+        "docs/a1/ubungsbuch/lektion-18.en.md"
+      ],
+      "defect": "عيوب تمارين: E05x20 E06x18 E07x16",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-18.md docs/a1/ubungsbuch/lektion-18.en.md"
+    },
+    {
+      "id": "p0-a-a1-ub-l19",
+      "wave": "P0-A",
+      "files": [
+        "docs/a1/ubungsbuch/lektion-19.md",
+        "docs/a1/ubungsbuch/lektion-19.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x14 E07x10",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-19.md docs/a1/ubungsbuch/lektion-19.en.md"
+    },
+    {
+      "id": "p0-a-a1-ub-l20",
+      "wave": "P0-A",
+      "files": [
+        "docs/a1/ubungsbuch/lektion-20.md",
+        "docs/a1/ubungsbuch/lektion-20.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x2 E05x15 E07x10",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-20.md docs/a1/ubungsbuch/lektion-20.en.md"
+    },
+    {
+      "id": "p0-a-b1-kb-l01",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/kursbuch/lektion-01.md",
+        "docs/b1/kursbuch/lektion-01.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-01.md docs/b1/kursbuch/lektion-01.en.md"
+    },
+    {
+      "id": "p0-a-b1-kb-l02",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/kursbuch/lektion-02.md",
+        "docs/b1/kursbuch/lektion-02.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-02.md docs/b1/kursbuch/lektion-02.en.md"
+    },
+    {
+      "id": "p0-a-b1-kb-l03",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/kursbuch/lektion-03.md",
+        "docs/b1/kursbuch/lektion-03.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-03.md docs/b1/kursbuch/lektion-03.en.md"
+    },
+    {
+      "id": "p0-a-b1-kb-l04",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/kursbuch/lektion-04.md",
+        "docs/b1/kursbuch/lektion-04.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-04.md docs/b1/kursbuch/lektion-04.en.md"
+    },
+    {
+      "id": "p0-a-b1-kb-l05",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/kursbuch/lektion-05.md",
+        "docs/b1/kursbuch/lektion-05.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-05.md docs/b1/kursbuch/lektion-05.en.md"
+    },
+    {
+      "id": "p0-a-b1-kb-l06",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/kursbuch/lektion-06.md",
+        "docs/b1/kursbuch/lektion-06.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-06.md docs/b1/kursbuch/lektion-06.en.md"
+    },
+    {
+      "id": "p0-a-b1-kb-l07",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/kursbuch/lektion-07.md",
+        "docs/b1/kursbuch/lektion-07.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-07.md docs/b1/kursbuch/lektion-07.en.md"
+    },
+    {
+      "id": "p0-a-b1-kb-l08",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/kursbuch/lektion-08.md",
+        "docs/b1/kursbuch/lektion-08.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-08.md docs/b1/kursbuch/lektion-08.en.md"
+    },
+    {
+      "id": "p0-a-b1-kb-l09",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/kursbuch/lektion-09.md",
+        "docs/b1/kursbuch/lektion-09.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-09.md docs/b1/kursbuch/lektion-09.en.md"
+    },
+    {
+      "id": "p0-a-b1-kb-l10",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/kursbuch/lektion-10.md",
+        "docs/b1/kursbuch/lektion-10.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-10.md docs/b1/kursbuch/lektion-10.en.md"
+    },
+    {
+      "id": "p0-a-b1-kb-l11",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/kursbuch/lektion-11.md",
+        "docs/b1/kursbuch/lektion-11.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-11.md docs/b1/kursbuch/lektion-11.en.md"
+    },
+    {
+      "id": "p0-a-b1-kb-l12",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/kursbuch/lektion-12.md",
+        "docs/b1/kursbuch/lektion-12.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-12.md docs/b1/kursbuch/lektion-12.en.md"
+    },
+    {
+      "id": "p0-a-b1-kb-l13",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/kursbuch/lektion-13.md",
+        "docs/b1/kursbuch/lektion-13.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-13.md docs/b1/kursbuch/lektion-13.en.md"
+    },
+    {
+      "id": "p0-a-b1-kb-l14",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/kursbuch/lektion-14.md",
+        "docs/b1/kursbuch/lektion-14.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-14.md docs/b1/kursbuch/lektion-14.en.md"
+    },
+    {
+      "id": "p0-a-b1-kb-l15",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/kursbuch/lektion-15.md",
+        "docs/b1/kursbuch/lektion-15.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-15.md docs/b1/kursbuch/lektion-15.en.md"
+    },
+    {
+      "id": "p0-a-b1-kb-l16",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/kursbuch/lektion-16.md",
+        "docs/b1/kursbuch/lektion-16.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x10 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-16.md docs/b1/kursbuch/lektion-16.en.md"
+    },
+    {
+      "id": "p0-a-b1-kb-l17",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/kursbuch/lektion-17.md",
+        "docs/b1/kursbuch/lektion-17.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x10 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-17.md docs/b1/kursbuch/lektion-17.en.md"
+    },
+    {
+      "id": "p0-a-b1-kb-l18",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/kursbuch/lektion-18.md",
+        "docs/b1/kursbuch/lektion-18.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x10 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-18.md docs/b1/kursbuch/lektion-18.en.md"
+    },
+    {
+      "id": "p0-a-b1-kb-l19",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/kursbuch/lektion-19.md",
+        "docs/b1/kursbuch/lektion-19.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x10 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-19.md docs/b1/kursbuch/lektion-19.en.md"
+    },
+    {
+      "id": "p0-a-b1-kb-l20",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/kursbuch/lektion-20.md",
+        "docs/b1/kursbuch/lektion-20.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x10 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-20.md docs/b1/kursbuch/lektion-20.en.md"
+    },
+    {
+      "id": "p0-a-b1-ub-l01",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/ubungsbuch/lektion-01.md",
+        "docs/b1/ubungsbuch/lektion-01.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x8",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-01.md docs/b1/ubungsbuch/lektion-01.en.md"
+    },
+    {
+      "id": "p0-a-b1-ub-l02",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/ubungsbuch/lektion-02.md",
+        "docs/b1/ubungsbuch/lektion-02.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x8",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-02.md docs/b1/ubungsbuch/lektion-02.en.md"
+    },
+    {
+      "id": "p0-a-b1-ub-l03",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/ubungsbuch/lektion-03.md",
+        "docs/b1/ubungsbuch/lektion-03.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x8",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-03.md docs/b1/ubungsbuch/lektion-03.en.md"
+    },
+    {
+      "id": "p0-a-b1-ub-l04",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/ubungsbuch/lektion-04.md",
+        "docs/b1/ubungsbuch/lektion-04.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x8",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-04.md docs/b1/ubungsbuch/lektion-04.en.md"
+    },
+    {
+      "id": "p0-a-b1-ub-l05",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/ubungsbuch/lektion-05.md",
+        "docs/b1/ubungsbuch/lektion-05.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x8",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-05.md docs/b1/ubungsbuch/lektion-05.en.md"
+    },
+    {
+      "id": "p0-a-b1-ub-l06",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/ubungsbuch/lektion-06.md",
+        "docs/b1/ubungsbuch/lektion-06.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-06.md docs/b1/ubungsbuch/lektion-06.en.md"
+    },
+    {
+      "id": "p0-a-b1-ub-l07",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/ubungsbuch/lektion-07.md",
+        "docs/b1/ubungsbuch/lektion-07.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-07.md docs/b1/ubungsbuch/lektion-07.en.md"
+    },
+    {
+      "id": "p0-a-b1-ub-l08",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/ubungsbuch/lektion-08.md",
+        "docs/b1/ubungsbuch/lektion-08.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-08.md docs/b1/ubungsbuch/lektion-08.en.md"
+    },
+    {
+      "id": "p0-a-b1-ub-l09",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/ubungsbuch/lektion-09.md",
+        "docs/b1/ubungsbuch/lektion-09.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-09.md docs/b1/ubungsbuch/lektion-09.en.md"
+    },
+    {
+      "id": "p0-a-b1-ub-l10",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/ubungsbuch/lektion-10.md",
+        "docs/b1/ubungsbuch/lektion-10.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x8 E10x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-10.md docs/b1/ubungsbuch/lektion-10.en.md"
+    },
+    {
+      "id": "p0-a-b1-ub-l11",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/ubungsbuch/lektion-11.md",
+        "docs/b1/ubungsbuch/lektion-11.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x2 E07x10 E10x8",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-11.md docs/b1/ubungsbuch/lektion-11.en.md"
+    },
+    {
+      "id": "p0-a-b1-ub-l12",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/ubungsbuch/lektion-12.md",
+        "docs/b1/ubungsbuch/lektion-12.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x2 E07x10 E10x8",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-12.md docs/b1/ubungsbuch/lektion-12.en.md"
+    },
+    {
+      "id": "p0-a-b1-ub-l13",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/ubungsbuch/lektion-13.md",
+        "docs/b1/ubungsbuch/lektion-13.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x2 E07x10 E10x8",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-13.md docs/b1/ubungsbuch/lektion-13.en.md"
+    },
+    {
+      "id": "p0-a-b1-ub-l14",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/ubungsbuch/lektion-14.md",
+        "docs/b1/ubungsbuch/lektion-14.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x2 E07x10 E10x8",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-14.md docs/b1/ubungsbuch/lektion-14.en.md"
+    },
+    {
+      "id": "p0-a-b1-ub-l15",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/ubungsbuch/lektion-15.md",
+        "docs/b1/ubungsbuch/lektion-15.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x2 E07x10 E10x8",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-15.md docs/b1/ubungsbuch/lektion-15.en.md"
+    },
+    {
+      "id": "p0-a-b1-ub-l16",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/ubungsbuch/lektion-16.md",
+        "docs/b1/ubungsbuch/lektion-16.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x10 E10x8",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-16.md docs/b1/ubungsbuch/lektion-16.en.md"
+    },
+    {
+      "id": "p0-a-b1-ub-l17",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/ubungsbuch/lektion-17.md",
+        "docs/b1/ubungsbuch/lektion-17.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x10 E10x8",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-17.md docs/b1/ubungsbuch/lektion-17.en.md"
+    },
+    {
+      "id": "p0-a-b1-ub-l18",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/ubungsbuch/lektion-18.md",
+        "docs/b1/ubungsbuch/lektion-18.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x10 E10x8",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-18.md docs/b1/ubungsbuch/lektion-18.en.md"
+    },
+    {
+      "id": "p0-a-b1-ub-l19",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/ubungsbuch/lektion-19.md",
+        "docs/b1/ubungsbuch/lektion-19.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x10 E10x8",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-19.md docs/b1/ubungsbuch/lektion-19.en.md"
+    },
+    {
+      "id": "p0-a-b1-ub-l20",
+      "wave": "P0-A",
+      "files": [
+        "docs/b1/ubungsbuch/lektion-20.md",
+        "docs/b1/ubungsbuch/lektion-20.en.md"
+      ],
+      "defect": "عيوب تمارين: E07x10 E10x8",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-20.md docs/b1/ubungsbuch/lektion-20.en.md"
+    },
+    {
+      "id": "p0-a-gram-adjektive-als-nomen",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/adjektive-als-nomen.md",
+        "docs/grammatik/adjektive-als-nomen.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x2 E10x2",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/adjektive-als-nomen.md docs/grammatik/adjektive-als-nomen.en.md"
+    },
+    {
+      "id": "p0-a-gram-adverbien",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/adverbien.md",
+        "docs/grammatik/adverbien.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x4",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/adverbien.md docs/grammatik/adverbien.en.md"
+    },
+    {
+      "id": "p0-a-gram-artikel-interrogativ-demonstrativ",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/artikel-interrogativ-demonstrativ.md"
+      ],
+      "defect": "عيوب تمارين: E03x2 E10x2",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/artikel-interrogativ-demonstrativ.md"
+    },
+    {
+      "id": "p0-a-gram-das-verb-lassen",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/das-verb-lassen.md",
+        "docs/grammatik/das-verb-lassen.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x2 E10x2",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/das-verb-lassen.md docs/grammatik/das-verb-lassen.en.md"
+    },
+    {
+      "id": "p0-a-gram-dativ",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/dativ.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x1",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/dativ.en.md"
+    },
+    {
+      "id": "p0-a-gram-doppelkonnektoren",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/doppelkonnektoren.md",
+        "docs/grammatik/doppelkonnektoren.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x2 E10x2",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/doppelkonnektoren.md docs/grammatik/doppelkonnektoren.en.md"
+    },
+    {
+      "id": "p0-a-gram-finalsaetze",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/finalsaetze.md",
+        "docs/grammatik/finalsaetze.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x2 E10x2",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/finalsaetze.md docs/grammatik/finalsaetze.en.md"
+    },
+    {
+      "id": "p0-a-gram-frage-nach-personen-sachen",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/frage-nach-personen-sachen.md",
+        "docs/grammatik/frage-nach-personen-sachen.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x4 E10x4",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/frage-nach-personen-sachen.md docs/grammatik/frage-nach-personen-sachen.en.md"
+    },
+    {
+      "id": "p0-a-gram-fragen-bilden",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/fragen-bilden.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x1",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/fragen-bilden.en.md"
+    },
+    {
+      "id": "p0-a-gram-funktionen-von-werden",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/funktionen-von-werden.md",
+        "docs/grammatik/funktionen-von-werden.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x2 E10x2",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/funktionen-von-werden.md docs/grammatik/funktionen-von-werden.en.md"
+    },
+    {
+      "id": "p0-a-gram-futur-i",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/futur-i.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x3",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/futur-i.en.md"
+    },
+    {
+      "id": "p0-a-gram-genusregeln",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/genusregeln.md",
+        "docs/grammatik/genusregeln.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x4 E10x4",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/genusregeln.md docs/grammatik/genusregeln.en.md"
+    },
+    {
+      "id": "p0-a-gram-hauptsaetze-verbinden",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/hauptsaetze-verbinden.md",
+        "docs/grammatik/hauptsaetze-verbinden.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x4 E10x4",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/hauptsaetze-verbinden.md docs/grammatik/hauptsaetze-verbinden.en.md"
+    },
+    {
+      "id": "p0-a-gram-indirekte-fragen",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/indirekte-fragen.md",
+        "docs/grammatik/indirekte-fragen.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x6",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/indirekte-fragen.md docs/grammatik/indirekte-fragen.en.md"
+    },
+    {
+      "id": "p0-a-gram-infinitiv-mit-zu",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/infinitiv-mit-zu.md",
+        "docs/grammatik/infinitiv-mit-zu.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x2 E10x2",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/infinitiv-mit-zu.md docs/grammatik/infinitiv-mit-zu.en.md"
+    },
+    {
+      "id": "p0-a-gram-infinitiv-ohne-zu",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/infinitiv-ohne-zu.md",
+        "docs/grammatik/infinitiv-ohne-zu.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x2 E10x2",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/infinitiv-ohne-zu.md docs/grammatik/infinitiv-ohne-zu.en.md"
+    },
+    {
+      "id": "p0-a-gram-kausal-konzessivsatze",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/kausal-konzessivsatze.md",
+        "docs/grammatik/kausal-konzessivsatze.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x2",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/kausal-konzessivsatze.md docs/grammatik/kausal-konzessivsatze.en.md"
+    },
+    {
+      "id": "p0-a-gram-komposita",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/komposita.md",
+        "docs/grammatik/komposita.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x4 E10x4",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/komposita.md docs/grammatik/komposita.en.md"
+    },
+    {
+      "id": "p0-a-gram-lokale-praepositionen",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/lokale-praepositionen.md",
+        "docs/grammatik/lokale-praepositionen.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x4 E10x4",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/lokale-praepositionen.md docs/grammatik/lokale-praepositionen.en.md"
+    },
+    {
+      "id": "p0-a-gram-n-deklination",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/n-deklination.md",
+        "docs/grammatik/n-deklination.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x2 E10x2",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/n-deklination.md docs/grammatik/n-deklination.en.md"
+    },
+    {
+      "id": "p0-a-gram-nebensatze",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/nebensatze.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x3",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/nebensatze.en.md"
+    },
+    {
+      "id": "p0-a-gram-partikeln",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/partikeln.md",
+        "docs/grammatik/partikeln.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x2 E10x2",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/partikeln.md docs/grammatik/partikeln.en.md"
+    },
+    {
+      "id": "p0-a-gram-partizip-1-als-adjektiv",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/partizip-1-als-adjektiv.md",
+        "docs/grammatik/partizip-1-als-adjektiv.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x2 E10x2",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/partizip-1-als-adjektiv.md docs/grammatik/partizip-1-als-adjektiv.en.md"
+    },
+    {
+      "id": "p0-a-gram-passiv-vergangenheit",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/passiv-vergangenheit.md",
+        "docs/grammatik/passiv-vergangenheit.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x2",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/passiv-vergangenheit.md docs/grammatik/passiv-vergangenheit.en.md"
+    },
+    {
+      "id": "p0-a-gram-perfekt",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/perfekt.md",
+        "docs/grammatik/perfekt.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x2",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/perfekt.md docs/grammatik/perfekt.en.md"
+    },
+    {
+      "id": "p0-a-gram-positions-direktionsverben",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/positions-direktionsverben.md",
+        "docs/grammatik/positions-direktionsverben.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x2 E10x2",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/positions-direktionsverben.md docs/grammatik/positions-direktionsverben.en.md"
+    },
+    {
+      "id": "p0-a-gram-praepositionaladverbien",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/praepositionaladverbien.md",
+        "docs/grammatik/praepositionaladverbien.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x2 E10x2",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/praepositionaladverbien.md docs/grammatik/praepositionaladverbien.en.md"
+    },
+    {
+      "id": "p0-a-gram-prapositionen",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/prapositionen.md",
+        "docs/grammatik/prapositionen.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x4",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/prapositionen.md docs/grammatik/prapositionen.en.md"
+    },
+    {
+      "id": "p0-a-gram-satzbau",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/satzbau.md",
+        "docs/grammatik/satzbau.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x2",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/satzbau.md docs/grammatik/satzbau.en.md"
+    },
+    {
+      "id": "p0-a-gram-superlativ",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/superlativ.md",
+        "docs/grammatik/superlativ.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x4 E10x4",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/superlativ.md docs/grammatik/superlativ.en.md"
+    },
+    {
+      "id": "p0-a-gram-temporale-nebensaatze",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/temporale-nebensaatze.md",
+        "docs/grammatik/temporale-nebensaatze.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x4 E10x4",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/temporale-nebensaatze.md docs/grammatik/temporale-nebensaatze.en.md"
+    },
+    {
+      "id": "p0-a-gram-wortstellung-erweitert",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/wortstellung-erweitert.md",
+        "docs/grammatik/wortstellung-erweitert.en.md"
+      ],
+      "defect": "عيوب تمارين: E04x2",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/wortstellung-erweitert.md docs/grammatik/wortstellung-erweitert.en.md"
+    },
+    {
+      "id": "p0-a-gram-zeitengebrauch",
+      "wave": "P0-A",
+      "files": [
+        "docs/grammatik/zeitengebrauch.md",
+        "docs/grammatik/zeitengebrauch.en.md"
+      ],
+      "defect": "عيوب تمارين: E03x4 E10x4",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/zeitengebrauch.md docs/grammatik/zeitengebrauch.en.md"
+    },
+    {
+      "id": "p0-a-misc-docs-superpowers-content-generation-brief",
+      "wave": "P0-A",
+      "files": [
+        "docs/superpowers/content-generation-brief.md"
+      ],
+      "defect": "عيوب تمارين: E02x1 E04x1",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/superpowers/content-generation-brief.md"
+    },
+    {
+      "id": "m0-1-git-hygiene",
+      "wave": "M0",
+      "files": [],
+      "defect": "commit أمان 93f6e8c + فرع feat/gap-closure + .gitignore استثناءات gap-closure",
+      "owner_agent": "coordinator",
+      "status": "verified",
+      "verify_cmd": null
+    },
+    {
+      "id": "m0-2-tasks-json",
+      "wave": "M0",
+      "files": [],
+      "defect": "توليد tasks.json من عيوب المدقق + الخطة المعتمدة",
+      "owner_agent": "coordinator",
+      "status": "verified",
+      "verify_cmd": null
+    },
+    {
+      "id": "m0-3-progress-py",
+      "wave": "M0",
+      "files": [],
+      "defect": "كتابة progress.py (لوحة + run-verify آلي + utf-8)",
+      "owner_agent": "js-developer",
+      "status": "verified",
+      "verify_cmd": null
+    },
+    {
+      "id": "m0-4-validator-py",
+      "wave": "M0",
+      "files": [],
+      "defect": "كتابة validate_exercises.py (15 فحصاً مشتقاً من exercise-checker.js)",
+      "owner_agent": "js-developer",
+      "status": "verified",
+      "verify_cmd": null
+    },
+    {
+      "id": "m0-5-run-validator",
+      "wave": "M0",
+      "files": [],
+      "defect": "تشغيل المدقق على الشجرة: 429 ملفاً، 1130 خطأ فعلي (E07=490، E10=328، E05=90، E03=80...)",
+      "owner_agent": "coordinator",
+      "status": "verified",
+      "verify_cmd": null
+    },
+    {
+      "id": "m0-6-dashboard",
+      "wave": "M0",
+      "files": [],
+      "defect": "توليد لوحة متابعة الإغلاق.md الأولى",
+      "owner_agent": "coordinator",
+      "status": "verified",
+      "verify_cmd": null
+    },
+    {
+      "id": "m1-content-regen",
+      "wave": "M1",
+      "files": [],
+      "defect": "إعادة توليد Content.md الخمسة من PDF بPyMuPDF مع بوابة مطابقة الفهرس",
+      "owner_agent": "general-purpose",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p0-b-perfekt-a2",
+      "wave": "P0-B",
+      "files": [
+        "docs/a2/kursbuch/lektion-02.md",
+        "docs/a2/kursbuch/lektion-02.en.md"
+      ],
+      "defect": "درس Perfekt/Partizip II لبداية A2 (lektion-01/02) ثنائي اللغة + تمارين سليمة + روابط /grammatik/perfekt/ وpartizip-perfekt/ — يملك نقطة Perfekt رسمياً (skip-list لـP1-B)",
+      "owner_agent": "German Grammar Content Writer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a2/kursbuch/lektion-02.md docs/a2/kursbuch/lektion-02.en.md"
+    },
+    {
+      "id": "p0-c-kb07",
+      "wave": "P0-C",
+      "files": [],
+      "defect": "آثار تحريرية a1/kursbuch lektion-07:172-174 + النظير الإنجليزي",
+      "owner_agent": "content-fixer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p0-c-ub-typos",
+      "wave": "P0-C",
+      "files": [],
+      "defect": "a1/ub: lektion-13:23، فيركäuferin 16:179، straight 15، أنه must 14:216",
+      "owner_agent": "content-fixer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p0-c-l19-qmarks",
+      "wave": "P0-C",
+      "files": [],
+      "defect": "علامات استفهام عربية في جمَل ألمانية a1/ub lektion-19:216-227",
+      "owner_agent": "content-fixer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-a-k17",
+      "wave": "P1-A",
+      "files": [],
+      "defect": "إعادة كتابة K17 (EU، AGG، trotz+Genitiv، je…desto inline بلا رابط، anstatt…zu) ثنائية",
+      "owner_agent": "German Grammar Content Writer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-b-a1-g1",
+      "wave": "P1-B",
+      "files": [],
+      "defect": "إعادة تموضع القواعد الرسمية A1 (خريطة التقرير §4.1) — الإضافة لا الاستبدال؛ Perfekt مسكوب لـP0-B",
+      "owner_agent": "reposition-a1-writer-1",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-b-a1-g2",
+      "wave": "P1-B",
+      "files": [],
+      "defect": "إعادة تموضع القواعد الرسمية A1 (خريطة التقرير §4.1) — الإضافة لا الاستبدال؛ Perfekt مسكوب لـP0-B",
+      "owner_agent": "reposition-a1-writer-2",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-b-a1-g3",
+      "wave": "P1-B",
+      "files": [],
+      "defect": "إعادة تموضع القواعد الرسمية A1 (خريطة التقرير §4.1) — الإضافة لا الاستبدال؛ Perfekt مسكوب لـP0-B",
+      "owner_agent": "reposition-a1-writer-3",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-b-a2-g1",
+      "wave": "P1-B",
+      "files": [],
+      "defect": "إعادة تموضع القواعد الرسمية A2 (خريطة التقرير §4.1) — الإضافة لا الاستبدال؛ Perfekt مسكوب لـP0-B",
+      "owner_agent": "reposition-a2-writer-1",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-b-a2-g2",
+      "wave": "P1-B",
+      "files": [],
+      "defect": "إعادة تموضع القواعد الرسمية A2 (خريطة التقرير §4.1) — الإضافة لا الاستبدال؛ Perfekt مسكوب لـP0-B",
+      "owner_agent": "reposition-a2-writer-2",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-b-a2-g3",
+      "wave": "P1-B",
+      "files": [],
+      "defect": "إعادة تموضع القواعد الرسمية A2 (خريطة التقرير §4.1) — الإضافة لا الاستبدال؛ Perfekt مسكوب لـP0-B",
+      "owner_agent": "reposition-a2-writer-3",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-b-b1-g1",
+      "wave": "P1-B",
+      "files": [],
+      "defect": "إعادة تموضع القواعد الرسمية B1 (خريطة التقرير §4.1) — الإضافة لا الاستبدال؛ Perfekt مسكوب لـP0-B",
+      "owner_agent": "reposition-b1-writer-1",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-b-b1-g2",
+      "wave": "P1-B",
+      "files": [],
+      "defect": "إعادة تموضع القواعد الرسمية B1 (خريطة التقرير §4.1) — الإضافة لا الاستبدال؛ Perfekt مسكوب لـP0-B",
+      "owner_agent": "reposition-b1-writer-2",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-b-b1-g3",
+      "wave": "P1-B",
+      "files": [],
+      "defect": "إعادة تموضع القواعد الرسمية B1 (خريطة التقرير §4.1) — الإضافة لا الاستبدال؛ Perfekt مسكوب لـP0-B",
+      "owner_agent": "reposition-b1-writer-3",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-c-levels-title",
+      "wave": "P1-C",
+      "files": [],
+      "defect": "تناقضات المستويات (negationswoerter/lokale-adverbien/futur-i→B1، partikeln→A2) + عنوان passiv-vergangenheit:1",
+      "owner_agent": "content-fixer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-c-links",
+      "wave": "P1-C",
+      "files": [],
+      "defect": "روابط مقطوعة (a1/ub l18:204→index، l19 ذاتية) + قرار temporalkonnektoren (إنشاء P2-B أو إعادة توجيه)",
+      "owner_agent": "content-fixer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-c-translations",
+      "wave": "P1-C",
+      "files": [],
+      "defect": "ترجمات خاطئة: die Tafel kb/l09:81,130، Guten Tag ub/l16:144-145، Küchenzeile b1/l15:20، match Lebenslauf b1/l16:99-116، was/wie kb/l11:104,116",
+      "owner_agent": "content-fixer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-c-garbled",
+      "wave": "P1-C",
+      "files": [],
+      "defect": "جمل مشوهة ×4 (مواضع التقرير §3)",
+      "owner_agent": "content-fixer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-c-a2-solutions",
+      "wave": "P1-C",
+      "files": [],
+      "defect": "تناقض حلول a2/ub المطبوعة (l08 رقمي، l10 مفتاح)",
+      "owner_agent": "content-fixer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-d-l14-divs",
+      "wave": "P1-D",
+      "files": [
+        "docs/a1/ubungsbuch/lektion-14.md",
+        "docs/a1/ubungsbuch/lektion-14.en.md"
+      ],
+      "defect": "إصلاح div المبتلعة للعناوين a1/ub lektion-14:88-90,187-189",
+      "owner_agent": "content-fixer",
+      "status": "pending",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-14.md docs/a1/ubungsbuch/lektion-14.en.md",
+      "verify_failed_at": "2026-08-22 16:39",
+      "notes": "[verify-fail 2026-08-22 16:39] exit=1\nفُحص 2 ملفاً — أخطاء: 26 | تحذيرات: 4\n  ❌ docs\\a1\\ubungsbuch\\lektion-14.md — 17 خطأ، 2 تحذير\n  ❌ docs\\a1\\ubungsbuch\\lektion-14.en.md — 9 خطأ، 2 تحذير"
+    },
+    {
+      "id": "p1-d-b1-dialogs",
+      "wave": "P1-D",
+      "files": [],
+      "defect": "إضافة div تفاعلية لحوارات b1/ub lektion-06..10 (10 ملفات)",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-e-b1-videos-1",
+      "wave": "P1-E",
+      "files": [],
+      "defect": "فيديوهات B1 kursbuch lektion-01..05 وفق معادلة الترجيح",
+      "owner_agent": "video-content-curator",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-e-b1-videos-2",
+      "wave": "P1-E",
+      "files": [],
+      "defect": "فيديوهات B1 kursbuch lektion-06..10 وفق معادلة الترجيح",
+      "owner_agent": "video-content-curator",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-e-b1-videos-3",
+      "wave": "P1-E",
+      "files": [],
+      "defect": "فيديوهات B1 kursbuch lektion-11..15 وفق معادلة الترجيح",
+      "owner_agent": "video-content-curator",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-e-b1-videos-4",
+      "wave": "P1-E",
+      "files": [],
+      "defect": "فيديوهات B1 kursbuch lektion-16..20 وفق معادلة الترجيح",
+      "owner_agent": "video-content-curator",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-e-cond-video",
+      "wave": "P1-E",
+      "files": [],
+      "defect": "فيديو konditionalsaetze.md:10 (data-video-id فارغ)",
+      "owner_agent": "video-content-curator",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-f-a2-kb-02-04",
+      "wave": "P1-F",
+      "files": [],
+      "defect": "تجريبي تفاعلية a2/kursbuch lektion-02..04 (3 أزواج)",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p1-f-a2-kb05-06-ub01-03",
+      "wave": "P1-F",
+      "files": [],
+      "defect": "تجريبي تفاعلية a2/kursbuch 05-06 + a2/ubungsbuch 01-03 (5 أزواج)",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-a-magazin-1",
+      "wave": "P2-A",
+      "files": [],
+      "defect": "Magazin A1 صفحات 1-5 (5 صفحات×لغتين، تأليف أصلي) + nav",
+      "owner_agent": "magazin-writer-1",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-a-magazin-2",
+      "wave": "P2-A",
+      "files": [],
+      "defect": "Magazin A1 صفحات 6-10 (5 صفحات×لغتين، تأليف أصلي) + nav",
+      "owner_agent": "magazin-writer-2",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-a-magazin-3",
+      "wave": "P2-A",
+      "files": [],
+      "defect": "Magazin A2 صفحات 1-5 (5 صفحات×لغتين، تأليف أصلي) + nav",
+      "owner_agent": "magazin-writer-3",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-a-magazin-4",
+      "wave": "P2-A",
+      "files": [],
+      "defect": "Magazin A2 صفحات 6-10 (5 صفحات×لغتين، تأليف أصلي) + nav",
+      "owner_agent": "magazin-writer-4",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-a-magazin-5",
+      "wave": "P2-A",
+      "files": [],
+      "defect": "Magazin B1 صفحات 1-5 (5 صفحات×لغتين، تأليف أصلي) + nav",
+      "owner_agent": "magazin-writer-5",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-a-magazin-6",
+      "wave": "P2-A",
+      "files": [],
+      "defect": "Magazin B1 صفحات 6-10 (5 صفحات×لغتين، تأليف أصلي) + nav",
+      "owner_agent": "magazin-writer-6",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-b-topics-1",
+      "wave": "P2-B",
+      "files": [],
+      "defect": "6 مواضيع قواعد مفقودة ×لغتين + تنفيذ قرار temporal-konnektoren + ربط K17/je…desto المتبادل",
+      "owner_agent": "grammar-expander-1",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-b-topics-2",
+      "wave": "P2-B",
+      "files": [],
+      "defect": "6 مواضيع قواعد مفقودة ×لغتين + Redemittel روابط متقاطعة فقط (الكانوني P2-D)",
+      "owner_agent": "grammar-expander-2",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-c-partial-1",
+      "wave": "P2-C",
+      "files": [],
+      "defect": "5 مواضيع جزئية (halb/Viertel، Indefinitpronomen، nachdem/Plusquamperfekt، ohne/statt…zu، Partizip II صفة)",
+      "owner_agent": "partial-topics-writer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-c-partial-2",
+      "wave": "P2-C",
+      "files": [],
+      "defect": "4 مواضيع جزئية (seitdem وبقية القائمة)",
+      "owner_agent": "partial-topics-writer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-d-references",
+      "wave": "P2-D",
+      "files": [],
+      "defect": "مراجع جامعة ×2 لغة: Unregelmäßige Verben، Redemittel (الكانوني)، Wortliste مصغرة",
+      "owner_agent": "reference-writer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-d-phonetik",
+      "wave": "P2-D",
+      "files": [],
+      "defect": "طبقة Phonetik لكل مستوى ×2 لغة",
+      "owner_agent": "phonetik-writer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-e-tests-a1",
+      "wave": "P2-E",
+      "files": [],
+      "defect": "اختبارات A1 المرحلية 4 (بعد وحدات 5/10/15/20) docs/a1/tests/test-05..20 ×2 لغة",
+      "owner_agent": "test-writer-1",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-e-tests-a2",
+      "wave": "P2-E",
+      "files": [],
+      "defect": "اختبارات A2 المرحلية 4 ×2 لغة",
+      "owner_agent": "test-writer-1",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-e-tests-b1",
+      "wave": "P2-E",
+      "files": [],
+      "defect": "اختبارات B1 المرحلية 4 ×2 لغة",
+      "owner_agent": "test-writer-2",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-e-alles-klar",
+      "wave": "P2-E",
+      "files": [],
+      "defect": "Alles klar? ذاتية التقييم لكل مستوى ×2 لغة",
+      "owner_agent": "test-writer-2",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-f-rebalance",
+      "wave": "P2-F",
+      "files": [],
+      "defect": "rebalance Einstufungstest (رفع وزن A2/B1) في question-bank.js (3576 سطراً)",
+      "owner_agent": "qa-tester",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-f-meta",
+      "wave": "P2-F",
+      "files": [],
+      "defect": "mkdocs.yml site_description→A1–B1 + تصحيح ادعاء 77 موضوعاً + نص ~200 سؤال",
+      "owner_agent": "content-fixer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-h-a2-1",
+      "wave": "P2-H",
+      "files": [],
+      "defect": "استكمال تفاعلية a2/ub 04-08 (الأزواج بلا divs) — تعيين الملفات الدقيقة عند الإطلاق",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-h-a2-2",
+      "wave": "P2-H",
+      "files": [],
+      "defect": "استكمال تفاعلية a2/ub 09-13 (الأزواج بلا divs) — تعيين الملفات الدقيقة عند الإطلاق",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-h-a2-3",
+      "wave": "P2-H",
+      "files": [],
+      "defect": "استكمال تفاعلية a2/ub 14-20 (الأزواج بلا divs) — تعيين الملفات الدقيقة عند الإطلاق",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-h-a2-4",
+      "wave": "P2-H",
+      "files": [],
+      "defect": "استكمال تفاعلية a2/kb 01,07-11 (الأزواج بلا divs) — تعيين الملفات الدقيقة عند الإطلاق",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-h-a2-5",
+      "wave": "P2-H",
+      "files": [],
+      "defect": "استكمال تفاعلية a2/kb 12-16 (الأزواج بلا divs) — تعيين الملفات الدقيقة عند الإطلاق",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "p2-h-a2-6",
+      "wave": "P2-H",
+      "files": [],
+      "defect": "استكمال تفاعلية a2/kb 17-20 (الأزواج بلا divs) — تعيين الملفات الدقيقة عند الإطلاق",
+      "owner_agent": "exercise-fixer",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "v-integration",
+      "wave": "V",
+      "files": [],
+      "defect": "build --strict + كل مسارات nav →200 + تمارين choice/text/match من كل مستوى",
+      "owner_agent": "integration-tester",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "v-user-sim",
+      "wave": "V",
+      "files": [],
+      "defect": "محاكاة مستخدم: حل تمارين مصلحة وجديدة + Console نظيف + RTL/LTR",
+      "owner_agent": "user-simulation-agent",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "v-content-qa",
+      "wave": "V",
+      "files": [],
+      "defect": "عينة روابط/ترجمات من المحتوى الجديد + مراجعة جودة",
+      "owner_agent": "content-qa-agent",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "v-closeout",
+      "wave": "V",
+      "files": [],
+      "defect": "اللوحة 100% verified + تقرير إغلاق + سؤال المستخدم عن push/merge",
+      "owner_agent": "coordinator",
+      "status": "pending",
+      "verify_cmd": null
+    },
+    {
+      "id": "deferred-hoeren-sprechen",
+      "wave": "DEFERRED",
+      "files": [],
+      "defect": "Hören/Sprechen/Schreiben الوظيفية",
+      "owner_agent": "—",
+      "status": "deferred",
+      "verify_cmd": null
+    },
+    {
+      "id": "deferred-learning-strategies",
+      "wave": "DEFERRED",
+      "files": [],
+      "defect": "استراتيجيات التعلم",
+      "owner_agent": "—",
+      "status": "deferred",
+      "verify_cmd": null
+    },
+    {
+      "id": "deferred-testheft",
+      "wave": "DEFERRED",
+      "files": [],
+      "defect": "Testheft الكتابي الكامل",
+      "owner_agent": "—",
+      "status": "deferred",
+      "verify_cmd": null
+    },
+    {
+      "id": "deferred-variants-ad",
+      "wave": "DEFERRED",
+      "files": [],
+      "defect": "نسخ A-D الفرعية (240 درساً)",
+      "owner_agent": "—",
+      "status": "deferred",
+      "verify_cmd": null
+    }
+  ]
+}
