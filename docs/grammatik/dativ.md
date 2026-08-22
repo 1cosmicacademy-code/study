@@ -144,32 +144,60 @@ von den Frau-en-n → من النساء
 </div>
 
 ### تمرين 2: أكمل بـ aus, bei, mit, nach, seit, von, zu
-1. Ich komme ___ der Schule. (من)
-2. Er wohnt ___ seinen Eltern. (عند)
-3. Wir fahren ___ dem Arzt. (إلى)
-4. Sie arbeitet ___ einer Firma. (في/عند)
-5. Ich lerne Deutsch ___ einem Jahr. (منذ)
+
+<div class="exercise" markdown="1" data-answers='["aus","bei","zu","bei|in einer","seit"]'>
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich komme ___ der Schule. (من) | |
+| 2 | Er wohnt ___ seinen Eltern. (عند) | |
+| 3 | Wir fahren ___ dem Arzt. (إلى) | |
+| 4 | Sie arbeitet ___ einer Firma. (في/عند) | |
+| 5 | Ich lerne Deutsch ___ einem Jahr. (منذ) | |
+
+</div>
 
 ### تمرين 3: اختر Dativ oder Akkusativ — ضع wo? (D) أو wohin? (A)
-1. Ich bin in ___ Schule. (die)
-2. Ich gehe in ___ Schule. (die)
-3. Das Buch liegt auf ___ Tisch. (der)
-4. Ich lege das Buch auf ___ Tisch. (der)
-5. Sie sitzt neben ___ Freund. (der)
+
+<div class="exercise" markdown="1" data-answers='["der","die","dem","den","dem"]'>
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich bin in ___ Schule. (die) | |
+| 2 | Ich gehe in ___ Schule. (die) | |
+| 3 | Das Buch liegt auf ___ Tisch. (der) | |
+| 4 | Ich lege das Buch auf ___ Tisch. (der) | |
+| 5 | Sie sitzt neben ___ Freund. (der) | |
+
+</div>
 
 ### تمرين 4: رتب الجملة — ضع Dativ قبل Akkusativ
-1. Ich / geben / der Mann / das Buch
-2. Er / kaufen / seine Frau / ein Geschenk
-3. Sie / zeigen / der Tourist / die Stadt
-4. Wir / schicken / der Freund / eine Karte
-5. Der Vater / bringen / das Kind / ein Spielzeug
+
+<div class="exercise" markdown="1" data-answers='["Ich gebe dem Mann das Buch.","Er kauft seiner Frau ein Geschenk.","Sie zeigt dem Touristen die Stadt.","Wir schicken dem Freund eine Karte.","Der Vater bringt dem Kind ein Spielzeug."]'>
+
+| # | الكلمات | الجملة الصحيحة |
+|---|---------|----------------|
+| 1 | Ich / geben / der Mann / das Buch | |
+| 2 | Er / kaufen / seine Frau / ein Geschenk | |
+| 3 | Sie / zeigen / der Tourist / die Stadt | |
+| 4 | Wir / schicken / der Freund / eine Karte | |
+| 5 | Der Vater / bringen / das Kind / ein Spielzeug | |
+
+</div>
 
 ### تمرين 5: صحح الخطأ
-1. Ich helfe der Mann.
-2. Das Buch gehört den Kind.
-3. Wir danken dem Lehrerin.
-4. Er fährt mit der Auto.
-5. Sie wohnt seit einen Jahr hier.
+
+<div class="exercise" markdown="1" data-answers='["Ich helfe dem Mann.","Das Buch gehört dem Kind.","Wir danken der Lehrerin.","Er fährt mit dem Auto.","Sie wohnt seit einem Jahr hier."]'>
+
+| # | الجملة الخطأ | الجملة الصحيحة |
+|---|--------------|----------------|
+| 1 | Ich helfe der Mann. | |
+| 2 | Das Buch gehört den Kind. | |
+| 3 | Wir danken dem Lehrerin. | |
+| 4 | Er fährt mit der Auto. | |
+| 5 | Sie wohnt seit einen Jahr hier. | |
+
+</div>
 
 ---
 

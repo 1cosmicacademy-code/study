@@ -9,7 +9,7 @@
 
 ## Exercise 1: Fill in the Blank 🖊️
 
-**Choose the right greeting for the time:**
+**Write the right greeting for the time:**
 
 | Situation | Right Greeting |
 |-----------|----------------|
