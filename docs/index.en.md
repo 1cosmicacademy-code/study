@@ -10,7 +10,7 @@ description: Welcome to Learn German — from zero to hero!
 
 ## 📚 What Will You Learn Here?
 
-This website is your **free guide** for learning German at **A1-A2 level** — original explanations in Arabic, interactive exercises, and educational videos.
+This website is your **free guide** for learning German at **A1-B1 level** — original explanations in Arabic, interactive exercises, and educational videos.
 
 ### 📖 Levels
 
@@ -26,14 +26,19 @@ This website is your **free guide** for learning German at **A1-A2 level** — o
     - ✅ [Interactive Exercises (Übungsbuch)](a2/ubungsbuch/index.md)
     - ✅ [Grammar (Grammatik)](grammatik/index.md#a2)
 
+-   **🔵 B1 — Intermediate**
+    - ✅ [Lesson Explanations (Kursbuch)](b1/kursbuch/index.md)
+    - ✅ [Interactive Exercises (Übungsbuch)](b1/ubungsbuch/index.md)
+    - ✅ [Grammar (Grammatik)](grammatik/index.md)
+
 </div>
 
 ### 📘 What This Site Offers
 
 | Section | Level | Description |
 |---------|-------|-------------|
-| 📕 **Lesson Explanations** | A1, A2 | Original simplified lessons in Arabic — all conversations and grammar |
-| 📗 **Interactive Exercises** | A1, A2 | Written exercises with auto-correction |
+| 📕 **Lesson Explanations** | A1, A2, B1 | Original simplified lessons in Arabic — all conversations and grammar |
+| 📗 **Interactive Exercises** | A1, A2, B1 | Written exercises with auto-correction |
 | 📘 **Comprehensive Grammar** | A1-B1 | Simple grammar explanations for every topic with examples and exercises |
 
 ---
