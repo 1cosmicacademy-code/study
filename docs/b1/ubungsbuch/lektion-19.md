@@ -22,7 +22,7 @@
 1. B — `hätte`: Ich hätte gerne (تمنٍّ لطيف)
 2. A — `sollte`: ينبغي ملء الاستمارة قبل الموعد
 3. A — `davon`: Was halten Sie davon (ما رأيك)
-4. A — `Auskunft`: معلومات (أصل单词)
+4. A — `Auskunft`: معلومات (أصل الكلمة)
 5. A — `Sachbearbeiter`: الموظف المسؤول
 6. A — `Bearbeitungszeit`: وقت المعالجة
 

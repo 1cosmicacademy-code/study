@@ -19,7 +19,7 @@
 </div>
 
 ✅ **الحل:**
-1. C — `entwickeltes`: das Projekt — средний род، Partizip II: entwickeltes
+1. C — `entwickeltes`: das Projekt — الجنس المحايد، Partizip II: entwickeltes
 2. A — `Aufgaben`: جمع — وزّعوا مهامهم
 3. A — `Koordination`: اسم — مسؤول عن التنسيق
 4. C — `besprochen alle`: خاطئ في الواقع — الصحيح هو A `von allen besprochene`

@@ -39,7 +39,7 @@ Neben der Krankenversicherung gibt es viele andere **Versicherungen**. Die **Haf
 
 Bevor man einen **Vertrag** unterschreibt, sollte man verschiedene **Versicherungen vergleichen**. Die **Prämien** unterscheiden sich oft erheblich. Experten empfehlen, mindestens drei Angebote einzuholen.
 
-Wichtig ist auch: Im **Versicherungsfall** muss man den **Schaden** sofort **melden**. Wer zu spät meldet, riskiert, dass die **Police** den Schaden nicht **deckt**.保険金が支払われないこともあります。
+Wichtig ist auch: Im **Versicherungsfall** muss man den **Schaden** sofort **melden**. Wer zu spät meldet, riskiert, dass die **Police** den Schaden nicht **deckt**.
 
 **مفردات مهمة من النص:**
 - **die Krankenversicherung** — التأمين الصحي (إلزامي في ألمانيا)

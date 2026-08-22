@@ -53,7 +53,7 @@ Maria hat das **Rezept** in der **Apotheke** abgeholt. Nach drei Tagen hat sie s
 **مفردات مهمة من النص:**
 - **einen Termin machen** — حجز موعد
 - **sich fühlen** — يشعر (sich fühlen: ich fühle mich...)
-- **feststellen** — ي确诊 / يثبت
+- **feststellen** — يشخص / يثبت
 - **verschreiben** — يكتب وصفة طبية
 - **sich ausruhen** — يستريح
 - **das Rezept abholen** — استلام الوصفة الطبية

@@ -54,7 +54,7 @@ Deshalb habe ich mich entschieden, einen Deutschkurs zu besuchen. Jeden Montag u
 Nach sechs Monaten konnte ich schon viel besser kommunizieren. Ich habe gemerkt, dass Sprache nicht nur Wörter sind — sie ist auch Kultur. Man muss die Leute verstehen, nicht nur die Wörter kennen.
 
 **مفردات مهمة من النص:**
-- kaum — بالكاد / بال势
+- kaum — بالكاد / بصعوبة
 - durchsagen — الإعلان / البث الصوتي
 - frustrierend — محبط / مزعج
 - sich entscheiden — يقرر
