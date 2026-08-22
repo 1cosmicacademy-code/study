@@ -126,8 +126,6 @@ plugins:
             ## B1 Kursbuch + Übungsbuch
             Level B1: المستوى B1
             B1 Overview: نظرة عامة على B1
-            Coursebook Overview: فهرس دروس B1
-            Exercise Book Overview: فهرس تمارين B1
             Lektion 1 - Beziehungen: الدرس 1 - العلاقات
             Lektion 2 - Auf der Arbeit: الدرس 2 - في العمل
             Lektion 3 - Nachrichten aus aller Welt: الدرس 3 - أخبار من حول العالم
@@ -187,8 +185,6 @@ plugins:
             ## B1 Kursbuch + Übungsbuch
             Level B1: Level B1
             B1 Overview: B1 Overview
-            Coursebook Overview: Coursebook Overview
-            Exercise Book Overview: Exercise Book Overview
             Lektion 1 - Beziehungen: Lesson 1 - Relationships
             Lektion 2 - Auf der Arbeit: Lesson 2 - At Work
             Lektion 3 - Nachrichten aus aller Welt: Lesson 3 - News from Around the World

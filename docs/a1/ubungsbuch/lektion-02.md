@@ -51,22 +51,22 @@
 
 ## التمرين 3: صِل المهنة بالعربية 🔗
 
-**صِل المهنة الألمانية بالمعنى العربي:**
+**صِل المهنة الألمانية بالمعنى العربي المناسب من القائمة المنسدلة:**
 
-<div class="exercise" markdown="1" data-answers='["ب","أ","ه","ز","ج","د","ح","و","ي","ط"]'>
+<div class="exercise" markdown="1" data-type="match" data-options='["الطبيب","المدرّسة","الطالب الجامعي","الشرطية","الطبّاخ","المهندس","البائعة","السائقة","الطبّاخة","المدرّس"]' data-answers='["الطبيب","المدرّسة","الطالب الجامعي","الطبّاخ","الشرطية","المهندس","السائقة","البائعة","الطبّاخة","المدرّس"]'>
 
-| الألمانية | العربية |
-|-----------|---------|
-| 1. der Arzt | أ. المدرّسة |
-| 2. die Lehrerin | ب. الطبيب |
-| 3. der Student | ج. الشرطية |
-| 4. der Koch | د. المهندس |
-| 5. die Polizistin | ه. الطالب الجامعي |
-| 6. der Ingenieur | و. البائعة |
-| 7. die Fahrerin | ز. الطبّاخ |
-| 8. der Verkäufer | ح. السائقة |
-| 9. die Köchin | ط. المدرّس |
-| 10. der Lehrer | ي. الطبّاخة |
+| # | الألمانية | العربية |
+|---|-----------|:--------|
+| 1 | der Arzt | — |
+| 2 | die Lehrerin | — |
+| 3 | der Student | — |
+| 4 | der Koch | — |
+| 5 | die Polizistin | — |
+| 6 | der Ingenieur | — |
+| 7 | die Fahrerin | — |
+| 8 | der Verkäufer | — |
+| 9 | die Köchin | — |
+| 10 | der Lehrer | — |
 
 </div>
 
@@ -179,12 +179,12 @@
 
 | # | السؤال | أ | ب | ج |
 |---|--------|---|---|---|
-| 1 | Wo arbeitet ein Arzt? | in der Schule | **im Krankenhaus** | im Büro |
-| 2 | Wo arbeitet ein Lehrer? | **in der Schule** | im Krankenhaus | im Restaurant |
-| 3 | Wo arbeitet ein Koch? | in der Schule | im Büro | **im Restaurant** |
-| 4 | Wo arbeitet ein Polizist? | in der Schule | **auf der Polizei** | im Supermarkt |
-| 5 | Wo arbeitet ein Manager? | in der Schule | im Krankenhaus | **im Büro** |
-| 6 | Wo arbeitet ein Verkäufer? | in der Schule | im Krankenhaus | **im Supermarkt** |
+| 1 | Wo arbeitet ein Arzt?&lrm; | in der Schule | **im Krankenhaus** | im Büro |
+| 2 | Wo arbeitet ein Lehrer?&lrm; | **in der Schule** | im Krankenhaus | im Restaurant |
+| 3 | Wo arbeitet ein Koch?&lrm; | in der Schule | im Büro | **im Restaurant** |
+| 4 | Wo arbeitet ein Polizist?&lrm; | in der Schule | **auf der Polizei** | im Supermarkt |
+| 5 | Wo arbeitet ein Manager?&lrm; | in der Schule | im Krankenhaus | **im Büro** |
+| 6 | Wo arbeitet ein Verkäufer?&lrm; | in der Schule | im Krankenhaus | **im Supermarkt** |
 
 </div>
 

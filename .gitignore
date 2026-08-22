@@ -63,3 +63,20 @@ snapshot
 lektion-02-snapshot
 grammar-akkusativ-video
 C:UsersDelta
+
+# Copyrighted PDF sources + extraction scripts (reference only, not committed)
+book/
+# Scratch files
+claude-fable-5.md
+yt-search-ratschlaege.md
+
+# fullwidth-colon junk file pattern
+C*UsersDelta
+
+# Old agent worktrees (kept on disk, documented as stale)
+worktrees/
+
+# gap-closure monitoring infrastructure (exceptions to *.json/*.py above)
+!gap-closure/tasks.json
+!gap-closure/progress.py
+!gap-closure/validate_exercises.py

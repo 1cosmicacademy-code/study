@@ -51,22 +51,22 @@
 
 ## Exercise 3: Match the Profession 🔗
 
-**Match the German profession with the English meaning:**
+**Match the German profession with the English meaning from the dropdown list:**
 
-<div class="exercise" markdown="1" data-answers='["B","A","E","G","C","D","H","F","J","I"]'>
+<div class="exercise" markdown="1" data-type="match" data-options='["doctor","teacher (female)","university student","cook/chef","police officer (female)","engineer","saleswoman","driver (female)","teacher (male)","cook/chef (female)"]' data-answers='["doctor","teacher (female)","university student","cook/chef","police officer (female)","engineer","driver (female)","saleswoman","cook/chef (female)","teacher (male)"]'>
 
-| German | English |
-|--------|---------|
-| 1. der Arzt | A. teacher (female) |
-| 2. die Lehrerin | B. doctor |
-| 3. der Student | C. police officer (female) |
-| 4. der Koch | D. engineer |
-| 5. die Polizistin | E. university student |
-| 6. der Ingenieur | F. saleswoman |
-| 7. die Fahrerin | G. cook/chef |
-| 8. der Verkäufer | H. driver (female) |
-| 9. die Köchin | I. teacher (male) |
-| 10. der Lehrer | J. cook/chef (female) |
+| # | German | English |
+|---|--------|:--------|
+| 1 | der Arzt | — |
+| 2 | die Lehrerin | — |
+| 3 | der Student | — |
+| 4 | der Koch | — |
+| 5 | die Polizistin | — |
+| 6 | der Ingenieur | — |
+| 7 | die Fahrerin | — |
+| 8 | der Verkäufer | — |
+| 9 | die Köchin | — |
+| 10 | der Lehrer | — |
 
 </div>
 
