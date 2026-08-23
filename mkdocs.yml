@@ -564,6 +564,11 @@ nav:
     - 'Unregelmäßige Verben': references/unregelmaessige-verben.md
     - Redemittel: references/redemittel.md
     - Wortliste: references/wortliste.md
+  - 🔊 Phonetik:
+    - 'Phonetik Overview': phonetik/index.md
+    - 'Phonetik A1': phonetik/a1.md
+    - 'Phonetik A2': phonetik/a2.md
+    - 'Phonetik B1': phonetik/b1.md
   - Study Plan:
     - Overview: plan/index.md
     - 🚀 Smart Track: plan/smart.md

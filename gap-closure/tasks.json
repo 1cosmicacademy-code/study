@@ -1694,8 +1694,9 @@
       "files": [],
       "defect": "طبقة Phonetik لكل مستوى ×2 لغة",
       "owner_agent": "phonetik-writer",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "verified",
+      "verify_cmd": null,
+      "result": "8 ملفات في docs/phonetik/ (index/a1/a2/b1 ×2 لغة، 1526 سطراً): الأبجدية وUmlauts وch/r والنبر A1، s/ß/z/-ig واللواحق والكلام السريع A2، Knacklaut وDehnungs-h وSatzmelodie وجدول IPA كامل B1. كل الروابط الداخلية والمطلقة مؤكدة. مسجلة في nav قسم 🔊 Phonetik. build --strict EXIT=0."
     },
     {
       "id": "p2-e-tests-a1",
