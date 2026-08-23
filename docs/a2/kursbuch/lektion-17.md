@@ -19,7 +19,7 @@
 | die Apotheke | [diː apoˈteːkə] | الصيدلية |
 | die Buchhandlung | [diː ˈbuːxˌhandlʊŋ] | مكتبة (لبيع الكتب) |
 | das Kaufhaus | [daːs ˈkaʊfˌhaʊs] | المتجر الكبير / المول |
-| der Kleidungsgeschäft | [deːɐ ˈklaɪdʊŋsɡəˌʃɛft] | متجر الملابس |
+| das Kleidungsgeschäft | [deːɐ ˈklaɪdʊŋsɡəˌʃɛft] | متجر الملابس |
 | der Markt | [deːɐ maʁkt] | السوق |
 | das Sonderangebot | [daːs ˈzɔndɐˌʔanɡəboːt] | العرض الخاص |
 | der Preis | [deːɐ pʁaɪs] | السعر |
@@ -50,7 +50,7 @@
 
 ## 3. 📝 Grammatik: Adjektivdeklination (Nominativ, Akkusativ, Dativ) — تصريف الصفات
 
-### Аdjektivdeklination — Nominativ (رفع)
+### Adjektivdeklination — Nominativ (رفع)
 
 | Geschlecht | Bestimmter Artikel | Unbestimmter Artikel |
 |-----------|-------------------|---------------------|

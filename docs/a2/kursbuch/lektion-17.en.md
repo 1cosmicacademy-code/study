@@ -19,7 +19,7 @@
 | die Apotheke | [diː apoˈteːkə] | the pharmacy |
 | die Buchhandlung | [diː ˈbuːxˌhandlʊŋ] | the bookshop |
 | das Kaufhaus | [daːs ˈkaʊfˌhaʊs] | the department store |
-| der Kleidungsgeschäft | [deːɐ ˈklaɪdʊŋsɡəˌʃɛft] | the clothing store |
+| das Kleidungsgeschäft | [deːɐ ˈklaɪdʊŋsɡəˌʃɛft] | the clothing store |
 | der Markt | [deːɐ maʁkt] | the market |
 | das Sonderangebot | [daːs ˈzɔndɐˌʔanɡəboːt] | the special offer |
 | der Preis | [deːɐ pʁaɪs] | the price |
