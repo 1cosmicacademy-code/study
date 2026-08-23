@@ -10,7 +10,7 @@
 
 **اختر الإجابة الصحيحة:**
 
-<div class="exercise" data-type="choice" data-answers='["A","B","C","A","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","A","B","B"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -35,7 +35,7 @@
 
 **أكمل الجمل بالتصريف المبسوط مع "zu":**
 
-<div class="exercise" data-type="text" data-answers='["zu engagieren","zu helfen","kennenzulernen","zu organisieren","anzufangen"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["zu engagieren","zu helfen","kennenzulernen","zu organisieren","anzufangen"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -58,7 +58,7 @@
 
 ## التمرين 3: وصل النشاط بالمنظمة 🔗
 
-<div class="exercise" data-type="match" data-answers='["ب","د","ج","أ"]'>
+<div class="exercise" markdown="1" data-type="match" data-options='["der Verein","die Tafel","das Sozialprojekt","das Pflegeheim"]' data-answers='["die Tafel","das Pflegeheim","das Sozialprojekt","der Verein"]'>
 
 | # | النشاط | المنظمة |
 |---|--------|---------|

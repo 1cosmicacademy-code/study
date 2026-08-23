@@ -89,7 +89,7 @@ In German, you can use the two verb forms (Partizip) as adjectives to describe n
 
 ### Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["C","B","A","C"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["C","B","B","B"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -104,11 +104,11 @@ In German, you can use the two verb forms (Partizip) as adjectives to describe n
 1. C — **Environmentally friendly in the long term** — nachhaltig means sustainable
 2. B — **Sun and wind** — renewable energy sources include sun and wind
 3. B — **Warming of the Earth by gases** — the greenhouse effect warms Earth through gases
-4. C — **Reuse old material** — recycling is reusing old material
+4. B — **Reuse old material** — recycling is reusing old material
 
 ### Exercise 2: Fill in the Blanks
 
-<div class="exercise" data-type="text" data-answers='["verschmutzter","wachsende","erneuerbare","zerstörte"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["verschmutzte","wachsende","erneuerbare","zerstörten"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -127,7 +127,7 @@ In German, you can use the two verb forms (Partizip) as adjectives to describe n
 
 ### Exercise 3: Match
 
-<div class="exercise" data-type="match" data-answers='["b","d","a","c"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["B","D","A","C"]'>
 
 | # | German | English |
 |---|--------|---------|

@@ -101,7 +101,7 @@ Nach sechs Monaten konnte ich schon viel besser kommunizieren. Ich habe gemerkt,
 
 ### التمرين 1: اختر الإجابة الصحيحة — Indirekte Fragen
 
-<div class="exercise" data-type="choice" data-answers='["A","B","C","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","B","C","B"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -120,7 +120,7 @@ Nach sechs Monaten konnte ich schon viel besser kommunizieren. Ich habe gemerkt,
 
 ### التمرين 2: أكمل الفراغ — Kommunikationsverben
 
-<div class="exercise" data-type="text" data-answers='["antworten","verstehen","erzählen"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["antworten","verstehen","erzählen"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -137,7 +137,7 @@ Nach sechs Monaten konnte ich schon viel besser kommunizieren. Ich habe gemerkt,
 
 ### التمرين 3: وصّل الصواب بالصواب — Sprache und Kommunikation
 
-<div class="exercise" data-type="match" data-answers='["ب","أ","ج","د"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["B","A","C","D"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|

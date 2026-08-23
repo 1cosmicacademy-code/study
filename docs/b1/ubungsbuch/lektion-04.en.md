@@ -5,7 +5,7 @@
 
 ## Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["B","C","A","C","B"]'>
+<div class="exercise" data-type="choice" data-answers='["B","C","B","C","B"]' markdown="1">
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -26,7 +26,7 @@
 
 ## Exercise 2: Fill in the Blanks (Connectives)
 
-<div class="exercise" data-type="text" data-answers='["obwohl","weil","trotzdem","deshalb","denn"]'>
+<div class="exercise" data-type="text" data-answers='["obwohl","weil","trotzdem","deshalb","denn"]' markdown="1">
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -47,7 +47,7 @@
 
 ## Exercise 3: Match
 
-<div class="exercise" data-type="match" data-answers='["a","d","b","c"]'>
+<div class="exercise" data-type="match" data-answers='["A","D","B","C"]' markdown="1">
 
 | # | German | English |
 |---|--------|---------|
@@ -66,7 +66,7 @@
 
 ## Exercise 4: Choose the Correct Connective
 
-<div class="exercise" data-type="text" data-answers='["weil","obwohl","deshalb","trotzdem","denn"]'>
+<div class="exercise" data-type="text" data-answers='["weil","obwohl","deshalb","trotzdem","denn"]' markdown="1">
 
 | # | Sentence | Answer |
 |---|----------|--------|

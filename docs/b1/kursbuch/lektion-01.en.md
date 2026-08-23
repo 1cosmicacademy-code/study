@@ -77,7 +77,7 @@ In German, we use Konjunktiv II to express things we wish had happened or to giv
 
 ### Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["A","B","C","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","C","B"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -96,7 +96,7 @@ In German, we use Konjunktiv II to express things we wish had happened or to giv
 
 ### Exercise 2: Fill in the Blanks
 
-<div class="exercise" data-type="text" data-answers='["versöhnt","zuhören","Vertrauen","Streit"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["versöhnt","zuhören","Vertrauen","Streit"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -115,7 +115,7 @@ In German, we use Konjunktiv II to express things we wish had happened or to giv
 
 ### Exercise 3: Match
 
-<div class="exercise" data-type="match" data-answers='["b","a","c","d"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["B","A","C","D"]'>
 
 | # | German | English |
 |---|--------|---------|

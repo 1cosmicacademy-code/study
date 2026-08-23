@@ -220,7 +220,7 @@
 <div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","C","A","A"]'>
 
 | # | الجملة | a | b | c |
-|---|--------|:-:|:-:|:-:|
+|---|--------|:---:|:---:|:---:|
 | 1 | Ich \_\_\_\_\_\_ Schüler. | bin | bist | ist |
 | 2 | Du \_\_\_\_\_\_ Student. | bin | bist | ist |
 | 3 | Er \_\_\_\_\_\_ Lehrer. | bin | bist | ist |

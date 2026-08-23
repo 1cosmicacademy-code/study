@@ -5,7 +5,7 @@
 
 ## Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["B","A","C","B","A","C"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A","A","A","A","B","A"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -28,7 +28,7 @@
 
 ## Exercise 2: Fill in the Blanks
 
-<div class="exercise" data-type="text" data-answers='["Wahl","Wähler","Regierung","Gesetz","abstimmen"]'>
+<div class="exercise" data-type="text" markdown="1" data-answers='["Wahl","Wähler","Regierung","Gesetz","abstimmen"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -49,7 +49,7 @@
 
 ## Exercise 3: Convert to Passive Voice
 
-<div class="exercise" data-type="text" data-answers='["Das Gesetz wird von der Regierung verabschiedet.","Die Bürgerinitiative wird von vielen Menschen unterstützt.","Das Wahlrecht wurde 1919 eingeführt."]'>
+<div class="exercise" data-type="text" markdown="1" data-answers='["Das Gesetz wird von der Regierung verabschiedet.","Die Bürgerinitiative wird von vielen Menschen unterstützt.","Das Wahlrecht wurde 1919 eingeführt."]'>
 
 | # | Correct Answer |
 |---|----------------|
@@ -66,7 +66,7 @@
 
 ## Exercise 4: Match
 
-<div class="exercise" data-type="match" data-answers='["d","b","a","c","e"]'>
+<div class="exercise" data-type="match" markdown="1" data-answers='["D","B","A","C","E"]'>
 
 | # | German | English |
 |---|--------|---------|

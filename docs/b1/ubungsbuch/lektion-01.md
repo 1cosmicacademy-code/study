@@ -5,7 +5,7 @@
 
 ## التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["B","C","A","C","B"]'>
+<div class="exercise" data-type="choice" data-answers='["B","C","A","C","B"]' markdown="1">
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -26,7 +26,7 @@
 
 ## التمرين 2: أكمل الفراغ باستخدام Konjunktiv II
 
-<div class="exercise" data-type="text" data-answers='["würde","könnten","solltest","hätte","wäre"]'>
+<div class="exercise" data-type="text" data-answers='["würde","könnten","solltest","hätte","wäre"]' markdown="1">
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -47,7 +47,7 @@
 
 ## التمرين 3: وصّل المعاني
 
-<div class="exercise" data-type="match" data-answers='["ب","ج","د","أ"]'>
+<div class="exercise" data-type="match" data-answers='["B","C","A","D"]' markdown="1">
 
 | # | الكلمة | المعنى |
 |---|--------|--------|
@@ -66,7 +66,7 @@
 
 ## التمرين 4: حوّل إلى Konjunktiv II
 
-<div class="exercise" data-type="text" data-answers='["würden","könnte","sollten","hätten","wäre"]'>
+<div class="exercise" data-type="text" data-answers='["würden","könnte","sollten","hätten","wäre"]' markdown="1">
 
 | # | الجملة | الإجابة |
 |---|--------|---------|

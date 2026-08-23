@@ -80,7 +80,7 @@ In everyday German, we need connectives to express causality, contrast, and cons
 
 ### Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["B","C","A","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","B","B","B"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -93,13 +93,13 @@ In everyday German, we need connectives to express causality, contrast, and cons
 
 ✅ **Answer:**
 1. B — **A rental agreement for an apartment** — Mietvertrag is a rental lease
-2. C — **To express something negative** — sich beschweren means to complain
+2. B — **To express something negative** — sich beschweren means to complain
 3. B — **Rules for living together in a building** — Hausordnung are house rules
 4. B — **After 10 PM** — In Germany, it is customary to keep noise down after 10 PM
 
 ### Exercise 2: Fill in the Blanks
 
-<div class="exercise" data-type="text" data-answers='["obwohl","weil","trotzdem","deshalb"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["obwohl","weil","trotzdem","deshalb"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -118,7 +118,7 @@ In everyday German, we need connectives to express causality, contrast, and cons
 
 ### Exercise 3: Match
 
-<div class="exercise" data-type="match" data-answers='["a","d","b","c"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["D","C","A","B"]'>
 
 | # | German | English |
 |---|--------|---------|
@@ -130,10 +130,10 @@ In everyday German, we need connectives to express causality, contrast, and cons
 </div>
 
 ✅ **Answer:**
-1. **a** — der Nachbar = neighbor
-2. **d** — die Ruhe = quiet / peace
-3. **b** — der Lärm = noise
-4. **c** — der Vermieter = landlord
+1. **d** — der Nachbar = neighbor
+2. **c** — die Ruhe = quiet / peace
+3. **a** — der Lärm = noise
+4. **b** — der Vermieter = landlord
 
 ---
 

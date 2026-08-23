@@ -117,7 +117,7 @@ In German, the simple past (Präteritum) is commonly used with **haben**, **sein
 
 ### Exercise 1: Multiple Choice — Präteritum
 
-<div class="exercise" data-type="choice" data-answers='["A","C","B","A"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","C","B","A"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -136,7 +136,7 @@ In German, the simple past (Präteritum) is commonly used with **haben**, **sein
 
 ### Exercise 2: Fill in the Blanks — Memories
 
-<div class="exercise" data-type="text" data-answers='["erinnern","Erlebnis","Kindheit"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["erinnern","Erlebnis","Kindheit"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -153,7 +153,7 @@ In German, the simple past (Präteritum) is commonly used with **haben**, **sein
 
 ### Exercise 3: Match — From Life
 
-<div class="exercise" data-type="match" data-answers='["b","c","a","d"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["B","C","A","D"]'>
 
 | # | German | English |
 |---|--------|---------|

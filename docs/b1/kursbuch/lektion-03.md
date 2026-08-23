@@ -81,7 +81,7 @@ Die Quelle der Nachricht war ein Pressebericht, **den** die Initiative am Morgen
 
 ### التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["C","A","B","C"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["C","B","B","C"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -100,7 +100,7 @@ Die Quelle der Nachricht war ein Pressebericht, **den** die Initiative am Morgen
 
 ### التمرين 2: أكمل الفراغ
 
-<div class="exercise" data-type="text" data-answers='["der","die","das","den"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["der","die","das","den"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -119,7 +119,7 @@ Die Quelle der Nachricht war ein Pressebericht, **den** die Initiative am Morgen
 
 ### التمرين 3: وصّل الصواب بالصواب
 
-<div class="exercise" data-type="match" data-answers='["د","أ","ب","ج"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["D","A","B","C"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|

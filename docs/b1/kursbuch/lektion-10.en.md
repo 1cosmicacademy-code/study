@@ -105,7 +105,7 @@ In German, we use "wenn" with Konjunktiv II to express wishes or hypothetical si
 
 ### Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["B","C","A","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","A","B","B"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -124,7 +124,7 @@ In German, we use "wenn" with Konjunktiv II to express wishes or hypothetical si
 
 ### Exercise 2: Complete with Konjunktiv II
 
-<div class="exercise" data-type="text" data-answers='["hätte","wäre","möchte","hätte","solltest"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["hätte","wäre","möchte","hätte","solltest"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -145,7 +145,7 @@ In German, we use "wenn" with Konjunktiv II to express wishes or hypothetical si
 
 ### Exercise 3: Match Wish with Action 🔗
 
-<div class="exercise" data-type="match" data-answers='["b","c","a","d"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["B","C","A","D"]'>
 
 | # | Wish | Action |
 |---|------|--------|

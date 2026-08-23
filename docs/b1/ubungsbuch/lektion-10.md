@@ -10,7 +10,7 @@
 
 **اختر الإجابة الصحيحة:**
 
-<div class="exercise" data-type="choice" data-answers='["B","A","C","B","A"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","B","B","A","B"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -35,7 +35,7 @@
 
 **أكمل الجمل بـ Konjunktiv II:**
 
-<div class="exercise" data-type="text" data-answers='["wäre","hätte","könnte","würde","sollte"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["wäre","hätte","könnte","hätte","sollte"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -58,7 +58,7 @@
 
 ## التمرين 3: وصل الأمنية بالفعل 🔗
 
-<div class="exercise" data-type="match" data-answers='["ج","أ","ب","د"]'>
+<div class="exercise" markdown="1" data-type="match" data-options='["viel Geld sparen","gern reisen","jeden Tag üben","gesund essen"]' data-answers='["jeden Tag üben","gesund essen","viel Geld sparen","gern reisen"]'>
 
 | # | الأمنية | الفعل |
 |---|--------|-------|

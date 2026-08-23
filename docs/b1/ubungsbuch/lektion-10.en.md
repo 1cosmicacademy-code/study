@@ -10,7 +10,7 @@
 
 **Choose the correct answer:**
 
-<div class="exercise" data-type="choice" data-answers='["B","A","C","B","A"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","B","B","A","B"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -35,7 +35,7 @@
 
 **Complete the sentences with Konjunktiv II:**
 
-<div class="exercise" data-type="text" data-answers='["wäre","hätte","könnte","hätte","solltest"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["wäre","hätte","könnte","hätte","solltest"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -58,7 +58,7 @@
 
 ## Exercise 3: Match Wish with Action 🔗
 
-<div class="exercise" data-type="match" data-answers='["c","a","b","d"]'>
+<div class="exercise" markdown="1" data-type="match" data-options='["Eat healthy","Save a lot of money","Practice every day","Travel a lot"]' data-answers='["Practice every day","Eat healthy","Save a lot of money","Travel a lot"]'>
 
 | # | Wish | Action |
 |---|------|--------|

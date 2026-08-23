@@ -5,7 +5,7 @@
 
 ## Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["C","B","A","C","A"]'>
+<div class="exercise" data-type="choice" data-answers='["C","B","C","C","B"]' markdown="1">
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -26,7 +26,7 @@
 
 ## Exercise 2: Fill in the Blanks (Partizipien as Adjectives)
 
-<div class="exercise" data-type="text" data-answers='["verschmutzter","wachsende","erneuerbare","zerstörte","interessierte"]'>
+<div class="exercise" data-type="text" data-answers='["verschmutzte","wachsende","erneuerbare","zerstörten","interessierten"]' markdown="1">
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -47,7 +47,7 @@
 
 ## Exercise 3: Match
 
-<div class="exercise" data-type="match" data-answers='["b","d","c","a"]'>
+<div class="exercise" data-type="match" data-answers='["B","C","D","A"]' markdown="1">
 
 | # | German | English |
 |---|--------|---------|
@@ -66,7 +66,7 @@
 
 ## Exercise 4: Describe with the Correct Form (Partizip I or II)
 
-<div class="exercise" data-type="text" data-answers='["zerstörter","aufgehende","verschmutztes","wachsenden","recyceltes"]'>
+<div class="exercise" data-type="text" data-answers='["zerstörter","aufgehende","verschmutztes","wachsende","recycelte"]' markdown="1">
 
 | # | Sentence | Answer |
 |---|----------|--------|

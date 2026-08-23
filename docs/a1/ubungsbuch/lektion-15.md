@@ -35,7 +35,7 @@
    - b) zum
    - c) zu der
 
-2. Gehen Sie ___ (straight).
+2. Gehen Sie ___ (مباشرة).
    - a) links
    - b) rechts
    - c) geradeaus
@@ -89,7 +89,7 @@
 <div class="exercise" markdown="1" data-type="match" data-answers='["ه", "أ", "ب", "ج", "د", "ز", "و", "ي", "ح", "ط"]'>
 | # | Deutsch | # | Arabisch |
 |---|---------|---|----------|
-| 1 | Wie komme ich zum Bahnhof? | أ | اذهب straight، بعدين يسار. |
+| 1 | Wie komme ich zum Bahnhof? | أ | اذهب مباشرة، بعدين يسار. |
 | 2 | Gehen Sie geradeaus, dann links. | ب | أين السوبرماركت؟ |
 | 3 | Wo ist der Supermarkt? | ج | المستشفى عند الزاوية. |
 | 4 | Das Krankenhaus ist um die Ecke. | د | عند الإشارة يمين. |
@@ -128,7 +128,7 @@
 |---|---------|----------|
 | 1 | كيف أوصل للسوبرماركت؟ | **__________________** |
 | 2 | أين المستشفى؟ | **__________________** |
-| 3 | اذهب straight. | **__________________** |
+| 3 | اذهب مباشرة. | **__________________** |
 | 4 | بعدين يمين. | **__________________** |
 | 5 | عند الإشارة يسار. | **__________________** |
 | 6 | ليس بعيداً. | **__________________** |
@@ -147,7 +147,7 @@
 | # | الجملة الخطأ | التصحيح |
 |---|-------------|---------|
 | 1 | Wie komme ich **zur** Bahnhof? | **__________________** |
-| 2 | Gehen Sie **rechts** (المقصود straight). | **__________________** |
+| 2 | Gehen Sie **rechts** (المقصود مباشرة). | **__________________** |
 | 3 | **An der Kreuzung** (المقصود traffic light). | **__________________** |
 | 4 | Wie komme ich **zum** Apotheke? | **__________________** |
 | 5 | Wo ist **der** Kino? | **__________________** |
@@ -195,7 +195,7 @@
 1. Wie komme ich ___ Bahnhof? (zu + dem)
    → **______**
 
-2. Gehen Sie ___ . (straight)
+2. Gehen Sie ___ . (مباشرة)
    → **______**
 
 3. An der ___ links. (traffic light)

@@ -5,7 +5,7 @@
 
 ## Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["A","C","B","C","A"]'>
+<div class="exercise" data-type="choice" data-answers='["A","C","B","B","C"]' markdown="1">
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -26,7 +26,7 @@
 
 ## Exercise 2: Fill in the Blanks (Passiv)
 
-<div class="exercise" data-type="text" data-answers='["geleitet","eingestellt","unterschrieben","organisiert","geschrieben"]'>
+<div class="exercise" data-type="text" data-answers='["geleitet","eingestellt","unterschrieben","organisiert","geschrieben"]' markdown="1">
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -47,7 +47,7 @@
 
 ## Exercise 3: Match
 
-<div class="exercise" data-type="match" data-answers='["c","a","d","b"]'>
+<div class="exercise" data-type="match" data-answers='["C","A","D","B"]' markdown="1">
 
 | # | German | English |
 |---|--------|---------|
@@ -66,7 +66,7 @@
 
 ## Exercise 4: Convert to Passive
 
-<div class="exercise" data-type="text" data-answers='["wurde","ist","werden","wurde","wird"]'>
+<div class="exercise" data-type="text" data-answers='["wurde","ist","werden","wurde","wird"]' markdown="1">
 
 | # | Sentence | Answer |
 |---|----------|--------|

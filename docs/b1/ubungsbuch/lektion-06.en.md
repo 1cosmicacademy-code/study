@@ -10,7 +10,7 @@
 
 **Choose the correct answer:**
 
-<div class="exercise" data-type="choice" data-answers='["A","C","B","A","C"]'>
+<div class="exercise" data-type="choice" data-answers='["A","C","B","B","C"]' markdown="1">
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -37,7 +37,7 @@
 
 **Example:** Die Versicherung _______ (mein Auto) → Die Versicherung **meines Autos**
 
-<div class="exercise" data-type="text" data-answers='["meines Autos","des Kunden","unserer Wohnung","der Firma","der Kinder"]'>
+<div class="exercise" data-type="text" data-answers='["meines Autos","des Kunden","unserer Wohnung","der Firma","der Kinder"]' markdown="1">
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -60,7 +60,7 @@
 
 ## Exercise 3: Match Insurance Types with Descriptions 📋
 
-<div class="exercise" data-type="match" data-answers='["b","c","d","a"]'>
+<div class="exercise" data-type="match" data-answers='["B","A","C","D"]' markdown="1">
 
 | # | Insurance Type | Description |
 |---|---------------|-------------|

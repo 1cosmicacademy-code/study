@@ -94,7 +94,7 @@ In German, we use "zu" with infinitives to express plans, intentions, or conditi
 
 ### Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["B","A","C","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","B","B","B"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -113,7 +113,7 @@ In German, we use "zu" with infinitives to express plans, intentions, or conditi
 
 ### Exercise 2: Complete with Infinitiv mit "zu"
 
-<div class="exercise" data-type="text" data-answers='["zu engagieren","zu helfen","kennenzulernen","zu organisieren","zu beteiligen"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["zu engagieren","zu helfen","kennenzulernen","zu organisieren","zu beteiligen"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -134,7 +134,7 @@ In German, we use "zu" with infinitives to express plans, intentions, or conditi
 
 ### Exercise 3: Match Activity with Organization 🔗
 
-<div class="exercise" data-type="match" data-answers='["b","d","c","a"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["B","D","C","A"]'>
 
 | # | Activity | Organization |
 |---|----------|-------------|

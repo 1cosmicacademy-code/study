@@ -80,7 +80,7 @@ Seitdem gibt es keine Probleme mehr. Wir haben sogar eine **Hausordnung** gemein
 
 ### التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["B","C","A","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","B","B","B"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -93,13 +93,13 @@ Seitdem gibt es keine Probleme mehr. Wir haben sogar eine **Hausordnung** gemein
 
 ✅ **الحل:**
 1. B — **Ein Vertrag für eine gemietete Wohnung** — Mietvertrag هو عقد إيجار الشقة
-2. C — **Sich über etwas negativen äußern** — sich beschueren يعني التعبير عن شيء سلبي / الشكوى
+2. B — **Sich über etwas negativen äußern** — sich beschweren يعني التعبير عن شيء سلبي / الشكوى
 3. B — **Regeln für das Zusammenleben in einem Haus** — Hausordnung هي قواعد العيش في المنزل
 4. B — **Nach 22 Uhr** — في ألمانيا، من المعتاد أن تكون الأصوات المنخفضة بعد العاشرة مساءً
 
 ### التمرين 2: أكمل الفراغ
 
-<div class="exercise" data-type="text" data-answers='["obwohl","weil","trotzdem","deshalb"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["obwohl","weil","trotzdem","deshalb"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -118,7 +118,7 @@ Seitdem gibt es keine Probleme mehr. Wir haben sogar eine **Hausordnung** gemein
 
 ### التمرين 3: وصّل الصواب بالصواب
 
-<div class="exercise" data-type="match" data-answers='["أ","ج","ب","د"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["C","D","A","B"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|
@@ -130,9 +130,9 @@ Seitdem gibt es keine Probleme mehr. Wir haben sogar eine **Hausordnung** gemein
 </div>
 
 ✅ **الحل:**
-1. **أ** — der Nachbar = الجار
+1. **ج** — der Nachbar = الجار
 2. **د** — die Ruhe = الهدوء
-3. **ج** — der Lärm = الضوضاء
+3. **أ** — der Lärm = الضوضاء
 4. **ب** — der Vermieter = المالك
 
 ---

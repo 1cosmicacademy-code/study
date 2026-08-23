@@ -5,7 +5,7 @@
 
 ## التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["B","C","A","C","B"]'>
+<div class="exercise" data-type="choice" data-answers='["B","C","B","C","B"]' markdown="1">
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -26,7 +26,7 @@
 
 ## التمرين 2: أكمل الفراغ (Konnektoren)
 
-<div class="exercise" data-type="text" data-answers='["obwohl","weil","trotzdem","deshalb","denn"]'>
+<div class="exercise" data-type="text" data-answers='["obwohl","weil","trotzdem","deshalb","denn"]' markdown="1">
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -47,7 +47,7 @@
 
 ## التمرين 3: وصّل المعاني
 
-<div class="exercise" data-type="match" data-answers='["أ","د","ب","ج"]'>
+<div class="exercise" data-type="match" data-answers='["A","D","B","C"]' markdown="1">
 
 | # | الكلمة | المعنى |
 |---|--------|--------|
@@ -66,7 +66,7 @@
 
 ## التمرين 4: اختر الأداة الصحيحة
 
-<div class="exercise" data-type="text" data-answers='["weil","obwohl","deshalb","trotzdem","denn"]'>
+<div class="exercise" data-type="text" data-answers='["weil","obwohl","deshalb","trotzdem","denn"]' markdown="1">
 
 | # | الجملة | الإجابة |
 |---|--------|---------|

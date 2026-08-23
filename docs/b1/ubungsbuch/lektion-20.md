@@ -5,7 +5,7 @@
 
 ## التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["A","C","B","A","C","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","A","A","A","A","A"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -28,7 +28,7 @@
 
 ## التمرين 2: أكمل الفراغ
 
-<div class="exercise" data-type="text" data-answers='["verändern","anpassen","Erfahrung","Chance","Gewohnheit"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["verändern","anpassen","Erfahrung","Chance","Gewohnheit"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -49,7 +49,7 @@
 
 ## التمرين 3: أكمل الجملة بـ "indem"
 
-<div class="exercise" data-type="text" data-answers='["Man kann gesünder leben, indem man Sport treibt.","Sie hat das Problem gelöst, indem sie nachgeholfen hat.","Indem man zuhört, versteht man die anderen besser."]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Man kann gesünder leben, indem man Sport treibt.","Sie hat das Problem gelöst, indem sie nachgeholfen hat.","Indem man zuhört, versteht man die anderen besser."]'>
 
 | # | الإجابة الصحيحة |
 |---|-----------------|
@@ -66,7 +66,7 @@
 
 ## التمرين 4: وصّل المعاني
 
-<div class="exercise" data-type="match" data-answers='["ب","هـ","ج","د","أ"]'>
+<div class="exercise" markdown="1" data-type="match" data-options='["البيئة","التحدي","الفرصة","التغيير","الخبرة"]' data-answers='["التغيير","الخبرة","التحدي","الفرصة","البيئة"]'>
 
 | # | Deutsch | Arabisch |
 |---|---------|----------|

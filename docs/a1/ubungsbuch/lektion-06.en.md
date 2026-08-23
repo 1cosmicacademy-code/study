@@ -42,22 +42,22 @@
 
 </div>
 ---
-<div class="exercise" markdown="1" data-answers='["b (um)","b (Am)","c (von … bis)","b (um)","a (Am)","b (von … bis)","b (Am)"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","B","C","B","A","B","B"]'>
 
 
 ## Exercise 3: Choose the correct preposition 🎯
 
 **Choose the right preposition: um / am / von … bis**
 
-| # | Sentence | Options |
-|---|----------|---------|
-| 1 | Der Unterricht beginnt ________ 9 Uhr. | a) am — b) um — c) bis |
-| 2 | ________ Montag habe ich einen Termin. | a) Um — b) Am — c) Von |
-| 3 | Die Pause ist ________ 12 ________ 13 Uhr. | a) um … bis — b) von … am — c) von … bis |
-| 4 | Die Arbeit endet ________ 17 Uhr. | a) am — b) um — c) von |
-| 5 | ________ Wochenende bin ich frei. | a) Am — b) Um — c) Bis |
-| 6 | Ich arbeite ________ 8 ________ 16 Uhr. | a) um … bis — b) von … bis — c) am … um |
-| 7 | ________ Samstag habe ich keinen Deutschkurs. | a) Um — b) Am — c) Von |
+| # | Sentence | a | b | c |
+|---|----------|---|---|---|
+| 1 | Der Unterricht beginnt ________ 9 Uhr. | am | um | bis |
+| 2 | ________ Montag habe ich einen Termin. | Um | Am | Von |
+| 3 | Die Pause ist ________ 12 ________ 13 Uhr. | um … bis | von … am | von … bis |
+| 4 | Die Arbeit endet ________ 17 Uhr. | am | um | von |
+| 5 | ________ Wochenende bin ich frei. | Am | Um | Bis |
+| 6 | Ich arbeite ________ 8 ________ 16 Uhr. | um … bis | von … bis | am … um |
+| 7 | ________ Samstag habe ich keinen Deutschkurs. | Um | Am | Von |
 
 </div>
 ---
@@ -118,7 +118,7 @@
 
 </div>
 ---
-<div class="exercise" markdown="1" data-answers='["E","C","A","B","D","G","F"]' data-type="match">
+<div class="exercise" markdown="1" data-answers='["E","C","A","B","D","F","G"]' data-type="match">
 
 
 ## Exercise 7: Match 🔗
@@ -132,8 +132,8 @@
 | 3. Die Arbeit beginnt um 8 Uhr. | C. When does work start? |
 | 4. Es ist halb zehn. | D. I'm free on Saturday. |
 | 5. Am Samstag bin ich frei. | E. How long does the course last? |
-| 6. Um wie viel Uhr ist die Besprechung? | F. Are you punctual? |
-| 7. Bist du pünktlich? | G. At what time is the meeting? |
+| 6. Um wie viel Uhr ist die Besprechung? | F. At what time is the meeting? |
+| 7. Bist du pünktlich? | G. Are you punctual? |
 
 </div>
 ---
@@ -155,8 +155,6 @@
 
 </div>
 ---
-<div class="exercise" markdown="1" data-answers='["Peter beginnt die Arbeit um 8 Uhr.","Peter arbeitet am Montag von 8 bis 16 Uhr. Das sind 8 Stunden.","Am Mittwoch endet die Arbeit um 12 Uhr.","Ja, am Samstag ist Peter frei.","Peter arbeitet 5 Tage in der Woche.","Die Pause ist um 12 Uhr."]'>
-
 
 ## Exercise 9: Read a work schedule 📋
 
@@ -171,6 +169,8 @@
 | Friday | 8:00 — 15:00 |
 | Saturday | off |
 | Sunday | off |
+
+<div class="exercise" markdown="1" data-answers='["Peter beginnt die Arbeit um 8 Uhr.","Peter arbeitet am Montag von 8 bis 16 Uhr. Das sind 8 Stunden.","Am Mittwoch endet die Arbeit um 12 Uhr.","Ja, am Samstag ist Peter frei.","Peter arbeitet 5 Tage in der Woche.","Die Pause ist um 12 Uhr."]'>
 
 **Questions:**
 

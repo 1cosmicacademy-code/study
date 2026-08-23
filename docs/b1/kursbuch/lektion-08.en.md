@@ -98,7 +98,7 @@ In German, we use "dass" for indirect statements and "ob" for indirect questions
 
 ### Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["A","B","C","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","A","B"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -117,7 +117,7 @@ In German, we use "dass" for indirect statements and "ob" for indirect questions
 
 ### Exercise 2: Fill in the Blanks with "dass" or "ob"
 
-<div class="exercise" data-type="text" data-answers='["dass","ob","dass","ob","dass"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["dass","ob","dass","ob","dass"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -138,7 +138,7 @@ In German, we use "dass" for indirect statements and "ob" for indirect questions
 
 ### Exercise 3: Match Illness with Symptoms 🔗
 
-<div class="exercise" data-type="match" data-answers='["b","c","a","d"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["B","C","A","D"]'>
 
 | # | Illness | Symptoms |
 |---|---------|----------|

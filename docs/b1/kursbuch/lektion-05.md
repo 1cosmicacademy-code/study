@@ -89,7 +89,7 @@ Aber nicht nur die Industrie ist verantwortlich. Jeder Einzelne kann etwas tun: 
 
 ### التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["C","B","A","C"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["C","B","B","B"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -104,11 +104,11 @@ Aber nicht nur die Industrie ist verantwortlich. Jeder Einzelne kann etwas tun: 
 1. C — **Umweltfreundlich auf lange Sicht** — nachhaltig يعني المستدام والصديق للبيئة على المدى الطويل
 2. B — **Sonne und Wind** — مصادر الطاقة المتجددة تشمل الشمس والرياح
 3. B — **Die Erwärmung der Erde durch Gase** — تأثير الدفيئة هو تدفئة الأرض بسبب الغازات
-4. C — **Altes Material wiederverwenden** — إعادة التدوير هي إعادة استخدام المواد القديمة
+4. B — **Altes Material wiederverwenden** — إعادة التدوير هي إعادة استخدام المواد القديمة
 
 ### التمرين 2: أكمل الفراغ
 
-<div class="exercise" data-type="text" data-answers='["verschmutzter","wachsende","erneuerbare","zerstörte"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["verschmutzte","wachsende","erneuerbare","zerstörten"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -127,7 +127,7 @@ Aber nicht nur die Industrie ist verantwortlich. Jeder Einzelne kann etwas tun: 
 
 ### التمرين 3: وصّل الصواب بالصواب
 
-<div class="exercise" data-type="match" data-answers='["ب","د","أ","ج"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["B","D","A","C"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|

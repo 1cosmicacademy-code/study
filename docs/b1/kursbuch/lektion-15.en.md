@@ -99,7 +99,7 @@ In subordinate clauses with temporal connectors, **the verb goes to the end of t
 
 ### Exercise 1: Multiple Choice — Temporal Connectors
 
-<div class="exercise" data-type="choice" data-answers='["C","A","B","C"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["C","A","B","C"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -118,7 +118,7 @@ In subordinate clauses with temporal connectors, **the verb goes to the end of t
 
 ### Exercise 2: Fill in the Blanks — Around Living
 
-<div class="exercise" data-type="text" data-answers='["Miete","Kaution","umziehen"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Miete","Kaution","umziehen"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -135,7 +135,7 @@ In subordinate clauses with temporal connectors, **the verb goes to the end of t
 
 ### Exercise 3: Match — Around Living
 
-<div class="exercise" data-type="match" data-answers='["a","c","b","d"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["A","C","B","D"]'>
 
 | # | German | English |
 |---|--------|---------|

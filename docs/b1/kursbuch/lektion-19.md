@@ -58,7 +58,7 @@ Fatima ist erleichtert, dass alles so gut geklappt hat. Sie hatte Angst, dass et
 
 ### التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["A","B","C","A"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","A","A","A"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -77,7 +77,7 @@ Fatima ist erleichtert, dass alles so gut geklappt hat. Sie hatte Angst, dass et
 
 ### التمرين 2: أكمل الفراغ
 
-<div class="exercise" data-type="text" data-answers='["Antrag","Gebühren","Formular","Termin","Sachbearbeiter"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Antrag","Gebühren","Formular","Termin","Sachbearbeiter"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -98,7 +98,7 @@ Fatima ist erleichtert, dass alles so gut geklappt hat. Sie hatte Angst, dass et
 
 ### التمرين 3: وصّل الصواب بالصواب
 
-<div class="exercise" data-type="match" data-answers='["ج","أ","د","ب","هـ"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["C","A","D","B","E"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|

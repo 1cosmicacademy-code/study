@@ -129,7 +129,8 @@ def table_rows(block_body):
             break
     if len(rows) < 3:  # رأس + فاصل + بيانات على الأقل
         return 0, 0
-    sep_re = re.compile(r":?-{2,}:?")
+    # فاصل التوسيط صالح بشريطة واحدة أيضاً في Markdown (`|:-:|`) — لا تُحتسب صف بيانات
+    sep_re = re.compile(r":?-+:?")
     data_count = 0
     for idx, r in enumerate(rows):
         cells = [c.strip() for c in r.strip("|").split("|")]

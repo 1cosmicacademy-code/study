@@ -81,7 +81,7 @@ In German, we use relative clauses to connect two nouns and define their meaning
 
 ### Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["C","A","B","C"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["C","B","B","C"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -100,7 +100,7 @@ In German, we use relative clauses to connect two nouns and define their meaning
 
 ### Exercise 2: Fill in the Blanks
 
-<div class="exercise" data-type="text" data-answers='["der","die","das","den"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["der","die","das","den"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -119,7 +119,7 @@ In German, we use relative clauses to connect two nouns and define their meaning
 
 ### Exercise 3: Match
 
-<div class="exercise" data-type="match" data-answers='["d","a","b","c"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["D","A","B","C"]'>
 
 | # | German | English |
 |---|--------|---------|

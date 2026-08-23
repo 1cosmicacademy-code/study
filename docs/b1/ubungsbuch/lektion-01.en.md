@@ -5,7 +5,7 @@
 
 ## Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["B","C","A","C","B"]'>
+<div class="exercise" data-type="choice" data-answers='["B","C","A","C","B"]' markdown="1">
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -26,7 +26,7 @@
 
 ## Exercise 2: Fill in the Blanks with Konjunktiv II
 
-<div class="exercise" data-type="text" data-answers='["würde","könnten","solltest","hätte","wäre"]'>
+<div class="exercise" data-type="text" data-answers='["würde","könnten","solltest","hätte","wäre"]' markdown="1">
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -47,7 +47,7 @@
 
 ## Exercise 3: Match
 
-<div class="exercise" data-type="match" data-answers='["b","c","d","a"]'>
+<div class="exercise" data-type="match" data-answers='["B","C","A","D"]' markdown="1">
 
 | # | German | English |
 |---|--------|---------|
@@ -66,7 +66,7 @@
 
 ## Exercise 4: Convert to Konjunktiv II
 
-<div class="exercise" data-type="text" data-answers='["würden","könnte","sollten","hätten","wäre"]'>
+<div class="exercise" data-type="text" data-answers='["würden","könnte","sollten","hätten","wäre"]' markdown="1">
 
 | # | Sentence | Answer |
 |---|----------|--------|

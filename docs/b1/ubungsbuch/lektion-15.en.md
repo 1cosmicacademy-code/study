@@ -6,7 +6,7 @@
 
 ## Exercise 1: Multiple Choice — Temporal Connectors
 
-<div class="exercise" data-type="choice" data-answers='["C","A","B","C","B"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["C","A","B","B","B"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -29,7 +29,7 @@
 
 ## Exercise 2: Fill in the Blanks — Around Living
 
-<div class="exercise" data-type="text" data-answers='["Miete","Kaution","umziehen"]'>
+<div class="exercise" data-type="text" markdown="1" data-answers='["Miete","Kaution","umziehen","unterschrieben","streichen"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -52,7 +52,7 @@
 
 ## Exercise 3: Match — Around Living
 
-<div class="exercise" data-type="match" data-answers='["a","c","b","d","e"]'>
+<div class="exercise" data-type="match" markdown="1" data-answers='["A","C","B","D","E"]'>
 
 | # | German | English |
 |---|--------|---------|
@@ -75,7 +75,7 @@
 
 ## Exercise 4: Error Correction — Temporal Connectors
 
-<div class="exercise" data-type="choice" data-answers='["A","B","A","C","A"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A","A","A","A","A"]'>
 
 | # | Sentence | A (Correct) | B | C |
 |---|----------|------------|---|---|

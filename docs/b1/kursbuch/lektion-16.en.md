@@ -58,7 +58,7 @@ We use these connectors to create temporal subordinate clauses:
 
 ### Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["A","B","C","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","C","B"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -77,7 +77,7 @@ We use these connectors to create temporal subordinate clauses:
 
 ### Exercise 2: Fill in the Blanks
 
-<div class="exercise" data-type="text" data-answers='["umziehen","Fahrkarte","Bewerbungsgespräch","Genehmigung"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["umziehen","Fahrkarte","Bewerbungsgespräch","Genehmigung"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -96,7 +96,7 @@ We use these connectors to create temporal subordinate clauses:
 
 ### Exercise 3: Match
 
-<div class="exercise" data-type="match" data-answers='["b","a","c","d","e"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["C","A","B","D","E"]'>
 
 | # | German | English |
 |---|--------|---------|

@@ -77,7 +77,7 @@ Thomas ist dankbar: „Ohne Sarah hätte ich viele schwierige Zeiten nicht über
 
 ### التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["A","B","C","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","C","B"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -96,7 +96,7 @@ Thomas ist dankbar: „Ohne Sarah hätte ich viele schwierige Zeiten nicht über
 
 ### التمرين 2: أكمل الفراغ
 
-<div class="exercise" data-type="text" data-answers='["versöhnt","zuhören","Vertrauen","Streit"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["versöhnt","zuhören","Vertrauen","Streit"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -115,7 +115,7 @@ Thomas ist dankbar: „Ohne Sarah hätte ich viele schwierige Zeiten nicht über
 
 ### التمرين 3: وصّل الصواب بالصواب
 
-<div class="exercise" data-type="match" data-answers='["ب","أ","ج","د"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["B","A","D","C"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|

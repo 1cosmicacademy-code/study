@@ -4,7 +4,7 @@
 > 💡 **Tip:** Try to solve the exercises yourself first, then check the solution!
 
 ---
-<div class="exercise" markdown="1" data-answers='["der Apfel","der Saft ... der Orangensaft","das Brot","die Milch","der Fisch","der Salat","der Kuchen","die Kartoffel","das Hähnchen","die Nudeln"]'>
+<div class="exercise" markdown="1" data-answers='["der Apfel","der Saft|der Orangensaft","das Brot","die Milch","der Fisch","der Salat","der Kuchen","die Kartoffel","das Hähnchen","die Nudeln"]'>
 
 
 ## Exercise 1: Fill in the Blank — Food 🖊️
@@ -131,7 +131,7 @@
 
 </div>
 ---
-<div class="exercise" markdown="1" data-answers='["","keine","","kein","nicht","","","","",""]'>
+<div class="exercise" markdown="1" data-answers='["richtig|r","falsch|f","richtig|r","falsch|f","falsch|f","richtig|r","richtig|r","richtig|r","richtig|r","richtig|r"]'>
 
 
 ## Exercise 7: True or False? ❌✅

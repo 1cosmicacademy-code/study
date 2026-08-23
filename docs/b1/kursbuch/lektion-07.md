@@ -106,7 +106,7 @@ Experten empfehlen: **Vergleichen Sie die Preise!** Manchmal ist der **Supermark
 
 ### التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["C","A","B","C"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","C","B","A"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -125,7 +125,7 @@ Experten empfehlen: **Vergleichen Sie die Preise!** Manchmal ist der **Supermark
 
 ### التمرين 2: أكمل الفراغ
 
-<div class="exercise" data-type="text" data-answers='["billiger","bessere","teurer","schlechter"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["billiger","bessere","teurer","schlechter"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -144,7 +144,7 @@ Experten empfehlen: **Vergleichen Sie die Preise!** Manchmal ist der **Supermark
 
 ### التمرين 3: وصّل الصواب بالصواب
 
-<div class="exercise" data-type="match" data-answers='["ج","أ","د","ب"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["C","A","D","B"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|

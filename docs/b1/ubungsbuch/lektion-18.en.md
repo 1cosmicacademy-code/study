@@ -5,7 +5,7 @@
 
 ## Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["C","B","A","C","B","A"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["C","A","A","A","A","A"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -28,7 +28,7 @@
 
 ## Exercise 2: Fill in the Blanks
 
-<div class="exercise" data-type="text" data-answers='["zusammenarbeiten","Kompromiss","Verantwortung","Ergebnis","Erfolg"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["zusammenarbeiten","Kompromiss","Verantwortung","Ergebnis","Erfolg"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -49,7 +49,7 @@
 
 ## Exercise 3: Convert Subordinate Clause to Partizipialattribut
 
-<div class="exercise" data-type="text" data-answers='["Der von Anna vorbereitete Vortrag war informativ.","Die im Meeting besprochenen Punkte wurden aufgeschrieben.","Der von Max geschriebene Code war fehlerfrei."]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Der von Anna vorbereitete Vortrag war informativ.","Die im Meeting besprochenen Punkte wurden aufgeschrieben.","Der von Max geschriebene Code war fehlerfrei."]'>
 
 | # | Correct Answer |
 |---|----------------|
@@ -66,7 +66,7 @@
 
 ## Exercise 4: Match
 
-<div class="exercise" data-type="match" data-answers='["c","a","e","d","b"]'>
+<div class="exercise" markdown="1" data-type="match" data-options='["compromise","success","responsibility","team","result"]' data-answers='["team","compromise","success","responsibility","result"]'>
 
 | # | German | English |
 |---|--------|---------|

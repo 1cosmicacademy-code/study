@@ -10,7 +10,7 @@
 
 **Choose the correct answer:**
 
-<div class="exercise" data-type="choice" data-answers='["B","C","A","B","C"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","A","B","A","C"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -35,7 +35,7 @@
 
 **Use the correct form (base, comparative, or superlative):**
 
-<div class="exercise" data-type="text" data-answers='["billiger","bessere","teuerste","schlechteste","größere"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["billiger","bessere","teuerste","schlechteste","größere"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -58,12 +58,12 @@
 
 ## Exercise 3: Match Comparison with Result 🔗
 
-<div class="exercise" data-type="match" data-answers='["d","b","a","c"]'>
+<div class="exercise" markdown="1" data-type="match" data-options='["the biggest","more expensive than","the fastest","cheaper than"]' data-answers='["cheaper than","more expensive than","the biggest","the fastest"]'>
 
 | # | Comparison | Result |
 |---|-----------|--------|
 | 1 | billiger als | a. the biggest |
-| 2 | teurer als | b. the cheapest |
+| 2 | teurer als | b. more expensive than |
 | 3 | am größten | c. the fastest |
 | 4 | am schnellsten | d. cheaper than |
 

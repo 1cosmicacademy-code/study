@@ -5,7 +5,7 @@
 
 ## Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["A","B","C","B","C","A"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A","A","B","A","A","A"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -28,7 +28,7 @@
 
 ## Exercise 2: Fill in the Blanks
 
-<div class="exercise" data-type="text" data-answers='["Arbeitsvertrag","Fahrkarte","Bewerbungsgespräch","Genehmigung","Lebenslauf"]'>
+<div class="exercise" data-type="text" markdown="1" data-answers='["Arbeitsvertrag","Fahrkarte","Bewerbungsgespräch","Genehmigung","Lebenslauf"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -49,7 +49,7 @@
 
 ## Exercise 3: Match
 
-<div class="exercise" data-type="match" data-answers='["b","a","c","d","e"]'>
+<div class="exercise" data-type="match" markdown="1" data-answers='["B","A","C","D","E"]'>
 
 | # | German | English |
 |---|--------|---------|
@@ -70,7 +70,7 @@
 
 ## Exercise 4: Put the Words in Order
 
-<div class="exercise" data-type="text" data-answers='["Bevor ich umziehe, muss ich eine Wohnung suchen.","Nachdem er angekommen ist, hat er sich umgemeldet.","Sobald ich Zeit habe, rufe ich dich an."]'>
+<div class="exercise" data-type="text" markdown="1" data-answers='["Bevor ich umziehe, muss ich eine Wohnung suchen.","Nachdem er angekommen ist, hat er sich umgemeldet.","Sobald ich Zeit habe, rufe ich dich an."]'>
 
 | # | Correct Sentence |
 |---|------------------|

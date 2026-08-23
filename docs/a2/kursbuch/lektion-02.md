@@ -185,6 +185,134 @@ Mein Kollege / Meine Kollegin ist _____, _____ und _____.
 
 ---
 
+## 6. 🏗️ Perfekt: haben/sein + Partizip II — نتحدث عن الماضي
+
+لاحظتَ في الحوار أعلاه الجملة: **"Haben Sie schon eine Bewerbung geschrieben?"** وجوابها **"Ja, ich habe mich bei drei Firmen beworben."**
+
+هذا هو زمن **Perfekt**: الزمن الذي يتكلم به الألمان فعلياً عن الماضي في الحياة اليومية. بعد هذا القسم ستستطيع أن تحكي ماذا فعلتَ أمس — في العمل، في الدورة، وفي البيت.
+
+### القاعدة الأساسية
+
+| العنصر | موقعه في الجملة | مثال |
+|--------|-----------------|------|
+| haben / sein (مصروف حسب الفاعل) | الموضع الثاني | Ich **habe** ... / Er **ist** ... |
+| Partizip II (التصريف الثالث للفعل) | آخر الجملة دائماً | Ich habe ein Buch **gekauft**. |
+
+> ⚠️ **مهم:** الفعل المساعد (haben أو sein) يتغير مع الفاعل، أما Partizip II فيبقى ثابتاً مع كل الضمائر: ich **habe** gekauft، du **hast** gekauft، er **hat** gekauft.
+
+### متى نستخدم sein؟
+
+قائمة أفعال **sein** قصيرة ومحدودة — احفظها، وستعرف أن كل ما عداها يأخذ **haben**:
+
+| المجموعة | أشهر الأفعال | جملة نموذجية |
+|----------|--------------|---------------|
+| حركة من مكان إلى آخر | gehen, fahren, kommen, fliegen | Ich **bin** mit dem Bus **gefahren**. |
+| تغيّر في الحالة | aufstehen, einschlafen, werden | Sie **ist** um 6 Uhr **aufgestanden**. |
+| البقاء كما نحن | bleiben, sein | Er **ist** gestern zu Hause **geblieben**. |
+
+وكل فعل له مفعول به (Akkusativ) يأخذ **haben**:
+
+- Ich **habe** eine Bewerbung **geschrieben**.
+- Wir **haben** in der Pause Kaffee **getrunken**.
+
+### تكوين Partizip II
+
+| النوع | القاعدة | أمثلة |
+|-------|---------|-------|
+| منتظم (schwach) | ge- + الجذر + -t | machen → gemacht، arbeiten → gearbeitet، lernen → gelernt |
+| غير منتظم (stark) | ge- + جذر معدَّل + -en | sehen → gesehen، schreiben → geschrieben، essen → gegessen |
+| بدون ge- | أفعال -ieren وأفعال البادئات be-/ver-/er-/ent- | studieren → studiert، besuchen → besucht، verstehen → verstanden |
+| فعل منفصل (trennbar) | البادئة + ge في الوسط | aufstehen → auf-ge-standen، einkaufen → ein-ge-kauft |
+
+### أفعال شائعة يجب حفظها
+
+| Infinitiv | Partizip II | haben/sein | Bedeutung (Arabisch) |
+|-----------|-------------|------------|---------------------|
+| arbeiten | gearbeitet | haben | عمل |
+| lernen | gelernt | haben | تعلّم |
+| machen | gemacht | haben | صنع / فعل |
+| finden | gefunden | haben | وجد |
+| lesen | gelesen | haben | قرأ |
+| sehen | gesehen | haben | رأى |
+| essen | gegessen | haben | أكل |
+| schreiben | geschrieben | haben | كتب |
+| sich bewerben | beworben | haben | تقدّم لوظيفة |
+| gehen | gegangen | sein | ذهب (سيراً) |
+| fahren | gefahren | sein | سافر / ذهب بمركبة |
+| kommen | gekommen | sein | جاء |
+| aufstehen | aufgestanden | sein | استيقظ / نهض |
+| bleiben | geblieben | sein | بقي |
+
+### أمثلة من الحياة اليومية
+
+| Deutsch | Bedeutung (Arabisch) |
+|---------|---------------------|
+| Ich habe gestern acht Stunden gearbeitet. | عملتُ أمس ثماني ساعات. |
+| Wir haben am Samstag eingekauft. | تسوّقنا يوم السبت. |
+| Er ist mit dem Bus zur Arbeit gefahren. | ذهب إلى العمل بالحافلة. |
+| Sie ist heute früher aufgestanden. | استيقظت اليوم أبكر. |
+| Hast du den neuen Job gefunden? | هل وجدتَ الوظيفة الجديدة؟ |
+| Ich habe meine Bewerbung schon geschrieben. | كتبتُ طلب التوظيف بالفعل. |
+| Bist du gestern zu Hause geblieben? | هل بقيتَ في البيت أمس؟ |
+
+### ✍️ تمارين تفاعلية على Perfekt
+
+#### 🎯 التمرين التفاعلي 1: haben أم sein؟
+
+اكتب الفعل المساعد الصحيح (haben أو sein بتصريفه حسب الفاعل).
+
+<div class="exercise" markdown="1" data-type="text" data-answers='["habe","ist","haben","ist","hast","seid"]'>
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich ___ gestern lange gearbeitet. | |
+| 2 | Er ___ um 6 Uhr aufgestanden. | |
+| 3 | Wir ___ am Wochenende viel gelernt. | |
+| 4 | Sie (هي) ___ nach Hause gegangen. | |
+| 5 | Du ___ deine Hausaufgaben gemacht. | |
+| 6 | Ihr ___ den ganzen Tag zu Hause geblieben. | |
+
+</div>
+
+#### ✍️ التمرين التفاعلي 2: كوِّن Partizip II
+
+اكتب التصريف الثالث للفعل. انتبه: بعض الأفعال بدون ge-، والأفعال المنفصلة تضع ge في الوسط.
+
+<div class="exercise" markdown="1" data-type="text" data-answers='["gemacht","gesehen","gegessen","gekommen","besucht","beworben","eingeladen"]'>
+
+| # | الفعل | الإجابة |
+|---|-------|---------|
+| 1 | machen → ___ | |
+| 2 | sehen → ___ | |
+| 3 | essen → ___ | |
+| 4 | kommen → ___ | |
+| 5 | besuchen → ___ (بدون ge-) | |
+| 6 | sich bewerben → ___ (بدون ge-) | |
+| 7 | einladen → ___ (فعل منفصل) | |
+
+</div>
+
+#### 🔧 التمرين التفاعلي 3: كوِّن جملة كاملة في Perfekt
+
+حوّل الجملة إلى Perfekt: اكتب الفعل المساعد ثم ثلاث نقاط (...) ثم Partizip II — هكذا: `habe...gekauft`
+
+<div class="exercise" markdown="1" data-type="text" data-answers='["hat...gelernt","haben...gearbeitet","ist...gegangen","habe...gefunden","bist...aufgestanden","habt...gegessen"]'>
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Er lernt Deutsch. → Er ___ Deutsch ___. | |
+| 2 | Wir arbeiten viel. → Wir ___ viel ___. | |
+| 3 | Sie geht ins Kino. → Sie ___ ins Kino ___. | |
+| 4 | Ich finde den Job gut. → Ich ___ den Job gut ___. | |
+| 5 | Du stehst früh auf. → Du ___ früh ___. | |
+| 6 | Ihr esst Pizza. → Ihr ___ Pizza ___. | |
+
+</div>
+
+> 💡 **نصيحة:** احفظ أولاً قائمة أفعال **sein** لأنها قصيرة ومحدودة؛ كل ما تبقى يأخذ **haben**. وبعد كل درس اكتب ثلاث جمل عمّا فعلته أمس باستخدام Perfekt — هكذا يثبت الزمن في ذاكرتك.
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">
@@ -194,6 +322,10 @@ Mein Kollege / Meine Kollegin ist _____, _____ und _____.
 <a href="/grammatik/reflexive-verben/" class="grammar-btn">🇩🇪 🔤 Reflexive Verben (Reflexive Verben)</a>
 
 <a href="/grammatik/verben-mit-akkusativ-dativ/" class="grammar-btn">🇩🇪 🔤 الأفعال التي تأخذ مفعول النصب والجر (الأفعال التي تأخذ مفعول النصب والجر)</a>
+
+<a href="/grammatik/perfekt/" class="grammar-btn">🇩🇪 🔤 Perfekt — زمن الماضي التام</a>
+
+<a href="/grammatik/partizip-perfekt/" class="grammar-btn">🇩🇪 🔤 Partizip II — التصريف الثالث للفعل</a>
 
 </div>
 

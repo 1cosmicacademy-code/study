@@ -5,7 +5,7 @@
 
 ## Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["A","C","B","A","C","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","A","A","A","A","A"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -28,7 +28,7 @@
 
 ## Exercise 2: Fill in the Blanks
 
-<div class="exercise" data-type="text" data-answers='["verändern","anpassen","Erfahrung","Chance","Gewohnheit"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["verändern","anpassen","Erfahrung","Chance","Gewohnheit"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -49,7 +49,7 @@
 
 ## Exercise 3: Complete the Sentence with "indem"
 
-<div class="exercise" data-type="text" data-answers='["Man kann gesünder leben, indem man Sport treibt.","Sie hat das Problem gelöst, indem sie nachgeholfen hat.","Indem man zuhört, versteht man die anderen besser."]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Man kann gesünder leben, indem man Sport treibt.","Sie hat das Problem gelöst, indem sie nachgeholfen hat.","Indem man zuhört, versteht man die anderen besser."]'>
 
 | # | Correct Answer |
 |---|----------------|
@@ -66,7 +66,7 @@
 
 ## Exercise 4: Match
 
-<div class="exercise" data-type="match" data-answers='["b","e","c","d","a"]'>
+<div class="exercise" markdown="1" data-type="match" data-options='["environment","challenge","opportunity","change","experience"]' data-answers='["change","experience","challenge","opportunity","environment"]'>
 
 | # | German | English |
 |---|--------|---------|

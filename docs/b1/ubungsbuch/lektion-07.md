@@ -10,7 +10,7 @@
 
 **اختر الإجابة الصحيحة:**
 
-<div class="exercise" data-type="choice" data-answers='["B","C","A","B","C"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","A","B","A","C"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -35,7 +35,7 @@
 
 **استخدم الصيغة المناسبة (Grundstufe، Vergleichsstufe، أو Superlativ):**
 
-<div class="exercise" data-type="text" data-answers='["billiger","bessere","teuerste","schlechteste","größere"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["billiger","bessere","teuerste","schlechteste","größere"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -58,13 +58,13 @@
 
 ## التمرين 3: وصل المقارنة بالنتيجة 🔗
 
-<div class="exercise" data-type="match" data-answers='["د","ب","أ","ج"]'>
+<div class="exercise" markdown="1" data-type="match" data-options='["الأكبر","أغلى من","الأسرع","أرخص من"]' data-answers='["أرخص من","أغلى من","الأكبر","الأسرع"]'>
 
 | # | المقارنة | النتيجة |
 |---|---------|---------|
 | 1 | billiger als | أ. الأكبر |
-| 2 | teurer als | ب. الأرخص |
-| 3 | am größten | ج. الأغلى |
+| 2 | teurer als | ب. أغلى من |
+| 3 | am größten | ج. الأسرع |
 | 4 | am schnellsten | د. أرخص من |
 
 </div>

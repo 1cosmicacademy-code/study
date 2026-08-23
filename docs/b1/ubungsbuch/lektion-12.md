@@ -6,7 +6,7 @@
 
 ## التمرين 1: اختر الإجابة الصحيحة — Relativsätze
 
-<div class="exercise" data-type="choice" data-answers='["B","A","C","B","A"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","A","C","B","B"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -29,7 +29,7 @@
 
 ## التمرين 2: أكمل الفراغ — Bewerbung
 
-<div class="exercise" data-type="text" data-answers='["Lebenslauf","Anschreiben","Vorstellungsgespräch"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Lebenslauf","Anschreiben","Vorstellungsgespräch","Referenzen","Erfahrung"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -52,7 +52,7 @@
 
 ## التمرين 3: وصّل المعاني — Bewerbung
 
-<div class="exercise" data-type="match" data-answers='["ج","أ","ب","د","ه"]'>
+<div class="exercise" markdown="1" data-type="match" data-options='["خطاب التقديم","المؤهلات","السيرة الذاتية","الشركة","الوظيفة"]' data-answers='["السيرة الذاتية","خطاب التقديم","المؤهلات","الشركة","الوظيفة"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|
@@ -75,7 +75,7 @@
 
 ## التمرين 4: اختر الفعل المناسب — Verben der Bewerbung
 
-<div class="exercise" data-type="choice" data-answers='["A","C","B","A","C"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","C","B","A","C"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|

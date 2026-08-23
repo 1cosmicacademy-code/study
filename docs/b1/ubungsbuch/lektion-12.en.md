@@ -6,7 +6,7 @@
 
 ## Exercise 1: Multiple Choice — Relative Clauses
 
-<div class="exercise" data-type="choice" data-answers='["B","A","C","B","A"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","A","C","B","B"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -29,7 +29,7 @@
 
 ## Exercise 2: Fill in the Blanks — Job Application
 
-<div class="exercise" data-type="text" data-answers='["Lebenslauf","Anschreiben","Vorstellungsgespräch"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Lebenslauf","Anschreiben","Vorstellungsgespräch","Referenzen","Erfahrung"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -52,7 +52,7 @@
 
 ## Exercise 3: Match — Job Application
 
-<div class="exercise" data-type="match" data-answers='["c","a","b","d","e"]'>
+<div class="exercise" markdown="1" data-type="match" data-options='["cover letter","qualifications","CV / résumé","company","position / job"]' data-answers='["CV / résumé","cover letter","qualifications","company","position / job"]'>
 
 | # | German | English |
 |---|--------|---------|
@@ -75,7 +75,7 @@
 
 ## Exercise 4: Multiple Choice — Application Verbs
 
-<div class="exercise" data-type="choice" data-answers='["A","C","B","A","C"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","C","B","A","C"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|

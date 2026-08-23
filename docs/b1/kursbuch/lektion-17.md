@@ -56,7 +56,7 @@ Alle Gesetze müssen von der Regierung eingehalten werden. Die Mehrheit im Parla
 
 ### التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["B","C","A","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","A","A","A"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -75,7 +75,7 @@ Alle Gesetze müssen von der Regierung eingehalten werden. Die Mehrheit im Parla
 
 ### التمرين 2: أكمل الفراغ
 
-<div class="exercise" data-type="text" data-answers='["Demokratie","abstimmen","Regierung","Gesetz","Mehrheit"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Demokratie","abstimmen","Regierung","Gesetz","Mehrheit"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -96,7 +96,7 @@ Alle Gesetze müssen von der Regierung eingehalten werden. Die Mehrheit im Parla
 
 ### التمرين 3: وصّل الصواب بالصواب
 
-<div class="exercise" data-type="match" data-answers='["ج","أ","د","ب","هـ"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["C","D","B","A","E"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|

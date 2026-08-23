@@ -5,7 +5,7 @@
 
 ## التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["C","B","A","C","B","A"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["C","A","A","A","A","A"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -28,7 +28,7 @@
 
 ## التمرين 2: أكمل الفراغ
 
-<div class="exercise" data-type="text" data-answers='["zusammenarbeiten","Kompromiss","Verantwortung","Ergebnis","Erfolg"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["zusammenarbeiten","Kompromiss","Verantwortung","Ergebnis","Erfolg"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -49,7 +49,7 @@
 
 ## التمرين 3: حوّل الجملة الفرعية إلى Partizipialattribut
 
-<div class="exercise" data-type="text" data-answers='["Der von Anna vorbereitete Vortrag war informativ.","Die im Meeting besprochenen Punkte wurden aufgeschrieben.","Der von Max geschriebene Code war fehlerfrei."]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Der von Anna vorbereitete Vortrag war informativ.","Die im Meeting besprochenen Punkte wurden aufgeschrieben.","Der von Max geschriebene Code war fehlerfrei."]'>
 
 | # | الإجابة الصحيحة |
 |---|-----------------|
@@ -66,7 +66,7 @@
 
 ## التمرين 4: وصّل المعاني
 
-<div class="exercise" data-type="match" data-answers='["ج","أ","هـ","د","ب"]'>
+<div class="exercise" markdown="1" data-type="match" data-options='["التسوية","النجاح","المسؤولية","الفريق","النتيجة"]' data-answers='["الفريق","التسوية","النجاح","المسؤولية","النتيجة"]'>
 
 | # | Deutsch | Arabisch |
 |---|---------|----------|

@@ -49,15 +49,15 @@
 
 **اختر حرف الجر المناسب: um / am / von … bis**
 
-| # | الجملة | الخيارات |
-|---|--------|----------|
-| 1 | Der Unterricht beginnt ________ 9 Uhr. | أ) am — ب) um — ج) bis |
-| 2 | ________ Montag habe ich einen Termin. | أ) Um — ب) Am — ج) Von |
-| 3 | Die Pause ist ________ 12 ________ 13 Uhr. | أ) um … bis — ب) von … am — ج) von … bis |
-| 4 | Die Arbeit endet ________ 17 Uhr. | أ) am — ب) um — ج) von |
-| 5 | ________ Wochenende bin ich frei. | أ) Am — ب) Um — ج) Bis |
-| 6 | Ich arbeite ________ 8 ________ 16 Uhr. | أ) um … bis — ب) von … bis — ج) am … um |
-| 7 | ________ Samstag habe ich kein Deutschkurs. | أ) Um — ب) Am — ج) Von |
+| # | الجملة | أ | ب | ج |
+|---|--------|---|---|---|
+| 1 | Der Unterricht beginnt ________ 9 Uhr. | am | um | bis |
+| 2 | ________ Montag habe ich einen Termin. | Um | Am | Von |
+| 3 | Die Pause ist ________ 12 ________ 13 Uhr. | um … bis | von … am | von … bis |
+| 4 | Die Arbeit endet ________ 17 Uhr. | am | um | von |
+| 5 | ________ Wochenende bin ich frei. | Am | Um | Bis |
+| 6 | Ich arbeite ________ 8 ________ 16 Uhr. | um … bis | von … bis | am … um |
+| 7 | ________ Samstag habe ich kein Deutschkurs. | Um | Am | Von |
 
 </div>
 ---
@@ -118,7 +118,7 @@
 
 </div>
 ---
-<div class="exercise" markdown="1" data-answers='["ه","ج","أ","ب","د","ز","و"]' data-type="match">
+<div class="exercise" markdown="1" data-answers='["E","C","A","B","D","F","G"]' data-type="match">
 
 
 ## التمرين 7: صِل (Match) 🔗
@@ -127,13 +127,13 @@
 
 | الألمانية | العربية |
 |-----------|---------|
-| 1. Wie lange dauert der Kurs? | أ. العمل يبدأ الساعة 8. |
-| 2. Wann beginnt die Arbeit? | ب. الساعة 9:30. |
-| 3. Die Arbeit beginnt um 8 Uhr. | ج. متى يبدأ العمل؟ |
-| 4. Es ist halb zehn. | د. أنا في عطلة يوم السبت. |
-| 5. Am Samstag bin ich frei. | ه. كم تستغرق الدورة؟ |
-| 6. Um wie viel Uhr ist die Besprechung? | و. هل أنت دقيق؟ |
-| 7. Bist du pünktlich? | ز. في أي ساعة الاجتماع؟ |
+| 1. Wie lange dauert der Kurs? | A. العمل يبدأ الساعة 8. |
+| 2. Wann beginnt die Arbeit? | B. الساعة 9:30. |
+| 3. Die Arbeit beginnt um 8 Uhr. | C. متى يبدأ العمل؟ |
+| 4. Es ist halb zehn. | D. أنا في عطلة يوم السبت. |
+| 5. Am Samstag bin ich frei. | E. كم تستغرق الدورة؟ |
+| 6. Um wie viel Uhr ist die Besprechung? | F. في أي ساعة الاجتماع؟ |
+| 7. Bist du pünktlich? | G. هل أنت دقيق؟ |
 
 </div>
 ---
@@ -155,8 +155,6 @@
 
 </div>
 ---
-<div class="exercise" markdown="1" data-answers='["Peter beginnt die Arbeit um 8 Uhr.","Peter arbeitet am Montag von 8 bis 16 Uhr. Das sind 8 Stunden.","Am Mittwoch endet die Arbeit um 12 Uhr.","Ja, am Samstag ist Peter frei.","Peter arbeitet 5 Tage in der Woche.","Die Pause ist um 12 Uhr."]'>
-
 
 ## التمرين 9: اقرأ جدول أوقات العمل 📋
 
@@ -171,6 +169,8 @@
 | Freitag | 8:00 — 15:00 |
 | Samstag | frei |
 | Sonntag | frei |
+
+<div class="exercise" markdown="1" data-answers='["Peter beginnt die Arbeit um 8 Uhr.","Peter arbeitet am Montag von 8 bis 16 Uhr. Das sind 8 Stunden.","Am Mittwoch endet die Arbeit um 12 Uhr.","Ja, am Samstag ist Peter frei.","Peter arbeitet 5 Tage in der Woche.","Die Pause ist um 12 Uhr."]'>
 
 **الأسئلة:**
 

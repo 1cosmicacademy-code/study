@@ -185,6 +185,134 @@ Mein Kollege / Meine Kollegin ist _____, _____ und _____.
 
 ---
 
+## 6. 🏗️ Perfekt: haben/sein + Partizip II — Talking About the Past
+
+You noticed in the dialogue above the sentence: **"Haben Sie schon eine Bewerbung geschrieben?"** and its answer **"Ja, ich habe mich bei drei Firmen beworben."**
+
+This is the **Perfekt** tense: the tense Germans actually use to talk about the past in everyday life. After this section you will be able to tell what you did yesterday — at work, in your course, and at home.
+
+### The Basic Rule
+
+| Element | Position | Example |
+|---------|----------|---------|
+| haben / sein (conjugated by subject) | second position | Ich **habe** ... / Er **ist** ... |
+| Partizip II (past participle) | always at the end of the sentence | Ich habe ein Buch **gekauft**. |
+
+> ⚠️ **Important:** The auxiliary verb (haben or sein) changes with the subject, while the Partizip II stays the same for all pronouns: ich **habe** gekauft, du **hast** gekauft, er **hat** gekauft.
+
+### When do we use sein?
+
+The list of **sein** verbs is short — memorize it, and you will know that everything else takes **haben**:
+
+| Group | Most common verbs | Example sentence |
+|-------|-------------------|------------------|
+| Movement from one place to another | gehen, fahren, kommen, fliegen | Ich **bin** mit dem Bus **gefahren**. |
+| Change of state | aufstehen, einschlafen, werden | Sie **ist** um 6 Uhr **aufgestanden**. |
+| Staying as you are | bleiben, sein | Er **ist** gestern zu Hause **geblieben**. |
+
+And almost every verb with a direct object (Akkusativ) takes **haben**:
+
+- Ich **habe** eine Bewerbung **geschrieben**.
+- Wir **haben** in der Pause Kaffee **getrunken**.
+
+### Forming the Partizip II
+
+| Type | Rule | Examples |
+|------|------|----------|
+| Regular (schwach) | ge- + stem + -t | machen → gemacht, arbeiten → gearbeitet, lernen → gelernt |
+| Irregular (stark) | ge- + changed stem + -en | sehen → gesehen, schreiben → geschrieben, essen → gegessen |
+| Without ge- | -ieren verbs and verbs with be-/ver-/er-/ent- prefixes | studieren → studiert, besuchen → besucht, verstehen → verstanden |
+| Separable verb (trennbar) | prefix + ge in the middle | aufstehen → auf-ge-standen, einkaufen → ein-ge-kauft |
+
+### Common Verbs You Should Memorize
+
+| Infinitiv | Partizip II | haben/sein | English meaning |
+|-----------|-------------|------------|-----------------|
+| arbeiten | gearbeitet | haben | to work |
+| lernen | gelernt | haben | to learn |
+| machen | gemacht | haben | to do / make |
+| finden | gefunden | haben | to find |
+| lesen | gelesen | haben | to read |
+| sehen | gesehen | haben | to see |
+| essen | gegessen | haben | to eat |
+| schreiben | geschrieben | haben | to write |
+| sich bewerben | beworben | haben | to apply (for a job) |
+| gehen | gegangen | sein | to go (on foot) |
+| fahren | gefahren | sein | to travel / go (by vehicle) |
+| kommen | gekommen | sein | to come |
+| aufstehen | aufgestanden | sein | to get up |
+| bleiben | geblieben | sein | to stay |
+
+### Examples from Everyday Life
+
+| Deutsch | English meaning |
+|---------|-----------------|
+| Ich habe gestern acht Stunden gearbeitet. | I worked eight hours yesterday. |
+| Wir haben am Samstag eingekauft. | We went shopping on Saturday. |
+| Er ist mit dem Bus zur Arbeit gefahren. | He went to work by bus. |
+| Sie ist heute früher aufgestanden. | She got up earlier today. |
+| Hast du den neuen Job gefunden? | Did you find the new job? |
+| Ich habe meine Bewerbung schon geschrieben. | I have already written my application. |
+| Bist du gestern zu Hause geblieben? | Did you stay home yesterday? |
+
+### ✍️ Interactive Exercises: Perfekt
+
+#### 🎯 Interactive Exercise 1: haben or sein?
+
+Write the correct auxiliary verb (haben or sein, conjugated for the subject).
+
+<div class="exercise" markdown="1" data-type="text" data-answers='["habe","ist","haben","ist","hast","seid"]'>
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Ich ___ gestern lange gearbeitet. | |
+| 2 | Er ___ um 6 Uhr aufgestanden. | |
+| 3 | Wir ___ am Wochenende viel gelernt. | |
+| 4 | Sie (she) ___ nach Hause gegangen. | |
+| 5 | Du ___ deine Hausaufgaben gemacht. | |
+| 6 | Ihr ___ den ganzen Tag zu Hause geblieben. | |
+
+</div>
+
+#### ✍️ Interactive Exercise 2: Form the Partizip II
+
+Write the past participle of each verb. Watch out: some verbs have no ge-, and separable verbs put ge in the middle.
+
+<div class="exercise" markdown="1" data-type="text" data-answers='["gemacht","gesehen","gegessen","gekommen","besucht","beworben","eingeladen"]'>
+
+| # | Verb | Answer |
+|---|------|--------|
+| 1 | machen → ___ | |
+| 2 | sehen → ___ | |
+| 3 | essen → ___ | |
+| 4 | kommen → ___ | |
+| 5 | besuchen → ___ (without ge-) | |
+| 6 | sich bewerben → ___ (without ge-) | |
+| 7 | einladen → ___ (separable verb) | |
+
+</div>
+
+#### 🔧 Interactive Exercise 3: Build a Full Perfekt Sentence
+
+Transform the sentence into Perfekt: type the auxiliary verb, then three dots (...), then the Partizip II — like this: `habe...gekauft`
+
+<div class="exercise" markdown="1" data-type="text" data-answers='["hat...gelernt","haben...gearbeitet","ist...gegangen","habe...gefunden","bist...aufgestanden","habt...gegessen"]'>
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Er lernt Deutsch. → Er ___ Deutsch ___. | |
+| 2 | Wir arbeiten viel. → Wir ___ viel ___. | |
+| 3 | Sie geht ins Kino. → Sie ___ ins Kino ___. | |
+| 4 | Ich finde den Job gut. → Ich ___ den Job gut ___. | |
+| 5 | Du stehst früh auf. → Du ___ früh ___. | |
+| 6 | Ihr esst Pizza. → Ihr ___ Pizza ___. | |
+
+</div>
+
+> 💡 **Tip:** Start by memorizing the **sein** verbs because the list is short; everything else takes **haben**. After every lesson, write three sentences about what you did yesterday using Perfekt — this is how the tense sticks in your memory.
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">
@@ -194,6 +322,10 @@ Mein Kollege / Meine Kollegin ist _____, _____ und _____.
 <a href="/grammatik/reflexive-verben/" class="grammar-btn">🔤 Reflexive Verbs (Reflexive Verben) in German</a>
 
 <a href="/grammatik/verben-mit-akkusativ-dativ/" class="grammar-btn">🔤 Verbs with Accusative and Dative</a>
+
+<a href="/grammatik/perfekt/" class="grammar-btn">🇩🇪 🔤 Perfekt (Perfect Tense) in German</a>
+
+<a href="/grammatik/partizip-perfekt/" class="grammar-btn">🇩🇪 🔤 Partizip II (Past Participle) in German</a>
 
 </div>
 
