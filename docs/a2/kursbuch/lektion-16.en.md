@@ -196,6 +196,92 @@ ich las**se** — du lä**sst** — er/sie/es lä**sst** — wir las**sen** — 
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "B", "C"]'>
+
+## Exercise 4: Imperative with Strong Verbs — Choose the Correct Form 🎯
+
+**Choose the correct du-Imperative form of each strong verb:**
+
+| # | Sentence | a) | b) | c) |
+|---|----------|----|----|----|
+| 1 | ______ mehr Obst und Gemüse! (essen) | Iss | Esse | Isst |
+| 2 | ______ mir das Rezept! (geben) | Geb | Gib | Gibst |
+| 3 | ______ schneller! (laufen) | Läuf | Läuft | Lauf |
+| 4 | ______ 200 g Vollkornmehl! (nehmen) | Nehm | Nimm | Nimmst |
+| 5 | ______ dir das Training an! (sehen) | Siehst | Seh | Sieh |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | a) **Iss** mehr Obst und Gemüse! (from essen — no -st ending, no Umlaut) |
+| 2 | b) **Gib** mir das Rezept! (from geben — vowel change e→i) |
+| 3 | c) **Lauf** schneller! (from laufen — NO Umlaut in the imperative!) |
+| 4 | b) **Nimm** 200 g Vollkornmehl! (from nehmen — vowel change e→i) |
+| 5 | c) **Sieh** dir das Training an! (from sehen — vowel change e→ie) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Obst", "Gemüse", "Joghurt|Quark", "Fisch", "Milch"]'>
+
+## Exercise 5: Fill in the Healthy Food Vocabulary 🖊️
+
+**Complete the sentences with the correct word from the lesson:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | ______ wie Äpfel und Birnen ist gesund. | ______________ |
+| 2 | Karotten und Spinat sind ______. | ______________ |
+| 3 | Zum Frühstück esse ich ______ mit Honig. | ______________ |
+| 4 | Am Abend braten wir den ______ in der Pfanne. | ______________ |
+| 5 | Für die Pfannkuchen brauchen wir Mehl, Eier und ______. | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | Obst (fruit) |
+| 2 | Gemüse (vegetables) |
+| 3 | Joghurt or Quark (yogurt / cottage cheese) |
+| 4 | Fisch (fish) |
+| 5 | Milch (milk) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "A", "D", "C", "E"]'>
+
+## Exercise 6: Match the Sport Verb to Its Meaning 🔗
+
+**Match each sport verb to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. klettern | a. to jog | |
+| 2. joggen | b. to climb | |
+| 3. trainieren | c. to hike | |
+| 4. wandern | d. to train | |
+| 5. schwimmen | e. to swim | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | b (to climb) |
+| 2 | a (to jog) |
+| 3 | d (to train) |
+| 4 | c (to hike) |
+| 5 | e (to swim) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

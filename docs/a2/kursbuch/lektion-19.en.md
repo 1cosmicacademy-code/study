@@ -189,6 +189,92 @@ When no article precedes the noun — as with general plurals and uncountable qu
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "B", "A"]'>
+
+## Exercise 4: Perfekt Tense — sein or haben? Choose the Correct Auxiliary 🎯
+
+**Choose the correct auxiliary verb (sein or haben) for the perfect tense:**
+
+| # | Sentence | a) | b) | c) |
+|---|----------|----|----|----|
+| 1 | Er ______ nach Berlin gereist. | ist | hat | war |
+| 2 | Wir ______ ans Meer gefahren. | hat | sind | ist |
+| 3 | Sie ______ in die Türkei geflogen. | habe | hast | ist |
+| 4 | Ich ______ meinen Koffer gepackt. | bin | habe | bist |
+| 5 | Der Zug ______ pünktlich angekommen. | ist | hat | waren |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | a) Er **ist** nach Berlin gereist. (reisen → movement verb / sein) |
+| 2 | b) Wir **sind** ans Meer gefahren. (fahren → movement verb / sein) |
+| 3 | c) Sie **ist** in die Türkei geflogen. (fliegen → movement verb / sein) |
+| 4 | b) Ich **habe** meinen Koffer gepackt. (packen → regular verb / haben) |
+| 5 | a) Der Zug **ist** pünktlich angekommen. (ankommen → change of state / sein) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Campingplatz", "Reiseführer", "Mietwagen", "Jugendherberge", "Berge"]'>
+
+## Exercise 5: Fill in the Travel and Vacation Vocabulary 🖊️
+
+**Complete the sentences with the correct word from the lesson:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Wir übernachten im eigenen Zelt auf dem ______. | ______________ |
+| 2 | Mit einem ______ finden wir die schönsten Sehenswürdigkeiten. | ______________ |
+| 3 | Am Flughafen mieten wir einen ______, um flexibel zu sein. | ______________ |
+| 4 | Das Hotel ist zu teuer, deshalb schlafen wir in der ______. | ______________ |
+| 5 | Im Winter fahren wir in die ______, um Ski zu laufen. | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | Campingplatz (campsite) |
+| 2 | Reiseführer (travel guide) |
+| 3 | Mietwagen (rental car) |
+| 4 | Jugendherberge (youth hostel) |
+| 5 | Berge (mountains) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "A", "E", "C", "D"]'>
+
+## Exercise 6: Match the Verb to Its Perfekt Form 🔗
+
+**Match each verb to its correct Perfekt form:**
+
+| Deutsch | Perfekt | Match |
+|---------|---------|:-----:|
+| 1. fliegen | a. ist gelandet | |
+| 2. landen | b. ist geflogen | |
+| 3. buchen | c. hat gesehen | |
+| 4. sehen | d. ist geblieben | |
+| 5. bleiben | e. hat gebucht | |
+
+</div>
+
+✅ **Solution:**
+
+| Verb | Perfekt |
+|------|---------|
+| 1 | b (ist geflogen — to fly) |
+| 2 | a (ist gelandet — to land) |
+| 3 | e (hat gebucht — to book) |
+| 4 | c (hat gesehen — to see) |
+| 5 | d (ist geblieben — to stay) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

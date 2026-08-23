@@ -194,6 +194,92 @@ If the **thing** is a short pronoun (es / ihn / sie ...), it is placed **before 
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "B", "A"]'>
+
+## Exercise 4: Verbs with Two Objects — Choose the Correct Form 🎯
+
+**Choose the correct form: remember Wem? (to whom?) → Dativ for the person, Was? (what?) → Akkusativ for the thing:**
+
+| # | Sentence | a) | b) | c) |
+|---|----------|----|----|----|
+| 1 | Kannst du ______ 50 Euro leihen? | mir | ich | mich |
+| 2 | Die Bankangestellte erklärt ______ die Gebühren. | den Kunden | dem Kunden | der Kunde |
+| 3 | Er zeigt ______ den Kontoauszug. | seine Frau | sie | seiner Frau |
+| 4 | Meine Schwester empfiehlt ______ diese Sparkasse. | ich | mir | mich |
+| 5 | Das Geld? Ich gebe ______ morgen. | es dir | dir es | es dich |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | a) Kannst du **mir** 50 Euro leihen? (the person → Dativ) |
+| 2 | b) Die Bankangestellte erklärt **dem Kunden** die Gebühren. (der Kunde → Dativ) |
+| 3 | c) Er zeigt **seiner Frau** den Kontoauszug. (die Frau → Dativ) |
+| 4 | b) Meine Schwester empfiehlt **mir** diese Sparkasse. (the person → Dativ) |
+| 5 | a) Ich gebe **es dir** morgen. (the short pronoun for the thing comes before the person!) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["PIN", "Kontoauszug", "einzahlen", "Währung", "Quittung"]'>
+
+## Exercise 5: Fill in the Bank and Money Vocabulary 🖊️
+
+**Complete the sentences with the correct word from the lesson:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Für das Online-Banking brauche ich mein Passwort und die ______. | ______________ |
+| 2 | Am Monatsende schaue ich mir den ______ an. | ______________ |
+| 3 | Ich möchte 200 Euro auf mein Sparkonto ______. | ______________ |
+| 4 | In Japan ist der Yen die ______. | ______________ |
+| 5 | Nach dem Kauf bekomme ich eine ______ als Beweis. | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | PIN (secret number) |
+| 2 | Kontoauszug (bank statement) |
+| 3 | einzahlen (to deposit) |
+| 4 | Währung (currency) |
+| 5 | Quittung (receipt) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["D", "A", "B", "C", "E"]'>
+
+## Exercise 6: Match the Money Verb to Its Meaning 🔗
+
+**Match each money verb to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. sparen | a. to spend | |
+| 2. ausgeben | b. to earn (money) | |
+| 3. verdienen | c. to transfer (money) | |
+| 4. überweisen | d. to save | |
+| 5. abheben | e. to withdraw money | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | d (to save) |
+| 2 | a (to spend) |
+| 3 | b (to earn money) |
+| 4 | c (to transfer money) |
+| 5 | e (to withdraw money) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

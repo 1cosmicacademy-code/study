@@ -211,6 +211,92 @@
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "B", "A"]'>
+
+## التمرين 5: Präteritum للأفعال الناقصة — اختر الصيغة الصحيحة 🎯
+
+**اختر صيغة الماضي البسيط (Präteritum) الصحيحة:**
+
+| # | الجملة | a) | b) | c) |
+|---|--------|----|----|----|
+| 1 | Ich ______ gestern nicht kommen. (können) | konnte | kann | konntest |
+| 2 | Er ______ früh aufstehen. (müssen) | müssen | musste | mussten |
+| 3 | Wir ______ ins Kino gehen. (wollen) | wollte | wolltet | wollten |
+| 4 | Sie ______ nicht rauchen. (dürfen) | darf | durfte | durften |
+| 5 | Du ______ deine Hausaufgaben machen. (sollen) | solltest | sollst | sollten |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | a) Ich **konnte** gestern nicht kommen. |
+| 2 | b) Er **musste** früh aufstehen. |
+| 3 | c) Wir **wollten** ins Kino gehen. |
+| 4 | b) Sie **durfte** nicht rauchen. |
+| 5 | a) Du **solltest** deine Hausaufgaben machen. |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["geradeaus", "ab", "gegenüber", "über", "Ecke"]'>
+
+## التمرين 6: املأ الفراغ بكلمات الاتجاهات 🖊️
+
+**أكمل الجمل بالكلمة المناسبة من مفردات الدرس:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Gehen Sie ______ bis zur Ampel. (إلى الأمام مباشرة) | ______________ |
+| 2 | Biegen Sie an der Kreuzung links ______! | ______________ |
+| 3 | Das Rathaus ist ______ vom Park. (مقابل) | ______________ |
+| 4 | Fahren Sie ______ die Brücke. (فوق / عبر) | ______________ |
+| 5 | Die Bushaltestelle ist um die ______. (الزاوية) | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | geradeaus (إلى الأمام مباشرة) |
+| 2 | ab (links abbiegen — فعل منفصل) |
+| 3 | gegenüber (مقابل) |
+| 4 | über (فوق / عبر — مع Akkusativ) |
+| 5 | Ecke (الزاوية) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "A", "B", "E", "D"]'>
+
+## التمرين 7: طابق مكان المدينة مع معناه 🔗
+
+**صل كل مكان في المدينة بمعناه الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. das Rathaus | a. المستشفى | |
+| 2. das Krankenhaus | b. الجسر | |
+| 3. die Brücke | c. مبنى البلدية | |
+| 4. die Ampel | d. الميدان / الساحة | |
+| 5. der Platz | e. إشارة المرور | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | c (مبنى البلدية) |
+| 2 | a (المستشفى) |
+| 3 | b (الجسر) |
+| 4 | e (إشارة المرور) |
+| 5 | d (الميدان / الساحة) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

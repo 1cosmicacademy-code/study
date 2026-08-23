@@ -225,6 +225,92 @@ The preposition **aus** means "from" for places (Ich komme aus Syrien), and it i
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "C", "A", "B", "A"]'>
+
+## Exercise 5: Komparativ or Superlativ? — Choose the Correct Form 🎯
+
+**Choose the correct adjective form to complete each sentence:**
+
+| # | Sentence | a) | b) | c) |
+|---|----------|----|----|----|
+| 1 | Der Zug ist ______ als das Auto. | am schnellsten | schneller | der schnellste |
+| 2 | Mein Koffer ist ______ von allen. | schwerer als | der schwerste | am schwersten |
+| 3 | Diese Jacke gefällt mir ______ als die blaue. | besser | am besten | gute |
+| 4 | Dieses Haus ist ______ in der Straße. | größeren | am größten | größer |
+| 5 | Ich trinke ______ Tee als Kaffee. | lieber | am liebsten | liebst |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | b) Der Zug ist **schneller** als das Auto. (comparison between two things + als) |
+| 2 | c) Mein Koffer ist **am schwersten** von allen. (superlative + von allen) |
+| 3 | a) Diese Jacke gefällt mir **besser** als die blaue. (gut → besser) |
+| 4 | b) Dieses Haus ist **am größten** in der Straße. (superlative + am) |
+| 5 | a) Ich trinke **lieber** Tee als Kaffee. (gern → lieber) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["billiger", "am höchsten|am hoechsten", "teurer", "älter|aelter", "aus"]'>
+
+## Exercise 6: Form the Comparative or Superlative 🖊️
+
+**Complete the sentences with the correct form of the adjective in brackets:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Diese Tasche ist ______ (billig) als die andere. | ______________ |
+| 2 | Der Fernsehturm ist ______ (hoch). (Superlativ) | ______________ |
+| 3 | Ein Ring aus Gold ist ______ (teuer) als ein Ring aus Silber. | ______________ |
+| 4 | Meine Oma ist ______ (alt) als mein Opa. | ______________ |
+| 5 | Eine Flasche ______ Plastik kostet wenig. | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | billiger (cheaper) |
+| 2 | am höchsten (the highest) |
+| 3 | teurer (more expensive) |
+| 4 | älter (older) |
+| 5 | aus (made of — material) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "E", "D", "B", "A"]'>
+
+## Exercise 7: Match the Adjective to Its Comparative 🔗
+
+**Match each adjective (Positiv) to its correct comparative (Komparativ):**
+
+| Positiv | Komparativ | Match |
+|---------|-----------|:-----:|
+| 1. jung | a. näher | |
+| 2. teuer | b. besser | |
+| 3. langsam | c. jünger | |
+| 4. gut | d. langsamer | |
+| 5. nah | e. teurer | |
+
+</div>
+
+✅ **Solution:**
+
+| Adjective | Comparative |
+|-----------|-------------|
+| 1 | c (jünger) |
+| 2 | e (teurer) |
+| 3 | d (langsamer) |
+| 4 | b (besser) |
+| 5 | a (näher) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

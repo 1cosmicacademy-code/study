@@ -249,6 +249,92 @@
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "B", "A"]'>
+
+## التمرين 5: "als" أم "wenn"؟ اختر أداة الربط الصحيحة 🎯
+
+**اختر "als" أو "wenn" حسب قاعدة الحدث المنفرد في الماضي مقابل الحدث المتكرر:**
+
+| # | الجملة | a) | b) | c) |
+|---|--------|----|----|----|
+| 1 | ______ ich ein Kind war, hatte ich viele Spielzeuge. | Als | Wenn | Ob |
+| 2 | ______ ich Zeit habe, besuche ich meine Oma. | Als | Wenn | Ob |
+| 3 | ______ wir uns kennenlernten, waren wir 20. | Wenn | Ob | Als |
+| 4 | ______ es regnet, bleiben wir zu Hause. | Als | Wenn | Denn |
+| 5 | ______ ich 18 wurde, bekam ich den Führerschein. | Als | Wenn | Wann |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | a) **Als** ich ein Kind war, ... (حدث واحد في الماضي) |
+| 2 | b) **Wenn** ich Zeit habe, ... (مضارع متكرر) |
+| 3 | c) **Als** wir uns kennenlernten, ... (لحظة محددة في الماضي) |
+| 4 | b) **Wenn** es regnet, ... (عادة متكررة) |
+| 5 | a) **Als** ich 18 wurde, ... (لحظة محددة في الماضي) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Spielzeug", "Geschenke", "Lieblings", "streng", "Erlebnisse|Abenteuer"]'>
+
+## التمرين 6: املأ الفراغ بمفردات الطفولة والذكريات 🖊️
+
+**أكمل الجمل بالكلمة المناسبة من الدرس:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | In meiner Kindheit spielte ich jeden Tag mit meinem ______. | ______________ |
+| 2 | An Weihnachten bekamen wir immer viele ______. | ______________ |
+| 3 | Meine Oma kocht bis heute mein ______essen. | ______________ |
+| 4 | Der Lehrer war sehr ______, wenn wir die Hausaufgaben nicht gemacht hatten. | ______________ |
+| 5 | Die Fahrradtouren mit meinem Vater waren tolle ______. | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | Spielzeug (اللعبة / الألعاب) |
+| 2 | Geschenke (الهدايا) |
+| 3 | Lieblings (المفضل — تتصل مباشرة مع الكلمة التالية!) |
+| 4 | streng (صارم) |
+| 5 | Erlebnisse أو Abenteuer (تجارب رائعة / مغامرات) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "A", "B", "E", "D"]'>
+
+## التمرين 7: طابق فعل الذكرى أو الرغبة بمعناه 🔗
+
+**صل كل فعل بمعناه الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. sich erinnern an | a. يحلم بـ | |
+| 2. träumen von | b. يشتاق / يفتقد | |
+| 3. vermissen | c. يتذكر | |
+| 4. sich wünschen | d. يفكّر في الماضي | |
+| 5. zurückdenken an | e. يتمنى | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | c (يتذكر) |
+| 2 | a (يحلم بـ) |
+| 3 | b (يشتاق / يفتقد) |
+| 4 | e (يتمنى) |
+| 5 | d (يفكّر في الماضي) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

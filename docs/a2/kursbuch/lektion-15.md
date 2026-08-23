@@ -207,6 +207,92 @@ Richtig oder falsch؟
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "A", "B"]'>
+
+## التمرين 5: أدوات الإشارة "dieser, diese, dieses" — اختر الصيغة الصحيحة 🎯
+
+**اختر الصيغة الصحيحة لأداة الإشارة حسب الجنس والحالة:**
+
+| # | الجملة | a) | b) | c) |
+|---|--------|----|----|----|
+| 1 | ______ Wagen ist sehr schnell. | Dieser | Diese | Dieses |
+| 2 | Ich buche ______ Reise für nächste Woche. | Dieser | Diese | Dieses |
+| 3 | Mit ______ Auto fahren wir nach Österreich. | Dieser | Dieses | Diesem |
+| 4 | Ich nehme ______ Koffer mit. | Diesen | Dieser | Dieses |
+| 5 | In ______ Stadt gibt es viele Sehenswürdigkeiten. | Diese | Dieser | Dieses |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | a) **Dieser** Wagen ist sehr schnell. (der Wagen — Nominativ) |
+| 2 | b) Ich buche **diese** Reise für nächste Woche. (die Reise — Akkusativ) |
+| 3 | c) Mit **diesem** Auto fahren wir nach Österreich. (das Auto — Dativ) |
+| 4 | a) Ich nehme **diesen** Koffer mit. (der Koffer — Akkusativ) |
+| 5 | b) In **dieser** Stadt gibt es viele Sehenswürdigkeiten. (die Stadt — Dativ) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Benzin", "Führerschein", "Pause", "Werkstatt", "Navi"]'>
+
+## التمرين 6: املأ الفراغ بمفردات السيارة والسفر 🖊️
+
+**أكمل الجمل بالكلمة المناسبة من الدرس:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Bevor wir losfahren, müssen wir ______ tanken. | ______________ |
+| 2 | Man darf nicht ohne ______ Auto fahren. | ______________ |
+| 3 | Auf der langen Fahrt machen wir eine ______. | ______________ |
+| 4 | Das Auto ist kaputt. Wir bringen es in die ______. | ______________ |
+| 5 | Unser ______ zeigt uns den Weg nach Salzburg. | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | Benzin (البنزين) |
+| 2 | Führerschein (رخصة القيادة) |
+| 3 | Pause (الاستراحة) |
+| 4 | Werkstatt (ورشة الإصلاح) |
+| 5 | Navi (جهاز الملاحة) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "A", "E", "C", "D"]'>
+
+## التمرين 7: طابق كلمة السفر بمعناها 🔗
+
+**صل كل كلمة سفر بمعناها الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. die Tankstelle | a. الأمتعة | |
+| 2. das Gepäck | b. محطة الوقود | |
+| 3. die Grenze | c. مكان الإقامة | |
+| 4. die Unterkunft | d. الحقيبة | |
+| 5. der Koffer | e. الحدود | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | b (محطة الوقود) |
+| 2 | a (الأمتعة) |
+| 3 | e (الحدود) |
+| 4 | c (مكان الإقامة) |
+| 5 | d (الحقيبة) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

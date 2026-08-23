@@ -229,6 +229,92 @@ These prepositions always take the **Dativ**: **aus, bei, mit, nach, seit, von, 
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "B", "C"]'>
+
+## Exercise 5: Purpose Clauses with "um...zu" and "damit" — Choose the Correct Connector 🎯
+
+**Choose the correct connector to complete each purpose clause:**
+
+| # | Sentence | a) | b) | c) |
+|---|----------|----|----|----|
+| 1 | Ich mache einen Putzplan, ______ die Wohnung sauber zu halten. | um | damit | obwohl |
+| 2 | Wir öffnen die Fenster, ______ frische Luft hereinkommt. | um | damit | denn |
+| 3 | Ich gehe früh ins Bett, ______ fit zu sein. | damit | wenn | um |
+| 4 | Ahmed schreibt einen Einkaufszettel, ______ nichts zu vergessen. | damit | um | dass |
+| 5 | Ich flüstere nach 22 Uhr, ______ die Mitbewohner schlafen können. | dass | ob | damit |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | a) Ich mache einen Putzplan, **um** die Wohnung sauber zu halten. (I make a cleaning schedule in order to keep the apartment clean.) |
+| 2 | b) Wir öffnen die Fenster, **damit** frische Luft hereinkommt. (We open the windows so that fresh air comes in.) |
+| 3 | c) Ich gehe früh ins Bett, **um** fit zu sein. (I go to bed early in order to be fit.) |
+| 4 | b) Ahmed schreibt einen Einkaufszettel, **um** nichts zu vergessen. (Ahmed writes a shopping list in order not to forget anything.) |
+| 5 | c) Ich flüstere nach 22 Uhr, **damit** die Mitbewohner schlafen können. (I whisper after 10 PM so that the flatmates can sleep.) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Wäsche", "Geschirr", "Zimmer", "Boden", "Blumen"]'>
+
+## Exercise 6: Fill in the Household Chores Vocabulary 🖊️
+
+**Complete the sentences with the correct word from the lesson:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Am Samstag wasche ich die ______. | ______________ |
+| 2 | Nach dem Essen spüle ich das ______. | ______________ |
+| 3 | Jeden Morgen räume ich mein ______ auf. | ______________ |
+| 4 | Wir wischen den ______ im Flur. | ______________ |
+| 5 | Meine Schwester gießt die ______ auf dem Balkon. | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | Wäsche (laundry) |
+| 2 | Geschirr (dishes) |
+| 3 | Zimmer (room) |
+| 4 | Boden (floor) |
+| 5 | Blumen (flowers) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "A", "B", "E", "D"]'>
+
+## Exercise 7: Match the Household Chore to Its Meaning 🔗
+
+**Match each household chore to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. staubsaugen | a. to do the laundry | |
+| 2. die Wäsche waschen | b. to set the table | |
+| 3. den Tisch decken | c. to vacuum | |
+| 4. der Putzplan | d. to clean the bathroom | |
+| 5. Blumen gießen | e. cleaning schedule | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | c (to vacuum) |
+| 2 | a (to do the laundry) |
+| 3 | b (to set the table) |
+| 4 | e (cleaning schedule) |
+| 5 | d (to clean the bathroom) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

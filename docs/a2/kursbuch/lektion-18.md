@@ -222,6 +222,92 @@
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "B", "A"]'>
+
+## التمرين 4: الأفعال بمفعولين — اختر الصيغة الصحيحة 🎯
+
+**اختر الصيغة الصحيحة: تذكّر لمن؟ (Wem؟) ← Dativ، وماذا؟ (Was؟) ← Akkusativ:**
+
+| # | الجملة | a) | b) | c) |
+|---|--------|----|----|----|
+| 1 | Kannst du ______ 50 Euro leihen? | mir | ich | mich |
+| 2 | Die Bankangestellte erklärt ______ die Gebühren. | den Kunden | dem Kunden | der Kunde |
+| 3 | Er zeigt ______ den Kontoauszug. | seine Frau | sie | seiner Frau |
+| 4 | Meine Schwester empfiehlt ______ diese Sparkasse. | ich | mir | mich |
+| 5 | Das Geld? Ich gebe ______ morgen. | es dir | dir es | es dich |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | a) Kannst du **mir** 50 Euro leihen? (الشخص ← Dativ) |
+| 2 | b) Die Bankangestellte erklärt **dem Kunden** die Gebühren. (der Kunde ← Dativ) |
+| 3 | c) Er zeigt **seiner Frau** den Kontoauszug. (die Frau ← Dativ) |
+| 4 | b) Meine Schwester empfiehlt **mir** diese Sparkasse. (الشخص ← Dativ) |
+| 5 | a) Ich gebe **es dir** morgen. (الضمير القصير للشيء يأتي قبل الشخص!) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["PIN", "Kontoauszug", "einzahlen", "Währung", "Quittung"]'>
+
+## التمرين 5: املأ الفراغ بمفردات البنك والمال 🖊️
+
+**أكمل الجمل بالكلمة المناسبة من الدرس:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Für das Online-Banking brauche ich mein Passwort und die ______. | ______________ |
+| 2 | Am Monatsende schaue ich mir den ______ an. | ______________ |
+| 3 | Ich möchte 200 Euro auf mein Sparkonto ______. | ______________ |
+| 4 | In Japan ist der Yen die ______. | ______________ |
+| 5 | Nach dem Kauf bekomme ich eine ______ als Beweis. | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | PIN (الرقم السري) |
+| 2 | Kontoauszug (كشف الحساب) |
+| 3 | einzahlen (يودع) |
+| 4 | Währung (العملة) |
+| 5 | Quittung (الإيصال) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["D", "A", "B", "C", "E"]'>
+
+## التمرين 6: طابق الفعل المالي بمعناه 🔗
+
+**صل كل فعل مالي بمعناه الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. sparen | a. ينفق | |
+| 2. ausgeben | b. يكسب (مالاً) | |
+| 3. verdienen | c. يحوّل (مالاً) | |
+| 4. überweisen | d. يدّخر | |
+| 5. abheben | e. يسحب مالاً | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | d (يدّخر) |
+| 2 | a (ينفق) |
+| 3 | b (يكسب مالاً) |
+| 4 | c (يحوّل مالاً) |
+| 5 | e (يسحب مالاً) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

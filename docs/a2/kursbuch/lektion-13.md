@@ -197,6 +197,92 @@ Bilde Sätze mit folgenden Wörtern:
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "C", "B", "C"]'>
+
+## التمرين 5: جمل الوصل — اختر ضمير الوصل الصحيح 🎯
+
+**اختر ضمير الوصل الصحيح (Nominativ أو Akkusativ):**
+
+| # | الجملة | a) | b) | c) |
+|---|--------|----|----|----|
+| 1 | Das ist der Kollege, ______ selbstständig arbeitet. | den | der | dem |
+| 2 | Das ist die Präsentation, ______ morgen beginnt. | die | den | das |
+| 3 | Das ist das Projekt, ______ gut läuft. | den | der | das |
+| 4 | Der Kollege, ______ ich anrufe, ist im Termin. | der | den | die |
+| 5 | Die Recherche, ______ er macht, ist gründlich. | den | das | die |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | b) **der** — الضمير فاعل في جملة الوصل (Nominativ maskulin) |
+| 2 | a) **die** — الضمير فاعل (Nominativ feminin) |
+| 3 | c) **das** — الضمير فاعل (Nominativ neutral) |
+| 4 | b) **den** — الضمير مفعول به (Akkusativ maskulin) |
+| 5 | c) **die** — الضمير مفعول به (Akkusativ feminin) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["vor", "einhalten", "organisiert", "verschiebt", "zusammenfassen"]'>
+
+## التمرين 6: املأ الفراغ بأفعال المشاريع 🖊️
+
+**أكمل الجمل بالفعل المناسب بصيغته الصحيحة:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Max bereitet die Präsentation ______. (فعل منفصل) | ______________ |
+| 2 | Wir müssen die Deadline ______. (يلتزم بها) | ______________ |
+| 3 | Laura ______ die Besprechung gut. (تنظّم / sie مفرد) | ______________ |
+| 4 | Der Chef ______ den Termin auf Montag. (يؤجّل / er) | ______________ |
+| 5 | Können Sie die Ergebnisse ______? (تلخّص — مصدر بعد können) | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | vor (vorbereiten — فعل منفصل: bereitet ... vor) |
+| 2 | einhalten (die Deadline einhalten — يلتزم بالموعد) |
+| 3 | organisiert (sie organisiert — تنظّم) |
+| 4 | verschiebt (er verschiebt — يؤجّل) |
+| 5 | zusammenfassen (zusammenfassen — يلخّص) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "D", "A", "E", "C"]'>
+
+## التمرين 7: طابق الصفة كاسم مع معناها 🔗
+
+**صل كل صفة اسمية بمعناها الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. der Alte | a. الجديد | |
+| 2. die Kranke | b. المستقل | |
+| 3. das Neue | c. المريضة | |
+| 4. die Jungen | d. الشباب | |
+| 5. der Selbstständige | e. العجوز (مذكر) | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | e (العجوز — مذكر) |
+| 2 | c (المريضة) |
+| 3 | a (الجديد) |
+| 4 | d (الشباب) |
+| 5 | b (المستقل) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

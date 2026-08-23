@@ -191,6 +191,92 @@ Reflexive verbs describe actions that the subject performs **on itself**. That i
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "C", "B", "C"]'>
+
+## Exercise 4: sollen or müssen? — Choose the Correct Verb 🎯
+
+**Choose the correct form according to the context in brackets:**
+
+| # | Sentence | a) | b) | c) |
+|---|----------|----|----|----|
+| 1 | Du ______ mehr Gemüse essen. (Advice) | musst | solltest | müsst |
+| 2 | Wir ______ um 8 Uhr im Büro sein. (The boss requires it) | müssen | sollten | sollt |
+| 3 | Ihr ______ vorsichtig sein. (Friendly advice to the group) | müsst | müssen | solltet |
+| 4 | Du ______ deine Hausaufgaben machen! (A command) | solltest | musst | sollte |
+| 5 | Ich ______ den Helm tragen. (Safety instructions) | sollst | müssen | soll |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | b) Du **solltest** mehr Gemüse essen. (friendly advice) |
+| 2 | a) Wir **müssen** um 8 Uhr im Büro sein. (obligation) |
+| 3 | c) Ihr **solltet** vorsichtig sein. (advice to the group) |
+| 4 | b) Du **musst** deine Hausaufgaben machen! (command) |
+| 5 | c) Ich **soll** den Helm tragen. (it is expected) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Tragen|tragen", "Unfälle|Unfaelle", "Notausgang", "dich", "uns"]'>
+
+## Exercise 5: Fill in the Safety Vocabulary 🖊️
+
+**Complete the sentences with the correct word from the lesson:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | ______ Sie immer einen Helm! | ______________ |
+| 2 | Melden Sie ______ sofort! | ______________ |
+| 3 | Verlassen Sie das Gebäude durch den ______! | ______________ |
+| 4 | Vorsicht! Sonst verletzt du ______! | ______________ |
+| 5 | Nach der Arbeit entspannen wir ______. | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | Tragen Sie ...! (Always wear...) |
+| 2 | Unfälle (accidents) |
+| 3 | Notausgang (emergency exit) |
+| 4 | dich (reflexive pronoun with du) |
+| 5 | uns (reflexive pronoun with wir) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "C", "A", "E", "D"]'>
+
+## Exercise 6: Match the Safety Word to Its Meaning 🔗
+
+**Match each safety word to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. die Gefahr | a. emergency exit | |
+| 2. der Helm | b. danger | |
+| 3. der Notausgang | c. helmet | |
+| 4. der Feuerlöscher | d. warning | |
+| 5. die Warnung | e. fire extinguisher | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | b (danger) |
+| 2 | c (helmet) |
+| 3 | a (emergency exit) |
+| 4 | e (fire extinguisher) |
+| 5 | d (warning) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

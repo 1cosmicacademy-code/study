@@ -205,6 +205,92 @@ These five prepositions always take the **Akkusativ**: **für, ohne, gegen, durc
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "A", "B"]'>
+
+## Exercise 5: Demonstrative Pronouns "dieser, diese, dieses" — Choose the Correct Form 🎯
+
+**Choose the correct form of the demonstrative pronoun according to gender and case:**
+
+| # | Sentence | a) | b) | c) |
+|---|----------|----|----|----|
+| 1 | ______ Wagen ist sehr schnell. | Dieser | Diese | Dieses |
+| 2 | Ich buche ______ Reise für nächste Woche. | Dieser | Diese | Dieses |
+| 3 | Mit ______ Auto fahren wir nach Österreich. | Dieser | Dieses | Diesem |
+| 4 | Ich nehme ______ Koffer mit. | Diesen | Dieser | Dieses |
+| 5 | In ______ Stadt gibt es viele Sehenswürdigkeiten. | Diese | Dieser | Dieses |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | a) **Dieser** Wagen ist sehr schnell. (der Wagen — Nominative) |
+| 2 | b) Ich buche **diese** Reise für nächste Woche. (die Reise — Accusative) |
+| 3 | c) Mit **diesem** Auto fahren wir nach Österreich. (das Auto — Dative) |
+| 4 | a) Ich nehme **diesen** Koffer mit. (der Koffer — Accusative) |
+| 5 | b) In **dieser** Stadt gibt es viele Sehenswürdigkeiten. (die Stadt — Dative) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Benzin", "Führerschein", "Pause", "Werkstatt", "Navi"]'>
+
+## Exercise 6: Fill in the Car and Travel Vocabulary 🖊️
+
+**Complete the sentences with the correct word from the lesson:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Bevor wir losfahren, müssen wir ______ tanken. | ______________ |
+| 2 | Man darf nicht ohne ______ Auto fahren. | ______________ |
+| 3 | Auf der langen Fahrt machen wir eine ______. | ______________ |
+| 4 | Das Auto ist kaputt. Wir bringen es in die ______. | ______________ |
+| 5 | Unser ______ zeigt uns den Weg nach Salzburg. | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | Benzin (gasoline) |
+| 2 | Führerschein (driver's license) |
+| 3 | Pause (break) |
+| 4 | Werkstatt (repair shop) |
+| 5 | Navi (GPS / navigation) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "A", "E", "C", "D"]'>
+
+## Exercise 7: Match the Travel Word to Its Meaning 🔗
+
+**Match each travel word to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. die Tankstelle | a. luggage | |
+| 2. das Gepäck | b. gas station | |
+| 3. die Grenze | c. accommodation | |
+| 4. die Unterkunft | d. suitcase | |
+| 5. der Koffer | e. border | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | b (gas station) |
+| 2 | a (luggage) |
+| 3 | e (border) |
+| 4 | c (accommodation) |
+| 5 | d (suitcase) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

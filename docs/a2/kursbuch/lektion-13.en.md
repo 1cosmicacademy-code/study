@@ -197,6 +197,92 @@ A **relative clause** (Relativsatz) is a subordinate clause that describes the n
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "C", "B", "C"]'>
+
+## Exercise 5: Relative Clauses — Choose the Correct Relative Pronoun 🎯
+
+**Choose the correct relative pronoun (Nominativ or Akkusativ):**
+
+| # | Sentence | a) | b) | c) |
+|---|----------|----|----|----|
+| 1 | Das ist der Kollege, ______ selbstständig arbeitet. | den | der | dem |
+| 2 | Das ist die Präsentation, ______ morgen beginnt. | die | den | das |
+| 3 | Das ist das Projekt, ______ gut läuft. | den | der | das |
+| 4 | Der Kollege, ______ ich anrufe, ist im Termin. | der | den | die |
+| 5 | Die Recherche, ______ er macht, ist gründlich. | den | das | die |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | b) **der** — the pronoun is the subject of the relative clause (Nominativ maskulin) |
+| 2 | a) **die** — the pronoun is the subject (Nominativ feminin) |
+| 3 | c) **das** — the pronoun is the subject (Nominativ neutral) |
+| 4 | b) **den** — the pronoun is the direct object (Akkusativ maskulin) |
+| 5 | c) **die** — the pronoun is the direct object (Akkusativ feminin) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["vor", "einhalten", "organisiert", "verschiebt", "zusammenfassen"]'>
+
+## Exercise 6: Fill in the Project Verbs 🖊️
+
+**Complete the sentences with the correct form of the verb:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Max bereitet die Präsentation ______. (separable verb) | ______________ |
+| 2 | Wir müssen die Deadline ______. (to meet / comply with) | ______________ |
+| 3 | Laura ______ die Besprechung gut. (to organize / sie singular) | ______________ |
+| 4 | Der Chef ______ den Termin auf Montag. (to postpone / er) | ______________ |
+| 5 | Können Sie die Ergebnisse ______? (to summarize — infinitive after können) | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | vor (vorbereiten — separable: bereitet ... vor) |
+| 2 | einhalten (die Deadline einhalten — to meet the deadline) |
+| 3 | organisiert (sie organisiert — she organizes) |
+| 4 | verschiebt (er verschiebt — he postpones) |
+| 5 | zusammenfassen (to summarize) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "D", "A", "E", "C"]'>
+
+## Exercise 7: Match the Nominalized Adjective to Its Meaning 🔗
+
+**Match each nominalized adjective to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. der Alte | a. the new thing | |
+| 2. die Kranke | b. the freelancer / self-employed man | |
+| 3. das Neue | c. the sick woman | |
+| 4. die Jungen | d. the young people | |
+| 5. der Selbstständige | e. the old man | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | e (the old man) |
+| 2 | c (the sick woman) |
+| 3 | a (the new thing) |
+| 4 | d (the young people) |
+| 5 | b (the freelancer / self-employed man) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

@@ -206,6 +206,92 @@
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "A", "C"]'>
+
+## التمرين 4: تصريف الصفات — اختر النهاية الصحيحة 🎯
+
+**اختر الصفة المنصرفة الصحيحة حسب الحالة والنوع:**
+
+| # | الجملة | a) | b) | c) |
+|---|--------|----|----|----|
+| 1 | Ich suche eine ______ Tasche. (blau) | blaue | blauer | blaues |
+| 2 | Das ist ein ______ Geschenk. (praktisch) | praktischer | praktisches | praktische |
+| 3 | Mit dem ______ Auto fahre ich nicht. (alt) | alter | altes | alten |
+| 4 | Der ______ Verkäufer hilft mir. (freundlich) | freundliche | freundlicher | freundliches |
+| 5 | Ich kaufe einen ______ Pullover. (warm) | warmer | warmes | warmen |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | a) eine **blaue** Tasche. (die Tasche — Akkusativ مؤنث مع أداة تنكير ← -e) |
+| 2 | b) ein **praktisches** Geschenk. (das Geschenk — Nominativ محايد مع أداة تنكير ← -es) |
+| 3 | c) mit dem **alten** Auto. (das Auto — Dativ ← دائماً -en!) |
+| 4 | a) der **freundliche** Verkäufer. (der Verkäufer — Nominativ مذكر مع أداة تعريف ← -e) |
+| 5 | c) einen **warmen** Pullover. (der Pullover — Akkusativ مذكر مع أداة تنكير ← -en) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["bequem", "billig", "teuer", "Größe", "Farbe"]'>
+
+## التمرين 5: املأ الفراغ بمفردات وصف المنتجات 🖊️
+
+**أكمل الجمل بالكلمة المناسبة من الدرس:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Diese Schuhe sind sehr ______, ich kann den ganzen Tag darin laufen. | ______________ |
+| 2 | Der Pullover im Sonderangebot kostet nur 10 Euro — er ist wirklich ______. | ______________ |
+| 3 | Eine Tasche aus echtem Leder ist meistens ziemlich ______. | ______________ |
+| 4 | Die Jacke passt nicht, ich brauche eine andere ______. | ______________ |
+| 5 | Blau gefällt mir nicht, haben Sie diese Jacke auch in einer anderen ______? | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | bequem (مريح) |
+| 2 | billig (رخيص) |
+| 3 | teuer (غالي) |
+| 4 | Größe (المقاس) |
+| 5 | Farbe (اللون) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["D", "C", "E", "A", "B"]'>
+
+## التمرين 6: طابق كل صفة بعكسها 🔗
+
+**صل كل صفة بعكسها من مفردات الدرس:**
+
+| Deutsch | العكس | ربط |
+|---------|-------|:---:|
+| 1. groß | a. schmal | |
+| 2. lang | b. alt | |
+| 3. teuer | c. kurz | |
+| 4. breit | d. klein | |
+| 5. neu | e. billig | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | العكس |
+|--------|-------|
+| 1 | d (klein — صغير) |
+| 2 | c (kurz — قصير) |
+| 3 | e (billig — رخيص) |
+| 4 | a (schmal — ضيق) |
+| 5 | b (alt — قديم) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

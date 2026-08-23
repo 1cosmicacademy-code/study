@@ -219,6 +219,92 @@
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "B", "A"]'>
+
+## التمرين 4: الماضي التام — sein أم haben؟ اختر المساعد الصحيح 🎯
+
+**اختر الفعل المساعد الصحيح (sein أو haben) للماضي التام:**
+
+| # | الجملة | a) | b) | c) |
+|---|--------|----|----|----|
+| 1 | Er ______ nach Berlin gereist. | ist | hat | war |
+| 2 | Wir ______ ans Meer gefahren. | hat | sind | ist |
+| 3 | Sie ______ in die Türkei geflogen. | habe | hast | ist |
+| 4 | Ich ______ meinen Koffer gepackt. | bin | habe | bist |
+| 5 | Der Zug ______ pünktlich angekommen. | ist | hat | waren |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | a) Er **ist** nach Berlin gereist. (reisen ← فعل حركة/sein) |
+| 2 | b) Wir **sind** ans Meer gefahren. (fahren ← فعل حركة/sein) |
+| 3 | c) Sie **ist** in die Türkei geflogen. (fliegen ← فعل حركة/sein) |
+| 4 | b) Ich **habe** meinen Koffer gepackt. (packen ← فعل عادي/haben) |
+| 5 | a) Der Zug **ist** pünktlich angekommen. (ankommen ← تغيّر حالة/sein) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Campingplatz", "Reiseführer", "Mietwagen", "Jugendherberge", "Berge"]'>
+
+## التمرين 5: املأ الفراغ بمفردات السفر والعطلة 🖊️
+
+**أكمل الجمل بالكلمة المناسبة من الدرس:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Wir übernachten im eigenen Zelt auf dem ______. | ______________ |
+| 2 | Mit einem ______ finden wir die schönsten Sehenswürdigkeiten. | ______________ |
+| 3 | Am Flughafen mieten wir einen ______, um flexibel zu sein. | ______________ |
+| 4 | Das Hotel ist zu teuer, deshalb schlafen wir in der ______. | ______________ |
+| 5 | Im Winter fahren wir in die ______, um Ski zu laufen. | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | Campingplatz (موقع التخييم) |
+| 2 | Reiseführer (دليل السفر) |
+| 3 | Mietwagen (السيارة المستأجرة) |
+| 4 | Jugendherberge (بيت الشباب) |
+| 5 | Berge (الجبال) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "A", "E", "C", "D"]'>
+
+## التمرين 6: طابق الفعل بصيغته في الماضي التام 🔗
+
+**صل كل فعل بصيغة Perfekt الصحيحة له:**
+
+| Deutsch | Perfekt | ربط |
+|---------|---------|:---:|
+| 1. fliegen | a. ist gelandet | |
+| 2. landen | b. ist geflogen | |
+| 3. buchen | c. hat gesehen | |
+| 4. sehen | d. ist geblieben | |
+| 5. bleiben | e. hat gebucht | |
+
+</div>
+
+✅ **الحل:**
+
+| الفعل | الماضي التام |
+|-------|-------------|
+| 1 | b (ist geflogen — يطير) |
+| 2 | a (ist gelandet — يهبط) |
+| 3 | e (hat gebucht — يحجز) |
+| 4 | c (hat gesehen — يرى) |
+| 5 | d (ist geblieben — يبقى) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

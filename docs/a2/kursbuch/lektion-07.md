@@ -196,6 +196,92 @@ Konjunktiv II تستخدم في الألمانية للتعبير عن **الط�
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "C", "A", "B", "C"]'>
+
+## التمرين 4: Konjunktiv II — اختر الصيغة الصحيحة 🎯
+
+**اختر صيغة Konjunktiv II الصحيحة لإكمال الجملة:**
+
+| # | الجملة | a) | b) | c) |
+|---|--------|----|----|----|
+| 1 | Ich ______ gern einen Termin beim Arzt. | hattet | hätte | habt |
+| 2 | ______ Sie mir bitte helfen? | Konnten | Können | Könnten |
+| 3 | Das ______ sehr nett von Ihnen. | wäre | waren | wären |
+| 4 | ______ Sie das bitte noch einmal erklären? | Werden | Würden | Wollen |
+| 5 | Ich ______ fragen, wo die Apotheke ist. | will | wollten | wollte |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | b) Ich **hätte** gern einen Termin beim Arzt. |
+| 2 | c) **Könnten** Sie mir bitte helfen? |
+| 3 | a) Das **wäre** sehr nett von Ihnen. |
+| 4 | b) **Würden** Sie das bitte noch einmal erklären? |
+| 5 | c) Ich **wollte** fragen, wo die Apotheke ist. |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Kopfschmerzen", "Rezept", "Apotheke", "Fieber", "erkältet|erkaeltet"]'>
+
+## التمرين 5: املأ الفراغ بمفردات الصحة 🖊️
+
+**أكمل الجمل بالكلمة المناسبة من مفردات الدرس:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Mein Kopf tut weh — ich habe ______. | ______________ |
+| 2 | Der Arzt schreibt mir ein ______ für die Tabletten. | ______________ |
+| 3 | Ich kaufe die Medikamente in der ______. | ______________ |
+| 4 | Du hast 39 Grad — du hast ______! | ______________ |
+| 5 | Im Winter bin ich oft ______ und muss viel niesen. | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | Kopfschmerzen (صداع) |
+| 2 | Rezept (وصفة طبية) |
+| 3 | Apotheke (صيدلية) |
+| 4 | Fieber (حُمّى) |
+| 5 | erkältet (نزلة برد) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "A", "E", "C", "D"]'>
+
+## التمرين 6: طابق كلمة الدرس مع معناها 🔗
+
+**صل كل كلمة صحية بمعناها الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. krank | a. الطبيب | |
+| 2. der Arzt | b. مريض | |
+| 3. das Rezept | c. الصيدلية | |
+| 4. die Apotheke | d. صحي | |
+| 5. gesund | e. الوصفة الطبية | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | b (مريض) |
+| 2 | a (الطبيب) |
+| 3 | e (الوصفة الطبية) |
+| 4 | c (الصيدلية) |
+| 5 | d (صحي) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">
