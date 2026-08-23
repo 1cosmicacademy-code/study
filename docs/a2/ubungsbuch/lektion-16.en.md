@@ -19,15 +19,16 @@
 | 5. Joggen | e. You lift weights at the gym. |
 | 6. Krafttraining | f. You run in the park or forest. |
 
-✅ **Solution:**
-| Sport | Sentence |
-|-------|----------|
-| 1. Fußball → **c** | You meet in a club and score goals. |
-| 2. Schwimmen → **d** | You move in the water with arms and legs. |
-| 3. Skifahren → **b** | You ski on snow with two boards. |
-| 4. Surfen → **a** | You ride a board on water. |
-| 5. Joggen → **f** | You run in the park or forest. |
-| 6. Krafttraining → **e** | You lift weights at the gym. |
+??? success "✅ Solution"
+
+    | Sport | Sentence |
+    |-------|----------|
+    | 1. Fußball → **c** | You meet in a club and score goals. |
+    | 2. Schwimmen → **d** | You move in the water with arms and legs. |
+    | 3. Skifahren → **b** | You ski on snow with two boards. |
+    | 4. Surfen → **a** | You ride a board on water. |
+    | 5. Joggen → **f** | You run in the park or forest. |
+    | 6. Krafttraining → **e** | You lift weights at the gym. |
 
 ---
 
@@ -37,13 +38,13 @@
 
 *der Apfel, die Banane, die Tomate, der Käse, der Joghurt, das Hähnchen, der Lachs, das Brot, die Nudeln, der Reis, die Karotte, der Spinat, die Milch, das Ei, die Orange*
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Fruit (Obst) | Vegetables (Gemüse) | Dairy (Milchprodukte) | Meat/Fish (Fleisch/Fisch) | Grains (Getreideprodukte) |
-|--------------|---------------------|-----------------------|---------------------------|---------------------------|
-| der Apfel | die Tomate | der Käse | das Hähnchen | das Brot |
-| die Banane | die Karotte | der Joghurt | der Lachs | die Nudeln |
-| die Orange | der Spinat | die Milch | das Ei | der Reis |
+    | Fruit (Obst) | Vegetables (Gemüse) | Dairy (Milchprodukte) | Meat/Fish (Fleisch/Fisch) | Grains (Getreideprodukte) |
+    |--------------|---------------------|-----------------------|---------------------------|---------------------------|
+    | der Apfel | die Tomate | der Käse | das Hähnchen | das Brot |
+    | die Banane | die Karotte | der Joghurt | der Lachs | die Nudeln |
+    | die Orange | der Spinat | die Milch | das Ei | der Reis |
 
 ---
 
@@ -62,16 +63,16 @@
 | 5. Season with salt and pepper | | |
 | 6. Sprinkle cheese on top | | |
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Step | du-form | Sie-form |
-|------|---------|----------|
-| 1. Boil water | **Koche** das Wasser! | **Kochen** Sie das Wasser! |
-| 2. Add noodles | **Füge** die Nudeln hinzu! | **Fügen** Sie die Nudeln hinzu! |
-| 3. Cook 10 minutes | **Koche** 10 Minuten! | **Kochen** Sie 10 Minuten! |
-| 4. Put eggs in the pan | **Gib** die Eier in die Pfanne! | **Geben** Sie die Eier in die Pfanne! |
-| 5. Season with salt and pepper | **Würze** mit Salz und Pfeffer! | **Würzen** Sie mit Salz und Pfeffer! |
-| 6. Sprinkle cheese on top | **Streue** den Käse darüber! | **Streuen** Sie den Käse darüber! |
+    | Step | du-form | Sie-form |
+    |------|---------|----------|
+    | 1. Boil water | **Koche** das Wasser! | **Kochen** Sie das Wasser! |
+    | 2. Add noodles | **Füge** die Nudeln hinzu! | **Fügen** Sie die Nudeln hinzu! |
+    | 3. Cook 10 minutes | **Koche** 10 Minuten! | **Kochen** Sie 10 Minuten! |
+    | 4. Put eggs in the pan | **Gib** die Eier in die Pfanne! | **Geben** Sie die Eier in die Pfanne! |
+    | 5. Season with salt and pepper | **Würze** mit Salz und Pfeffer! | **Würzen** Sie mit Salz und Pfeffer! |
+    | 6. Sprinkle cheese on top | **Streue** den Käse darüber! | **Streuen** Sie den Käse darüber! |
 
 ---
 
@@ -85,20 +86,20 @@
 **Patient:** Ich __________________ nicht so viel. Ich habe wenig Zeit.
 **Arzt:** __________________ Sie mehr Obst und Gemüse! Und __________________ Sie regelmäßig Sport!
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-**Arzt:** Guten Tag, Herr Müller. Was **fehlt** Ihnen?
-**Patient:** Guten Tag, Herr Doktor. Ich habe oft **Kopfschmerzen** und fühle mich müde.
-**Arzt:** **Schlafen** Sie genug?
-**Patient:** Ich **schlafe** nicht so viel. Ich habe wenig Zeit.
-**Arzt:** **Essen** Sie mehr Obst und Gemüse! Und **machen** Sie regelmäßig Sport!
+    **Arzt:** Guten Tag, Herr Müller. Was **fehlt** Ihnen?
+    **Patient:** Guten Tag, Herr Doktor. Ich habe oft **Kopfschmerzen** und fühle mich müde.
+    **Arzt:** **Schlafen** Sie genug?
+    **Patient:** Ich **schlafe** nicht so viel. Ich habe wenig Zeit.
+    **Arzt:** **Essen** Sie mehr Obst und Gemüse! Und **machen** Sie regelmäßig Sport!
 
-**Complete dialogue:**
-**Doctor:** Good morning, Mr. Müller. What's wrong with you?
-**Patient:** Good morning, doctor. I often have headaches and feel tired.
-**Doctor:** Do you sleep enough?
-**Patient:** I don't sleep much. I have little time.
-**Doctor:** Eat more fruits and vegetables! And exercise regularly!
+    **Complete dialogue:**
+    **Doctor:** Good morning, Mr. Müller. What's wrong with you?
+    **Patient:** Good morning, doctor. I often have headaches and feel tired.
+    **Doctor:** Do you sleep enough?
+    **Patient:** I don't sleep much. I have little time.
+    **Doctor:** Eat more fruits and vegetables! And exercise regularly!
 
 ---
 
@@ -152,15 +153,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Correct Answer |
-|----------|----------------|
-| 1 | a) **Koche** das Wasser! (regular verb with du + e) |
-| 2 | b) **Essen** Sie mehr Obst und Gemüse! (with Sie, use the infinitive form) |
-| 3 | c) **Gib** die Eier in die Pfanne! (irregular e → i, no -e ending) |
-| 4 | d) **Machen** Sie regelmäßig Sport! (with Sie, use the infinitive form) |
-| 5 | b) **Trink** mehr Wasser! (irregular e → i, no -e ending) |
+    | Sentence | Correct Answer |
+    |----------|----------------|
+    | 1 | a) **Koche** das Wasser! (regular verb with du + e) |
+    | 2 | b) **Essen** Sie mehr Obst und Gemüse! (with Sie, use the infinitive form) |
+    | 3 | c) **Gib** die Eier in die Pfanne! (irregular e → i, no -e ending) |
+    | 4 | d) **Machen** Sie regelmäßig Sport! (with Sie, use the infinitive form) |
+    | 5 | b) **Trink** mehr Wasser! (irregular e → i, no -e ending) |
 
 ---
 
@@ -180,15 +181,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Answer |
-|----------|--------|
-| 1 | die Banane (banana) |
-| 2 | der Käse (cheese) |
-| 3 | die Milch (milk) |
-| 4 | die Nudeln (pasta) |
-| 5 | die Tomate (tomato) |
+    | Sentence | Answer |
+    |----------|--------|
+    | 1 | die Banane (banana) |
+    | 2 | der Käse (cheese) |
+    | 3 | die Milch (milk) |
+    | 4 | die Nudeln (pasta) |
+    | 5 | die Tomate (tomato) |
 
 ---
 
@@ -208,15 +209,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Word | Meaning |
-|------|---------|
-| 1 | c (nutrition) |
-| 2 | d (member) |
-| 3 | a (recipe) |
-| 4 | b (movement) |
-| 5 | e (ingredient) |
+    | Word | Meaning |
+    |------|---------|
+    | 1 | c (nutrition) |
+    | 2 | d (member) |
+    | 3 | a (recipe) |
+    | 4 | b (movement) |
+    | 5 | e (ingredient) |
 
 ---
 

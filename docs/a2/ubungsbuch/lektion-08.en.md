@@ -31,11 +31,11 @@
 | 17. die Schutzausrüstung | q. personal protective equipment (PPE) |
 | 18. der Brandschutz | r. fire protection |
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-1-d, 2-c, 3-b, 4-a, 5-e, 6-g, 7-h, 8-j, 9-i, 10-no matching option (see note), 11-k, 12-l, 13-m, 14-n, 15-o, 16-p, 17-q, 18-r
+    1-d, 2-c, 3-b, 4-a, 5-e, 6-g, 7-h, 8-j, 9-i, 10-no matching option (see note), 11-k, 12-l, 13-m, 14-n, 15-o, 16-p, 17-q, 18-r
 
-*Note: Item 10 (die Sicherheitsschuhe — safety shoes) has no matching option in the list, and options "f" and "n" are identical (first aid); "f" was used for item 14.*
+    *Note: Item 10 (die Sicherheitsschuhe — safety shoes) has no matching option in the list, and options "f" and "n" are identical (first aid); "f" was used for item 14.*
 
 ---
 
@@ -59,9 +59,9 @@
 14. Sie (sing., formal) ___________ den Erste-Hilfe-Kurs machen.
 15. Die Firma ___________ für genügend Sicherheitsausrüstung sorgen.
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-1. soll, 2. sollst, 3. soll, 4. sollen, 5. sollt, 6. sollen, 7. Soll, 8. sollst, 9. sollen, 10. soll, 11. sollen, 12. Sollt, 13. sollst, 14. sollen, 15. soll
+    1. soll, 2. sollst, 3. soll, 4. sollen, 5. sollt, 6. sollen, 7. Soll, 8. sollst, 9. sollen, 10. soll, 11. sollen, 12. Sollt, 13. sollst, 14. sollen, 15. soll
 
 ---
 
@@ -85,18 +85,18 @@
 9. The worker (sollen) _________ not block the emergency exit.
 10. One (sollte) _________ regularly participate in safety training.
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-1. **soll** (obligation — machine check is mandatory)
-2. **soll** (obligation — insulated gloves are mandatory)
-3. **sollte** (recommendation — taking breaks)
-4. **solltest** (recommendation — against working without goggles)
-5. **sollst** (obligation — reporting is mandatory)
-6. **sollen** (obligation — first aid kit must be accessible)
-7. **sollte** (recommendation — safety course advised)
-8. **sollt** (obligation — warning signs must be observed)
-9. **soll** (obligation — blocking exit is prohibited)
-10. **sollte** (recommendation — training is advised)
+    1. **soll** (obligation — machine check is mandatory)
+    2. **soll** (obligation — insulated gloves are mandatory)
+    3. **sollte** (recommendation — taking breaks)
+    4. **solltest** (recommendation — against working without goggles)
+    5. **sollst** (obligation — reporting is mandatory)
+    6. **sollen** (obligation — first aid kit must be accessible)
+    7. **sollte** (recommendation — safety course advised)
+    8. **sollt** (obligation — warning signs must be observed)
+    9. **soll** (obligation — blocking exit is prohibited)
+    10. **sollte** (recommendation — training is advised)
 
 ---
 
@@ -117,9 +117,9 @@
 | 9. Blue square with "First Aid" | i. First aid |
 | 10. Red square — red/white — "Fire Extinguisher" | j. Fire extinguisher |
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-1-b, 2-c, 3-d, 4-e, 5-g, 6-f, 7-h, 8-a, 9-i, 10-j
+    1-b, 2-c, 3-d, 4-e, 5-g, 6-f, 7-h, 8-a, 9-i, 10-j
 
 ---
 
@@ -142,10 +142,11 @@
 | 9 | Chemikalien sollen immer richtig gelagert und beschriftet werden. | Chemicals must always be properly stored and labeled. |
 | 10 | Im Brandfall soll man den Feueralarm betätigen und das Gebäude ruhig verlassen. | In case of fire, activate the fire alarm and leave the building calmly. |
 
-✅ **Solution:**
-*(The model above serves as a sample — students should write their own rules using "soll" / "sollte" / "müssen")*
+??? success "✅ Solution"
 
-**Grammar Note:** "sollen" → obligation, "sollte" → recommendation, "müssen" → strong necessity. For formal safety rules, use "sollen" or "müssen."
+    *(The model above serves as a sample — students should write their own rules using "soll" / "sollte" / "müssen")*
+
+    **Grammar Note:** "sollen" → obligation, "sollte" → recommendation, "müssen" → strong necessity. For formal safety rules, use "sollen" or "müssen."
 
 ---
 
@@ -167,15 +168,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Correct Answer |
-|----------|----------------|
-| 1 | b) Du **sollst** die Schutzbrille anziehen. (You must put on the safety goggles.) |
-| 2 | d) Wir **sollen** den Notausgang kennen. (We must know the emergency exit.) |
-| 3 | a) Ihr **sollt** die Vorschriften lesen. (You must read the regulations.) |
-| 4 | c) Ich **soll** jeden Tag einen Helm tragen. (I must wear a helmet every day.) |
-| 5 | d) Die Arbeiter **sollen** vorsichtig sein. (The workers must be careful.) |
+    | Sentence | Correct Answer |
+    |----------|----------------|
+    | 1 | b) Du **sollst** die Schutzbrille anziehen. (You must put on the safety goggles.) |
+    | 2 | d) Wir **sollen** den Notausgang kennen. (We must know the emergency exit.) |
+    | 3 | a) Ihr **sollt** die Vorschriften lesen. (You must read the regulations.) |
+    | 4 | c) Ich **soll** jeden Tag einen Helm tragen. (I must wear a helmet every day.) |
+    | 5 | d) Die Arbeiter **sollen** vorsichtig sein. (The workers must be careful.) |
 
 ---
 
@@ -195,15 +196,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Answer |
-|----------|--------|
-| 1 | der Helm (helmet) |
-| 2 | der Feueralarm (fire alarm) |
-| 3 | der Notausgang (emergency exit) |
-| 4 | der Feuerlöscher (fire extinguisher) |
-| 5 | die Verletzung (injury) |
+    | Sentence | Answer |
+    |----------|--------|
+    | 1 | der Helm (helmet) |
+    | 2 | der Feueralarm (fire alarm) |
+    | 3 | der Notausgang (emergency exit) |
+    | 4 | der Feuerlöscher (fire extinguisher) |
+    | 5 | die Verletzung (injury) |
 
 ---
 
@@ -223,15 +224,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Word | Meaning |
-|------|---------|
-| 1 | b (safety goggles) |
-| 2 | c (fire extinguisher) |
-| 3 | d (safety vest / reflective vest) |
-| 4 | a (injury) |
-| 5 | e (regulation / instruction) |
+    | Word | Meaning |
+    |------|---------|
+    | 1 | b (safety goggles) |
+    | 2 | c (fire extinguisher) |
+    | 3 | d (safety vest / reflective vest) |
+    | 4 | a (injury) |
+    | 5 | e (regulation / instruction) |
 
 ---
 

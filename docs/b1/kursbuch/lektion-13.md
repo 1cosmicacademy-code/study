@@ -16,8 +16,8 @@
 |---------|---------------------|--------|
 | die Erinnerung | [ɛɐ̯ˈɪnɛʁʊŋ] | الذكرى / التذكرة |
 | das Erlebnis | [ɛɐ̯ˈleːbnɪs] | التجربة / المغامرة |
-| die Kindheit | [ˈkɪnthaɪت] | الطفولة |
-| die Jugend | [ˈjuːɡn̩ت] | الشباب / مرحلة المراهقة |
+| die Kindheit | [ˈkɪnthaɪt] | الطفولة |
+| die Jugend | [ˈjuːɡn̩t] | الشباب / مرحلة المراهقة |
 | das Abenteuer | [ˈapəntøːɐ̯] | المغامرة |
 | die Erfahrung | [ɛɐ̯ˈfaːʁʊŋ] | الخبرة / التجربة |
 | der Glückmoment | [ˈɡlʏkmomɛnt] | لحظة السعادة |

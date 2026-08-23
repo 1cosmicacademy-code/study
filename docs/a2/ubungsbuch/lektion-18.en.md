@@ -23,14 +23,14 @@
 5. Children often save with a _______________.
 6. The _______________ of money to another account takes one day.
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-1. I want to withdraw money from my **Konto** (account).
-2. Do you pay by card or with **Bargeld** (cash)?
-3. The **Rechnung** (bill) for electricity has already arrived.
-4. For a house you need a **Kredit** (loan) from the bank.
-5. Children often save with a **Spardose** (piggy bank).
-6. The **Überweisung** (transfer) of money to another account takes one day.
+    1. I want to withdraw money from my **Konto** (account).
+    2. Do you pay by card or with **Bargeld** (cash)?
+    3. The **Rechnung** (bill) for electricity has already arrived.
+    4. For a house you need a **Kredit** (loan) from the bank.
+    5. Children often save with a **Spardose** (piggy bank).
+    6. The **Überweisung** (transfer) of money to another account takes one day.
 
 ---
 
@@ -46,15 +46,15 @@
 | 4. The bill has already been paid. | | |
 | 5. She is buying a new car. | | |
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Original sentence | werden (probably) | könnten (maybe) |
-|-------------------|--------------------|--------------------|
-| 1. The supermarket is open. | The supermarket **wird geöffnet sein**. | The supermarket **könnte geöffnet sein**. |
-| 2. The bank is closed. | The bank **wird geschlossen haben**. | The bank **könnte geschlossen haben**. |
-| 3. He has saved a lot of money. | He **wird viel Geld gespart haben**. | He **könnte viel Geld gespart haben**. |
-| 4. The bill has already been paid. | The bill **wird schon bezahlt sein**. | The bill **könnte schon bezahlt sein**. |
-| 5. She is buying a new car. | She **wird ein neues Auto kaufen**. | She **könnte ein neues Auto kaufen**. |
+    | Original sentence | werden (probably) | könnten (maybe) |
+    |-------------------|--------------------|--------------------|
+    | 1. The supermarket is open. | The supermarket **wird geöffnet sein**. | The supermarket **könnte geöffnet sein**. |
+    | 2. The bank is closed. | The bank **wird geschlossen haben**. | The bank **könnte geschlossen haben**. |
+    | 3. He has saved a lot of money. | He **wird viel Geld gespart haben**. | He **könnte viel Geld gespart haben**. |
+    | 4. The bill has already been paid. | The bill **wird schon bezahlt sein**. | The bill **könnte schon bezahlt sein**. |
+    | 5. She is buying a new car. | She **wird ein neues Auto kaufen**. | She **könnte ein neues Auto kaufen**. |
 
 ---
 
@@ -71,26 +71,26 @@
 **Bankangestellter:** __________________ Sie monatlich?
 **Kunde:** Ja, ich möchte 500 Euro pro Monat __________________.
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-**Bankangestellter:** Guten Tag! Was kann ich für Sie **tun**?
-**Kunde:** Ich möchte ein **Konto** eröffnen.
-**Bankangestellter:** Gern. Haben Sie Ihren **Ausweis** mitgebracht?
-**Kunde:** Ja, hier bitte.
-**Bankangestellter:** Und was ist Ihre **Beruf**?
-**Kunde:** Ich arbeite als Ingenieur bei der Firma Müller GmbH.
-**Bankangestellter:** **Sparen** Sie monatlich?
-**Kunde:** Ja, ich möchte 500 Euro pro Monat **sparen/einzahlen**.
+    **Bankangestellter:** Guten Tag! Was kann ich für Sie **tun**?
+    **Kunde:** Ich möchte ein **Konto** eröffnen.
+    **Bankangestellter:** Gern. Haben Sie Ihren **Ausweis** mitgebracht?
+    **Kunde:** Ja, hier bitte.
+    **Bankangestellter:** Und was ist Ihre **Beruf**?
+    **Kunde:** Ich arbeite als Ingenieur bei der Firma Müller GmbH.
+    **Bankangestellter:** **Sparen** Sie monatlich?
+    **Kunde:** Ja, ich möchte 500 Euro pro Monat **sparen/einzahlen**.
 
-**Complete Dialogue:**
-**Bank employee:** Good day! What can I do for you?
-**Customer:** I would like to open an account.
-**Bank employee:** Certainly. Did you bring your ID?
-**Customer:** Yes, here it is.
-**Bank employee:** And what is your profession?
-**Customer:** I work as an engineer at Müller GmbH.
-**Bank employee:** Do you save monthly?
-**Customer:** Yes, I would like to save 500 euros per month.
+    **Complete Dialogue:**
+    **Bank employee:** Good day! What can I do for you?
+    **Customer:** I would like to open an account.
+    **Bank employee:** Certainly. Did you bring your ID?
+    **Customer:** Yes, here it is.
+    **Bank employee:** And what is your profession?
+    **Customer:** I work as an engineer at Müller GmbH.
+    **Bank employee:** Do you save monthly?
+    **Customer:** Yes, I would like to save 500 euros per month.
 
 ---
 
@@ -103,20 +103,20 @@
 3. **A phone costs 599 euros. Lisa pays a 100 euro deposit. How much does she still have to pay?**
 4. **The price is reduced from 80 euros to 60 euros. What percentage is that?**
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-1. **Anna buys a dress for 45 euros and a bag for 28 euros. How much does she pay in total?**
-   Anna pays 45 + 28 = **73 euros** in total.
+    1. **Anna buys a dress for 45 euros and a bag for 28 euros. How much does she pay in total?**
+       Anna pays 45 + 28 = **73 euros** in total.
 
-2. **Tim has saved 150 euros. He gets 25 euros pocket money per week. How much money does he have after 3 weeks?**
-   Tim has 150 + (25 × 3) = 150 + 75 = **225 euros** after 3 weeks.
+    2. **Tim has saved 150 euros. He gets 25 euros pocket money per week. How much money does he have after 3 weeks?**
+       Tim has 150 + (25 × 3) = 150 + 75 = **225 euros** after 3 weeks.
 
-3. **A phone costs 599 euros. Lisa pays a 100 euro deposit. How much does she still have to pay?**
-   Lisa still has to pay 599 − 100 = **499 euros**.
+    3. **A phone costs 599 euros. Lisa pays a 100 euro deposit. How much does she still have to pay?**
+       Lisa still has to pay 599 − 100 = **499 euros**.
 
-4. **The price is reduced from 80 euros to 60 euros. What percentage is that?**
-   The reduction is 80 − 60 = 20 euros.
-   20 ÷ 80 = 0.25 = **25% discount**.
+    4. **The price is reduced from 80 euros to 60 euros. What percentage is that?**
+       The reduction is 80 − 60 = 20 euros.
+       20 ÷ 80 = 0.25 = **25% discount**.
 
 ---
 
@@ -171,15 +171,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Correct Answer |
-|----------|----------------|
-| 1 | b) Er **wird** viel Geld gespart haben. (werden = probably / strong assumption) |
-| 2 | c) Die Bank **könnte** geschlossen sein. (könnten = maybe / possibility) |
-| 3 | d) Sie **müsste** ein neues Auto kaufen. (müsste = must be) |
-| 4 | b) Das ist **bestimmt** so. (full certainty / Sicherheit) |
-| 5 | c) Er **wird** morgen zur Bank gehen. (werden = probably) |
+    | Sentence | Correct Answer |
+    |----------|----------------|
+    | 1 | b) Er **wird** viel Geld gespart haben. (werden = probably / strong assumption) |
+    | 2 | c) Die Bank **könnte** geschlossen sein. (könnten = maybe / possibility) |
+    | 3 | d) Sie **müsste** ein neues Auto kaufen. (müsste = must be) |
+    | 4 | b) Das ist **bestimmt** so. (full certainty / Sicherheit) |
+    | 5 | c) Er **wird** morgen zur Bank gehen. (werden = probably) |
 
 ---
 
@@ -199,15 +199,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Answer |
-|----------|--------|
-| 1 | der Automat (cash machine) |
-| 2 | der Zinssatz (interest rate) |
-| 3 | die Rechnung (bill) |
-| 4 | die Ausgabe (expense) |
-| 5 | die Spardose (money box) |
+    | Sentence | Answer |
+    |----------|--------|
+    | 1 | der Automat (cash machine) |
+    | 2 | der Zinssatz (interest rate) |
+    | 3 | die Rechnung (bill) |
+    | 4 | die Ausgabe (expense) |
+    | 5 | die Spardose (money box) |
 
 ---
 
@@ -227,15 +227,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Word | Meaning |
-|------|---------|
-| 1 | d (cash) |
-| 2 | e (bank transfer) |
-| 3 | b (account) |
-| 4 | c (loan / credit) |
-| 5 | a (income) |
+    | Word | Meaning |
+    |------|---------|
+    | 1 | d (cash) |
+    | 2 | e (bank transfer) |
+    | 3 | b (account) |
+    | 4 | c (loan / credit) |
+    | 5 | a (income) |
 
 ---
 

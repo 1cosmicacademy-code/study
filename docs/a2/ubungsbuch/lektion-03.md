@@ -24,16 +24,16 @@
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة |
-|--------|---------|
-| 1 | spiele Fußball / Fußball spielen |
-| 2 | höre Musik / Musik hören |
-| 3 | spielt Fußball (مع Freundinnen/укажи السياق) |
-| 4 | reisen |
-| 5 | lese (ein Buch) |
-| 6 | Kochst (كوكست) |
+    | الجملة | الإجابة |
+    |--------|---------|
+    | 1 | spiele Fußball / Fußball spielen |
+    | 2 | höre Musik / Musik hören |
+    | 3 | spielt Fußball (مع Freundinnen/укажи السياق) |
+    | 4 | reisen |
+    | 5 | lese (ein Buch) |
+    | 6 | Kochst (كوكست) |
 
 ---
 
@@ -56,15 +56,15 @@
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة | الفعل + prefix |
-|--------|---------|----------------|
-| 1 | **stehe** ... **auf** | aufstehen → auf- |
-| 2 | **kauft** ... **ein** | einkaufen → ein- |
-| 3 | **Siehst** ... **fern** | fernsehen → fern- |
-| 4 | **laden** ... **ein** | einladen → ein- |
-| 5 | **Kommt** ... **mit** | mitkommen → mit- |
+    | الجملة | الإجابة | الفعل + prefix |
+    |--------|---------|----------------|
+    | 1 | **stehe** ... **auf** | aufstehen → auf- |
+    | 2 | **kauft** ... **ein** | einkaufen → ein- |
+    | 3 | **Siehst** ... **fern** | fernsehen → fern- |
+    | 4 | **laden** ... **ein** | einladen → ein- |
+    | 5 | **Kommt** ... **mit** | mitkommen → mit- |
 
 ---
 
@@ -84,15 +84,15 @@
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الترتيب الصحيح |
-|----------------|
-| 1. Am Abend sehe ich gern fern. |
-| 2. Wann stehst du morgen auf? |
-| 3. Sie kauft jeden Samstag im Supermarkt ein. |
-| 4. Kommt ihr zum Fußball mit? |
-| 5. Wir laden unsere Freunde zum Geburtstag ein. |
+    | الترتيب الصحيح |
+    |----------------|
+    | 1. Am Abend sehe ich gern fern. |
+    | 2. Wann stehst du morgen auf? |
+    | 3. Sie kauft jeden Samstag im Supermarkt ein. |
+    | 4. Kommt ihr zum Fußball mit? |
+    | 5. Wir laden unsere Freunde zum Geburtstag ein. |
 
 ---
 
@@ -120,27 +120,27 @@
 
 **Tom:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-**Lisa:** Hallo Tom, hast du am Wochenende etwas vor?
+    **Lisa:** Hallo Tom, hast du am Wochenende etwas vor?
 
-**Tom:** Nein, noch nichts. Was möchtest du machen?
+    **Tom:** Nein, noch nichts. Was möchtest du machen?
 
-**Lisa:** Ich möchte ins Kino gehen. Kommst du mit?
+    **Lisa:** Ich möchte ins Kino gehen. Kommst du mit?
 
-**Tom:** Gern! Welcher Film läuft denn?
+    **Tom:** Gern! Welcher Film läuft denn?
 
-**Lisa:** Der Film fängt um 19 Uhr an. Ist das okay für dich?
+    **Lisa:** Der Film fängt um 19 Uhr an. Ist das okay für dich?
 
-**Tom:** Ja, perfekt. Ich bin um 18:45 Uhr da.
+    **Tom:** Ja, perfekt. Ich bin um 18:45 Uhr da.
 
-**Lisa:** Super! Sollen wir vorher noch etwas essen?
+    **Lisa:** Super! Sollen wir vorher noch etwas essen?
 
-**Tom:** Gute Idee! Wir können in der Pizzeria um die Ecke essen.
+    **Tom:** Gute Idee! Wir können in der Pizzeria um die Ecke essen.
 
-**Lisa:** Gut, dann treffen wir uns um 17:30 Uhr am Bahnhof.
+    **Lisa:** Gut, dann treffen wir uns um 17:30 Uhr am Bahnhof.
 
-**Tom:** Abgemacht! Bis Samstag!
+    **Tom:** Abgemacht! Bis Samstag!
 
 ---
 

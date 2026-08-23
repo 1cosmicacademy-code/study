@@ -28,9 +28,9 @@
 | 14. die Fahrkarte | ن. تذكرة السفر |
 | 15. der Fahrschein | س. تذكرة (عامة) |
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-1-c, 2-e, 3-d, 4-a, 5-f, 6-b, 7-g, 8-h, 9-i, 10-j, 11-k, 12-l, 13-m, 14-n, 15-s
+    1-c, 2-e, 3-d, 4-a, 5-f, 6-b, 7-g, 8-h, 9-i, 10-j, 11-k, 12-l, 13-m, 14-n, 15-s
 
 ---
 
@@ -60,23 +60,23 @@
 14. Die Katze läuft ___ (der Tisch). (حركة تحت الطاولة) →
 15. Wir gehen ___ (der Park). (حركة) →
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-1. Das Buch liegt **auf dem Tisch**. (Dativ)
-2. Ich lege das Buch **auf den Tisch**. (Akkusativ)
-3. Sie geht **in die Schule**. (Akkusativ)
-4. Er ist **in der Schule**. (Dativ)
-5. Wir warten **am Bahnhof / auf dem Bahnhof**. (Dativ)
-6. Die Kinder springen **ins Wasser** (in das Wasser). (Akkusativ)
-7. Der Hund sitzt **unter dem Stuhl**. (Dativ)
-8. Der Hund kriecht **unter den Stuhl**. (Akkusativ)
-9. Das Bild hängt **an der Wand**. (Dativ)
-10. Ich hänge das Bild **an die Wand**. (Akkusativ)
-11. Der Schlüssel ist **auf dem Regal** / **in dem Regal**. (Dativ)
-12. Ich lege den Schlüssel **auf das Regal** / **in das Regal**. (Akkusativ)
-13. Die Katze sitzt **unter dem Tisch**. (Dativ)
-14. Die Katze läuft **unter den Tisch**. (Akkusativ)
-15. Wir gehen **in den Park**. (Akkusativ)
+    1. Das Buch liegt **auf dem Tisch**. (Dativ)
+    2. Ich lege das Buch **auf den Tisch**. (Akkusativ)
+    3. Sie geht **in die Schule**. (Akkusativ)
+    4. Er ist **in der Schule**. (Dativ)
+    5. Wir warten **am Bahnhof / auf dem Bahnhof**. (Dativ)
+    6. Die Kinder springen **ins Wasser** (in das Wasser). (Akkusativ)
+    7. Der Hund sitzt **unter dem Stuhl**. (Dativ)
+    8. Der Hund kriecht **unter den Stuhl**. (Akkusativ)
+    9. Das Bild hängt **an der Wand**. (Dativ)
+    10. Ich hänge das Bild **an die Wand**. (Akkusativ)
+    11. Der Schlüssel ist **auf dem Regal** / **in dem Regal**. (Dativ)
+    12. Ich lege den Schlüssel **auf das Regal** / **in das Regal**. (Akkusativ)
+    13. Die Katze sitzt **unter dem Tisch**. (Dativ)
+    14. Die Katze läuft **unter den Tisch**. (Akkusativ)
+    15. Wir gehen **in den Park**. (Akkusativ)
 
 ---
 
@@ -100,24 +100,24 @@ Ich (1) ___________ um 7:00 Uhr das Haus. Dann (2) ___________ ich zur Bushaltes
 12. Musst du umsteigen?
 13. Wann musst du losgehen?
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-1. verlasse
-2. gehe
-3. steige
-4. ein
-5. umsteigen
-6. einsteigen
-7. dauert
-8. brauche
+    1. verlasse
+    2. gehe
+    3. steige
+    4. ein
+    5. umsteigen
+    6. einsteigen
+    7. dauert
+    8. brauche
 
-**نموذج إجابة (9-13):**
+    **نموذج إجابة (9-13):**
 
-9. Ich fahre mit der U-Bahn und dem Bus zur Arbeit.
-10. Der Weg dauert ungefähr 35 Minuten.
-11. Ich benutze den Bus und die U-Bahn.
-12. Ja, ich muss einmal umsteigen.
-13. Ich muss um 7:00 Uhr losgehen, damit ich pünktlich um 8:00 Uhr im Büro bin.
+    9. Ich fahre mit der U-Bahn und dem Bus zur Arbeit.
+    10. Der Weg dauert ungefähr 35 Minuten.
+    11. Ich benutze den Bus und die U-Bahn.
+    12. Ja, ich muss einmal umsteigen.
+    13. Ich muss um 7:00 Uhr losgehen, damit ich pünktlich um 8:00 Uhr im Büro bin.
 
 ---
 
@@ -144,34 +144,34 @@ Ich (1) ___________ um 7:00 Uhr das Haus. Dann (2) ___________ ich zur Bushaltes
 **Anna:** Das ist wirklich lange! Hoffentlich hast du morgen mehr Glück.
 **Tom:** Danke! Bis morgen, Anna!
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-1. Wecker
-2. aufgestanden (oder "losgefahren")
-3. verpasst
-4. fällt
-5. aus
-6. Stau
-7. fahre
-8. los
-9. brauchst
-10. (brauchst du kein separates Wort — "brauchst" ist das Verb)
-11. warte
+    1. Wecker
+    2. aufgestanden (oder "losgefahren")
+    3. verpasst
+    4. fällt
+    5. aus
+    6. Stau
+    7. fahre
+    8. los
+    9. brauchst
+    10. (brauchst du kein separates Wort — "brauchst" ist das Verb)
+    11. warte
 
-**التصحيح الكامل:**
+    **التصحيح الكامل:**
 
-**Anna:** Guten Morgen, Tom! Du siehst müde aus. Was ist los?
-**Tom:** Morgen, Anna! Heute war alles schlecht. Zuerst hat mein (1) **Wecker** nicht geklingelt.
-**Anna:** Oh nein! Und dann?
-**Tom:** Ich bin viel zu spät (2) **losgefahren**. Dann habe ich den Bus (3) **verpasst**.
-**Anna:** Und die U-Bahn?
-**Tom:** Die U7 (4) **fällt** heute wegen Bauarbeiten (5) **aus**.
-**Anna:** Deshalb war ich auch im (6) **Stau** heute! Nächstes Mal (7) **fahre** ich lieber zehn Minuten früher (8) **los**.
-**Tom:** Gute Idee. Aber mein Weg ist einfach zu lang.
-**Anna:** Wie lange (9) **brauchst** du (10) — ?
-**Tom:** Ich (11) **warte** 10 Minuten auf den Bus, dann fahre ich 25 Minuten und muss noch 15 Minuten zu Fuß gehen.
-**Anna:** Das ist wirklich lange! Hoffentlich hast du morgen mehr Glück.
-**Tom:** Danke! Bis morgen, Anna!
+    **Anna:** Guten Morgen, Tom! Du siehst müde aus. Was ist los?
+    **Tom:** Morgen, Anna! Heute war alles schlecht. Zuerst hat mein (1) **Wecker** nicht geklingelt.
+    **Anna:** Oh nein! Und dann?
+    **Tom:** Ich bin viel zu spät (2) **losgefahren**. Dann habe ich den Bus (3) **verpasst**.
+    **Anna:** Und die U-Bahn?
+    **Tom:** Die U7 (4) **fällt** heute wegen Bauarbeiten (5) **aus**.
+    **Anna:** Deshalb war ich auch im (6) **Stau** heute! Nächstes Mal (7) **fahre** ich lieber zehn Minuten früher (8) **los**.
+    **Tom:** Gute Idee. Aber mein Weg ist einfach zu lang.
+    **Anna:** Wie lange (9) **brauchst** du (10) — ?
+    **Tom:** Ich (11) **warte** 10 Minuten auf den Bus, dann fahre ich 25 Minuten und muss noch 15 Minuten zu Fuß gehen.
+    **Anna:** Das ist wirklich lange! Hoffentlich hast du morgen mehr Glück.
+    **Tom:** Danke! Bis morgen, Anna!
 
 ---
 
@@ -214,15 +214,15 @@ Ich stehe um 6:30 Uhr auf. Um 7:15 Uhr verlasse ich das Haus. Ich gehe zuerst zu
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة الصحيحة |
-|--------|----------------|
-| 1 | b) Ich steige **in den** Bus ein. (Akkusativ — حركة) |
-| 2 | a) Ich bin **im** Bus. (Dativ — سكون) |
-| 3 | c) Das Bild hängt **an der** Wand. (Dativ — سكون) |
-| 4 | b) Der Hund kriecht **unter den** Stuhl. (Akkusativ — حركة) |
-| 5 | a) Wir gehen **in den** Park. (Akkusativ — حركة) |
+    | الجملة | الإجابة الصحيحة |
+    |--------|----------------|
+    | 1 | b) Ich steige **in den** Bus ein. (Akkusativ — حركة) |
+    | 2 | a) Ich bin **im** Bus. (Dativ — سكون) |
+    | 3 | c) Das Bild hängt **an der** Wand. (Dativ — سكون) |
+    | 4 | b) Der Hund kriecht **unter den** Stuhl. (Akkusativ — حركة) |
+    | 5 | a) Wir gehen **in den** Park. (Akkusativ — حركة) |
 
 ---
 
@@ -242,15 +242,15 @@ Ich stehe um 6:30 Uhr auf. Um 7:15 Uhr verlasse ich das Haus. Ich gehe zuerst zu
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة |
-|--------|---------|
-| 1 | U-Bahn |
-| 2 | Fahrkarte / Fahrschein |
-| 3 | Bahnhof / Hauptbahnhof |
-| 4 | zu Fuß |
-| 5 | Fahrrad |
+    | الجملة | الإجابة |
+    |--------|---------|
+    | 1 | U-Bahn |
+    | 2 | Fahrkarte / Fahrschein |
+    | 3 | Bahnhof / Hauptbahnhof |
+    | 4 | zu Fuß |
+    | 5 | Fahrrad |
 
 ---
 
@@ -270,15 +270,15 @@ Ich stehe um 6:30 Uhr auf. Um 7:15 Uhr verlasse ich das Haus. Ich gehe zuerst zu
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الكلمة | المعنى |
-|--------|--------|
-| 1 | b (الترام / القطار الخفيف) |
-| 2 | e (الدراجة الهوائية) |
-| 3 | d (السكوتر) |
-| 4 | a (الدراجة النارية) |
-| 5 | c (القطار) |
+    | الكلمة | المعنى |
+    |--------|--------|
+    | 1 | b (الترام / القطار الخفيف) |
+    | 2 | e (الدراجة الهوائية) |
+    | 3 | d (السكوتر) |
+    | 4 | a (الدراجة النارية) |
+    | 5 | c (القطار) |
 
 ---
 

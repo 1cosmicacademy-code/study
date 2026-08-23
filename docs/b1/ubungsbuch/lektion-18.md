@@ -18,13 +18,14 @@
 
 </div>
 
-✅ **الحل:**
-1. C — `entwickeltes`: das Projekt — الجنس المحايد، Partizip II: entwickeltes
-2. A — `Aufgaben`: جمع — وزّعوا مهامهم
-3. A — `Koordination`: اسم — مسؤول عن التنسيق
-4. C — `besprochen alle`: خاطئ في الواقع — الصحيح هو A `von allen besprochene`
-5. A — `Zusammenarbeit`: اسم — بدون التعاون
-6. A — `gemeinsam durchgeführten`: der Studie — أظهرها معاً
+??? success "✅ الحل"
+
+    1. C — `entwickeltes`: das Projekt — الجنس المحايد، Partizip II: entwickeltes
+    2. A — `Aufgaben`: جمع — وزّعوا مهامهم
+    3. A — `Koordination`: اسم — مسؤول عن التنسيق
+    4. C — `besprochen alle`: خاطئ في الواقع — الصحيح هو A `von allen besprochene`
+    5. A — `Zusammenarbeit`: اسم — بدون التعاون
+    6. A — `gemeinsam durchgeführten`: der Studie — أظهرها معاً
 
 ## التمرين 2: أكمل الفراغ
 
@@ -40,12 +41,13 @@
 
 </div>
 
-✅ **الحل:**
-1. zusammenarbeiten — يجب العمل معاً في الفريق
-2. Kompromiss — أحياناً نحتاج تسوية
-3. Verantwortung — كل شخص يتولى مسؤوليته
-4. Ergebnis — نتيجة المشروع كانت رائعة
-5. Erfolg — التعاون يقود للنجاح
+??? success "✅ الحل"
+
+    1. zusammenarbeiten — يجب العمل معاً في الفريق
+    2. Kompromiss — أحياناً نحتاج تسوية
+    3. Verantwortung — كل شخص يتولى مسؤوليته
+    4. Ergebnis — نتيجة المشروع كانت رائعة
+    5. Erfolg — التعاون يقود للنجاح
 
 ## التمرين 3: حوّل الجملة الفرعية إلى Partizipialattribut
 
@@ -59,10 +61,11 @@
 
 </div>
 
-✅ **الحل:**
-1. المحاضرة التي حضّرتها آنا كانت مفيدة
-2. النقاط التي نوقشت في الاجتماع كُتبت
-3. الكود الذي كتبه Max كان خالياً من الأخطاء
+??? success "✅ الحل"
+
+    1. المحاضرة التي حضّرتها آنا كانت مفيدة
+    2. النقاط التي نوقشت في الاجتماع كُتبت
+    3. الكود الذي كتبه Max كان خالياً من الأخطاء
 
 ## التمرين 4: وصّل المعاني
 
@@ -78,12 +81,13 @@
 
 </div>
 
-✅ **الحل:**
-1. ج — الفريق
-2. أ — التسوية
-3. هـ — النجاح
-4. د — المسؤولية
-5. ب — النتيجة
+??? success "✅ الحل"
+
+    1. ج — الفريق
+    2. أ — التسوية
+    3. هـ — النجاح
+    4. د — المسؤولية
+    5. ب — النتيجة
 
 ---
 

@@ -22,12 +22,13 @@
 
 </div>
 
-✅ **Answer:**
-1. B — **Wunsch = wish, Traum = deeper dream** — Wunsch is simpler and more realistic, Traum is deeper and longer-term
-2. A — **Future** — "die Zukunft" means the future
-3. B — **Look ahead** — "nach vorne schauen" means to look ahead
-4. A — **Hoffen = hope, Wünschen = wish** — Hoffen is hope for something to happen, Wünschen is wishing for something
-5. B — **Dream job** — "der Traumjob" is the job you dream of
+??? success "✅ Answer"
+
+    1. B — **Wunsch = wish, Traum = deeper dream** — Wunsch is simpler and more realistic, Traum is deeper and longer-term
+    2. A — **Future** — "die Zukunft" means the future
+    3. B — **Look ahead** — "nach vorne schauen" means to look ahead
+    4. A — **Hoffen = hope, Wünschen = wish** — Hoffen is hope for something to happen, Wünschen is wishing for something
+    5. B — **Dream job** — "der Traumjob" is the job you dream of
 
 ---
 
@@ -47,12 +48,13 @@
 
 </div>
 
-✅ **Answer:**
-1. **wäre** — if I were rich, I would travel a lot (Konjunktiv II of sein)
-2. **hätte** — if I had more time, I would read (Konjunktiv II of haben)
-3. **könnte** — if I could fly, I would fly around the world (Konjunktiv II of können)
-4. **hätte** — if I had the chance, I would use it (Konjunktiv II of haben)
-5. **solltest** — you should start studying now (Konjunktiv II of sollen — advice)
+??? success "✅ Answer"
+
+    1. **wäre** — if I were rich, I would travel a lot (Konjunktiv II of sein)
+    2. **hätte** — if I had more time, I would read (Konjunktiv II of haben)
+    3. **könnte** — if I could fly, I would fly around the world (Konjunktiv II of können)
+    4. **hätte** — if I had the chance, I would use it (Konjunktiv II of haben)
+    5. **solltest** — you should start studying now (Konjunktiv II of sollen — advice)
 
 ---
 
@@ -69,11 +71,12 @@
 
 </div>
 
-✅ **Answer:**
-1. **c** — I want to learn a new language → practice every day
-2. **a** — I want to stay healthy → eat healthy
-3. **b** — I want to find a new apartment → save a lot of money
-4. **d** — I want to earn more money → travel a lot
+??? success "✅ Answer"
+
+    1. **c** — I want to learn a new language → practice every day
+    2. **a** — I want to stay healthy → eat healthy
+    3. **b** — I want to find a new apartment → save a lot of money
+    4. **d** — I want to earn more money → travel a lot
 
 ---
 
@@ -91,16 +94,17 @@
 **Max:** Nach Japan und Südamerika. Aber zuerst muss ich meine _______ erreichen.
 **Lena:** Das stimmt. Ich _______ auch für meine Zukunft.
 
-✅ **Answer:**
-1. **Traum** — What is your biggest dream?
-2. **Traum** — My dream is to become a doctor
-3. **plane** — I'm carefully planning for my future
-4. **Zukunft** — for my future
-5. **Wünsche** — Do you have other wishes?
-6. **hätte** — if I had more money
-7. **reisen** — I would travel gladly
-8. **Ziele** — my goals
-9. **plane** — I'm also planning for my future
+??? success "✅ Answer"
+
+    1. **Traum** — What is your biggest dream?
+    2. **Traum** — My dream is to become a doctor
+    3. **plane** — I'm carefully planning for my future
+    4. **Zukunft** — for my future
+    5. **Wünsche** — Do you have other wishes?
+    6. **hätte** — if I had more money
+    7. **reisen** — I would travel gladly
+    8. **Ziele** — my goals
+    9. **plane** — I'm also planning for my future
 
 ---
 

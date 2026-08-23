@@ -25,15 +25,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Answer |
-|----------|--------|
-| 1 | heiße — komme |
-| 2 | wohnst — wohne |
-| 3 | lernen |
-| 4 | ist — heißt |
-| 5 | Stellt — stelle |
+    | Sentence | Answer |
+    |----------|--------|
+    | 1 | heiße — komme |
+    | 2 | wohnst — wohne |
+    | 3 | lernen |
+    | 4 | ist — heißt |
+    | 5 | Stellt — stelle |
 
 ---
 
@@ -53,15 +53,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Question | Answer |
-|----------|--------|
-| 1 | c (My name is Ahmed.) |
-| 2 | e (From Morocco.) |
-| 3 | a (In Munich, on Goethestraße.) |
-| 4 | b (Yes, gladly. My name is Lena.) |
-| 5 | d (No, I'm a doctor.) |
+    | Question | Answer |
+    |----------|--------|
+    | 1 | c (My name is Ahmed.) |
+    | 2 | e (From Morocco.) |
+    | 3 | a (In Munich, on Goethestraße.) |
+    | 4 | b (Yes, gladly. My name is Lena.) |
+    | 5 | d (No, I'm a doctor.) |
 
 ---
 
@@ -89,27 +89,27 @@
 
 **Anna:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-**Herr Müller:** Good morning! Are you the new colleague?
+    **Herr Müller:** Good morning! Are you the new colleague?
 
-**Anna:** Yes, exactly. I'm Anna Berger.
+    **Anna:** Yes, exactly. I'm Anna Berger.
 
-**Herr Müller:** I'm Hans Müller. Nice to meet you!
+    **Herr Müller:** I'm Hans Müller. Nice to meet you!
 
-**Anna:** Nice to meet you too, Herr Müller.
+    **Anna:** Nice to meet you too, Herr Müller.
 
-**Herr Müller:** Where are you from, Ms. Berger?
+    **Herr Müller:** Where are you from, Ms. Berger?
 
-**Anna:** I'm from Austria, from Salzburg.
+    **Anna:** I'm from Austria, from Salzburg.
 
-**Herr Müller:** And where do you live now?
+    **Herr Müller:** And where do you live now?
 
-**Anna:** I now live in Frankfurt, on Mainzer Straße.
+    **Anna:** I now live in Frankfurt, on Mainzer Straße.
 
-**Herr Müller:** Welcome to the team!
+    **Herr Müller:** Welcome to the team!
 
-**Anna:** Thank you very much! I'm looking forward to working together.
+    **Anna:** Thank you very much! I'm looking forward to working together.
 
 ---
 
@@ -129,15 +129,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Question | Correct Answer |
-|----------|----------------|
-| 1 | b) Ich **bin** neu hier. |
-| 2 | a) **Wohnst** du bei deiner Familie? |
-| 3 | d) Meine Eltern **wohnen** in einem kleinen Dorf. |
-| 4 | c) **Seid** ihr mit dem neuen Weg zufrieden? |
-| 5 | c) Herr Schmidt **kommt** aus der Schweiz. |
+    | Question | Correct Answer |
+    |----------|----------------|
+    | 1 | b) Ich **bin** neu hier. |
+    | 2 | a) **Wohnst** du bei deiner Familie? |
+    | 3 | d) Meine Eltern **wohnen** in einem kleinen Dorf. |
+    | 4 | c) **Seid** ihr mit dem neuen Weg zufrieden? |
+    | 5 | c) Herr Schmidt **kommt** aus der Schweiz. |
 
 ---
 

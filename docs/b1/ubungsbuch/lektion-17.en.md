@@ -18,13 +18,14 @@
 
 </div>
 
-✅ **Solution:**
-1. A — `wurde`: passive voice with wurde
-2. A — `Demokratie`: in a democracy, citizens vote
-3. A — `geben`: parties announce (present tense)
-4. A — `müssen`: laws must be upheld (obligation)
-5. B — `18`: right to vote from age 18
-6. A — `Mehrheit`: majority decides who governs
+??? success "✅ Solution"
+
+    1. A — `wurde`: passive voice with wurde
+    2. A — `Demokratie`: in a democracy, citizens vote
+    3. A — `geben`: parties announce (present tense)
+    4. A — `müssen`: laws must be upheld (obligation)
+    5. B — `18`: right to vote from age 18
+    6. A — `Mehrheit`: majority decides who governs
 
 ## Exercise 2: Fill in the Blanks
 
@@ -40,12 +41,13 @@
 
 </div>
 
-✅ **Solution:**
-1. Wahl — election
-2. Wähler — voter
-3. Regierung — government
-4. Gesetz — law
-5. abstimmen — to vote
+??? success "✅ Solution"
+
+    1. Wahl — election
+    2. Wähler — voter
+    3. Regierung — government
+    4. Gesetz — law
+    5. abstimmen — to vote
 
 ## Exercise 3: Convert to Passive Voice
 
@@ -59,10 +61,11 @@
 
 </div>
 
-✅ **Solution:**
-1. The law is passed by the government (present passive)
-2. The citizens' initiative is supported by many people
-3. The right to vote was introduced in 1919 (past passive)
+??? success "✅ Solution"
+
+    1. The law is passed by the government (present passive)
+    2. The citizens' initiative is supported by many people
+    3. The right to vote was introduced in 1919 (past passive)
 
 ## Exercise 4: Match
 
@@ -78,12 +81,13 @@
 
 </div>
 
-✅ **Solution:**
-1. d — democracy
-2. b — majority
-3. a — political party
-4. c — election
-5. e — parliament
+??? success "✅ Solution"
+
+    1. d — democracy
+    2. b — majority
+    3. a — political party
+    4. c — election
+    5. e — parliament
 
 ---
 

@@ -22,12 +22,13 @@
 
 </div>
 
-✅ **الحل:**
-1. A — **Haftpflichtversicherung** — تأمين المسؤولية المدنية يحميك عند إلحاق ضرر بالآخرين
-2. C — **Krankenversicherung** — التأمين الصحي يغطي تكاليف العلاج
-3. B — **die Police** — البوليصة هي المستند الذي يثبت التأمين
-4. B — **Den Schaden sofort melden** — يجب الإبلاغ فوراً لضمان التعويض
-5. A — **Hausratversicherung** — تأمين الممتلكات المنزلية يغطي محتويات شقتك
+??? success "✅ الحل"
+
+    1. A — **Haftpflichtversicherung** — تأمين المسؤولية المدنية يحميك عند إلحاق ضرر بالآخرين
+    2. C — **Krankenversicherung** — التأمين الصحي يغطي تكاليف العلاج
+    3. B — **die Police** — البوليصة هي المستند الذي يثبت التأمين
+    4. B — **Den Schaden sofort melden** — يجب الإبلاغ فوراً لضمان التعويض
+    5. A — **Hausratversicherung** — تأمين الممتلكات المنزلية يغطي محتويات شقتك
 
 ---
 
@@ -49,12 +50,13 @@
 
 </div>
 
-✅ **الحل:**
-1. **meines Autos** — تأمين سيارتي (مذكر: meines Autos)
-2. **des Kunden** — عقد العميل (مذكر: des Kunden)
-3. **unserer Wohnung** — ضرر شققتنا (مؤنث: unserer Wohnung)
-4. **der Firma** — بوليصة الشركة (مؤنث: der Firma)
-5. **der Kinder** — قسط الأطفال (جمع: der Kinder)
+??? success "✅ الحل"
+
+    1. **meines Autos** — تأمين سيارتي (مذكر: meines Autos)
+    2. **des Kunden** — عقد العميل (مذكر: des Kunden)
+    3. **unserer Wohnung** — ضرر شققتنا (مؤنث: unserer Wohnung)
+    4. **der Firma** — بوليصة الشركة (مؤنث: der Firma)
+    5. **der Kinder** — قسط الأطفال (جمع: der Kinder)
 
 ---
 
@@ -71,11 +73,12 @@
 
 </div>
 
-✅ **الحل:**
-1. **ب** — Haftpflichtversicherung = تأمين المسؤولية المدنية
-2. **ج** — Krankenversicherung = التأمين الصحي
-3. **د** — Hausratversicherung = تأمين الممتلكات المنزلية
-4. **أ** — Unfallversicherung = تأمين الحوادث
+??? success "✅ الحل"
+
+    1. **ب** — Haftpflichtversicherung = تأمين المسؤولية المدنية
+    2. **ج** — Krankenversicherung = التأمين الصحي
+    3. **د** — Hausratversicherung = تأمين الممتلكات المنزلية
+    4. **أ** — Unfallversicherung = تأمين الحوادث
 
 ---
 
@@ -94,15 +97,16 @@
 **Kunde:** Was muss ich tun, wenn ein _______ in meiner Wohnung passiert?
 **Mitarbeiter:** Dann müssen Sie den _______ sofort uns melden.
 
-✅ **الحل:**
-1. **Versicherung** — أريد توقيع تأمين جديد
-2. **Hausratversicherung** — أي نوع تأمين تبحث عنه؟
-3. **Hausratversicherung** — أحتاج تأميناً لشقتي
-4. **vergleichen** — هل تريد مقارنتها مع مزودين آخرين؟
-5. **Prämie** — ما تكلفة القسط الشهري؟
-6. **Prämie** — القسط 25 يورو شهرياً
-7. **Schaden** — ماذا يجب أن أفعل عند وقوع ضرر؟
-8. **Schaden** — يجب الإبلاغ عن الضرر فوراً
+??? success "✅ الحل"
+
+    1. **Versicherung** — أريد توقيع تأمين جديد
+    2. **Hausratversicherung** — أي نوع تأمين تبحث عنه؟
+    3. **Hausratversicherung** — أحتاج تأميناً لشقتي
+    4. **vergleichen** — هل تريد مقارنتها مع مزودين آخرين؟
+    5. **Prämie** — ما تكلفة القسط الشهري؟
+    6. **Prämie** — القسط 25 يورو شهرياً
+    7. **Schaden** — ماذا يجب أن أفعل عند وقوع ضرر؟
+    8. **Schaden** — يجب الإبلاغ عن الضرر فوراً
 
 ---
 

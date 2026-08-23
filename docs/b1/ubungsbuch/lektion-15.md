@@ -18,12 +18,13 @@
 
 </div>
 
-✅ **الحل:**
-1. C — "Bevor" = قبل أن (temporal). "Bevor ich einziehe" = قبل أن أسكن
-2. A — "Nachdem" = بعد أن (temporal). "Nachdem ich umgezogen bin" = بعد أن انتقلت
-3. B — "Seitdem" = منذ أن (temporal). "Seitdem ich hier wohne" = منذ أن أسكن هنا
-4. B — "Während" = أثناء (temporal). "Während ich koche" = أثناء الطبخ
-5. B — "Seitdem" = منذ أن (temporal). "Seitdem wir hier wohnen" = منذ أن نسكن هنا
+??? success "✅ الحل"
+
+    1. C — "Bevor" = قبل أن (temporal). "Bevor ich einziehe" = قبل أن أسكن
+    2. A — "Nachdem" = بعد أن (temporal). "Nachdem ich umgezogen bin" = بعد أن انتقلت
+    3. B — "Seitdem" = منذ أن (temporal). "Seitdem ich hier wohne" = منذ أن أسكن هنا
+    4. B — "Während" = أثناء (temporal). "Während ich koche" = أثناء الطبخ
+    5. B — "Seitdem" = منذ أن (temporal). "Seitdem wir hier wohnen" = منذ أن نسكن هنا
 
 ---
 
@@ -41,12 +42,13 @@
 
 </div>
 
-✅ **الحل:**
-1. Miete — الإيجار (Die Miete beträgt 850 Euro = الإيجار 850 يورو)
-2. Kaution — التأمين / الكفالة (Wir mussten Kaution bezahlen = كان علينا أن ندفع التأمين)
-3. umziehen — ينتقل (Wir wollen umziehen = نريد أن ننتقل)
-4. unterschrieben — وقّعنا (Wir haben den Vertrag unterschrieben = وقّعنا العقد)
-5. streichen — يطلّي (Die Wände streichen = طلاء الجدران)
+??? success "✅ الحل"
+
+    1. Miete — الإيجار (Die Miete beträgt 850 Euro = الإيجار 850 يورو)
+    2. Kaution — التأمين / الكفالة (Wir mussten Kaution bezahlen = كان علينا أن ندفع التأمين)
+    3. umziehen — ينتقل (Wir wollen umziehen = نريد أن ننتقل)
+    4. unterschrieben — وقّعنا (Wir haben den Vertrag unterschrieben = وقّعنا العقد)
+    5. streichen — يطلّي (Die Wände streichen = طلاء الجدران)
 
 ---
 
@@ -64,12 +66,13 @@
 
 </div>
 
-✅ **الحل:**
-1. أ — die Wohnung = الشقة
-2. ج — der Vermieter = المالك (الذي يؤجر)
-3. ب — der Mietvertrag = عقد الإيجار
-4. د — die Kaution = التأمين / الكفالة
-5. ه — die Miete = الإيجار
+??? success "✅ الحل"
+
+    1. أ — die Wohnung = الشقة
+    2. ج — der Vermieter = المالك (الذي يؤجر)
+    3. ب — der Mietvertrag = عقد الإيجار
+    4. د — die Kaution = التأمين / الكفالة
+    5. ه — die Miete = الإيجار
 
 ---
 
@@ -87,12 +90,13 @@
 
 </div>
 
-✅ **الحل:**
-1. A — "muss ich unterschreiben" — الفعل في نهاية الجملة الثانوية بعد "Bevor"
-2. B — "kaufe ich Möbel" — الفعل في نهاية الجملة الثانوية بعد "Nachdem"
-3. A — "bin ich glücklicher" — الفعل في نهاية الجملة الثانوية بعد "Seitdem"
-4. C — "höre ich Radio" — الفعل في نهاية الجملة الثانوية بعد "Während"
-5. A — "kündigen wir" — الفعل في نهاية الجملة الثانوية بعد "Bevor"
+??? success "✅ الحل"
+
+    1. A — "muss ich unterschreiben" — الفعل في نهاية الجملة الثانوية بعد "Bevor"
+    2. B — "kaufe ich Möbel" — الفعل في نهاية الجملة الثانوية بعد "Nachdem"
+    3. A — "bin ich glücklicher" — الفعل في نهاية الجملة الثانوية بعد "Seitdem"
+    4. C — "höre ich Radio" — الفعل في نهاية الجملة الثانوية بعد "Während"
+    5. A — "kündigen wir" — الفعل في نهاية الجملة الثانوية بعد "Bevor"
 
 ---
 
@@ -109,7 +113,7 @@
 | der Mietvertrag | [ˈmiːt.fɛɐ̯tʁaːk] | عقد الإيجار |
 | die Küchenzeile | [ˈkyːçn̩t͡saɪlə] | مطبخ صغير |
 | die Waschmaschine | [ˈvaʃmaʃiːnə] | غسالة الملابس |
-| der Balkon | [balˈkoːن] | الشرفة |
+| der Balkon | [balˈkoːn] | الشرفة |
 | der Keller | [ˈkɛlɐ] | القبو |
 | mieten | [ˈmiːtn̩] | يؤجر / يستأجر |
 | vermieten | [fɛɐ̯ˈmiːtn̩] | يؤجر |

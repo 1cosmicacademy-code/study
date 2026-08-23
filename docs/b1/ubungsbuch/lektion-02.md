@@ -17,12 +17,13 @@
 
 </div>
 
-✅ **الحل:**
-1. **A** — Der Ort, an dem man arbeitet: Arbeitsplatz هو المكان الذي تعمل فيه
-2. **C** — Man stellt sich vor und antwortet auf Fragen: في مقابلة العمل تقدم عن نفسك
-3. **B** — Die Arbeit beenden oder entlassen: kündigen يعني إنهاء العمل (استقالة أو إقالة)
-4. **B** — Arbeit von zu Hause aus: Homeoffice هو العمل من المنزل
-5. **C** — Das Ende der Arbeitszeit: Feierabend هو انتهاء الدوام
+??? success "✅ الحل"
+
+    1. **A** — Der Ort, an dem man arbeitet: Arbeitsplatz هو المكان الذي تعمل فيه
+    2. **C** — Man stellt sich vor und antwortet auf Fragen: في مقابلة العمل تقدم عن نفسك
+    3. **B** — Die Arbeit beenden oder entlassen: kündigen يعني إنهاء العمل (استقالة أو إقالة)
+    4. **B** — Arbeit von zu Hause aus: Homeoffice هو العمل من المنزل
+    5. **C** — Das Ende der Arbeitszeit: Feierabend هو انتهاء الدوام
 
 ## التمرين 2: أكمل الفراغ (Passiv)
 
@@ -38,12 +39,13 @@
 
 </div>
 
-✅ **الحل:**
-1. **geleitet** — Passiv من leiten: المشروع يُدار من فريقي
-2. **eingestellt** — Passiv من einstellen: يُوظَّف موظفون جدد كل شهر
-3. **unterschrieben** — Passiv من unterschreiben: العقد تُوقِّع من الطرفين
-4. **organisiert** — Passiv von organisieren: الاجتماع تم تنظيمه يوم الجمعة
-5. **geschrieben** — Passiv von schreiben: التقرير يُكتب من القسم
+??? success "✅ الحل"
+
+    1. **geleitet** — Passiv من leiten: المشروع يُدار من فريقي
+    2. **eingestellt** — Passiv من einstellen: يُوظَّف موظفون جدد كل شهر
+    3. **unterschrieben** — Passiv من unterschreiben: العقد تُوقِّع من الطرفين
+    4. **organisiert** — Passiv von organisieren: الاجتماع تم تنظيمه يوم الجمعة
+    5. **geschrieben** — Passiv von schreiben: التقرير يُكتب من القسم
 
 ## التمرين 3: وصّل المعاني
 
@@ -58,11 +60,12 @@
 
 </div>
 
-✅ **الحل:**
-1. **ج** — die Aufgabe = المهمة / الواجب
-2. **أ** — das Gehalt = الراتب
-3. **د** — der Feierabend = انتهاء الدوام
-4. **ب** — das Homeoffice = العمل عن بُعد
+??? success "✅ الحل"
+
+    1. **ج** — die Aufgabe = المهمة / الواجب
+    2. **أ** — das Gehalt = الراتب
+    3. **د** — der Feierabend = انتهاء الدوام
+    4. **ب** — das Homeoffice = العمل عن بُعد
 
 ## التمرين 4: حوّل إلى Passiv
 
@@ -78,12 +81,13 @@
 
 </div>
 
-✅ **الحل:**
-1. **wurde** — Passiv في الماضي: العرض جُهِّز
-2. **ist** — Passiv في الماضي التام: البريد الإلكتروني كُتِب
-3. **werden** — Passiv في المضارع: أجهزة جديدة تُشترى
-4. **wurde** — Passiv في الماضي: المشروع اكتمل
-5. **wird** — Passiv في المضارع: الراتب يُحول كل شهر
+??? success "✅ الحل"
+
+    1. **wurde** — Passiv في الماضي: العرض جُهِّز
+    2. **ist** — Passiv في الماضي التام: البريد الإلكتروني كُتِب
+    3. **werden** — Passiv في المضارع: أجهزة جديدة تُشترى
+    4. **wurde** — Passiv في الماضي: المشروع اكتمل
+    5. **wird** — Passiv في المضارع: الراتب يُحول كل شهر
 
 ---
 

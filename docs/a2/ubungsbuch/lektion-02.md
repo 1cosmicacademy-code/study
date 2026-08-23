@@ -24,16 +24,16 @@
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة |
-|--------|---------|
-| 1 | die Krankenschwester |
-| 2 | der Ingenieur (die Ingenieurin للأنثى) |
-| 3 | der Verkäufer |
-| 4 | die Programmiererin (der Programmierer للذكر) |
-| 5 | der Arzt |
-| 6 | die Lehrerin |
+    | الجملة | الإجابة |
+    |--------|---------|
+    | 1 | die Krankenschwester |
+    | 2 | der Ingenieur (die Ingenieurin للأنثى) |
+    | 3 | der Verkäufer |
+    | 4 | die Programmiererin (der Programmierer للذكر) |
+    | 5 | der Arzt |
+    | 6 | die Lehrerin |
 
 ---
 
@@ -53,15 +53,15 @@
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الصفة | المهنة | لماذا؟ |
-|-------|--------|--------|
-| 1. kreativ | b. der Künstler / die Künstlerin | الفن يحتاج إبداعاً |
-| 2. hilfsbereit | c. die Krankenschwester / der Pfleger | المساعدة مهنة الرعاية |
-| 3. mutig | a. der Polizist / die Polizistin | الشرطة تحتاج شجاعة |
-| 4. geduldig | e. der Lehrer / die Lehrerin | التعليم يحتاج صبراً |
-| 5. organisiert | d. der Manager / die Managerin | الإدارة تحتاج تنظيماً |
+    | الصفة | المهنة | لماذا؟ |
+    |-------|--------|--------|
+    | 1. kreativ | b. der Künstler / die Künstlerin | الفن يحتاج إبداعاً |
+    | 2. hilfsbereit | c. die Krankenschwester / der Pfleger | المساعدة مهنة الرعاية |
+    | 3. mutig | a. der Polizist / die Polizistin | الشرطة تحتاج شجاعة |
+    | 4. geduldig | e. der Lehrer / die Lehrerin | التعليم يحتاج صبراً |
+    | 5. organisiert | d. der Manager / die Managerin | الإدارة تحتاج تنظيماً |
 
 ---
 
@@ -82,16 +82,16 @@
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة | القاعدة |
-|--------|---------|---------|
-| 1 | ein **neuer** Weg | Maskulin Nominativ (unbestimmt) |
-| 2 | Die **freundliche** Kollegin | Feminin Nominativ (bestimmt) |
-| 3 | ein **geduldiger** Lehrer | Maskulin Nominativ (unbestimmt) |
-| 4 | einen **interessanten** Job | Maskulin Akkusativ (unbestimmt) |
-| 5 | Das **kleine** Unternehmen | Neutrum Nominativ (bestimmt) |
-| 6 | mit **motivierten** Menschen | Dativ (Plural) |
+    | الجملة | الإجابة | القاعدة |
+    |--------|---------|---------|
+    | 1 | ein **neuer** Weg | Maskulin Nominativ (unbestimmt) |
+    | 2 | Die **freundliche** Kollegin | Feminin Nominativ (bestimmt) |
+    | 3 | ein **geduldiger** Lehrer | Maskulin Nominativ (unbestimmt) |
+    | 4 | einen **interessanten** Job | Maskulin Akkusativ (unbestimmt) |
+    | 5 | Das **kleine** Unternehmen | Neutrum Nominativ (bestimmt) |
+    | 6 | mit **motivierten** Menschen | Dativ (Plural) |
 
 ---
 
@@ -119,27 +119,27 @@
 
 **Susanne:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-**Frau Dr. Weber:** Guten Tag, Frau Schmidt. Sie suchen also eine neue Herausforderung?
+    **Frau Dr. Weber:** Guten Tag, Frau Schmidt. Sie suchen also eine neue Herausforderung?
 
-**Susanne:** Guten Tag, Frau Dr. Weber. Ja, ich bin auf der Suche nach einer neuen Stelle.
+    **Susanne:** Guten Tag, Frau Dr. Weber. Ja, ich bin auf der Suche nach einer neuen Stelle.
 
-**Frau Dr. Weber:** Was haben Sie bisher gemacht?
+    **Frau Dr. Weber:** Was haben Sie bisher gemacht?
 
-**Susanne:** Ich habe Wirtschaftswissenschaften studiert und fünf Jahre als Managerin gearbeitet.
+    **Susanne:** Ich habe Wirtschaftswissenschaften studiert und fünf Jahre als Managerin gearbeitet.
 
-**Frau Dr. Weber:** Welche Eigenschaften bringen Sie mit?
+    **Frau Dr. Weber:** Welche Eigenschaften bringen Sie mit?
 
-**Susanne:** Ich bin organisiert, teamfähig und lerne schnell.
+    **Susanne:** Ich bin organisiert, teamfähig und lerne schnell.
 
-**Frau Dr. Weber:** Arbeiten Sie gern im Team?
+    **Frau Dr. Weber:** Arbeiten Sie gern im Team?
 
-**Susanne:** Ja, ich habe viel Erfahrung in der Projektarbeit. Das macht mir Spaß.
+    **Susanne:** Ja, ich habe viel Erfahrung in der Projektarbeit. Das macht mir Spaß.
 
-**Frau Dr. Weber:** Gut, dann melden wir uns nächste Woche.
+    **Frau Dr. Weber:** Gut, dann melden wir uns nächste Woche.
 
-**Susanne:** Vielen Dank für das Gespräch. Auf Wiederhören!
+    **Susanne:** Vielen Dank für das Gespräch. Auf Wiederhören!
 
 ---
 

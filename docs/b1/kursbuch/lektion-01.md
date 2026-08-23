@@ -19,11 +19,11 @@
 | die Partnerschaft | [ˈpɐtnɐʃaft] | الشراكة / العلاقة الزوجية |
 | die Familienbeziehung | [faˈmiːliən.bəˌzɪçʊŋ] | علاقة العائلة |
 | das Vertrauen | [fɛɐ̯ˈtʁaʊən] | الثقة |
-| der Streit | [ʃtʁaɪت] | الشجار / الخلاف |
+| der Streit | [ʃtʁaɪt] | الشجار / الخلاف |
 | sich versöhnen | [zɪç fɛɐ̯ˈzøːnən] | التصالح |
 | zuhören | [ˈtsuːˌhøːʁən] | الاستماع |
 | das Gespräch führen | [ɡəˈʃpʁɛç ˈfyːʁən] | إجراء محادثة |
-| die Vertrautheit | [fɛɐ̯ˈtʁaʊ̯t.haɪ̯ت] | القرب / الم familiarité |
+| die Vertrautheit | [fɛɐ̯ˈtʁaʊ̯t.haɪ̯t] | القرب / الألفة |
 | die Entschuldigung | [ɛntˈʃʊldɪɡʊŋ] | الاعتذار |
 | die Treue | [ˈtʁɔʏ̯ə] | الوفاء / الإخلاص |
 

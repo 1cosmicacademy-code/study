@@ -17,12 +17,13 @@
 
 </div>
 
-✅ **Answer:**
-1. **C** — Environmentally friendly in the long term: nachhaltig means sustainable
-2. **B** — Sun and wind: renewable energy sources include sun and wind
-3. **C** — Warming of the Earth by gases: the greenhouse effect warms Earth through gases
-4. **C** — Reuse old material: recycling means reusing old material
-5. **B** — Environmental damage from waste: Verschmutzung means pollution
+??? success "✅ Answer"
+
+    1. **C** — Environmentally friendly in the long term: nachhaltig means sustainable
+    2. **B** — Sun and wind: renewable energy sources include sun and wind
+    3. **C** — Warming of the Earth by gases: the greenhouse effect warms Earth through gases
+    4. **C** — Reuse old material: recycling means reusing old material
+    5. **B** — Environmental damage from waste: Verschmutzung means pollution
 
 ## Exercise 2: Fill in the Blanks (Partizipien as Adjectives)
 
@@ -38,12 +39,13 @@
 
 </div>
 
-✅ **Answer:**
-1. **verschmutzte** — Partizip II: the polluted river needs urgent help
-2. **wachsende** — Partizip I: the growing population needs more energy
-3. **Erneuerbare** — Partizip II: renewable energies are the future
-4. **zerstörten** — Partizip II plural: the destroyed forests must be protected
-5. **interestierten** — Partizip II plural: the interested students are listening
+??? success "✅ Answer"
+
+    1. **verschmutzte** — Partizip II: the polluted river needs urgent help
+    2. **wachsende** — Partizip I: the growing population needs more energy
+    3. **Erneuerbare** — Partizip II: renewable energies are the future
+    4. **zerstörten** — Partizip II plural: the destroyed forests must be protected
+    5. **interestierten** — Partizip II plural: the interested students are listening
 
 ## Exercise 3: Match
 
@@ -58,11 +60,12 @@
 
 </div>
 
-✅ **Answer:**
-1. **b** — der Klimawandel = climate change
-2. **d** — die Emission = emissions
-3. **c** — das Recycling = recycling
-4. **a** — der Treibhauseffekt = greenhouse effect
+??? success "✅ Answer"
+
+    1. **b** — der Klimawandel = climate change
+    2. **d** — die Emission = emissions
+    3. **c** — das Recycling = recycling
+    4. **a** — der Treibhauseffekt = greenhouse effect
 
 ## Exercise 4: Describe with the Correct Form (Partizip I or II)
 
@@ -78,12 +81,13 @@
 
 </div>
 
-✅ **Answer:**
-1. **zerstörter** — Partizip II masculine Nominative: a destroyed forest
-2. **aufgehende** — Partizip I feminine Nominative: the rising sun
-3. **verschmutztes** — Partizip II neuter Nominative: a polluted river
-4. **wachsenden** — Partizip I plural Accusative: the rising temperature
-5. **recycelte** — Partizip II neuter Nominative: recycled paper
+??? success "✅ Answer"
+
+    1. **zerstörter** — Partizip II masculine Nominative: a destroyed forest
+    2. **aufgehende** — Partizip I feminine Nominative: the rising sun
+    3. **verschmutztes** — Partizip II neuter Nominative: a polluted river
+    4. **wachsenden** — Partizip I plural Accusative: the rising temperature
+    5. **recycelte** — Partizip II neuter Nominative: recycled paper
 
 ---
 

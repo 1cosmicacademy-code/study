@@ -18,12 +18,13 @@
 
 </div>
 
-✅ **Answer:**
-1. A — "Als" = when (past event). "Als ich jung war" = When I was young
-2. B — "Wenn" = when (general condition). "Wenn ich Zeit habe" = When I have time
-3. A — "als" = when (past event). "als ich mein erstes Handy bekam" = when I got my first phone
-4. A — "Als" = when (past event). "Als ich in die Schule ging" = When I went to school
-5. B — "Wenn" = when (general condition). "Wenn das Internet gibt" = When there is internet
+??? success "✅ Answer"
+
+    1. A — "Als" = when (past event). "Als ich jung war" = When I was young
+    2. B — "Wenn" = when (general condition). "Wenn ich Zeit habe" = When I have time
+    3. A — "als" = when (past event). "als ich mein erstes Handy bekam" = when I got my first phone
+    4. A — "Als" = when (past event). "Als ich in die Schule ging" = When I went to school
+    5. B — "Wenn" = when (general condition). "Wenn das Internet gibt" = When there is internet
 
 ---
 
@@ -41,12 +42,13 @@
 
 </div>
 
-✅ **Answer:**
-1. Passwort — password
-2. chatten — chat
-3. downloaden — to download
-4. checke — check
-5. streame — stream
+??? success "✅ Answer"
+
+    1. Passwort — password
+    2. chatten — chat
+    3. downloaden — to download
+    4. checke — check
+    5. streame — stream
 
 ---
 
@@ -64,12 +66,13 @@
 
 </div>
 
-✅ **Answer:**
-1. b — das Smartphone = smartphone
-2. a — das Passwort = password
-3. d — der Laptop = laptop
-4. c — die Website = website
-5. e — der Bildschirm = screen
+??? success "✅ Answer"
+
+    1. b — das Smartphone = smartphone
+    2. a — das Passwort = password
+    3. d — der Laptop = laptop
+    4. c — die Website = website
+    5. e — der Bildschirm = screen
 
 ---
 
@@ -87,12 +90,13 @@
 
 </div>
 
-✅ **Answer:**
-1. A — "spielte" — correct conjugation of "spielen" in Präteritum with "ich"
-2. A — "Als" = when (past). "Wenn" is only for present or future
-3. B — "Nachdem" = after. "Weil" means "because" and is not temporal
-4. A — "Seitdem" = since. "Obwohl" means "although"
-5. A — "Während" = while. "Obwohl" means "although"
+??? success "✅ Answer"
+
+    1. A — "spielte" — correct conjugation of "spielen" in Präteritum with "ich"
+    2. A — "Als" = when (past). "Wenn" is only for present or future
+    3. B — "Nachdem" = after. "Weil" means "because" and is not temporal
+    4. A — "Seitdem" = since. "Obwohl" means "although"
+    5. A — "Während" = while. "Obwohl" means "although"
 
 ---
 
@@ -100,12 +104,12 @@
 
 | German | Pronunciation | English |
 |--------|---------------|---------|
-| das Internet | [ˈɪntɐnɛت] | the internet |
+| das Internet | [ˈɪntɐnɛt] | the internet |
 | das Smartphone | [ˈsmaːʁtfoːn] | the smartphone |
 | die App | [ap] | the app |
 | der Laptop | [ˈlæptɔp] | the laptop |
-| die Website | [ˈwɛbsaɪت] | the website |
-| das Passwort | [ˈpasvɔʁت] | the password |
+| die Website | [ˈwɛbsaɪt] | the website |
+| das Passwort | [ˈpasvɔʁt] | the password |
 | der Account | [əˈkaʊnt] | the account |
 | der Bildschirm | [ˈbɪltʃɪʁm] | the screen |
 | die Tastatur | [tastaˈtuːɐ̯] | the keyboard |

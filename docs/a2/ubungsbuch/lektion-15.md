@@ -22,42 +22,44 @@
 | 9. das Benzin | ط. البنزين |
 | 10. die Panne | ي. العطل / الانهيار |
 
-✅ **الحل:**
-1. ج (das Auto — السيارة)
-2. د (der Fahrer — السائق)
-3. ب (die Tankstelle — محطة البنزين)
-4. أ (die Autobahn — الطريق السريع)
-5. و (der Verkehr — المرور)
-6. ز (die Straße — الشارع)
-7. ه (die Landkarte — خريطة الطريق)
-8. ح (die Reise — الرحلة)
-9. ط (das Benzin — البنزين)
-10. ي (die Panne — العطل)
+??? success "✅ الحل"
 
-**ب. املأ الفراغ بالكلمة المناسبة:**
+    1. ج (das Auto — السيارة)
+    2. د (der Fahrer — السائق)
+    3. ب (die Tankstelle — محطة البنزين)
+    4. أ (die Autobahn — الطريق السريع)
+    5. و (der Verkehr — المرور)
+    6. ز (die Straße — الشارع)
+    7. ه (die Landkarte — خريطة الطريق)
+    8. ح (die Reise — الرحلة)
+    9. ط (das Benzin — البنزين)
+    10. ي (die Panne — العطل)
 
-1. Wir fahren mit dem _________ (السيارة) in den Urlaub.
-2. Der _________ (السائق) muss vorsichtig sein.
-3. Wir müssen zur _________ (محطة بنزين), der Tank ist fast leer.
-4. Auf der _________ (الطريق السريع) dürfen wir schnell fahren.
-5. Im _________ (المرور) gibt es oft einen Stau.
-6. Die _________ (الشارع) ist sehr eng.
-7. Wir haben eine _________ (خريطة) dabei, damit wir uns nicht verfahren.
-8. Die _________ (الرحلة) nach Berlin dauert 6 Stunden.
-9. Das _________ (البنزين) ist sehr teuer geworden.
-10. Leider hatten wir eine _________ (عطل) auf der Autobahn.
+    **ب. املأ الفراغ بالكلمة المناسبة:**
 
-✅ **الحل:**
-1. Wir fahren mit dem **Auto** in den Urlaub.
-2. Der **Fahrer** muss vorsichtig sein.
-3. Wir müssen zur **Tankstelle**, der Tank ist fast leer.
-4. Auf der **Autobahn** dürfen wir schnell fahren.
-5. Im **Verkehr** gibt es oft einen Stau.
-6. Die **Straße** ist sehr eng.
-7. Wir haben eine **Landkarte** dabei, damit wir uns nicht verfahren.
-8. Die **Reise** nach Berlin dauert 6 Stunden.
-9. Das **Benzin** ist sehr teuer geworden.
-10. Leider hatten wir eine **Panne** auf der Autobahn.
+    1. Wir fahren mit dem _________ (السيارة) in den Urlaub.
+    2. Der _________ (السائق) muss vorsichtig sein.
+    3. Wir müssen zur _________ (محطة بنزين), der Tank ist fast leer.
+    4. Auf der _________ (الطريق السريع) dürfen wir schnell fahren.
+    5. Im _________ (المرور) gibt es oft einen Stau.
+    6. Die _________ (الشارع) ist sehr eng.
+    7. Wir haben eine _________ (خريطة) dabei, damit wir uns nicht verfahren.
+    8. Die _________ (الرحلة) nach Berlin dauert 6 Stunden.
+    9. Das _________ (البنزين) ist sehr teuer geworden.
+    10. Leider hatten wir eine _________ (عطل) auf der Autobahn.
+
+??? success "✅ الحل"
+
+    1. Wir fahren mit dem **Auto** in den Urlaub.
+    2. Der **Fahrer** muss vorsichtig sein.
+    3. Wir müssen zur **Tankstelle**, der Tank ist fast leer.
+    4. Auf der **Autobahn** dürfen wir schnell fahren.
+    5. Im **Verkehr** gibt es oft einen Stau.
+    6. Die **Straße** ist sehr eng.
+    7. Wir haben eine **Landkarte** dabei, damit wir uns nicht verfahren.
+    8. Die **Reise** nach Berlin dauert 6 Stunden.
+    9. Das **Benzin** ist sehr teuer geworden.
+    10. Leider hatten wir eine **Panne** auf der Autobahn.
 
 ---
 
@@ -81,40 +83,42 @@
 7. _________ (Dieser / Diese / Dieses) Verkehr ist schrecklich!
 8. _________ (Dieser / Diese / Dieses) Benzin ist zu teuer.
 
-✅ **الحل:**
-1. **Dieses** Auto ist sehr schnell. (das Auto → محايد)
-2. **Diese** Straße führt nach München. (die Straße → مؤنث)
-3. **Diese** Tankstelle ist geöffnet. (die Tankstelle → مؤنث)
-4. **Dieser** Fahrer fährt sehr vorsichtig. (der Fahrer → مذكر)
-5. **Diese** Reise war wunderbar. (die Reise → مؤنث)
-6. **Diese** Landkarte ist alt. (die Landkarte → مؤنث)
-7. **Dieser** Verkehr ist schrecklich! (der Verkehr → مذكر)
-8. **Dieses** Benzin ist zu teuer. (das Benzin → محايد)
+??? success "✅ الحل"
 
-**ب. املأ الفراغ بـ "dieser/diese/dieses" في الحالة الصحيحة (Nominativ / Akkusativ / Dativ):**
+    1. **Dieses** Auto ist sehr schnell. (das Auto → محايد)
+    2. **Diese** Straße führt nach München. (die Straße → مؤنث)
+    3. **Diese** Tankstelle ist geöffnet. (die Tankstelle → مؤنث)
+    4. **Dieser** Fahrer fährt sehr vorsichtig. (der Fahrer → مذكر)
+    5. **Diese** Reise war wunderbar. (die Reise → مؤنث)
+    6. **Diese** Landkarte ist alt. (die Landkarte → مؤنث)
+    7. **Dieser** Verkehr ist schrecklich! (der Verkehr → مذكر)
+    8. **Dieses** Benzin ist zu teuer. (das Benzin → محايد)
 
-1. Ich kaufe _________ (dieser) Wagen. (Akkusativ, مذكر)
-2. Mit _________ (dieser) Auto fahren wir nach Berlin. (Dativ, محايد)
-3. _________ (dieser) Reise hat mir gut gefallen. (Nominativ, مؤنث)
-4. Wir tanken an _________ (dieser) Tankstelle. (Dativ, مؤنث)
-5. Ich kenne _________ (dieser) Fahrer nicht. (Akkusativ, مذكر)
-6. In _________ (dieser) Straße gibt es einen Stau. (Dativ, مؤنث)
+    **ب. املأ الفراغ بـ "dieser/diese/dieses" في الحالة الصحيحة (Nominativ / Akkusativ / Dativ):**
 
-✅ **الحل:**
-1. Ich kaufe **diesen** Wagen. (Akkusativ مذكر)
-2. Mit **diesem** Auto fahren wir nach Berlin. (Dativ محايد)
-3. **Diese** Reise hat mir gut gefallen. (Nominativ مؤنث)
-4. Wir tanken an **dieser** Tankstelle. (Dativ مؤنث)
-5. Ich kenne **diesen** Fahrer nicht. (Akkusativ مذكر)
-6. In **dieser** Straße gibt es einen Stau. (Dativ مؤنث)
+    1. Ich kaufe _________ (dieser) Wagen. (Akkusativ, مذكر)
+    2. Mit _________ (dieser) Auto fahren wir nach Berlin. (Dativ, محايد)
+    3. _________ (dieser) Reise hat mir gut gefallen. (Nominativ, مؤنث)
+    4. Wir tanken an _________ (dieser) Tankstelle. (Dativ, مؤنث)
+    5. Ich kenne _________ (dieser) Fahrer nicht. (Akkusativ, مذكر)
+    6. In _________ (dieser) Straße gibt es einen Stau. (Dativ, مؤنث)
 
-**ج. اكتب 4 جمل من عندك تستخدم "dieser/diese/dieses":**
+??? success "✅ الحل"
 
-✅ **الحل (نموذج):**
-1. **Dieser** Urlaub war der beste Urlaub meines Lebens.
-2. Ich möchte **dieses** Hotel buchen, weil es günstig ist.
-3. **Diese** Autobahn ist sehr lang und hat viele Ausfahrten.
-4. Mit **diesem** Zug fahren wir morgen nach Hamburg.
+    1. Ich kaufe **diesen** Wagen. (Akkusativ مذكر)
+    2. Mit **diesem** Auto fahren wir nach Berlin. (Dativ محايد)
+    3. **Diese** Reise hat mir gut gefallen. (Nominativ مؤنث)
+    4. Wir tanken an **dieser** Tankstelle. (Dativ مؤنث)
+    5. Ich kenne **diesen** Fahrer nicht. (Akkusativ مذكر)
+    6. In **dieser** Straße gibt es einen Stau. (Dativ مؤنث)
+
+    **ج. اكتب 4 جمل من عندك تستخدم "dieser/diese/dieses":**
+
+    ✅ **الحل (نموذج):**
+    1. **Dieser** Urlaub war der beste Urlaub meines Lebens.
+    2. Ich möchte **dieses** Hotel buchen, weil es günstig ist.
+    3. **Diese** Autobahn ist sehr lang und hat viele Ausfahrten.
+    4. Mit **diesem** Zug fahren wir morgen nach Hamburg.
 
 ---
 
@@ -138,25 +142,26 @@
 4. Was müssen wir packen?
 5. Was müssen wir buchen?
 
-✅ **الحل:**
-1. Wir müssen das Auto **waschen.**
-2. Wir müssen an der Tankstelle **den Tank füllen.**
-3. Wir müssen eine **Landkarte** kaufen.
-4. Wir müssen **die Koffer** packen.
-5. Wir müssen ein **Hotel** buchen.
+??? success "✅ الحل"
 
-**ب. أكتب قائمة التحضير الخاصة بك لرحلة سيارة (6 أشياء على الأقل):**
+    1. Wir müssen das Auto **waschen.**
+    2. Wir müssen an der Tankstelle **den Tank füllen.**
+    3. Wir müssen eine **Landkarte** kaufen.
+    4. Wir müssen **die Koffer** packen.
+    5. Wir müssen ein **Hotel** buchen.
 
-✅ **الحل (نموذج):**
-**Meine Reisevorbereitung:**
-1. Auto zur Werkstatt bringen und überprüfen lassen
-2. Reifen kontrollieren (Luftdruck und Profil)
-3. Genug Benzin tanken
-4. Route mit dem Navi planen
-5. Snacks und Getränke für die Fahrt kaufen
-6. Musik für die Fahrt vorbereiten
-7. Warme Kleidung einpacken
-8. Hotel oder Pension reservieren
+    **ب. أكتب قائمة التحضير الخاصة بك لرحلة سيارة (6 أشياء على الأقل):**
+
+    ✅ **الحل (نموذج):**
+    **Meine Reisevorbereitung:**
+    1. Auto zur Werkstatt bringen und überprüfen lassen
+    2. Reifen kontrollieren (Luftdruck und Profil)
+    3. Genug Benzin tanken
+    4. Route mit dem Navi planen
+    5. Snacks und Getränke für die Fahrt kaufen
+    6. Musik für die Fahrt vorbereiten
+    7. Warme Kleidung einpacken
+    8. Hotel oder Pension reservieren
 
 ---
 
@@ -175,35 +180,36 @@
 **Paul:** Ja, _________ (ممتاز)! Ich habe schon eine _________ (خريطة) vorbereitet.
 **Lisa:** Perfekt! Ich bringe _________ (طعام) und Getränke mit.
 
-✅ **الحل:**
-**Paul:** Hallo Lisa! Hast du am Wochenende **Zeit**?
-**Lisa:** Ja, ich habe frei. Was hast du **vor**?
-**Paul:** Ich möchte eine **Reise** mit dem Auto machen.
-**Lisa:** Super! **Wohin** möchtest du fahren?
-**Paul:** Wie wäre es mit dem **See** am Stadtrand?
-**Lisa:** Gute Idee! **Wie weit** ist das von hier?
-**Paul:** Ungefähr 100 **Kilometer**. Das dauert etwa 1,5 Stunden.
-**Lisa:** Das ist nicht weit. Sollen wir am **Morgen** um 9 Uhr losfahren?
-**Paul:** Ja, **perfekt**! Ich habe schon eine **Landkarte** vorbereitet.
-**Lisa:** Perfekt! Ich bringe **Essen** und Getränke mit.
+??? success "✅ الحل"
 
-**ب. اكتب حواراً بين عائلة تخطط لرحلة سيارة إلى وجهة سياحية (10-12 جمل):**
+    **Paul:** Hallo Lisa! Hast du am Wochenende **Zeit**?
+    **Lisa:** Ja, ich habe frei. Was hast du **vor**?
+    **Paul:** Ich möchte eine **Reise** mit dem Auto machen.
+    **Lisa:** Super! **Wohin** möchtest du fahren?
+    **Paul:** Wie wäre es mit dem **See** am Stadtrand?
+    **Lisa:** Gute Idee! **Wie weit** ist das von hier?
+    **Paul:** Ungefähr 100 **Kilometer**. Das dauert etwa 1,5 Stunden.
+    **Lisa:** Das ist nicht weit. Sollen wir am **Morgen** um 9 Uhr losfahren?
+    **Paul:** Ja, **perfekt**! Ich habe schon eine **Landkarte** vorbereitet.
+    **Lisa:** Perfekt! Ich bringe **Essen** und Getränke mit.
 
-✅ **الحل (نموذج):**
-**Vater:** So, Kinder, wir planen unsere Reise nach Österreich.
-**Mutter:** Wann wollen wir losfahren?
-**Vater:** Am besten am Samstagmorgen um 6 Uhr.
-**Tochter:** Müssen wir so früh los?
-**Vater:** Ja, damit wir keinen Stau auf der Autobahn haben.
-**Sohn:** Wie lange fahren wir?
-**Vater:** Ungefähr 5 Stunden, mit Pausen etwa 6.
-**Mutter:** Ich habe schon Snacks und Getränke eingekauft.
-**Tochter:** Super! Kann ich Musik mitbringen?
-**Vater:** Ja, jeder darf seine Lieblingsmusik aussuchen.
-**Sohn:** Und wann kommen wir an?
-**Vater:** Wenn alles gut läuft, ungefähr um 12 Uhr.
-**Mutter:** Dann haben wir noch den ganzen Nachmittag Zeit!
-**Vater:** Genau. Jetzt müssen wir nur noch das Auto volltanken.
+    **ب. اكتب حواراً بين عائلة تخطط لرحلة سيارة إلى وجهة سياحية (10-12 جمل):**
+
+    ✅ **الحل (نموذج):**
+    **Vater:** So, Kinder, wir planen unsere Reise nach Österreich.
+    **Mutter:** Wann wollen wir losfahren?
+    **Vater:** Am besten am Samstagmorgen um 6 Uhr.
+    **Tochter:** Müssen wir so früh los?
+    **Vater:** Ja, damit wir keinen Stau auf der Autobahn haben.
+    **Sohn:** Wie lange fahren wir?
+    **Vater:** Ungefähr 5 Stunden, mit Pausen etwa 6.
+    **Mutter:** Ich habe schon Snacks und Getränke eingekauft.
+    **Tochter:** Super! Kann ich Musik mitbringen?
+    **Vater:** Ja, jeder darf seine Lieblingsmusik aussuchen.
+    **Sohn:** Und wann kommen wir an?
+    **Vater:** Wenn alles gut läuft, ungefähr um 12 Uhr.
+    **Mutter:** Dann haben wir noch den ganzen Nachmittag Zeit!
+    **Vater:** Genau. Jetzt müssen wir nur noch das Auto volltanken.
 
 ---
 
@@ -257,15 +263,15 @@ Meine Traumreise mit dem Auto geht durch Europa. Ich möchte mit meinen Freunden
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة الصحيحة |
-|--------|----------------|
-| 1 | c) **Dieses** Auto ist sehr schnell. (das Auto — محايد، Nominativ) |
-| 2 | b) **Diese** Straße führt nach München. (die Straße — مؤنث، Nominativ) |
-| 3 | b) Ich kaufe **diesen** Wagen. (der Wagen — مذكر، Akkusativ) |
-| 4 | d) Mit **diesem** Auto fahren wir nach Berlin. (das Auto — محايد، Dativ) |
-| 5 | b) Wir tanken an **dieser** Tankstelle. (die Tankstelle — مؤنث، Dativ) |
+    | الجملة | الإجابة الصحيحة |
+    |--------|----------------|
+    | 1 | c) **Dieses** Auto ist sehr schnell. (das Auto — محايد، Nominativ) |
+    | 2 | b) **Diese** Straße führt nach München. (die Straße — مؤنث، Nominativ) |
+    | 3 | b) Ich kaufe **diesen** Wagen. (der Wagen — مذكر، Akkusativ) |
+    | 4 | d) Mit **diesem** Auto fahren wir nach Berlin. (das Auto — محايد، Dativ) |
+    | 5 | b) Wir tanken an **dieser** Tankstelle. (die Tankstelle — مؤنث، Dativ) |
 
 ---
 
@@ -285,15 +291,15 @@ Meine Traumreise mit dem Auto geht durch Europa. Ich möchte mit meinen Freunden
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة |
-|--------|---------|
-| 1 | der Fahrer |
-| 2 | die Tankstelle |
-| 3 | die Autobahn |
-| 4 | das Benzin |
-| 5 | die Panne |
+    | الجملة | الإجابة |
+    |--------|---------|
+    | 1 | der Fahrer |
+    | 2 | die Tankstelle |
+    | 3 | die Autobahn |
+    | 4 | das Benzin |
+    | 5 | die Panne |
 
 ---
 
@@ -313,15 +319,15 @@ Meine Traumreise mit dem Auto geht durch Europa. Ich möchte mit meinen Freunden
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الكلمة | المعنى |
-|--------|--------|
-| 1 | c (المرور) |
-| 2 | d (خريطة الطريق) |
-| 3 | a (الرحلة) |
-| 4 | b (محطة البنزين) |
-| 5 | e (الازدحام المروري) |
+    | الكلمة | المعنى |
+    |--------|--------|
+    | 1 | c (المرور) |
+    | 2 | d (خريطة الطريق) |
+    | 3 | a (الرحلة) |
+    | 4 | b (محطة البنزين) |
+    | 5 | e (الازدحام المروري) |
 
 ---
 

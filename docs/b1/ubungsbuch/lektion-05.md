@@ -17,12 +17,13 @@
 
 </div>
 
-✅ **الحل:**
-1. **C** — Umweltfreundlich auf lange Sicht: nachhaltig يعني المستدام والصديق للبيئة
-2. **B** — Sonne und Wind: مصادر الطاقة المتجددة تشمل الشمس والرياح
-3. **C** — Die Erwärmung der Erde durch Gase: تأثير الدفيئة هو تدفئة الأرض بالغازات
-4. **C** — Altes Material wiederverwenden: إعادة التدوير هي إعادة استخدام المواد القديمة
-5. **B** — Die Verschlechterung der Umwelt durch Abfälle: Verschmutzung هي التلوث البيئي
+??? success "✅ الحل"
+
+    1. **C** — Umweltfreundlich auf lange Sicht: nachhaltig يعني المستدام والصديق للبيئة
+    2. **B** — Sonne und Wind: مصادر الطاقة المتجددة تشمل الشمس والرياح
+    3. **C** — Die Erwärmung der Erde durch Gase: تأثير الدفيئة هو تدفئة الأرض بالغازات
+    4. **C** — Altes Material wiederverwenden: إعادة التدوير هي إعادة استخدام المواد القديمة
+    5. **B** — Die Verschlechterung der Umwelt durch Abfälle: Verschmutzung هي التلوث البيئي
 
 ## التمرين 2: أكمل الفراغ (Partizipien كصفات)
 
@@ -38,12 +39,13 @@
 
 </div>
 
-✅ **الحل:**
-1. **verschmutzte** — Partizip II: النهر المُلوَّث يحتاج مساعدة عاجلة
-2. **wachsende** — Partizip I: السكان المتنامون يحتاجون مزيداً من الطاقة
-3. **Erneuerbare** — Partizip II: مصادر الطاقة المتجددة هي المستقبل
-4. **zerstörten** — Partizip II جمع: الغابات المدمرة يجب حمايتها
-5. **interestierten** — Partizip II جمع: الطلاب المهتمون يستمعون للمعلم
+??? success "✅ الحل"
+
+    1. **verschmutzte** — Partizip II: النهر المُلوَّث يحتاج مساعدة عاجلة
+    2. **wachsende** — Partizip I: السكان المتنامون يحتاجون مزيداً من الطاقة
+    3. **Erneuerbare** — Partizip II: مصادر الطاقة المتجددة هي المستقبل
+    4. **zerstörten** — Partizip II جمع: الغابات المدمرة يجب حمايتها
+    5. **interestierten** — Partizip II جمع: الطلاب المهتمون يستمعون للمعلم
 
 ## التمرين 3: وصّل المعاني
 
@@ -58,11 +60,12 @@
 
 </div>
 
-✅ **الحل:**
-1. **ب** — der Klimawandel = التغير المناخي
-2. **ج** — die Emission = الانبعاثات
-3. **د** — das Recycling = إعادة التدوير
-4. **أ** — der Treibhauseffekt = تأثير الدفيئة
+??? success "✅ الحل"
+
+    1. **ب** — der Klimawandel = التغير المناخي
+    2. **ج** — die Emission = الانبعاثات
+    3. **د** — das Recycling = إعادة التدوير
+    4. **أ** — der Treibhauseffekt = تأثير الدفيئة
 
 ## التمرين 4: صِف بالصيغة المناسبة (Partizip I أو II)
 
@@ -78,12 +81,13 @@
 
 </div>
 
-✅ **الحل:**
-1. **zerstörter** — Partizip II مذكر Nominativ: غابة مدمرة
-2. **aufgehende** — Partizip I مؤنث Nominativ: الشمس الصاعدة
-3. **verschmutztes** — Partizip II محايد Nominativ: نهر ملوَّث
-4. **wachsenden** — Partizip I جمع Akkusativ: الحرارة المتصاعدة
-5. **recycelte** — Partizip II محايد Nominativ: ورق مُعاد تدويره
+??? success "✅ الحل"
+
+    1. **zerstörter** — Partizip II مذكر Nominativ: غابة مدمرة
+    2. **aufgehende** — Partizip I مؤنث Nominativ: الشمس الصاعدة
+    3. **verschmutztes** — Partizip II محايد Nominativ: نهر ملوَّث
+    4. **wachsenden** — Partizip I جمع Akkusativ: الحرارة المتصاعدة
+    5. **recycelte** — Partizip II محايد Nominativ: ورق مُعاد تدويره
 
 ---
 

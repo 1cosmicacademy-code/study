@@ -22,12 +22,13 @@
 
 </div>
 
-✅ **Answer:**
-1. C — **Fever, headache, and fatigue** — these are common flu symptoms
-2. A — **At the pharmacy** — the pharmacy (die Apotheke) is where you get medicine
-3. B — **Tablette is a pill, Spritze is an injection** — the difference is in the method of administration
-4. C — **Go to the doctor first** — the doctor examines and prescribes the right medicine
-5. A — **Medical examination** — "die Untersuchung" is the medical examination
+??? success "✅ Answer"
+
+    1. C — **Fever, headache, and fatigue** — these are common flu symptoms
+    2. A — **At the pharmacy** — the pharmacy (die Apotheke) is where you get medicine
+    3. B — **Tablette is a pill, Spritze is an injection** — the difference is in the method of administration
+    4. C — **Go to the doctor first** — the doctor examines and prescribes the right medicine
+    5. A — **Medical examination** — "die Untersuchung" is the medical examination
 
 ---
 
@@ -48,13 +49,14 @@
 
 </div>
 
-✅ **Answer:**
-1. **dass** — the doctor says that I should rest (statement)
-2. **ob** — I wonder whether the medicine helps (question)
-3. **dass** — I believe that she'll be better tomorrow (knowledge)
-4. **ob** — he asks whether the doctor is available (question)
-5. **dass** — we know that the flu is contagious (fact)
-6. **ob** — we're unsure whether the examination is necessary (doubt)
+??? success "✅ Answer"
+
+    1. **dass** — the doctor says that I should rest (statement)
+    2. **ob** — I wonder whether the medicine helps (question)
+    3. **dass** — I believe that she'll be better tomorrow (knowledge)
+    4. **ob** — he asks whether the doctor is available (question)
+    5. **dass** — we know that the flu is contagious (fact)
+    6. **ob** — we're unsure whether the examination is necessary (doubt)
 
 ---
 
@@ -71,11 +73,12 @@
 
 </div>
 
-✅ **Answer:**
-1. **c** — Kopfschmerzen = pain relief tablet
-2. **a** — Erkältung = rest and lots of water
-3. **b** — Grippe = fever medicine
-4. **d** — Bauchschmerzen = light food and rest
+??? success "✅ Answer"
+
+    1. **c** — Kopfschmerzen = pain relief tablet
+    2. **a** — Erkältung = rest and lots of water
+    3. **b** — Grippe = fever medicine
+    4. **d** — Bauchschmerzen = light food and rest
 
 ---
 
@@ -96,14 +99,15 @@
 **Patient:** Was soll ich tun?
 **Arzt:** Ich gebe Ihnen ein _______. Gehen Sie zur _______ und holen Sie das Medikament ab. Dann _______ Sie sich zu Hause aus.
 
-✅ **Answer:**
-1. **Arzt** — Hello, doctor!
-2. **Symptome** — Tell me about your symptoms
-3. **Untersuchung** — I'll do an examination first
-4. **Grippe** — You have the flu. Don't worry!
-5. **Rezept** — I'll give you a prescription
-6. **Apotheke** — Go to the pharmacy
-7. **ausruhen** — Then rest at home
+??? success "✅ Answer"
+
+    1. **Arzt** — Hello, doctor!
+    2. **Symptome** — Tell me about your symptoms
+    3. **Untersuchung** — I'll do an examination first
+    4. **Grippe** — You have the flu. Don't worry!
+    5. **Rezept** — I'll give you a prescription
+    6. **Apotheke** — Go to the pharmacy
+    7. **ausruhen** — Then rest at home
 
 ---
 

@@ -18,12 +18,13 @@
 
 </div>
 
-✅ **الحل:**
-1. A — "Als" = عندما (حدث في الماضي). "Als ich jung war" = عندما كنت صغيراً
-2. B — "Wenn" = عندما (حالة عامة). "Wenn ich Zeit habe" = عندما يكون لديّ وقت
-3. A — "als" = عندما (حدث في الماضي). "als ich mein erstes Handy bekam" = حين حصلت على هفاقي الأول
-4. A — "Als" = عندما (حدث في الماضي). "Als ich in die Schule ging" = حين ذهبت إلى المدرسة
-5. B — "Wenn" = عندما (حالة عامة). "Wenn das Internet gibt" = عندما يكون هناك إنترنت
+??? success "✅ الحل"
+
+    1. A — "Als" = عندما (حدث في الماضي). "Als ich jung war" = عندما كنت صغيراً
+    2. B — "Wenn" = عندما (حالة عامة). "Wenn ich Zeit habe" = عندما يكون لديّ وقت
+    3. A — "als" = عندما (حدث في الماضي). "als ich mein erstes Handy bekam" = حين حصلت على هفاقي الأول
+    4. A — "Als" = عندما (حدث في الماضي). "Als ich in die Schule ging" = حين ذهبت إلى المدرسة
+    5. B — "Wenn" = عندما (حالة عامة). "Wenn das Internet gibt" = عندما يكون هناك إنترنت
 
 ---
 
@@ -41,12 +42,13 @@
 
 </div>
 
-✅ **الحل:**
-1. Passwort — كلمة المرور (Ich muss mich mit meinem Passwort anmelden = عليّ أن أسجّل الدخول بكلمة المرور)
-2. chatten — يتحدث عبر المحادثة (Sie chatten viel = يتحدثون كثيراً عبر المحادثة)
-3. downloaden — يحمّل (Kannst du die App downloaden = هل يمكنك تحميل التطبيق؟)
-4. checke — يتفقّد (Ich checke meine Nachrichten = أتفقّد رسائلي)
-5. streame — يبث / يُعرض مباشرة (Ich streame Filme = أُعرض الأفلام مباشرة)
+??? success "✅ الحل"
+
+    1. Passwort — كلمة المرور (Ich muss mich mit meinem Passwort anmelden = عليّ أن أسجّل الدخول بكلمة المرور)
+    2. chatten — يتحدث عبر المحادثة (Sie chatten viel = يتحدثون كثيراً عبر المحادثة)
+    3. downloaden — يحمّل (Kannst du die App downloaden = هل يمكنك تحميل التطبيق؟)
+    4. checke — يتفقّد (Ich checke meine Nachrichten = أتفقّد رسائلي)
+    5. streame — يبث / يُعرض مباشرة (Ich streame Filme = أُعرض الأفلام مباشرة)
 
 ---
 
@@ -64,12 +66,13 @@
 
 </div>
 
-✅ **الحل:**
-1. ب — das Smartphone = الهاتف الذكي
-2. أ — das Passwort = كلمة المرور
-3. د — der Laptop = الحاسوب المحمول
-4. ج — die Website = الموقع الإلكتروني
-5. ه — der Bildschirm = الشاشة
+??? success "✅ الحل"
+
+    1. ب — das Smartphone = الهاتف الذكي
+    2. أ — das Passwort = كلمة المرور
+    3. د — der Laptop = الحاسوب المحمول
+    4. ج — die Website = الموقع الإلكتروني
+    5. ه — der Bildschirm = الشاشة
 
 ---
 
@@ -87,12 +90,13 @@
 
 </div>
 
-✅ **الحل:**
-1. A — "spielte" — تصريف صحيح لـ "spielen" في الماضي مع "ich"
-2. A — "Als" = عندما (حدث في الماضي). "Wenn" تُستخدم فقط في الحاضر أو المستقبل
-3. B — "Nachdem" = بعد أن. "Weil" تعني "لأن" وهي ليست زمنية
-4. A — "Seitdem" = منذ أن. "Obwohl" تعني "رغم أن"
-5. A — "Während" = أثناء. "Obwohl" تعني "رغم أن"
+??? success "✅ الحل"
+
+    1. A — "spielte" — تصريف صحيح لـ "spielen" في الماضي مع "ich"
+    2. A — "Als" = عندما (حدث في الماضي). "Wenn" تُستخدم فقط في الحاضر أو المستقبل
+    3. B — "Nachdem" = بعد أن. "Weil" تعني "لأن" وهي ليست زمنية
+    4. A — "Seitdem" = منذ أن. "Obwohl" تعني "رغم أن"
+    5. A — "Während" = أثناء. "Obwohl" تعني "رغم أن"
 
 ---
 
@@ -100,12 +104,12 @@
 
 | Deutsch | Aussprache (النطق) | المعنى |
 |---------|---------------------|--------|
-| das Internet | [ˈɪntɐnɛت] | الإنترنت |
+| das Internet | [ˈɪntɐnɛt] | الإنترنت |
 | das Smartphone | [ˈsmaːʁtfoːn] | الهاتف الذكي |
 | die App | [ap] | التطبيق |
 | der Laptop | [ˈlæptɔp] | الحاسوب المحمول |
-| die Website | [ˈwɛbsaɪت] | الموقع الإلكتروني |
-| das Passwort | [ˈpasvɔʁت] | كلمة المرور |
+| die Website | [ˈwɛbsaɪt] | الموقع الإلكتروني |
+| das Passwort | [ˈpasvɔʁt] | كلمة المرور |
 | der Account | [əˈkaʊnt] | الحساب |
 | der Bildschirm | [ˈbɪltʃɪʁm] | الشاشة |
 | die Tastatur | [tastaˈtuːɐ̯] | لوحة المفاتيح |

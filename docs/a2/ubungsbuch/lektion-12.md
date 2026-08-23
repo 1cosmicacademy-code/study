@@ -22,26 +22,28 @@
 | 9. Erdkunde | ط. Wir lernen über Länder, Kontinente und Karten. |
 | 10. Physik | ي. Wir experimentieren und lernen über Naturgesetze. |
 
-✅ **الحل:**
-1. ج (Mathematik — ندرس الأرقام والحساب)
-2. ب (Deutsch — نقرأ الكتب ونكتب النصوص)
-3. د (Englisch — نتعلم اللغة والثقافة الإنجليزية)
-4. أ (Geschichte — نتعلم عن العصور والأحداث الماضية)
-5. ه (Biologie — نتعلم عن الحيوانات والنباتات وجسم الإنسان)
-6. و (Sport — نتمارن ونركض ونلعب ألعاباً)
-7. ز (Kunst — نرسم الصور ونعمل مشاريع إبداعية)
-8. ح (Musik — نغني الأغاني ونعزف على الآلات)
-9. ط (Erdkunde — نتعلم عن الدول والقارات والخرائط)
-10. ي (Physik — نجري التجارب ونتعلم عن قوانين الطبيعة)
+??? success "✅ الحل"
 
-**ب. اختر 5 مواد دراسية واكتب جملة كاملة عن كل مادة (هل تحبها أو لا تحبها؟):**
+    1. ج (Mathematik — ندرس الأرقام والحساب)
+    2. ب (Deutsch — نقرأ الكتب ونكتب النصوص)
+    3. د (Englisch — نتعلم اللغة والثقافة الإنجليزية)
+    4. أ (Geschichte — نتعلم عن العصور والأحداث الماضية)
+    5. ه (Biologie — نتعلم عن الحيوانات والنباتات وجسم الإنسان)
+    6. و (Sport — نتمارن ونركض ونلعب ألعاباً)
+    7. ز (Kunst — نرسم الصور ونعمل مشاريع إبداعية)
+    8. ح (Musik — نغني الأغاني ونعزف على الآلات)
+    9. ط (Erdkunde — نتعلم عن الدول والقارات والخرائط)
+    10. ي (Physik — نجري التجارب ونتعلم عن قوانين الطبيعة)
 
-✅ **الحل:**
-1. Ich mag **Mathematik**, weil ich gern mit Zahlen rechne.
-2. **Deutsch** finde ich interessant, denn ich lese gern Bücher.
-3. Ich habe **Sport** gern, weil ich gern laufe und Spiele spiele.
-4. **Geschichte** ist langweilig, finde ich, weil wir viele Daten lernen müssen.
-5. **Kunst** mag ich nicht so gern, denn ich kann nicht gut malen.
+    **ب. اختر 5 مواد دراسية واكتب جملة كاملة عن كل مادة (هل تحبها أو لا تحبها؟):**
+
+??? success "✅ الحل"
+
+    1. Ich mag **Mathematik**, weil ich gern mit Zahlen rechne.
+    2. **Deutsch** finde ich interessant, denn ich lese gern Bücher.
+    3. Ich habe **Sport** gern, weil ich gern laufe und Spiele spiele.
+    4. **Geschichte** ist langweilig, finde ich, weil wir viele Daten lernen müssen.
+    5. **Kunst** mag ich nicht so gern, denn ich kann nicht gut malen.
 
 ---
 
@@ -59,18 +61,19 @@
 5. Was macht ein Schüler / eine Schülerin?
 6. Was liegt auf den Tischen?
 
-✅ **الحل:**
-1. Auf dem Bild sieht man **einen Klassenraum mit einem Lehrer und Schülern.**
-2. Die Personen sind **in einem Klassenzimmer.**
-3. Auf dem Bild sind **ungefähr zwölf Personen.**
-4. Der Lehrer **steht vor der Tafel und erklärt etwas.**
-5. Ein Schüler **sitzt am Tisch und meldet sich.**
-6. Auf den Tischen liegen **Bücher, Hefte und Stifte.**
+??? success "✅ الحل"
 
-**ب. اكتب وصفاً كاملاً للصورة (6-8 جمل). ابدأ بعبارات: Auf dem Bild sieht man... / Im Vordergrund... / Im Hintergrund... / Links... / Rechts...**
+    1. Auf dem Bild sieht man **einen Klassenraum mit einem Lehrer und Schülern.**
+    2. Die Personen sind **in einem Klassenzimmer.**
+    3. Auf dem Bild sind **ungefähr zwölf Personen.**
+    4. Der Lehrer **steht vor der Tafel und erklärt etwas.**
+    5. Ein Schüler **sitzt am Tisch und meldet sich.**
+    6. Auf den Tischen liegen **Bücher, Hefte und Stifte.**
 
-✅ **الحل (نموذج):**
-Auf dem Bild sieht man ein Klassenzimmer. Im Vordergrund stehen Tische und Stühle. Auf den Tischen liegen Bücher und Hefte. Im Hintergrund ist eine große Tafel. Auf der Tafel stehen deutsche Wörter. Der Lehrer steht vor der Tafel und erklärt die Grammatik. Ein Schüler meldet sich, denn er möchte eine Frage stellen. Die anderen Schüler hören aufmerksam zu. Rechts an der Wand hängt eine Weltkarte.
+    **ب. اكتب وصفاً كاملاً للصورة (6-8 جمل). ابدأ بعبارات: Auf dem Bild sieht man... / Im Vordergrund... / Im Hintergrund... / Links... / Rechts...**
+
+    ✅ **الحل (نموذج):**
+    Auf dem Bild sieht man ein Klassenzimmer. Im Vordergrund stehen Tische und Stühle. Auf den Tischen liegen Bücher und Hefte. Im Hintergrund ist eine große Tafel. Auf der Tafel stehen deutsche Wörter. Der Lehrer steht vor der Tafel und erklärt die Grammatik. Ein Schüler meldet sich, denn er möchte eine Frage stellen. Die anderen Schüler hören aufmerksam zu. Rechts an der Wand hängt eine Weltkarte.
 
 ---
 
@@ -87,26 +90,27 @@ Auf dem Bild sieht man ein Klassenzimmer. Im Vordergrund stehen Tische und Stüh
 **Schüler:** Ja, _______ . Versprochen!
 **Lehrer:** Gut. Öffnet bitte die _______ auf Seite 45.
 
-✅ **الحل:**
-**Schüler:** Guten Morgen, Herr Müller!
-**Lehrer:** Guten Morgen, **Anna**! Setz dich bitte.
-**Schüler:** Danke. **Welchen Unterricht** haben wir heute?
-**Lehrer:** In der ersten Stunde haben wir **Mathe** und in der zweiten Stunde **Deutsch**.
-**Schüler:** Ich habe mein **Buch** vergessen. Tut mir leid.
-**Lehrer:** Das ist nicht schlimm, aber bring es **morgen** mit.
-**Schüler:** Ja, **natürlich**. Versprochen!
-**Lehrer:** Gut. Öffnet bitte die **Bücher** auf Seite 45.
+??? success "✅ الحل"
 
-**ب. اكتب حواراً قصيراً بين طالبين يتحدثان عن الجدول المدرسي والمواد المفضلة:**
+    **Schüler:** Guten Morgen, Herr Müller!
+    **Lehrer:** Guten Morgen, **Anna**! Setz dich bitte.
+    **Schüler:** Danke. **Welchen Unterricht** haben wir heute?
+    **Lehrer:** In der ersten Stunde haben wir **Mathe** und in der zweiten Stunde **Deutsch**.
+    **Schüler:** Ich habe mein **Buch** vergessen. Tut mir leid.
+    **Lehrer:** Das ist nicht schlimm, aber bring es **morgen** mit.
+    **Schüler:** Ja, **natürlich**. Versprochen!
+    **Lehrer:** Gut. Öffnet bitte die **Bücher** auf Seite 45.
 
-✅ **الحل (نموذج):**
-**Lisa:** Hallo Tom! Welche Stunden hast du heute?
-**Tom:** Hallo Lisa! Heute habe ich Mathe, Englisch und Sport.
-**Lisa:** Magst du Mathe?
-**Tom:** Nein, Mathe finde ich schwierig. Aber Sport mag ich sehr! Und du?
-**Lisa:** Ich mag Englisch, weil ich Fremdsprachen interessant finde.
-**Tom:** Ja, Englisch ist auch okay. Hast du morgen auch Sport?
-**Lisa:** Ja, morgen in der dritten Stunde. Das freut mich!
+    **ب. اكتب حواراً قصيراً بين طالبين يتحدثان عن الجدول المدرسي والمواد المفضلة:**
+
+    ✅ **الحل (نموذج):**
+    **Lisa:** Hallo Tom! Welche Stunden hast du heute?
+    **Tom:** Hallo Lisa! Heute habe ich Mathe, Englisch und Sport.
+    **Lisa:** Magst du Mathe?
+    **Tom:** Nein, Mathe finde ich schwierig. Aber Sport mag ich sehr! Und du?
+    **Lisa:** Ich mag Englisch, weil ich Fremdsprachen interessant finde.
+    **Tom:** Ja, Englisch ist auch okay. Hast du morgen auch Sport?
+    **Lisa:** Ja, morgen in der dritten Stunde. Das freut mich!
 
 ---
 
@@ -128,21 +132,22 @@ Auf dem Bild sieht man ein Klassenzimmer. Im Vordergrund stehen Tische und Stüh
 4. An welchen Tagen hat er Sport?
 5. Welches Fach hat er am Donnerstag in der vierten Stunde?
 
-✅ **الحل:**
-1. Der Schüler hat Mathe **am Montag, Mittwoch und Donnerstag.**
-2. Am Mittwoch hat er **Deutsch, Mathe, Biologie und Englisch.**
-3. Er hat **vier Stunden** Englisch in der Woche.
-4. Er hat Sport **am Montag und Dienstag.**
-5. Am Donnerstag hat er in der vierten Stunde **Biologie.**
+??? success "✅ الحل"
 
-**ب. اكتب جدولك المدرسي (4 أيام) باللغة الألمانية. اذكر الوقت والمادة:**
+    1. Der Schüler hat Mathe **am Montag, Mittwoch und Donnerstag.**
+    2. Am Mittwoch hat er **Deutsch, Mathe, Biologie und Englisch.**
+    3. Er hat **vier Stunden** Englisch in der Woche.
+    4. Er hat Sport **am Montag und Dienstag.**
+    5. Am Donnerstag hat er in der vierten Stunde **Biologie.**
 
-✅ **الحل (نموذج):**
-Mein Stundenplan:
-- **Montag:** 8:00 Mathe, 9:00 Deutsch, 10:00 Englisch, 11:00 Sport
-- **Dienstag:** 8:00 Englisch, 9:00 Geschichte, 10:00 Kunst, 11:00 Biologie
-- **Mittwoch:** 8:00 Deutsch, 9:00 Mathe, 10:00 Physik, 11:00 Musik
-- **Donnerstag:** 8:00 Mathe, 9:00 Englisch, 10:00 Sport, 11:00 Erdkunde
+    **ب. اكتب جدولك المدرسي (4 أيام) باللغة الألمانية. اذكر الوقت والمادة:**
+
+    ✅ **الحل (نموذج):**
+    Mein Stundenplan:
+    - **Montag:** 8:00 Mathe, 9:00 Deutsch, 10:00 Englisch, 11:00 Sport
+    - **Dienstag:** 8:00 Englisch, 9:00 Geschichte, 10:00 Kunst, 11:00 Biologie
+    - **Mittwoch:** 8:00 Deutsch, 9:00 Mathe, 10:00 Physik, 11:00 Musik
+    - **Donnerstag:** 8:00 Mathe, 9:00 Englisch, 10:00 Sport, 11:00 Erdkunde
 
 ---
 
@@ -187,15 +192,15 @@ Mein Lieblingsfach ist Englisch. Ich mag Englisch, weil ich Sprachen interessant
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة الصحيحة |
-|--------|----------------|
-| 1 | c) Zuerst habe ich Mathe, **danach** habe ich Englisch. |
-| 2 | b) **Welches Fach** hast du heute in der ersten Stunde? |
-| 3 | a) ...essen wir unser Frühstück und **reden** mit Freunden. |
-| 4 | b) Der Schüler meldet **sich**, denn er hat eine Frage. |
-| 5 | c) Am Nachmittag **mache** ich meine Hausaufgaben. |
+    | الجملة | الإجابة الصحيحة |
+    |--------|----------------|
+    | 1 | c) Zuerst habe ich Mathe, **danach** habe ich Englisch. |
+    | 2 | b) **Welches Fach** hast du heute in der ersten Stunde? |
+    | 3 | a) ...essen wir unser Frühstück und **reden** mit Freunden. |
+    | 4 | b) Der Schüler meldet **sich**, denn er hat eine Frage. |
+    | 5 | c) Am Nachmittag **mache** ich meine Hausaufgaben. |
 
 ---
 
@@ -215,15 +220,15 @@ Mein Lieblingsfach ist Englisch. Ich mag Englisch, weil ich Sprachen interessant
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة |
-|--------|---------|
-| 1 | Fächer / Schulfächer (المواد الدراسية) |
-| 2 | Pause (الاستراحة) |
-| 3 | Lehrer (المعلم) |
-| 4 | Heft (الدفتر) |
-| 5 | Hausaufgaben (الواجبات المنزلية) |
+    | الجملة | الإجابة |
+    |--------|---------|
+    | 1 | Fächer / Schulfächer (المواد الدراسية) |
+    | 2 | Pause (الاستراحة) |
+    | 3 | Lehrer (المعلم) |
+    | 4 | Heft (الدفتر) |
+    | 5 | Hausaufgaben (الواجبات المنزلية) |
 
 ---
 

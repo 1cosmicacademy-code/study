@@ -14,13 +14,13 @@
 
 | German | Pronunciation | English |
 |--------|---------------|---------|
-| das Internet | [ˈɪntɐnɛت] | the internet |
+| das Internet | [ˈɪntɐnɛt] | the internet |
 | das Smartphone | [ˈsmaːʁtfoːn] | the smartphone |
 | die App | [ap] | the app |
 | der Laptop | [ˈlæptɔp] | the laptop |
-| die Website | [ˈwɛbsaɪت] | the website |
+| die Website | [ˈwɛbsaɪt] | the website |
 | der Download | [ˈdaʊnloːd] | the download |
-| das Passwort | [ˈpasvɔʁت] | the password |
+| das Passwort | [ˈpasvɔʁt] | the password |
 | der Account | [əˈkaʊnt] | the account |
 | der Bildschirm | [ˈbɪltʃɪʁm] | the screen |
 | die Tastatur | [tastaˈtuːɐ̯] | the keyboard |

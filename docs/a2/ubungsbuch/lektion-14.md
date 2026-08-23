@@ -22,38 +22,40 @@
 | 9. die Ruhe | ط. الأعمال المنزلية |
 | 10. der Lärm | ي. الضوضاء |
 
-✅ **الحل:**
-1. ج (der Mitbewohner — زميل السكن)
-2. د (die WG — السكن المشترك)
-3. أ (die Wohnung — الشقة)
-4. ه (das Zimmer — الغرفة)
-5. و (die Miete — الإيجار)
-6. ب (die Nebenkosten — النفقات الإضافية)
-7. ح (der Putzplan — جدول التنظيف)
-8. ط (die Hausarbeit — الأعمال المنزلية)
-9. ز (die Ruhe — الهدوء)
-10. ي (der Lärm — الضوضاء)
+??? success "✅ الحل"
 
-**ب. املأ الفراغ بالكلمة المناسبة:**
+    1. ج (der Mitbewohner — زميل السكن)
+    2. د (die WG — السكن المشترك)
+    3. أ (die Wohnung — الشقة)
+    4. ه (das Zimmer — الغرفة)
+    5. و (die Miete — الإيجار)
+    6. ب (die Nebenkosten — النفقات الإضافية)
+    7. ح (der Putzplan — جدول التنظيف)
+    8. ط (die Hausarbeit — الأعمال المنزلية)
+    9. ز (die Ruhe — الهدوء)
+    10. ي (der Lärm — الضوضاء)
 
-1. Ich wohne mit drei _________ (زملاء سكن) in einer WG.
-2. Wir haben einen _________ (جدول تنظيف) für die ganze Wohnung.
-3. Die _________ (الإيجار) ist 500 Euro pro Monat.
-4. Meine _________ (الغرفة) ist 20 Quadratmeter groß.
-5. Ich mag die _________ (الهدوء) am Abend.
-6. Die _________ (النفقات) sind in der Miete nicht enthalten.
-7. Jede Woche mache ich die _________ (الأعمال المنزلية).
-8. In der WG gibt es oft _________ (ضوضاء) am Wochenende.
+    **ب. املأ الفراغ بالكلمة المناسبة:**
 
-✅ **الحل:**
-1. Ich wohne mit drei **Mitbewohnern** in einer WG.
-2. Wir haben einen **Putzplan** für die ganze Wohnung.
-3. Die **Miete** ist 500 Euro pro Monat.
-4. Meine **Zimmer** ist 20 Quadratmeter groß.
-5. Ich mag die **Ruhe** am Abend.
-6. Die **Nebenkosten** sind in der Miete nicht enthalten.
-7. Jede Woche mache ich die **Hausarbeit**.
-8. In der WG gibt es oft **Lärm** am Wochenende.
+    1. Ich wohne mit drei _________ (زملاء سكن) in einer WG.
+    2. Wir haben einen _________ (جدول تنظيف) für die ganze Wohnung.
+    3. Die _________ (الإيجار) ist 500 Euro pro Monat.
+    4. Meine _________ (الغرفة) ist 20 Quadratmeter groß.
+    5. Ich mag die _________ (الهدوء) am Abend.
+    6. Die _________ (النفقات) sind in der Miete nicht enthalten.
+    7. Jede Woche mache ich die _________ (الأعمال المنزلية).
+    8. In der WG gibt es oft _________ (ضوضاء) am Wochenende.
+
+??? success "✅ الحل"
+
+    1. Ich wohne mit drei **Mitbewohnern** in einer WG.
+    2. Wir haben einen **Putzplan** für die ganze Wohnung.
+    3. Die **Miete** ist 500 Euro pro Monat.
+    4. Meine **Zimmer** ist 20 Quadratmeter groß.
+    5. Ich mag die **Ruhe** am Abend.
+    6. Die **Nebenkosten** sind in der Miete nicht enthalten.
+    7. Jede Woche mache ich die **Hausarbeit**.
+    8. In der WG gibt es oft **Lärm** am Wochenende.
 
 ---
 
@@ -73,37 +75,39 @@
 4. Er macht leise Musik, _________ (um...zu / damit) die Nachbarn nicht stören.
 5. Ich rufe meinen Mitbewohner an, _________ (um...zu / damit) er das Essen mitbringt.
 
-✅ **الحل:**
-1. Ich putze die Wohnung, **damit** sie sauber ist. (فاعل مختلف: ich → sie)
-2. Wir sparen Geld, **um** eine neue Wohnung **zu** mieten. (فاعل واحد: wir)
-3. Sie kauft einen Staubsauger, **um** die Wohnung sauber **zu** machen. (فاعل واحد: sie)
-4. Er macht leise Musik, **damit** die Nachbarn nicht stören. (فاعل مختلف: er → die Nachbarn)
-5. Ich rufe meinen Mitbewohner an, **damit** er das Essen mitbringt. (فاعل مختلف: ich → er)
+??? success "✅ الحل"
 
-**ب. اربط الجمل باستخدام "um...zu" أو "damit":**
+    1. Ich putze die Wohnung, **damit** sie sauber ist. (فاعل مختلف: ich → sie)
+    2. Wir sparen Geld, **um** eine neue Wohnung **zu** mieten. (فاعل واحد: wir)
+    3. Sie kauft einen Staubsauger, **um** die Wohnung sauber **zu** machen. (فاعل واحد: sie)
+    4. Er macht leise Musik, **damit** die Nachbarn nicht stören. (فاعل مختلف: er → die Nachbarn)
+    5. Ich rufe meinen Mitbewohner an, **damit** er das Essen mitbringt. (فاعل مختلف: ich → er)
 
-1. Ich gehe in die Stadt. (ich / einkaufen)
-2. Wir teilen uns die Kosten. (alle / sparen können)
-3. Sie räumt das Zimmer auf. (der Mitbewohner / zufrieden sein)
-4. Er macht den Putzplan. (jeder / seine Aufgaben kennen)
-5. Ich stehe früh auf. (ich / pünktlich sein)
-6. Wir kaufen einen Kühlschrank. (das Essen / frisch bleiben)
+    **ب. اربط الجمل باستخدام "um...zu" أو "damit":**
 
-✅ **الحل:**
-1. Ich gehe in die Stadt, **um einzukaufen.**
-2. Wir teilen uns die Kosten, **damit alle sparen können.**
-3. Sie räumt das Zimmer auf, **damit der Mitbewohner zufrieden ist.**
-4. Er macht den Putzplan, **damit jeder seine Aufgaben kennt.**
-5. Ich stehe früh auf, **um pünktlich zu sein.**
-6. Wir kaufen einen Kühlschrank, **damit das Essen frisch bleibt.**
+    1. Ich gehe in die Stadt. (ich / einkaufen)
+    2. Wir teilen uns die Kosten. (alle / sparen können)
+    3. Sie räumt das Zimmer auf. (der Mitbewohner / zufrieden sein)
+    4. Er macht den Putzplan. (jeder / seine Aufgaben kennen)
+    5. Ich stehe früh auf. (ich / pünktlich sein)
+    6. Wir kaufen einen Kühlschrank. (das Essen / frisch bleiben)
 
-**ج. اكتب 4 جمل من عندك تستخدم "um...zu" و"damit":**
+??? success "✅ الحل"
 
-✅ **الحل (نموذج):**
-1. Ich lerne Deutsch, **um in Deutschland zu studieren.**
-2. Wir putzen die Wohnung, **damit die WG sauber ist.**
-3. Sie kocht Abendessen, **um Geld zu sparen.**
-4. Ich mache den Putzplan, **damit jeder Bescheid weiß.**
+    1. Ich gehe in die Stadt, **um einzukaufen.**
+    2. Wir teilen uns die Kosten, **damit alle sparen können.**
+    3. Sie räumt das Zimmer auf, **damit der Mitbewohner zufrieden ist.**
+    4. Er macht den Putzplan, **damit jeder seine Aufgaben kennt.**
+    5. Ich stehe früh auf, **um pünktlich zu sein.**
+    6. Wir kaufen einen Kühlschrank, **damit das Essen frisch bleibt.**
+
+    **ج. اكتب 4 جمل من عندك تستخدم "um...zu" و"damit":**
+
+    ✅ **الحل (نموذج):**
+    1. Ich lerne Deutsch, **um in Deutschland zu studieren.**
+    2. Wir putzen die Wohnung, **damit die WG sauber ist.**
+    3. Sie kocht Abendessen, **um Geld zu sparen.**
+    4. Ich mache den Putzplan, **damit jeder Bescheid weiß.**
 
 ---
 
@@ -125,22 +129,23 @@
 4. Wer kauft das Essen?
 5. Was müssen Gäste tun?
 
-✅ **الحل:**
-1. Jeder putzt sein Zimmer **einmal pro Woche.**
-2. Die Küche wird **nach dem Kochen** geputzt.
-3. Man darf **bis 22 Uhr** Lärm machen. Nach 22 Uhr ist Ruhe.
-4. **Jeder kauft sein eigenes Essen.**
-5. Gäste müssen **vorher Bescheid sagen.**
+??? success "✅ الحل"
 
-**ب. اكتب 5 قوانين خاصة بك لسكن مشترك (بالألمانية):**
+    1. Jeder putzt sein Zimmer **einmal pro Woche.**
+    2. Die Küche wird **nach dem Kochen** geputzt.
+    3. Man darf **bis 22 Uhr** Lärm machen. Nach 22 Uhr ist Ruhe.
+    4. **Jeder kauft sein eigenes Essen.**
+    5. Gäste müssen **vorher Bescheid sagen.**
 
-✅ **الحل (نموذج):**
-**Meine WG-Regeln:**
-1. Wir putzen die Wohnung abwechselnd.
-2. Die Miete und Nebenkosten teilen wir uns.
-3. Keine laute Musik nach 23 Uhr.
-4. Im Kühlschrank hat jeder ein eigenes Fach.
-5. Wir kochen einmal pro Woche zusammen.
+    **ب. اكتب 5 قوانين خاصة بك لسكن مشترك (بالألمانية):**
+
+    ✅ **الحل (نموذج):**
+    **Meine WG-Regeln:**
+    1. Wir putzen die Wohnung abwechselnd.
+    2. Die Miete und Nebenkosten teilen wir uns.
+    3. Keine laute Musik nach 23 Uhr.
+    4. Im Kühlschrank hat jeder ein eigenes Fach.
+    5. Wir kochen einmal pro Woche zusammen.
 
 ---
 
@@ -159,31 +164,32 @@
 **Lisa:** Maximal 700 Euro _________ (شاملة) Nebenkosten.
 **Maria:** Das klingt gut! Dann suchen wir ab _________ (غداً).
 
-✅ **الحل:**
-**Lisa:** Hallo Maria! Hast du Lust, eine **WG** zu gründen?
-**Maria:** Hallo Lisa! Ja, gerne! Ich suche schon lange eine **Wohnung**.
-**Lisa:** Ich auch. Suchen wir **zusammen**!
-**Maria:** Super! **In welcher Gegend** möchtest du wohnen?
-**Lisa:** Am liebsten in der **Stadtmitte**. Dort ist alles nah.
-**Maria:** Gute Idee! Und wie groß soll die Wohnung **sein**?
-**Lisa:** Ich denke, **drei** Zimmer sind genug.
-**Maria:** Einverstanden! Und was ist mit der **Miete**?
-**Lisa:** Maximal 700 Euro **inklusive** Nebenkosten.
-**Maria:** Das klingt gut! Dann suchen wir ab **morgen**.
+??? success "✅ الحل"
 
-**ب. اكتب حواراً بين زميلي سكن يتحدثان عن تقسيم الأعمال المنزلية (8-10 جمل):**
+    **Lisa:** Hallo Maria! Hast du Lust, eine **WG** zu gründen?
+    **Maria:** Hallo Lisa! Ja, gerne! Ich suche schon lange eine **Wohnung**.
+    **Lisa:** Ich auch. Suchen wir **zusammen**!
+    **Maria:** Super! **In welcher Gegend** möchtest du wohnen?
+    **Lisa:** Am liebsten in der **Stadtmitte**. Dort ist alles nah.
+    **Maria:** Gute Idee! Und wie groß soll die Wohnung **sein**?
+    **Lisa:** Ich denke, **drei** Zimmer sind genug.
+    **Maria:** Einverstanden! Und was ist mit der **Miete**?
+    **Lisa:** Maximal 700 Euro **inklusive** Nebenkosten.
+    **Maria:** Das klingt gut! Dann suchen wir ab **morgen**.
 
-✅ **الحل (نموذج):**
-**Tom:** Hallo Anna! Wir müssen über den Putzplan sprechen.
-**Anna:** Ja, klar. Was schlägst du vor?
-**Tom:** Ich finde, wir sollten die Aufgaben fair teilen.
-**Anna:** Einverstanden. Welche Aufgaben gibt es?
-**Tom:** Es gibt Putzen, Kochen, Einkaufen und den Müll runterbringen.
-**Anna:** Okay. Ich putze gern das Bad. Magst du die Küche putzen?
-**Tom:** Ja, kein Problem. Und das Einkaufen können wir abwechselnd machen.
-**Anna:** Gute Idee! Dann kochen wir jeder zweimal pro Woche.
-**Tom:** Perfekt! Und den Müll bringe ich immer donnerstags runter.
-**Anna:** Super, dann haben wir einen Plan!
+    **ب. اكتب حواراً بين زميلي سكن يتحدثان عن تقسيم الأعمال المنزلية (8-10 جمل):**
+
+    ✅ **الحل (نموذج):**
+    **Tom:** Hallo Anna! Wir müssen über den Putzplan sprechen.
+    **Anna:** Ja, klar. Was schlägst du vor?
+    **Tom:** Ich finde, wir sollten die Aufgaben fair teilen.
+    **Anna:** Einverstanden. Welche Aufgaben gibt es?
+    **Tom:** Es gibt Putzen, Kochen, Einkaufen und den Müll runterbringen.
+    **Anna:** Okay. Ich putze gern das Bad. Magst du die Küche putzen?
+    **Tom:** Ja, kein Problem. Und das Einkaufen können wir abwechselnd machen.
+    **Anna:** Gute Idee! Dann kochen wir jeder zweimal pro Woche.
+    **Tom:** Perfekt! Und den Müll bringe ich immer donnerstags runter.
+    **Anna:** Super, dann haben wir einen Plan!
 
 ---
 
@@ -229,15 +235,15 @@ Ein idealer Mitbewohner sollte freundlich und sauber sein. Das Wichtigste ist, d
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة الصحيحة |
-|--------|----------------|
-| 1 | a) Ich lerne Deutsch, **um** in Deutschland **zu** studieren. (فاعل واحد: ich) |
-| 2 | b) Ich putze die Küche, **damit** meine Mitbewohner zufrieden sind. (فاعلان مختلفان: ich → die Mitbewohner) |
-| 3 | c) Wir haben einen **Putzplan** für die ganze Wohnung. |
-| 4 | b) Die **Nebenkosten** sind in der Miete nicht enthalten. |
-| 5 | d) Nach 22 Uhr ist **Ruhe** im Haus. |
+    | الجملة | الإجابة الصحيحة |
+    |--------|----------------|
+    | 1 | a) Ich lerne Deutsch, **um** in Deutschland **zu** studieren. (فاعل واحد: ich) |
+    | 2 | b) Ich putze die Küche, **damit** meine Mitbewohner zufrieden sind. (فاعلان مختلفان: ich → die Mitbewohner) |
+    | 3 | c) Wir haben einen **Putzplan** für die ganze Wohnung. |
+    | 4 | b) Die **Nebenkosten** sind in der Miete nicht enthalten. |
+    | 5 | d) Nach 22 Uhr ist **Ruhe** im Haus. |
 
 ---
 
@@ -257,15 +263,15 @@ Ein idealer Mitbewohner sollte freundlich und sauber sein. Das Wichtigste ist, d
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة |
-|--------|---------|
-| 1 | der Mitbewohner |
-| 2 | die Miete |
-| 3 | die Ruhe |
-| 4 | die Hausarbeit |
-| 5 | der Lärm |
+    | الجملة | الإجابة |
+    |--------|---------|
+    | 1 | der Mitbewohner |
+    | 2 | die Miete |
+    | 3 | die Ruhe |
+    | 4 | die Hausarbeit |
+    | 5 | der Lärm |
 
 ---
 
@@ -285,15 +291,15 @@ Ein idealer Mitbewohner sollte freundlich und sauber sein. Das Wichtigste ist, d
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الكلمة | المعنى |
-|--------|--------|
-| 1 | c (زميل السكن) |
-| 2 | d (النفقات الإضافية) |
-| 3 | b (جدول التنظيف) |
-| 4 | e (الهدوء) |
-| 5 | a (الضوضاء) |
+    | الكلمة | المعنى |
+    |--------|--------|
+    | 1 | c (زميل السكن) |
+    | 2 | d (النفقات الإضافية) |
+    | 3 | b (جدول التنظيف) |
+    | 4 | e (الهدوء) |
+    | 5 | a (الضوضاء) |
 
 ---
 

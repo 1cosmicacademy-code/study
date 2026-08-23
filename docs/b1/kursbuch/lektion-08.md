@@ -14,7 +14,7 @@
 
 | Deutsch | Aussprache (النطق) | المعنى |
 |---------|---------------------|--------|
-| die Gesundheit | [ɡəˈzʊnthaɪ̯ت] | الصحة |
+| die Gesundheit | [ɡəˈzʊnthaɪ̯t] | الصحة |
 | die Krankheit, -en | [ˈkʁankhaɪ̯t] | المرض |
 | die Symptome | [zʏmˈptoːmə] | الأعراض |
 | die Diagnose, -n | [diːaɡnoːzə] | التشخيص |
@@ -32,8 +32,8 @@
 | die Erkältung, -en | [ɛɐ̯ˈkɛltʊŋ] | نزلة البرد |
 | der Kopfschmerz, -en | [ˈkɔpfsˌmɛʁts] | صداع |
 | die Bauchschmerz, -en | — | ألم في المعدة |
-| die Übelkeit | [ˈyːbəlkaɪ̯ت] | الغثيان |
-| die Müdigkeit | [ˈmyːdɪɡkaɪ̯ت] | التعب / الإرهاق |
+| die Übelkeit | [ˈyːbəlkaɪ̯t] | الغثيان |
+| die Müdigkeit | [ˈmyːdɪɡkaɪ̯t] | التعب / الإرهاق |
 | sich fühlen | — | يشعر |
 | krank sein | — | مريض |
 | gesund sein | — | صحي |

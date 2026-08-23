@@ -30,7 +30,7 @@
 | der Traumjob, -s | — | الوظيفة الأحلام |
 | die Träume | — | الأحلام |
 | die Zukunft | [ˈtsʊkʊnft] | المستقبل |
-| die Vergangenheit | [fɛɐ̯ˈɡaŋənhaɪ̯ت] | الماضي |
+| die Vergangenheit | [fɛɐ̯ˈɡaŋənhaɪ̯t] | الماضي |
 | die Gegenwart | [ˈɡeːɡənvaʁt] | الحاضر |
 | der Erfolg, -e | [ɛɐ̯ˈfɔlk] | النجاح |
 | erfolgreich | [ɛɐ̯ˈfɔlʁɪç] | ناجح |

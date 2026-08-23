@@ -18,13 +18,14 @@
 
 </div>
 
-✅ **Solution:**
-1. B — `hätte`: Ich hätte gerne (polite wish)
-2. A — `sollte`: you should fill out the form before
-3. A — `davon`: Was halten Sie davon (what do you think)
-4. A — `Auskunft`: information (base form)
-5. A — `Sachbearbeiter`: case officer
-6. A — `Bearbeitungszeit`: processing time
+??? success "✅ Solution"
+
+    1. B — `hätte`: Ich hätte gerne (polite wish)
+    2. A — `sollte`: you should fill out the form before
+    3. A — `davon`: Was halten Sie davon (what do you think)
+    4. A — `Auskunft`: information (base form)
+    5. A — `Sachbearbeiter`: case officer
+    6. A — `Bearbeitungszeit`: processing time
 
 ## Exercise 2: Fill in the Blanks
 
@@ -40,12 +41,13 @@
 
 </div>
 
-✅ **Solution:**
-1. Antrag — application
-2. Gebühren — fees
-3. Formular — form
-4. Termin — appointment
-5. Urkunde — certificate
+??? success "✅ Solution"
+
+    1. Antrag — application
+    2. Gebühren — fees
+    3. Formular — form
+    4. Termin — appointment
+    5. Urkunde — certificate
 
 ## Exercise 3: Use a Polite Expression
 
@@ -59,10 +61,11 @@
 
 </div>
 
-✅ **Solution:**
-1. I would like information about my application (polite wish)
-2. Could you please reschedule my appointment? (polite request)
-3. Would it be possible that I come tomorrow? (polite question)
+??? success "✅ Solution"
+
+    1. I would like information about my application (polite wish)
+    2. Could you please reschedule my appointment? (polite request)
+    3. Would it be possible that I come tomorrow? (polite question)
 
 ## Exercise 4: Match
 
@@ -78,12 +81,13 @@
 
 </div>
 
-✅ **Solution:**
-1. b — information
-2. c — government authority
-3. a — time/appointment
-4. e — application
-5. d — fees
+??? success "✅ Solution"
+
+    1. b — information
+    2. c — government authority
+    3. a — time/appointment
+    4. e — application
+    5. d — fees
 
 ---
 

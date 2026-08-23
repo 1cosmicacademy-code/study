@@ -24,16 +24,16 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Answer |
-|----------|--------|
-| 1 | die Krankenschwester (nurse) |
-| 2 | der Ingenieur / die Ingenieurin (engineer) |
-| 3 | der Verkäufer (salesperson) |
-| 4 | der Programmierer / die Programmiererin (programmer) |
-| 5 | der Arzt (doctor) |
-| 6 | die Lehrerin (teacher) |
+    | Sentence | Answer |
+    |----------|--------|
+    | 1 | die Krankenschwester (nurse) |
+    | 2 | der Ingenieur / die Ingenieurin (engineer) |
+    | 3 | der Verkäufer (salesperson) |
+    | 4 | der Programmierer / die Programmiererin (programmer) |
+    | 5 | der Arzt (doctor) |
+    | 6 | die Lehrerin (teacher) |
 
 ---
 
@@ -53,15 +53,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Trait | Profession | Reason |
-|-------|------------|--------|
-| 1. creative | b. artist | Art requires creativity |
-| 2. helpful | c. nurse / caregiver | Care work is about helping |
-| 3. brave | a. police officer | Police work requires courage |
-| 4. patient | e. teacher | Teaching requires patience |
-| 5. organized | d. manager | Management requires organization |
+    | Trait | Profession | Reason |
+    |-------|------------|--------|
+    | 1. creative | b. artist | Art requires creativity |
+    | 2. helpful | c. nurse / caregiver | Care work is about helping |
+    | 3. brave | a. police officer | Police work requires courage |
+    | 4. patient | e. teacher | Teaching requires patience |
+    | 5. organized | d. manager | Management requires organization |
 
 ---
 
@@ -82,16 +82,16 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Answer | Rule |
-|----------|--------|------|
-| 1 | ein **neuer** Weg | Masculine Nominative (indefinite article) |
-| 2 | Die **freundliche** Kollegin | Feminine Nominative (definite article) |
-| 3 | ein **geduldiger** Lehrer | Masculine Nominative (indefinite article) |
-| 4 | einen **interessanten** Job | Masculine Accusative (indefinite article) |
-| 5 | Das **kleine** Unternehmen | Neuter Nominative (definite article) |
-| 6 | mit **motivierten** Menschen | Dative (plural) |
+    | Sentence | Answer | Rule |
+    |----------|--------|------|
+    | 1 | ein **neuer** Weg | Masculine Nominative (indefinite article) |
+    | 2 | Die **freundliche** Kollegin | Feminine Nominative (definite article) |
+    | 3 | ein **geduldiger** Lehrer | Masculine Nominative (indefinite article) |
+    | 4 | einen **interessanten** Job | Masculine Accusative (indefinite article) |
+    | 5 | Das **kleine** Unternehmen | Neuter Nominative (definite article) |
+    | 6 | mit **motivierten** Menschen | Dative (plural) |
 
 ---
 
@@ -119,27 +119,27 @@
 
 **Susanne:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-**Frau Dr. Weber:** Good day, Ms. Schmidt. So you're looking for a new challenge?
+    **Frau Dr. Weber:** Good day, Ms. Schmidt. So you're looking for a new challenge?
 
-**Susanne:** Good day, Frau Dr. Weber. Yes, I am looking for a new position.
+    **Susanne:** Good day, Frau Dr. Weber. Yes, I am looking for a new position.
 
-**Frau Dr. Weber:** What have you done so far?
+    **Frau Dr. Weber:** What have you done so far?
 
-**Susanne:** I studied economics and worked as a manager for five years.
+    **Susanne:** I studied economics and worked as a manager for five years.
 
-**Frau Dr. Weber:** What qualities do you bring?
+    **Frau Dr. Weber:** What qualities do you bring?
 
-**Susanne:** I am organized, a team player, and I learn quickly.
+    **Susanne:** I am organized, a team player, and I learn quickly.
 
-**Frau Dr. Weber:** Do you like working in a team?
+    **Frau Dr. Weber:** Do you like working in a team?
 
-**Susanne:** Yes, I have a lot of experience in project work. I enjoy that.
+    **Susanne:** Yes, I have a lot of experience in project work. I enjoy that.
 
-**Frau Dr. Weber:** Good, then we'll get back to you next week.
+    **Frau Dr. Weber:** Good, then we'll get back to you next week.
 
-**Susanne:** Thank you for the interview. Goodbye!
+    **Susanne:** Thank you for the interview. Goodbye!
 
 ---
 
