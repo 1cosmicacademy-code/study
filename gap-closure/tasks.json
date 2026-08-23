@@ -32,7 +32,7 @@
       "V": "التحقق النهائي والإغلاق",
       "DEFERRED": "بنود مؤجلة بقرار صريح (خارج النسب)"
     },
-    "last_updated": "2026-08-23 05:31"
+    "last_updated": "2026-08-23 05:34"
   },
   "tasks": [
     {
@@ -1762,8 +1762,9 @@
       "files": [],
       "defect": "استكمال تفاعلية a2/ub 04-08 (الأزواج بلا divs) — تعيين الملفات الدقيقة عند الإطلاق",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "verified",
+      "verify_cmd": null,
+      "result": "34/34 ملف ubungsbuch A2 محولة (04-20) بالنسختين، مدقق PASS، مودعة في b6312a0"
     },
     {
       "id": "p2-h-a2-2",
@@ -1771,8 +1772,9 @@
       "files": [],
       "defect": "استكمال تفاعلية a2/ub 09-13 (الأزواج بلا divs) — تعيين الملفات الدقيقة عند الإطلاق",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "verified",
+      "verify_cmd": null,
+      "result": "انظر p2-h-a2-1"
     },
     {
       "id": "p2-h-a2-3",
@@ -1780,8 +1782,9 @@
       "files": [],
       "defect": "استكمال تفاعلية a2/ub 14-20 (الأزواج بلا divs) — تعيين الملفات الدقيقة عند الإطلاق",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "verified",
+      "verify_cmd": null,
+      "result": "انظر p2-h-a2-1"
     },
     {
       "id": "p2-h-a2-4",
