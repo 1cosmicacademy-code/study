@@ -233,6 +233,92 @@ A relative clause adds information about a noun in the main clause. The relative
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "B", "A"]'>
+
+## Exercise 5: "als" or "wenn"? Choose the Correct Connector 🎯
+
+**Choose "als" or "wenn" according to the rule: one-time past event vs. repeated event:**
+
+| # | Sentence | a) | b) | c) |
+|---|----------|----|----|----|
+| 1 | ______ ich ein Kind war, hatte ich viele Spielzeuge. | Als | Wenn | Ob |
+| 2 | ______ ich Zeit habe, besuche ich meine Oma. | Als | Wenn | Ob |
+| 3 | ______ wir uns kennenlernten, waren wir 20. | Wenn | Ob | Als |
+| 4 | ______ es regnet, bleiben wir zu Hause. | Als | Wenn | Denn |
+| 5 | ______ ich 18 wurde, bekam ich den Führerschein. | Als | Wenn | Wann |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | a) **Als** ich ein Kind war, ... (one single event in the past) |
+| 2 | b) **Wenn** ich Zeit habe, ... (repeated, present tense) |
+| 3 | c) **Als** wir uns kennenlernten, ... (a specific moment in the past) |
+| 4 | b) **Wenn** es regnet, ... (a repeated habit) |
+| 5 | a) **Als** ich 18 wurde, ... (a specific moment in the past) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Spielzeug", "Geschenke", "Lieblings", "streng", "Erlebnisse|Abenteuer"]'>
+
+## Exercise 6: Fill in the Childhood and Memories Vocabulary 🖊️
+
+**Complete the sentences with the correct word from the lesson:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | In meiner Kindheit spielte ich jeden Tag mit meinem ______. | ______________ |
+| 2 | An Weihnachten bekamen wir immer viele ______. | ______________ |
+| 3 | Meine Oma kocht bis heute mein ______essen. | ______________ |
+| 4 | Der Lehrer war sehr ______, wenn wir die Hausaufgaben nicht gemacht hatten. | ______________ |
+| 5 | Die Fahrradtouren mit meinem Vater waren tolle ______. | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | Spielzeug (toy / toys) |
+| 2 | Geschenke (presents) |
+| 3 | Lieblings (favorite — connects directly to the next word!) |
+| 4 | streng (strict) |
+| 5 | Erlebnisse or Abenteuer (great experiences / adventures) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "A", "B", "E", "D"]'>
+
+## Exercise 7: Match the Memory or Wish Verb to Its Meaning 🔗
+
+**Match each verb to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. sich erinnern an | a. to dream of | |
+| 2. träumen von | b. to miss | |
+| 3. vermissen | c. to remember | |
+| 4. sich wünschen | d. to think back on | |
+| 5. zurückdenken an | e. to wish for | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | c (to remember) |
+| 2 | a (to dream of) |
+| 3 | b (to miss) |
+| 4 | e (to wish for) |
+| 5 | d (to think back on) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

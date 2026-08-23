@@ -196,6 +196,92 @@ An important difference between two verbs meaning "to know": **wissen** (to know
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "C", "A", "B", "C"]'>
+
+## Exercise 4: Konjunktiv II — Choose the Correct Form 🎯
+
+**Choose the correct Konjunktiv II form to complete each sentence:**
+
+| # | Sentence | a) | b) | c) |
+|---|----------|----|----|----|
+| 1 | Ich ______ gern einen Termin beim Arzt. | hattet | hätte | habt |
+| 2 | ______ Sie mir bitte helfen? | Konnten | Können | Könnten |
+| 3 | Das ______ sehr nett von Ihnen. | wäre | waren | wären |
+| 4 | ______ Sie das bitte noch einmal erklären? | Werden | Würden | Wollen |
+| 5 | Ich ______ fragen, wo die Apotheke ist. | will | wollten | wollte |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | b) Ich **hätte** gern einen Termin beim Arzt. (I would like an appointment with the doctor.) |
+| 2 | c) **Könnten** Sie mir bitte helfen? (Could you please help me?) |
+| 3 | a) Das **wäre** sehr nett von Ihnen. (That would be very nice of you.) |
+| 4 | b) **Würden** Sie das bitte noch einmal erklären? (Would you please explain that again?) |
+| 5 | c) Ich **wollte** fragen, wo die Apotheke ist. (I wanted to ask where the pharmacy is.) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Kopfschmerzen", "Rezept", "Apotheke", "Fieber", "erkältet|erkaeltet"]'>
+
+## Exercise 5: Fill in the Health Vocabulary 🖊️
+
+**Complete the sentences with the correct word from the lesson:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Mein Kopf tut weh — ich habe ______. | ______________ |
+| 2 | Der Arzt schreibt mir ein ______ für die Tabletten. | ______________ |
+| 3 | Ich kaufe die Medikamente in der ______. | ______________ |
+| 4 | Du hast 39 Grad — du hast ______! | ______________ |
+| 5 | Im Winter bin ich oft ______ und muss viel niesen. | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | Kopfschmerzen (headache) |
+| 2 | Rezept (prescription) |
+| 3 | Apotheke (pharmacy) |
+| 4 | Fieber (fever) |
+| 5 | erkältet (having a cold) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "A", "E", "C", "D"]'>
+
+## Exercise 6: Match the Word to Its Meaning 🔗
+
+**Match each health word to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. krank | a. doctor | |
+| 2. der Arzt | b. sick | |
+| 3. das Rezept | c. pharmacy | |
+| 4. die Apotheke | d. healthy | |
+| 5. gesund | e. prescription | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | b (sick) |
+| 2 | a (doctor) |
+| 3 | e (prescription) |
+| 4 | c (pharmacy) |
+| 5 | d (healthy) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

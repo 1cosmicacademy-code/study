@@ -223,6 +223,92 @@ Some verbs are linked to a **fixed preposition** with a specific **case** — me
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "C", "A", "B", "C"]'>
+
+## Exercise 5: Verbs with Fixed Prepositions — Choose the Correct Preposition 🎯
+
+**Choose the preposition with the correct case:**
+
+| # | Sentence | a) | b) | c) |
+|---|----------|----|----|----|
+| 1 | Ich nehme ______ Wettbewerb teil. | auf dem | am | an die |
+| 2 | Ich denke oft ______ Prüfung. | auf die | über die | an die |
+| 3 | Wir warten ______ Lehrer. | auf den | auf dem | an dem |
+| 4 | Fragt er ______ Hausaufgabe? | nach dem | nach der | für die |
+| 5 | Sie interessiert sich ______ Geschichte. | an | auf | für |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | b) teilnehmen **an** + Dative → **am** Wettbewerb |
+| 2 | c) denken **an** + Accusative → **an die** Prüfung |
+| 3 | a) warten **auf** + Accusative → **auf den** Lehrer |
+| 4 | b) fragen **nach** + Dative → **nach der** Hausaufgabe |
+| 5 | c) sich interessieren **für** + Accusative → **für** Geschichte |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["erklärt", "wiederholen", "bestehen", "verstehe", "fragt"]'>
+
+## Exercise 6: Fill in the School Verbs 🖊️
+
+**Conjugate the appropriate verb and complete the sentence:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Der Lehrer ______ die Aufgabe an der Tafel. (to explain / er) | ______________ |
+| 2 | Die Schüler ______ die Vokabeln jeden Tag. (to review / sie plural) | ______________ |
+| 3 | Tom hat viel gelernt — er wird die Prüfung ______. (to pass) | ______________ |
+| 4 | Ich ______ die Frage nicht. (to understand / ich) | ______________ |
+| 5 | Anna ______ den Lehrer. (to ask / sie singular) | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | erklärt (er erklärt — he explains) |
+| 2 | wiederholen (sie wiederholen — they review) |
+| 3 | bestehen (die Prüfung bestehen — to pass the exam) |
+| 4 | verstehe (ich verstehe nicht — I don't understand) |
+| 5 | fragt (sie fragt — she asks) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "D", "B", "A", "E"]'>
+
+## Exercise 7: Match the Compound Noun to Its Meaning 🔗
+
+**Match each compound noun to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. das Klassenzimmer | a. school report card | |
+| 2. die Hausaufgabe | b. timetable | |
+| 3. der Stundenplan | c. classroom | |
+| 4. das Schulzeugnis | d. homework | |
+| 5. das Lehrbuch | e. textbook | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | c (classroom) |
+| 2 | d (homework) |
+| 3 | b (timetable) |
+| 4 | a (school report card) |
+| 5 | e (textbook) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

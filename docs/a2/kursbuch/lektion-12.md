@@ -223,6 +223,92 @@ Welches Fach passt zu welchem Verb؟
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "C", "A", "B", "C"]'>
+
+## التمرين 5: أفعال بحروف جر مثبتة — اختر حرف الجر الصحيح 🎯
+
+**اختر حرف الجر مع الحالة الصحيحة:**
+
+| # | الجملة | a) | b) | c) |
+|---|--------|----|----|----|
+| 1 | Ich nehme ______ Wettbewerb teil. | auf dem | am | an die |
+| 2 | Ich denke oft ______ Prüfung. | auf die | über die | an die |
+| 3 | Wir warten ______ Lehrer. | auf den | auf dem | an dem |
+| 4 | Fragt er ______ Hausaufgabe? | nach dem | nach der | für die |
+| 5 | Sie interessiert sich ______ Geschichte. | an | auf | für |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | b) teilnehmen **an** + Dativ → **am** Wettbewerb |
+| 2 | c) denken **an** + Akkusativ → **an die** Prüfung |
+| 3 | a) warten **auf** + Akkusativ → **auf den** Lehrer |
+| 4 | b) fragen **nach** + Dativ → **nach der** Hausaufgabe |
+| 5 | c) sich interessieren **für** + Akkusativ → **für** Geschichte |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["erklärt", "wiederholen", "bestehen", "verstehe", "fragt"]'>
+
+## التمرين 6: املأ الفراغ بأفعال المدرسة 🖊️
+
+**صرف الفعل المناسب وأكمل الجملة:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Der Lehrer ______ die Aufgabe an der Tafel. (يشرح / er) | ______________ |
+| 2 | Die Schüler ______ die Vokabeln jeden Tag. (يراجعون / sie جمع) | ______________ |
+| 3 | Tom hat viel gelernt — er wird die Prüfung ______. (ينجح) | ______________ |
+| 4 | Ich ______ die Frage nicht. (لا أفهم / ich) | ______________ |
+| 5 | Anna ______ den Lehrer. (تسأل / sie مفرد) | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | erklärt (er erklärt — يشرح) |
+| 2 | wiederholen (sie wiederholen — يراجعون) |
+| 3 | bestehen (die Prüfung bestehen — ينجح في الامتحان) |
+| 4 | verstehe (ich verstehe nicht — لا أفهم) |
+| 5 | fragt (sie fragt — تسأل) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "D", "B", "A", "E"]'>
+
+## التمرين 7: طابق الكلمة المركبة مع معناها 🔗
+
+**صل كل كلمة مركبة بمعناها الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. das Klassenzimmer | a. شهادة المدرسة | |
+| 2. die Hausaufgabe | b. جدول الحصص | |
+| 3. der Stundenplan | c. غرفة الصف | |
+| 4. das Schulzeugnis | d. الواجب المنزلي | |
+| 5. das Lehrbuch | e. الكتاب الدراسي | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | c (غرفة الصف) |
+| 2 | d (الواجب المنزلي) |
+| 3 | b (جدول الحصص) |
+| 4 | a (شهادة المدرسة) |
+| 5 | e (الكتاب الدراسي) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

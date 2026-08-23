@@ -220,6 +220,92 @@ ich las**se** — du lä**sst** — er/sie/es lä**sst** — wir las**sen** — 
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "B", "C"]'>
+
+## التمرين 4: الأمر مع الأفعال القوية — اختر الصيغة الصحيحة 🎯
+
+**اختر صيغة الأمر الصحيحة (du-Imperativ) للأفعال القوية:**
+
+| # | الجملة | a) | b) | c) |
+|---|--------|----|----|----|
+| 1 | ______ mehr Obst und Gemüse! (essen) | Iss | Esse | Isst |
+| 2 | ______ mir das Rezept! (geben) | Geb | Gib | Gibst |
+| 3 | ______ schneller! (laufen) | Läuf | Läuft | Lauf |
+| 4 | ______ 200 g Vollkornmehl! (nehmen) | Nehm | Nimm | Nimmst |
+| 5 | ______ dir das Training an! (sehen) | Siehst | Seh | Sieh |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | a) **Iss** mehr Obst und Gemüse! (من essen — بدون -st وبدون Umlaut) |
+| 2 | b) **Gib** mir das Rezept! (من geben — تغيير الصوت e←i) |
+| 3 | c) **Lauf** schneller! (من laufen — لا Umlaut في الأمر!) |
+| 4 | b) **Nimm** 200 g Vollkornmehl! (من nehmen — تغيير الصوت e←i) |
+| 5 | c) **Sieh** dir das Training an! (من sehen — تغيير الصوت e←ie) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Obst", "Gemüse", "Joghurt|Quark", "Fisch", "Milch"]'>
+
+## التمرين 5: املأ الفراغ بمفردات الطعام الصحي 🖊️
+
+**أكمل الجمل بالكلمة المناسبة من الدرس:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | ______ wie Äpfel und Birnen ist gesund. | ______________ |
+| 2 | Karotten und Spinat sind ______. | ______________ |
+| 3 | Zum Frühstück esse ich ______ mit Honig. | ______________ |
+| 4 | Am Abend braten wir den ______ in der Pfanne. | ______________ |
+| 5 | Für die Pfannkuchen brauchen wir Mehl, Eier und ______. | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | Obst (الفواكه) |
+| 2 | Gemüse (الخضروات) |
+| 3 | Joghurt أو Quark (الزبادي / الجبن القريش) |
+| 4 | Fisch (السمك) |
+| 5 | Milch (الحليب) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "A", "D", "C", "E"]'>
+
+## التمرين 6: طابق الفعل الرياضي بمعناه 🔗
+
+**صل كل فعل رياضي بمعناه الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. klettern | a. يركض | |
+| 2. joggen | b. يتسلق | |
+| 3. trainieren | c. يتنزه في الطبيعة | |
+| 4. wandern | d. يتدرب | |
+| 5. schwimmen | e. يسبح | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | b (يتسلق) |
+| 2 | a (يركض) |
+| 3 | d (يتدرب) |
+| 4 | c (يتنزه في الطبيعة) |
+| 5 | e (يسبح) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

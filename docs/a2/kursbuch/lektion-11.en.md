@@ -186,6 +186,92 @@ When a noun is preceded by an indefinite article (**ein/eine**) or by **keine**,
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "C", "A", "C"]'>
+
+## Exercise 5: Adjectives Before Nouns with ein/eine — Choose the Correct Ending 🎯
+
+**Choose the correct adjective form with the indefinite article:**
+
+| # | Sentence | a) | b) | c) |
+|---|----------|----|----|----|
+| 1 | Das ist ______ Podcast. (interessant) | ein interessantes | ein interessanter | einen interessanter |
+| 2 | Ich sehe heute ______ Film. (neu) | einen neuen | ein neuer | eine neuen |
+| 3 | Wir hören ______ Sendung. (kurz) | eine kurzer | einen kurze | eine kurze |
+| 4 | Hast du ______ Buch? (gut) | ein gutes | einen gutes | ein guter |
+| 5 | Wir lesen ______ Zeitungen. (alt / keine) | keine alter | keinen alten | keine alten |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | b) Das ist ein **interessanter** Podcast. (Nominativ maskulin) |
+| 2 | a) Ich sehe heute **einen neuen** Film. (Akkusativ maskulin — the important exception) |
+| 3 | c) Wir hören **eine kurze** Sendung. (feminine) |
+| 4 | a) Hast du **ein gutes** Buch? (neuter) |
+| 5 | c) Wir lesen **keine alten** Zeitungen. (plural) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["sehe", "liest", "hören|horen", "lädt|laedt", "teile"]'>
+
+## Exercise 6: Fill in the Media Verbs 🖊️
+
+**Conjugate the verb in brackets and complete the sentence:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Ich ______ jeden Abend fern. (fernsehen / ich) | ______________ |
+| 2 | Er ______ viele Beiträge im Internet. (lesen / er) | ______________ |
+| 3 | Wir ______ gern Podcasts. (hören / wir) | ______________ |
+| 4 | Sie ______ die App auf ihr Handy. (herunterladen / sie singular) | ______________ |
+| 5 | Ich ______ das Video mit meinen Freunden. (teilen / ich) | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | sehe (ich sehe fern — I watch TV) |
+| 2 | liest (er liest — he reads) |
+| 3 | hören (wir hören — we listen) |
+| 4 | lädt (sie lädt herunter — she downloads) |
+| 5 | teile (ich teile — I share) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "E", "D", "C", "A"]'>
+
+## Exercise 7: Match the Weather Word to Its Meaning 🔗
+
+**Match each weather word to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. der Schnee | a. cloudy | |
+| 2. die Wolke | b. snow | |
+| 3. regnerisch | c. the sun | |
+| 4. die Sonne | d. rainy | |
+| 5. bewölkt | e. the cloud | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | b (snow) |
+| 2 | e (the cloud) |
+| 3 | d (rainy) |
+| 4 | c (the sun) |
+| 5 | a (cloudy) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

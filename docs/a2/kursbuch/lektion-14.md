@@ -229,6 +229,92 @@ Verbinde:
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "B", "C"]'>
+
+## التمرين 5: جمل الغرض مع "um...zu" و"damit" — اختر الأداة الصحيحة 🎯
+
+**اختر أداة الربط الصحيحة لإكمال جملة الغرض:**
+
+| # | الجملة | a) | b) | c) |
+|---|--------|----|----|----|
+| 1 | Ich mache einen Putzplan, ______ die Wohnung sauber zu halten. | um | damit | obwohl |
+| 2 | Wir öffnen die Fenster, ______ frische Luft hereinkommt. | um | damit | denn |
+| 3 | Ich gehe früh ins Bett, ______ fit zu sein. | damit | wenn | um |
+| 4 | Ahmed schreibt einen Einkaufszettel, ______ nichts zu vergessen. | damit | um | dass |
+| 5 | Ich flüstere nach 22 Uhr, ______ die Mitbewohner schlafen können. | dass | ob | damit |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | a) Ich mache einen Putzplan, **um** die Wohnung sauber zu halten. |
+| 2 | b) Wir öffnen die Fenster, **damit** frische Luft hereinkommt. |
+| 3 | c) Ich gehe früh ins Bett, **um** fit zu sein. |
+| 4 | b) Ahmed schreibt einen Einkaufszettel, **um** nichts zu vergessen. |
+| 5 | c) Ich flüstere nach 22 Uhr, **damit** die Mitbewohner schlafen können. |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Wäsche", "Geschirr", "Zimmer", "Boden", "Blumen"]'>
+
+## التمرين 6: املأ الفراغ بمفردات الأعمال المنزلية 🖊️
+
+**أكمل الجمل بالكلمة المناسبة من الدرس:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Am Samstag wasche ich die ______. | ______________ |
+| 2 | Nach dem Essen spüle ich das ______. | ______________ |
+| 3 | Jeden Morgen räume ich mein ______ auf. | ______________ |
+| 4 | Wir wischen den ______ im Flur. | ______________ |
+| 5 | Meine Schwester gießt die ______ auf dem Balkon. | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | Wäsche (الملابس) |
+| 2 | Geschirr (الأطباق) |
+| 3 | Zimmer (الغرفة) |
+| 4 | Boden (الأرض) |
+| 5 | Blumen (الزهور) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "A", "B", "E", "D"]'>
+
+## التمرين 7: طابق العمل المنزلي بمعناه 🔗
+
+**صل كل عمل منزلي بمعناه الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. staubsaugen | a. يغسل الملابس | |
+| 2. die Wäsche waschen | b. يجهّز الطاولة | |
+| 3. den Tisch decken | c. يكنس / يشفط الغبار | |
+| 4. der Putzplan | d. ينظف الحمام | |
+| 5. Blumen gießen | e. جدول التنظيف | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | c (يكنس / يشفط الغبار) |
+| 2 | a (يغسل الملابس) |
+| 3 | b (يجهّز الطاولة) |
+| 4 | e (جدول التنظيف) |
+| 5 | d (ينظف الحمام) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

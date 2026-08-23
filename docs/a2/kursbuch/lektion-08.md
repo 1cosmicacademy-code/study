@@ -191,6 +191,92 @@
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "C", "B", "C"]'>
+
+## التمرين 4: sollen أم müssen؟ — اختر الفعل الصحيح 🎯
+
+**اختر الصيغة الصحيحة حسب السياق بين القوسين:**
+
+| # | الجملة | a) | b) | c) |
+|---|--------|----|----|----|
+| 1 | Du ______ mehr Gemüse essen. (نصيحة) | musst | solltest | müsst |
+| 2 | Wir ______ um 8 Uhr im Büro sein. (إلزام من المدير) | müssen | sollten | sollt |
+| 3 | Ihr ______ vorsichtig sein. (نصيحة للجماعة) | müsst | müssen | solltet |
+| 4 | Du ______ deine Hausaufgaben machen! (أمر) | solltest | musst | sollte |
+| 5 | Ich ______ den Helm tragen. (تعليمات السلامة) | sollst | müssen | soll |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | b) Du **solltest** mehr Gemüse essen. (نصيحة ودّية) |
+| 2 | a) Wir **müssen** um 8 Uhr im Büro sein. (إلزام) |
+| 3 | c) Ihr **solltet** vorsichtig sein. (نصيحة للجماعة) |
+| 4 | b) Du **musst** deine Hausaufgaben machen! (إلزام قوي) |
+| 5 | c) Ich **soll** den Helm tragen. (من المفترض) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Tragen|tragen", "Unfälle|Unfaelle", "Notausgang", "dich", "uns"]'>
+
+## التمرين 5: املأ الفراغ بمفردات السلامة 🖊️
+
+**أكمل الجمل بالكلمة المناسبة من مفردات الدرس:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | ______ Sie immer einen Helm! | ______________ |
+| 2 | Melden Sie ______ sofort! | ______________ |
+| 3 | Verlassen Sie das Gebäude durch den ______! | ______________ |
+| 4 | Vorsicht! Sonst verletzt du ______! | ______________ |
+| 5 | Nach der Arbeit entspannen wir ______. | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | Tragen (ارتدِ — صيغة الأمر مع Sie) |
+| 2 | Unfälle (الحوادث) |
+| 3 | Notausgang (مخرج الطوارئ) |
+| 4 | dich (ضمير انعكاسي مع du) |
+| 5 | uns (ضمير انعكاسي مع wir) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "C", "A", "E", "D"]'>
+
+## التمرين 6: طابق كلمة السلامة مع معناها 🔗
+
+**صل كل كلمة سلامة بمعناها الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. die Gefahr | a. مخرج الطوارئ | |
+| 2. der Helm | b. الخطر | |
+| 3. der Notausgang | c. خوذة | |
+| 4. der Feuerlöscher | d. تحذير | |
+| 5. die Warnung | e. مطفأة الحريق | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | b (الخطر) |
+| 2 | c (خوذة) |
+| 3 | a (مخرج الطوارئ) |
+| 4 | e (مطفأة الحريق) |
+| 5 | d (تحذير) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

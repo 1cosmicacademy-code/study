@@ -225,6 +225,92 @@
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "C", "A", "B", "A"]'>
+
+## التمرين 5: Komparativ أو Superlativ؟ — اختر الشكل الصحيح 🎯
+
+**اختر شكل الصفة الصحيح لإكمال الجملة:**
+
+| # | الجملة | a) | b) | c) |
+|---|--------|----|----|----|
+| 1 | Der Zug ist ______ als das Auto. | am schnellsten | schneller | der schnellste |
+| 2 | Mein Koffer ist ______ von allen. | schwerer als | der schwerste | am schwersten |
+| 3 | Diese Jacke gefällt mir ______ als die blaue. | besser | am besten | gute |
+| 4 | Dieses Haus ist ______ in der Straße. | größeren | am größten | größer |
+| 5 | Ich trinke ______ Tee als Kaffee. | lieber | am liebsten | liebst |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | b) Der Zug ist **schneller** als das Auto. (مقارنة بين شيئين + als) |
+| 2 | c) Mein Koffer ist **am schwersten** von allen. (تفضيل + von allen) |
+| 3 | a) Diese Jacke gefällt mir **besser** als die blaue. (gut → besser) |
+| 4 | b) Dieses Haus ist **am größten** in der Straße. (تفضيل + am) |
+| 5 | a) Ich trinke **lieber** Tee als Kaffee. (gern → lieber) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["billiger", "am höchsten|am hoechsten", "teurer", "älter|aelter", "aus"]'>
+
+## التمرين 6: صغ المقارن أو التفضيل 🖊️
+
+**أكمل الجمل بالشكل الصحيح للصفة بين القوسين:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Diese Tasche ist ______ (billig) als die andere. | ______________ |
+| 2 | Der Fernsehturm ist ______ (hoch). (Superlativ) | ______________ |
+| 3 | Ein Ring aus Gold ist ______ (teuer) als ein Ring aus Silber. | ______________ |
+| 4 | Meine Oma ist ______ (alt) als mein Opa. | ______________ |
+| 5 | Eine Flasche ______ Plastik kostet wenig. | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | billiger (أرخص) |
+| 2 | am höchsten (الأعلى) |
+| 3 | teurer (أغلى) |
+| 4 | älter (أكبر سناً) |
+| 5 | aus (من — بمعنى المادة) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "E", "D", "B", "A"]'>
+
+## التمرين 7: طابق الصفة بمقارنها 🔗
+
+**صل كل صفة (Positiv) بمقارنها (Komparativ) الصحيح:**
+
+| Positiv | Komparativ | ربط |
+|---------|-----------|:---:|
+| 1. jung | a. näher | |
+| 2. teuer | b. besser | |
+| 3. langsam | c. jünger | |
+| 4. gut | d. langsamer | |
+| 5. nah | e. teurer | |
+
+</div>
+
+✅ **الحل:**
+
+| الصفة | المقارن |
+|-------|---------|
+| 1 | c (jünger) |
+| 2 | e (teurer) |
+| 3 | d (langsamer) |
+| 4 | b (besser) |
+| 5 | a (näher) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

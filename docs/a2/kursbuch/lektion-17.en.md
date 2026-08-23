@@ -185,6 +185,92 @@ The superlative form before a noun takes a definite article and declines like an
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "A", "C"]'>
+
+## Exercise 4: Adjective Declension — Choose the Correct Ending 🎯
+
+**Choose the correctly declined adjective according to case and gender:**
+
+| # | Sentence | a) | b) | c) |
+|---|----------|----|----|----|
+| 1 | Ich suche eine ______ Tasche. (blau) | blaue | blauer | blaues |
+| 2 | Das ist ein ______ Geschenk. (praktisch) | praktischer | praktisches | praktische |
+| 3 | Mit dem ______ Auto fahre ich nicht. (alt) | alter | altes | alten |
+| 4 | Der ______ Verkäufer hilft mir. (freundlich) | freundliche | freundlicher | freundliches |
+| 5 | Ich kaufe einen ______ Pullover. (warm) | warmer | warmes | warmen |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | a) eine **blaue** Tasche. (die Tasche — Accusative feminine with indefinite article → -e) |
+| 2 | b) ein **praktisches** Geschenk. (das Geschenk — Nominative neuter with indefinite article → -es) |
+| 3 | c) mit dem **alten** Auto. (das Auto — Dative → always -en!) |
+| 4 | a) der **freundliche** Verkäufer. (der Verkäufer — Nominative masculine with definite article → -e) |
+| 5 | c) einen **warmen** Pullover. (der Pullover — Accusative masculine with indefinite article → -en) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["bequem", "billig", "teuer", "Größe", "Farbe"]'>
+
+## Exercise 5: Fill in the Product Description Vocabulary 🖊️
+
+**Complete the sentences with the correct word from the lesson:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Diese Schuhe sind sehr ______, ich kann den ganzen Tag darin laufen. | ______________ |
+| 2 | Der Pullover im Sonderangebot kostet nur 10 Euro — er ist wirklich ______. | ______________ |
+| 3 | Eine Tasche aus echtem Leder ist meistens ziemlich ______. | ______________ |
+| 4 | Die Jacke passt nicht, ich brauche eine andere ______. | ______________ |
+| 5 | Blau gefällt mir nicht, haben Sie diese Jacke auch in einer anderen ______? | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | bequem (comfortable) |
+| 2 | billig (cheap) |
+| 3 | teuer (expensive) |
+| 4 | Größe (size) |
+| 5 | Farbe (color) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["D", "C", "E", "A", "B"]'>
+
+## Exercise 6: Match Each Adjective to Its Opposite 🔗
+
+**Match each adjective to its opposite from the lesson vocabulary:**
+
+| Deutsch | Opposite | Match |
+|---------|----------|:-----:|
+| 1. groß | a. schmal | |
+| 2. lang | b. alt | |
+| 3. teuer | c. kurz | |
+| 4. breit | d. klein | |
+| 5. neu | e. billig | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Opposite |
+|------|----------|
+| 1 | d (klein — small) |
+| 2 | c (kurz — short) |
+| 3 | e (billig — cheap) |
+| 4 | a (schmal — narrow) |
+| 5 | b (alt — old) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

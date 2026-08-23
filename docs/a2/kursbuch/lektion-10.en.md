@@ -211,6 +211,92 @@ When we turn a yes/no question into an indirect question, we need the word **ob*
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "B", "A"]'>
+
+## Exercise 5: Präteritum of Modal Verbs — Choose the Correct Form 🎯
+
+**Choose the correct Präteritum (simple past) form:**
+
+| # | Sentence | a) | b) | c) |
+|---|----------|----|----|----|
+| 1 | Ich ______ gestern nicht kommen. (können) | konnte | kann | konntest |
+| 2 | Er ______ früh aufstehen. (müssen) | müssen | musste | mussten |
+| 3 | Wir ______ ins Kino gehen. (wollen) | wollte | wolltet | wollten |
+| 4 | Sie ______ nicht rauchen. (dürfen) | darf | durfte | durften |
+| 5 | Du ______ deine Hausaufgaben machen. (sollen) | solltest | sollst | sollten |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | a) Ich **konnte** gestern nicht kommen. (I couldn't come yesterday.) |
+| 2 | b) Er **musste** früh aufstehen. (He had to get up early.) |
+| 3 | c) Wir **wollten** ins Kino gehen. (We wanted to go to the cinema.) |
+| 4 | b) Sie **durfte** nicht rauchen. (She wasn't allowed to smoke.) |
+| 5 | a) Du **solltest** deine Hausaufgaben machen. (You were supposed to do your homework.) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["geradeaus", "ab", "gegenüber", "über", "Ecke"]'>
+
+## Exercise 6: Fill in the Direction Words 🖊️
+
+**Complete the sentences with the correct word from the lesson:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Gehen Sie ______ bis zur Ampel. (straight ahead) | ______________ |
+| 2 | Biegen Sie an der Kreuzung links ______! | ______________ |
+| 3 | Das Rathaus ist ______ vom Park. (opposite) | ______________ |
+| 4 | Fahren Sie ______ die Brücke. (across / over) | ______________ |
+| 5 | Die Bushaltestelle ist um die ______. (corner) | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | geradeaus (straight ahead) |
+| 2 | ab (links abbiegen — separable verb) |
+| 3 | gegenüber (opposite) |
+| 4 | über (across — with Akkusativ) |
+| 5 | Ecke (corner) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "A", "B", "E", "D"]'>
+
+## Exercise 7: Match the City Place to Its Meaning 🔗
+
+**Match each city place to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. das Rathaus | a. hospital | |
+| 2. das Krankenhaus | b. bridge | |
+| 3. die Brücke | c. town hall | |
+| 4. die Ampel | d. square | |
+| 5. der Platz | e. traffic light | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | c (town hall) |
+| 2 | a (hospital) |
+| 3 | b (bridge) |
+| 4 | e (traffic light) |
+| 5 | d (square) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

@@ -186,6 +186,92 @@ Bilde indirekte Fragen mit "ob":
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "C", "A", "C"]'>
+
+## التمرين 5: الصفة قبل الاسم مع ein/eine — اختر النهاية الصحيحة 🎯
+
+**اختر الشكل الصحيح للصفة مع أداة النكرة:**
+
+| # | الجملة | a) | b) | c) |
+|---|--------|----|----|----|
+| 1 | Das ist ______ Podcast. (interessant) | ein interessantes | ein interessanter | einen interessanter |
+| 2 | Ich sehe heute ______ Film. (neu) | einen neuen | ein neuer | eine neuen |
+| 3 | Wir hören ______ Sendung. (kurz) | eine kurzer | einen kurze | eine kurze |
+| 4 | Hast du ______ Buch? (gut) | ein gutes | einen gutes | ein guter |
+| 5 | Wir lesen ______ Zeitungen. (alt / keine) | keine alter | keinen alten | keine alten |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | b) Das ist ein **interessanter** Podcast. (Nominativ maskulin) |
+| 2 | a) Ich sehe heute **einen neuen** Film. (Akkusativ maskulin — الاستثناء المهم) |
+| 3 | c) Wir hören **eine kurze** Sendung. (feminin) |
+| 4 | a) Hast du **ein gutes** Buch? (Neutrum) |
+| 5 | c) Wir lesen **keine alten** Zeitungen. (Plural) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["sehe", "liest", "hören|horen", "lädt|laedt", "teile"]'>
+
+## التمرين 6: املأ الفراغ بأفعال الإعلام 🖊️
+
+**صرف الفعل بين القوسين وأكمل الجملة:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich ______ jeden Abend fern. (fernsehen / ich) | ______________ |
+| 2 | Er ______ viele Beiträge im Internet. (lesen / er) | ______________ |
+| 3 | Wir ______ gern Podcasts. (hören / wir) | ______________ |
+| 4 | Sie ______ die App auf ihr Handy. (herunterladen / sie مفرد) | ______________ |
+| 5 | Ich ______ das Video mit meinen Freunden. (teilen / ich) | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | sehe (ich sehe fern — أشاهد التلفاز) |
+| 2 | liest (er liest — يقرأ) |
+| 3 | hören (wir hören — نستمع) |
+| 4 | lädt (sie lädt herunter — تُحمّل) |
+| 5 | teile (ich teile — أشارك) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "E", "D", "C", "A"]'>
+
+## التمرين 7: طابق كلمة الطقس مع معناها 🔗
+
+**صل كل كلمة طقس بمعناها الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. der Schnee | a. غائم | |
+| 2. die Wolke | b. الثلج | |
+| 3. regnerisch | c. الشمس | |
+| 4. die Sonne | d. ممطر | |
+| 5. bewölkt | e. السحابة | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | b (الثلج) |
+| 2 | e (السحابة) |
+| 3 | d (ممطر) |
+| 4 | c (الشمس) |
+| 5 | a (غائم) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">
