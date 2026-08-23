@@ -179,6 +179,50 @@ Which subject matches which verb?
 
 ---
 
+## 6. 📝 Komposita: Nomen + Nomen — Compound Nouns (Noun + Noun)
+
+A compound noun (Kompositum) is formed from two or more words written **as one word**. The golden rule: **the gender of the compound = the gender of the last part**.
+
+| Compound | Made of | English |
+|----------|---------|---------|
+| das Schulzeugnis | die Schule + das Zeugnis | school report card |
+| der Elternabend | die Eltern + der Abend | parents' evening |
+| das Klassenzimmer | die Klasse + das Zimmer | classroom |
+| der Wortschatz | das Wort + der Schatz | vocabulary ("word treasure") |
+| die Schulbank | die Schule + die Bank | school desk |
+
+> 💡 **Tip:** Look at words you already know from this lesson: **Hausaufgabe** = das Haus + die Aufgabe, **Stundenplan** = die Stunde + (n) + der Plan, and **Lehrbuch** = der Lehrer + das Buch. The gender always comes from the last part!
+
+<div class="grammar-links">
+
+<a href="/grammatik/komposita/" class="grammar-btn">🔤 Compound Nouns (Komposita) in German</a>
+
+</div>
+
+---
+
+## 7. 📝 Verben mit festen Präpositionen — Verbs with Fixed Prepositions
+
+Some verbs are linked to a **fixed preposition** with a specific **case** — memorize them together as one pair:
+
+| Verb + Preposition | Case | Example | English |
+|--------------------|------|---------|---------|
+| **teilnehmen an** | Dative | Ich nehme **am** Wettbewerb **teil**. | to take part in |
+| **denken an** | Accusative | Ich denke oft **an die** Prüfung. | to think about/of |
+| **warten auf** | Accusative | Wir warten **auf den** Lehrer. | to wait for |
+| **fragen nach** | Dative | Fragt er **nach der** Hausaufgabe? | to ask about |
+| **sich interessieren für** | Accusative | Sie interessiert **sich für** Geschichte. | to be interested in |
+
+> ⚠️ **Note:** The preposition here is not optional and not translated word-for-word — it is **denken an** (to think about), not *denken über*. Learn each verb together with its preposition and case from the start.
+
+<div class="grammar-links">
+
+<a href="/grammatik/verben-mit-praepositionen/" class="grammar-btn">🔤 Verbs with Prepositions (Verben mit Präpositionen)</a>
+
+</div>
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

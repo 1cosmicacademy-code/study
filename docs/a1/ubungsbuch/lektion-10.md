@@ -37,17 +37,6 @@
 
 **صرف فعل **fahren** بين قوسين بشكل صحيح:**
 
-| # | الجملة | التصريف الصحيح |
-|---|--------|---------------|
-| 1 | Ich ___________ mit dem Bus. (fahren) | **______________** |
-| 2 | Du ___________ mit der Bahn. (fahren) | **______________** |
-| 3 | Er ___________ mit dem Auto. (fahren) | **______________** |
-| 4 | Wir ___________ mit dem Zug. (fahren) | **______________** |
-| 5 | Ihr ___________ mit dem Taxi. (fahren) | **______________** |
-| 6 | Sie (they) ___________ mit der U-Bahn. (fahren) | **______________** |
-| 7 | ___________ du mit dem Fahrrad? (fahren) | **______________** |
-| 8 | Meine Mutter ___________ mit dem Bus zur Arbeit. (fahren) | **______________** |
-
 <div class="exercise" markdown="1" data-answers='["fahre","fährst","fährt","fahren","fahrt","fahren","Fährst","fährt"]'>
 
 | # | الجملة | التصريف الصحيح |
@@ -212,7 +201,7 @@
 | 6 | Das kostet 35 Euro. | |
 | 7 | Und wie lange dauert die Fahrt? | |
 
-</div> |
+</div>
 
 ---
 

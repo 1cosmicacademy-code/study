@@ -112,11 +112,11 @@
 |:-:|---------|:-------:|
 | 37 | [Komposita](komposita.md) | A2 |
 | 38 | [Wortbildung](wortbildung.md) | A2–B1 |
-| 39 | [Negationswörter](negationswoerter.md) | A2 |
-| 40 | [Partikeln](partikeln.md) | B1 |
+| 39 | [Negationswörter](negationswoerter.md) | B1 |
+| 40 | [Partikeln](partikeln.md) | A2 |
 | 41 | [Adverbien](adverbien.md) | A2 |
 | 42 | [Temporal- und Lokalangaben](temporal-lokal-angaben.md) | A2 |
-| 43 | [Lokale Adverbien](lokale-adverbien.md) | A2 |
+| 43 | [Lokale Adverbien](lokale-adverbien.md) | B1 |
 
 ---
 
@@ -131,7 +131,7 @@
 | 46 | [Trennbar und untrennbar](trennbar-untrennbar.md) | A2 |
 | 47 | [Zusammengesetzte Verben](zusammengesetzte-verben.md) | A2 |
 | 48 | [Indirekte Fragen](indirekte-fragen.md) | A2 |
-| 49 | [Futur I](futur-i.md) | A2 |
+| 49 | [Futur I](futur-i.md) | B1 |
 | 50 | [Wortstellung (erweitert)](wortstellung-erweitert.md) | A2 |
 | 51 | [Kausal- und Konzessivsätze](kausal-konzessivsatze.md) | A2 |
 | 52 | [Relativsätze](relativsatze.md) | A2–B1 |

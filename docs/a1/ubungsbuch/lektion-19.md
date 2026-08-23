@@ -2,7 +2,7 @@
 
 ## 🧩 تمارين الدرس 19 — السفر في ألمانيا
 
-[🔙 العودة إلى المستوى A1](../index.md) | [📕 العودة إلى الدرس](lektion-19.md)
+[🔙 العودة إلى المستوى A1](../index.md) | [📕 العودة إلى الدرس](../kursbuch/lektion-19.md)
 
 ---
 
@@ -66,22 +66,23 @@
 
 </div>
 
-<div class="exercise" markdown="1" data-answers='["mit dem Zug", "Wo", "fliegen", "Wann", "nehme", "möchte", "links", "fahren mit dem Auto"]'>
+<!-- exercise-fixer: كان التمرين نصياً بإجابات شظايا ("mit dem Zug"، "Wo") لا يقبلها المقارن النصي — حُوّل إلى اختيار من متعدد -->
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A","A","B","C","A","B","C","A"]'>
 
-## 🏆 التمرين 4: ترجم إلى الألمانية
+## 🏆 التمرين 4: اختر الترجمة الصحيحة
 
-**ترجم الجمل التالية إلى الألمانية:**
+**اختر الجملة الألمانية الصحيحة التي تطابق المعنى العربي:**
 
-| # | العربية | الألمانية |
-|---|---------|-----------|
-| 1 | أريد أن أذهب إلى برلين بالقطار. | ______________ |
-| 2 | أين محطة القطار من فضلك؟ | ______________ |
-| 3 | نحن نسافر بالطائرة إلى ألمانيا. | ______________ |
-| 4 | متى يغادر الباص؟ | ______________ |
-| 5 | أنا أخذ التاكسي إلى المطار. | ______________ |
-| 6 | أود غرفة لشخص واحد. | ______________ |
-| 7 | الدراجة على اليسار. | ______________ |
-| 8 | هم يذهبون بالسيارة إلى السوق. | ______________ |
+| # | المعنى العربي | a) | b) | c) |
+|---|---------------|----|----|----|
+| 1 | أريد أن أذهب إلى برلين بالقطار. | Ich möchte mit dem Zug nach Berlin fahren. | Ich möchte mit dem Bus nach Berlin fahren. | Ich möchte nach München mit dem Zug fahren. |
+| 2 | أين محطة القطار من فضلك؟ | Wo ist der Bahnhof, bitte? | Wann ist der Bahnhof, bitte? | Wer ist der Bahnhof, bitte? |
+| 3 | نحن نسافر بالطائرة إلى ألمانيا. | Wir fahren mit dem Bus nach Deutschland. | Wir fliegen mit dem Flugzeug nach Deutschland. | Wir fliegen mit dem Zug nach Deutschland. |
+| 4 | متى يغادر الباص؟ | Wo fährt der Bus ab? | Wer fährt der Bus ab? | Wann fährt der Bus ab? |
+| 5 | أنا آخذ التاكسي إلى المطار. | Ich nehme das Taxi zum Flughafen. | Ich nehme das Fahrrad zum Flughafen. | Ich fahre das Taxi zum Bahnhof. |
+| 6 | أود غرفة لشخص واحد. | Ich möchte ein Doppelzimmer. | Ich möchte ein Einzelzimmer. | Ich möchte eine Fahrkarte. |
+| 7 | الدراجة على اليسار. | Das Fahrrad ist rechts. | Das Auto ist links. | Das Fahrrad ist links. |
+| 8 | هم يذهبون بالسيارة إلى السوق. | Sie fahren mit dem Auto zum Markt. | Sie gehen mit dem Bus zum Markt. | Sie fahren mit dem Zug zur Arbeit. |
 
 </div>
 
@@ -121,6 +122,10 @@
 
 <div class="exercise" markdown="1" data-answers='["fährst","fahre","Mit","fahre","fahre","möchte","Wie","Danke"]'>
 
+## 💬 التمرين 7: أكمل الحوار
+
+**أكمل الحوار بالكلمة المناسبة:**
+
 | المتحدث | النص | الإجابة |
 |---------|------|---------|
 | Tom | Hallo Mia! Wohin ______ du heute? | |
@@ -136,20 +141,21 @@
 
 ---
 
-<div class="exercise" markdown="1" data-answers='["nach Berlin", "mit dem Bus", "ein Ticket kaufen", "Wo ist der Bahnhof?", "mit der U-Bahn", "Wohin fährst du heute?"]'>
+<!-- exercise-fixer: كان التمرين نصياً بإجابات شظايا ("nach Berlin"، "mit dem Bus") لا يقبلها المقارن النصي — حُوّل إلى اختيار من متعدد -->
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A","B","A","C","A","B"]'>
 
-## 🔗 التمرين 8: ضع الجمل في الترتيب الصحيح
+## 🔗 التمرين 8: اختر الترتيب الصحيح
 
-**رتب الكلمات لتكون جملة صحيحة:**
+**اختر الترتيب الصحيح للجملة:**
 
-| # | الكلمات | الجملة الصحيحة |
-|---|---------|----------------|
-| 1 | nach / Ich / Berlin / fahre | ______________ |
-| 2 | dem / mit / Bus / Er / fährt | ______________ |
-| 3 | ein / Ich / kaufen / Ticket / möchte | ______________ |
-| 4 | ist / Bahnhof / der / Wo | ______________ |
-| 5 | Sie / U-Bahn / der / fährt / mit | ______________ |
-| 6 | du / Wohin / heute / fährst | ______________ |
+| # | الكلمات | a) | b) | c) |
+|---|---------|----|----|----|
+| 1 | Ich / nach Berlin / fahre | Ich fahre nach Berlin. | Ich nach Berlin fahre. | Fahre nach Berlin ich. |
+| 2 | Er / mit dem Bus / fahren | Fährt er mit dem Bus? | Er fährt mit dem Bus. | Mit dem Bus er fährt. |
+| 3 | Ich / ein Ticket / kaufen / möchte | Ich möchte ein Ticket kaufen. | Ich ein Ticket möchte kaufen. | Möchte ich kaufen ein Ticket. |
+| 4 | der Bahnhof / wo / sein | Der Bahnhof wo ist? | Ist der Bahnhof wo? | Wo ist der Bahnhof? |
+| 5 | Sie / mit der U-Bahn / fahren | Sie fährt mit der U-Bahn. | Sie mit der U-Bahn fährt. | Fährt sie die U-Bahn mit? |
+| 6 | wohin / du / heute / fahren | Du fährst wohin heute? | Wohin fährst du heute? | Wohin du fährst heute? |
 
 </div>
 
@@ -209,7 +215,7 @@
 | 1 | املأ الفراغ — fahren | ⬜ |
 | 2 | اختر الإجابة الصحيحة | ⬜ |
 | 3 | ربط وسائل النقل | ⬜ |
-| 4 | ترجمة | ⬜ |
+| 4 | اختيار الترجمة الصحيحة | ⬜ |
 | 5 | تصحيح الخطأ | ⬜ |
 | 6 | املأ الفراغ — möchten | ⬜ |
 | 7 | أكمل الحوار | ⬜ |
@@ -233,4 +239,4 @@
   <a href="/grammatik/prateritum/" class="grammar-btn">🇩🇪 Präteritum (📜)</a>
 </div>
 
-[🔙 العودة إلى المستوى A1](../index.md) | [📕 العودة إلى الدرس](lektion-19.md)
+[🔙 العودة إلى المستوى A1](../index.md) | [📕 العودة إلى الدرس](../kursbuch/lektion-19.md)

@@ -51,8 +51,6 @@
 
 ✏️ **ترجم الجملة إلى الألمانية:**
 
-✏️ **ترجم الجملة إلى الألمانية:**
-
 <div class="exercise" markdown="1" data-answers='["das Gute","die Kleine","der Deutsche"]'>
 | # | المطلوب | الإجابة |
 |---|---------|---------|

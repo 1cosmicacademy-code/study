@@ -65,7 +65,7 @@
 | 1 | Ich möchte eine neue Sprache lernen. | أ. viel Geld sparen |
 | 2 | Ich möchte gesund bleiben. | ب. gern reisen |
 | 3 | Ich möchte eine neue Wohnung finden. | ج. jeden Tag üben |
-| 4 | Ich möchte mehr Geld verdienen. | d. gesund essen |
+| 4 | Ich möchte mehr Geld verdienen. | د. gesund essen |
 
 </div>
 
@@ -120,6 +120,23 @@ Mein größter Traum ist es, später als Lehrerin zu arbeiten. Ich möchte Kinde
 
 ---
 
+<div class="exercise" markdown="1" data-answers='["Traum","Traum","Wünsche","Ziele"]'>
+
+## 🎯 التمرين 6: أكمل الحوار تفاعلياً
+
+**اقرأ الحوار في التمرين 4 ثم املأ الفراغات بالكلمات المناسبة:**
+
+| المتحدث | النص | الإجابة |
+|---------|------|---------|
+| Lena | Hallo Max! Was ist dein größter ______? | |
+| Max | Mein ______ ist es, Arzt zu werden. | |
+| Lena | Hast du auch andere ______? | |
+| Max | Nach Japan und Südamerika. Aber zuerst muss ich meine ______ erreichen. | |
+
+</div>
+
+---
+
 ## 📝 مفردات الدرس
 
 | Deutsch | Aussprache (النطق) | المعنى |
@@ -128,7 +145,7 @@ Mein größter Traum ist es, später als Lehrerin zu arbeiten. Ich möchte Kinde
 | der Traum | [tʁaʊ̯m] | الحلم |
 | das Ziel | [tsiːl] | الهدف |
 | die Zukunft | [ˈtsʊkʊnft] | المستقبل |
-| die Vergangenheit | [fɛɐ̯ˈɡaŋənhaɪ̯ت] | الماضي |
+| die Vergangenheit | [fɛɐ̯ˈɡaŋənhaɪ̯t] | الماضي |
 | der Erfolg | [ɛɐ̯ˈfɔlk] | النجاح |
 | glücklich | [ˈɡlʏklɪç] | سعيد |
 | die Reise | [ˈʁaɪ̯zə] | الرحلة |

@@ -161,6 +161,31 @@ Form indirect questions with "ob":
 
 ---
 
+## 6. 📝 Adjektive vor dem Nomen mit „ein/eine/keine" — Adjectives Before Nouns with Indefinite Articles
+
+When a noun is preceded by an indefinite article (**ein/eine**) or by **keine**, the adjective takes endings similar to those with the definite article — with one important exception: masculine accusative.
+
+### Nominativ und Akkusativ — Nominative and Accusative
+
+| Case | masculine | feminine | neuter | plural |
+|------|-----------|----------|--------|--------|
+| Nominativ | ein neu**er** Film | eine kurz**e** Sendung | ein gut**es** Interview | keine alt**en** Zeitungen |
+| Akkusativ | einen neu**en** Film | eine kurz**e** Sendung | ein gut**es** Interview | keine alt**en** Zeitungen |
+
+**Examples — from the world of media:**
+
+| Deutsch | English |
+|---------|---------|
+| Das ist ein interessanter Podcast. | That is an interesting podcast. |
+| Ich sehe heute einen neuen Film. | I'm watching a new movie today. |
+| Wir hören eine kurze Nachricht. | We're listening to a short news item. |
+| Wir lesen keine alten Zeitungen. | We don't read old newspapers. |
+| Hast du ein gutes Buch? | Do you have a good book? |
+
+> 💡 **Tip:** Notice: **ein neuer** Film (just like der neue), but in the accusative: **einen neuen** Film — the ending appears on both the article and the adjective. You can find the full adjective declension in **[Lesson 17](/a2/kursbuch/lektion-17/)**.
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

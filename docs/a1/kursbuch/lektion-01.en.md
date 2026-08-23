@@ -301,6 +301,39 @@ Here is a conversation between two people getting to know each other. Read it an
 
 ---
 
+## 10. ➕ Important Addition: The Pronoun **es** + the Rule "The Verb Stays in Second Position" (Satzbau)
+
+### The Missing Pronoun: **es**
+
+The pronoun table in Section 4 was missing one small but important pronoun: **es**. We use it instead of any noun whose article is **das**:
+
+| Pronoun | Pronunciation | Explanation |
+|---------|---------------|-------------|
+| **es** | **ess** | Instead of a neuter noun (article das): das Kind → **es** |
+
+**Examples:**
+- **Das ist ein Kind. Es heißt Mia.** — This is a child. The child is called Mia.
+- **Wo ist das Buch? Es ist hier.** — Where is the book? — It is here.
+- And a sentence you know from Section 3: **Wie geht es Ihnen? / Wie geht es dir?** — it contains **es** too!
+
+### The Golden Rule: The Verb Always Comes Second ✌️
+
+In a normal German sentence, the verb always takes **second position** — even when the sentence starts with another word:
+
+| Position 1 | Position 2 = Verb! | The Rest | Meaning |
+|------------|--------------------|----------|---------|
+| **Ich** | **heiße** | Ahmed. | My name is Ahmed. |
+| **Mein Name** | **ist** | Maria. | My name is Maria. |
+| **Heute** | **komme** | ich aus Ägypten. | Today I am coming from Egypt. |
+
+> ⚠️ **Notice:** When another word (like **heute**) moves to position 1, the subject jumps right after the verb: **Heute komme ich...** — NOT "Heute ich komme..."
+
+> 💡 **Golden note:** This rule explains the sentence **Mir geht's gut**: **mir** stands in position 1, **geht** (the verb) comes second, and **es** is hidden inside 's!
+
+🔗 More details on the [Satzbau](/grammatik/satzbau/) page.
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

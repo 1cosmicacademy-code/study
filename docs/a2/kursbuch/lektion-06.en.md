@@ -126,32 +126,92 @@ Two-way prepositions (Wechselpräpositionen) take **Akkusativ** (movement / dire
 
 ## 5. ✏️ Exercises
 
+<div class="exercise" markdown="1" data-answers='["bei|an", "auf", "zu|in", "vor"]'>
+
 ### Exercise 1: Fill in the correct preposition
 
-1. Ich warte ___ der Haltestelle. (at the stop)
-2. Der Bus fährt ___ die Straße. (along the street)
-3. Wir gehen ___ den Bahnhof. (to the station)
-4. Das Taxi steht ___ dem Hotel. (in front of the hotel)
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Ich warte ______ der Haltestelle. (at the stop) | ______________ |
+| 2 | Der Bus fährt ______ die Straße. (along the street) | ______________ |
+| 3 | Wir gehen ______ den Bahnhof. (to the station) | ______________ |
+| 4 | Das Taxi steht ______ dem Hotel. (in front of the hotel) | ______________ |
 
-### Exercise 2: Akkusativ or Dativ?
+</div>
+
+<div class="exercise" markdown="1" data-answers='["Akkusativ", "Dativ", "Akkusativ", "Dativ"]'>
+
+### Exercise 2: Akkusativ oder Dativ?
 
 | Sentence | wohin? / wo? | Case |
 |----------|-------------|------|
-| Ich gehe in ___ Supermarkt. (der) | wohin? | _____ |
-| Das Kind sitzt auf ___ Stuhl. (der) | wo? | _____ |
-| Sie legt das Buch auf ___ Tisch. (der) | wohin? | _____ |
-| Wir warten an ___ Haltestelle. (die) | wo? | _____ |
+| Ich gehe in ______ Supermarkt. (der) | wohin? | ______________ |
+| Das Kind sitzt auf ______ Stuhl. (der) | wo? | ______________ |
+| Sie legt das Buch auf ______ Tisch. (der) | wohin? | ______________ |
+| Wir warten an ______ Haltestelle. (die) | wo? | ______________ |
+
+</div>
+
+<div class="exercise" markdown="1" data-answers='["Wo ist die nächste U-Bahn-Station?|Wo ist die nächste Station?|Wo ist die nächste U-Bahn-Haltestelle?", "Du musst am Hauptbahnhof umsteigen.|Man muss am Hauptbahnhof umsteigen.", "Der Zug fährt um neun Uhr ab.|Der Zug fährt um 9 Uhr ab.", "Ich fahre mit dem Bus zur Arbeit."]'>
 
 ### Exercise 3: Translate into German
 
-1. Where is the next subway station?
-2. You have to transfer at the main station.
-3. The train departs at nine o'clock.
-4. I go to work by bus.
+| # | English | German |
+|---|---------|--------|
+| 1 | Where is the next subway station? | ______________ |
+| 2 | You have to transfer at the main station. | ______________ |
+| 3 | The train departs at nine o'clock. | ______________ |
+| 4 | I go to work by bus. | ______________ |
+
+</div>
 
 ---
 
 
+
+---
+
+## 6. 🧩 Datum — Writing Dates in German
+
+On the way to work you will meet plenty of dates: a monthly ticket starting on a given date, an appointment at a public office, your first day at work. Here is how dates are read and written in German.
+
+### The order: day.month.year
+
+In Germany the date is written in this order: **11.06.2026** = the eleventh of June 2026. Day first, then month, then year — spoken as: „am elften Juni".
+
+### Ordinal numbers for dates
+
+| Number | Ordinal | with am | Meaning |
+|--------|---------|---------|---------|
+| 1. | der erste | am ersten | first |
+| 3. | der dritte | am dritten | third |
+| 7. | der siebte | am siebten | seventh |
+| 11. | der elfte | am elften | eleventh |
+| 20. | der zwanzigste | am zwanzigsten | twentieth |
+| 30. | der dreißigste | am dreißigsten | thirtieth |
+
+The short rule: from 1 to 19 add **‑ten** (der vierte ← am vierten), from 20 up add **‑sten** (der zwanzigste ← am zwanzigsten).
+
+### The months (Monate)
+
+Januar · Februar · März · April · Mai · Juni · Juli · August · September · Oktober · November · Dezember
+
+### Examples on the way to work
+
+| Deutsch | English |
+|---------|---------|
+| Meine Monatskarte gilt vom **1. April** bis zum **30. April**. | My monthly ticket is valid from April 1st to April 30th. |
+| Ich habe am **14. März** einen Termin beim Bürgeramt. | I have an appointment at the citizens' office on March 14th. |
+| Mein erster Arbeitstag war am **6. Januar**. | My first day of work was on January 6th. |
+| Der Zug fährt am **21. Juni** um 8:15 Uhr ab. | The train departs on June 21st at 8:15. |
+
+An important difference between two forms:
+- **am** + ordinal (Dativ) = "on (the day of)...": Am Freitag, **am 3. Oktober**.
+- **den** + ordinal (Akkusativ) = the formal written form after mentioning the day: Ich komme am Freitag, **den 3. Oktober**.
+
+> 💡 **Golden rule:** The German date starts with the day, then the month — so 3.10 is the third of October, not March tenth! And when speaking, always use the ordinal number: „am dritten Oktober".
+
+📖 For ordinal numbers in detail: [Ordinalzahlen](/grammatik/ordinalzahlen/) — as for temporal **wenn** clauses (e.g.: **Wenn** der Bus zu spät kommt, nehme ich die U-Bahn.), their full explanation was already covered in [Lesson 4: Wohnen und Nachbarn](/a2/kursbuch/lektion-04/).
 
 ---
 
@@ -159,7 +219,7 @@ Two-way prepositions (Wechselpräpositionen) take **Akkusativ** (movement / dire
 
 <div class="grammar-links">
 
-<a href="/grammatik/wechselpraepositionen/" class="grammar-btn">🔤 Two-Way Prepositions (Wechselpräpositionen) in German</a>
+<a href="/grammatik/wechselprapositionen/" class="grammar-btn">🔤 Two-Way Prepositions (Wechselpräpositionen) in German</a>
 <a href="/grammatik/lokale-praepositionen/" class="grammar-btn">🔤 Local prepositions</a>
 <a href="/grammatik/prapositionen/" class="grammar-btn">🔤 Prepositions (Präpositionen)</a>
 

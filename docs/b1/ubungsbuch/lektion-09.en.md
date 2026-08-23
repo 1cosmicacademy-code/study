@@ -118,6 +118,24 @@ Letztes Jahr habe ich mich freiwillig in einer Tafel engagiert. Jeden Samstag ha
 
 ---
 
+<div class="exercise" markdown="1" data-answers='["freiwillig","Ehrenamt","Erfahrung","dankbar","mich engagieren"]'>
+
+## 🎯 Exercise 6: Complete the Dialogue Interactively
+
+**Read the dialogue in Exercise 4, then fill in the blanks with the appropriate words:**
+
+| Speaker | Text | Answer |
+|---------|------|--------|
+| Tom | Ich arbeite ______ in einer Tafel. | |
+| Anna | Wirklich? Das ist ein ______! | |
+| Tom | Ich habe viel ______ gesammelt. | |
+| Tom | Die Gäste sind immer sehr ______. | |
+| Anna | Vielleicht möchte ich auch ______. | |
+
+</div>
+
+---
+
 ## 📝 Lesson Vocabulary
 
 | German | Pronunciation | English |

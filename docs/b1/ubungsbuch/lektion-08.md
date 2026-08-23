@@ -123,11 +123,28 @@ Letzten Monat war ich sehr krank. Ich hatte Kopfschmerzen, Fieber und fühlte mi
 
 ---
 
+<div class="exercise" markdown="1" data-answers='["Arzt","Symptome","Untersuchung","Grippe"]'>
+
+## 🎯 التمرين 6: أكمل الحوار تفاعلياً
+
+**اقرأ الحوار في التمرين 4 ثم املأ الفراغات بالكلمات المناسبة:**
+
+| المتحدث | النص | الإجابة |
+|---------|------|---------|
+| Patient | Guten Tag, ______! Ich fühle mich nicht gut. | |
+| Arzt | Erzählen Sie mir Ihre ______. | |
+| Arzt | Ich mache zuerst eine ______. | |
+| Arzt | Sie haben eine ______. Keine Sorge! | |
+
+</div>
+
+---
+
 ## 📝 مفردات الدرس
 
 | Deutsch | Aussprache (النطق) | المعنى |
 |---------|---------------------|--------|
-| die Krankheit | [ˈkʁankhaɪ̯ت] | المرض |
+| die Krankheit | [ˈkʁankhaɪ̯t] | المرض |
 | die Symptome | [zʏmˈptoːmə] | الأعراض |
 | die Diagnose | [diːaɡnoːzə] | التشخيص |
 | der Arzt | [aʁtst] | الطبيب |

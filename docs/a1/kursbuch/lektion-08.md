@@ -333,6 +333,79 @@
 
 ---
 
+## ➕ قواعد إضافية
+
+قواعد رسمية من هذه الوحدة لم تُشرح بالتفصيل أعلاه — إليك ملخصاً سريعاً لها.
+
+### 🔹 الكلمات المركبة (Komposita)
+
+الألمانية تحب تركيب كلمتين في كلمة واحدة! الجديد يأتي غالباً من دمج كلمات تعرفها أصلاً:
+
+| التركيب | الكلمة الجديدة | الترجمة |
+|---------|----------------|---------|
+| die Geburt + der Tag | **der Geburtstag** | عيد ميلاد |
+| der Geburtstag + die Party | **die Geburtstagsparty** | حفلة عيد ميلاد |
+| die Luft + der Ballon | **der Luftballon** | بالون |
+| die Feier + der Tag | **der Feiertag** | يوم عطلة / احتفال |
+| das Geschenk + das Fest؟ لا — das Festgeschenk | **das Festgeschenk** | هدية المناسبة |
+
+قاعدة مهمة:
+
+> 💡 **ذهبي:** جنس الكلمة المركبة يأتي من **آخر جزء**: der Geburtstag ذكر لأن Tag مذكر (der)، وdie Geburtstagsparty مؤنث لأن Party مؤنثة (die).
+
+أمثلة في جمل:
+
+| Deutsch | العربية |
+|---------|---------|
+| Mein Geburtstag ist im Mai. | عيد ميلادي في مايو. |
+| Die Geburtstagsparty beginnt um 19 Uhr. | حفلة عيد الميلاد تبدأ الساعة 7 مساءً. |
+
+> ⚠️ **تنبيه:** بين الجزأين قد تظهر حافة ربط مثل **-s-** أو **-es-**: Geburtstag**s**party، Fest**ges**chenk — لا معنى لها بذاتها، فقط تربط الكلمتين.
+
+### 🔹 الفعل الناقص können
+
+**können** = يستطيع / يمكنه. بعده يأتي المصدر **في نهاية الجملة**:
+
+| الضمير | können | مثال |
+|--------|--------|-------|
+| ich | **kann** | Ich kann tanzen. |
+| du | **kannst** | Kannst du singen? |
+| er/sie/es | **kann** | Er kann gut kochen. |
+| wir | **können** | Wir können helfen. |
+| ihr | **könnt** | Könnt ihr kommen? |
+| sie/Sie | **können** | Sie können gut feiern. |
+
+لاحظ كيف يعمل في جملة كاملة:
+
+> **Ich kann heute nicht kommen.** — استطعت اليوم ألا أأتي → أستطيع أن آتي اليوم.
+
+ترتيب الجملة: الفاعل ← können ← باقي الجملة ← **المصدر في الآخر**.
+
+> 💡 **ذهبي:** يتغير فقط الضمير du (kannst) — ich و er/sie/es كلها **kann**! أسهل تصريف ستعرفه.
+
+### 🔹 ein/eine في حالة Akkusativ
+
+رأيت في هذا الدرس: **Ich habe einen Kuchen gegessen.** لماذا einen وليس ein؟ لأن Kuchen هنا **مفعول به** (حالة النصب):
+
+| الحالة | مذكر | مؤنث | محيّد |
+|--------|------|------|-------|
+| الفاعل (Nominativ) | ein Freund | eine Pizza | ein Geschenk |
+| المفعول به (Akkusativ) | **einen** Freund | eine Pizza | ein Geschenk |
+
+أمثلة:
+
+| Deutsch | العربية |
+|---------|---------|
+| Ich lade **einen** Freund ein. | أدعو صديقاً. |
+| Ich bringe **eine** Pizza mit. | أحضر بيتزا معي. |
+| Ich kaufe **ein** Geschenk. | أشتري هدية. |
+
+> 💡 **ذهبي:** المؤنث والمحيّد لا يتغيران في النصب — فقط المذكر ein يصبح **einen**.
+
+🔗 **روابط ذات صلة:** [🧩 Komposita](/grammatik/komposita/) • [🎯 Akkusativ](/grammatik/akkusativ/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

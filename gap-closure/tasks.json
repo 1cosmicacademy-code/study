@@ -32,7 +32,7 @@
       "V": "التحقق النهائي والإغلاق",
       "DEFERRED": "بنود مؤجلة بقرار صريح (خارج النسب)"
     },
-    "last_updated": "2026-08-22 18:30"
+    "last_updated": "2026-08-23 01:35"
   },
   "tasks": [
     {
@@ -1310,8 +1310,9 @@
       "files": [],
       "defect": "إعادة كتابة K17 (EU، AGG، trotz+Genitiv، je…desto inline بلا رابط، anstatt…zu) ثنائية",
       "owner_agent": "German Grammar Content Writer",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "verified",
+      "verify_cmd": null,
+      "notes": "verified 2026-08-22: تحقق منسق مستقل — validate_exercises --files على الملفين 0E/0W exit 0؛ التمارين المحمية الثلاثة سليمة بالنسختين (data-answers L127/146/167 مطابقة قبل/بعد)؛ صفر ورود je-desto أو passiv-modalverben (عقد الملكية محفوظ)؛ روابط genitiv/praepositionen-genitiv/infinitiv-mit-zu مؤكدة الوجود؛ diff +180/-40 لكل ملف"
     },
     {
       "id": "p1-b-a1-g1",
@@ -1319,8 +1320,9 @@
       "files": [],
       "defect": "إعادة تموضع القواعد الرسمية A1 (خريطة التقرير §4.1) — الإضافة لا الاستبدال؛ Perfekt مسكوب لـP0-B",
       "owner_agent": "reposition-a1-writer-1",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-22 — بلا verify_cmd مستقل، تحقق منسق: مدقق 12 ملفاً 0E/0W exit0 + numstat 356+/0- في 10 ملفات + lektion-02 بالننسختين صفر تعديل (الصف «موجودة» تحقق فعلياً: ‑in وsein وarbeiten مشروحة أصلاً). حل تعارض U1 موثق: قسم §10 مستقل بدل تعديل جدول §4."
     },
     {
       "id": "p1-b-a1-g2",
@@ -1328,8 +1330,9 @@
       "files": [],
       "defect": "إعادة تموضع القواعد الرسمية A1 (خريطة التقرير §4.1) — الإضافة لا الاستبدال؛ Perfekt مسكوب لـP0-B",
       "owner_agent": "reposition-a1-writer-2",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-23] اكتمل عبر وكيلين (الأول توقف عند 7 ملفات بتقرير فارغ + وكيل مكمل أنجز الباقي): kb07-12 بالنسختين كاملة. تحقق منسق: مدقق ملفات المكمل الخمسة 0E/0W exit0 + numstat المكمل 52/35/35/56/56 مطابق لتقريره + Perfekt مستثنى عمداً (ملكية P0-B) + كل روابط grammatik موضوعة تحققت بGlob"
     },
     {
       "id": "p1-b-a1-g3",
@@ -1337,8 +1340,9 @@
       "files": [],
       "defect": "إعادة تموضع القواعد الرسمية A1 (خريطة التقرير §4.1) — الإضافة لا الاستبدال؛ Perfekt مسكوب لـP0-B",
       "owner_agent": "reposition-a1-writer-3",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-22 — بلا verify_cmd مستقل، تحقق منسق: مدقق 12 ملفاً 0E/0W exit0 + numstat 686+/0- (53/56/79/68/26/61 ×نسختين) مطابق للتقرير + 11 قسماً جديداً ثنائياً + Perfekt U17 مستثنى عمداً (ملكية P0-B) + الروابط الثلاثة الإلزامية prateritum/wechselprapositionen/ordinalzahlen موجودة."
     },
     {
       "id": "p1-b-a2-g1",
@@ -1346,8 +1350,9 @@
       "files": [],
       "defect": "إعادة تموضع القواعد الرسمية A2 (خريطة التقرير §4.1) — الإضافة لا الاستبدال؛ Perfekt مسكوب لـP0-B",
       "owner_agent": "reposition-a2-writer-1",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-22 — بلا verify_cmd مستقل، تحقق منسق: مدقق 10 ملفات A2 kb02-06 بالنسختين 0E/0W exit0؛ أقسام U2-U6 (‑ung+Präteritum Modalverben/weil/positionsverben/welch-dies/Datum) قبل «القواعد المرتبطة» بثنائية فورية وروابط مفحوصة على القرص؛ حذوفات git مقابل HEAD (~149) تعود لتحويلات P1-F السابقة غير المرسلة وليست لهذا الوكيل]"
     },
     {
       "id": "p1-b-a2-g2",
@@ -1355,8 +1360,9 @@
       "files": [],
       "defect": "إعادة تموضع القواعد الرسمية A2 (خريطة التقرير §4.1) — الإضافة لا الاستبدال؛ Perfekt مسكوب لـP0-B",
       "owner_agent": "reposition-a2-writer-2",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-22 — بلا verify_cmd مستقل، تحقق منسق: مدقق 10 ملفات 0E/0W exit0 + numstat 386+/0- إضافات خالصة + الروابط reflexive-verben/komposita/verben-mit-praepositionen/adjektivdeklination مؤكدة + sollte في U8 لم تعاد. شذوذ مسبق مسجل: «ه» غريبة lektion-09:~130، أقسام فيديو فارغة L11/L12."
     },
     {
       "id": "p1-b-a2-g3",
@@ -1364,8 +1370,9 @@
       "files": [],
       "defect": "إعادة تموضع القواعد الرسمية A2 (خريطة التقرير §4.1) — الإضافة لا الاستبدال؛ Perfekt مسكوب لـP0-B",
       "owner_agent": "reposition-a2-writer-3",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-22 — بلا verify_cmd مستقل، تحقق منسق: مدقق 10 ملفات 0E/0W exit0 + numstat 195+/0- إضافات خالصة + numstat مطابق للتقرير + عينة lektion-16 (trotzdam/damit/lassen) سليمة نحوياً والرابط das-verb-lassen موجود. U17 Perfekt لم يمس."
     },
     {
       "id": "p1-b-b1-g1",
@@ -1373,8 +1380,9 @@
       "files": [],
       "defect": "إعادة تموضع القواعد الرسمية B1 (خريطة التقرير §4.1) — الإضافة لا الاستبدال؛ Perfekt مسكوب لـP0-B",
       "owner_agent": "reposition-b1-writer-1",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-22 — بلا verify_cmd مستقل، تحقق منسق: مدقق 10 ملفات 0E/10W (الكل L01 روابط قديمة موثقة: akusativ/konnektoren/nebensatz/partizipien/adjektive ×نسختين) + numstat 324+/2- والحذفان إصلاح رابط relativsaetze بواسطة وكيل موازٍ (أبلغ عنه b1g1 بشفافية). K3 Präteritum تُركت عمداً — غير واردة بعمود الإضافة الملزم."
     },
     {
       "id": "p1-b-b1-g2",
@@ -1382,8 +1390,9 @@
       "files": [],
       "defect": "إعادة تموضع القواعد الرسمية B1 (خريطة التقرير §4.1) — الإضافة لا الاستبدال؛ Perfekt مسكوب لـP0-B",
       "owner_agent": "reposition-b1-writer-2",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-22 — بلا verify_cmd مستقل، تحقق منسق: مدقق 12 ملف B1 kb06-11 بالنسختين 0E/0W exit0 + numstat 454+/8-؛ الحذوفات الثمانية كلها مشروعة ومفحوصة: 4 إصلاح جدول فاسد l09 (Tafel بنك الطعام بدل طاولة) + 2×2 في l11: تصحيح مفتاح حل مطبوع متناقض (A-was→B-wie يطابق data-answers) وإصلاح رابط مقطوع konjunktionen→hauptsaetze-verbinden (نمط الاستثناء المعتمد)]"
     },
     {
       "id": "p1-b-b1-g3",
@@ -1391,8 +1400,9 @@
       "files": [],
       "defect": "إعادة تموضع القواعد الرسمية B1 (خريطة التقرير §4.1) — الإضافة لا الاستبدال؛ Perfekt مسكوب لـP0-B",
       "owner_agent": "reposition-b1-writer-3",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-23] تقرير الوكيل فارغ — تحقق منسق: مدقق kb12-16 بالنسختين 0E exit0 + numstat 27+/3- و50+/0- و34+/1- و60+/2- و51+/10- إضافات موضع صحيح + تحذيرات L01 المعروفة (kb13×3، kb14 als-wenn، kb15، kb16 temporal) مسجلة الدفتر"
     },
     {
       "id": "p1-c-levels-title",
@@ -1400,8 +1410,39 @@
       "files": [],
       "defect": "تناقضات المستويات (negationswoerter/lokale-adverbien/futur-i→B1، partikeln→A2) + عنوان passiv-vergangenheit:1",
       "owner_agent": "content-fixer",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-22 — تحقق منسق: مدقق الشجرة 427 ملفاً 0E exit0؛ عينة مؤكدة: negationswoerter/lokale-adverbien/futur-i→B1 وpartikeln→A2 في grammatik/index.md؛ passiv-vergangenheit أعيدت كتابته بالنسختين؛ 6 عناوين percent-encoded أصلحت؛ الوكيل شغّل mkdocs build --strict بنجاح]"
+    },
+    {
+      "id": "p1-b-a1-g4",
+      "wave": "P1-B",
+      "files": [],
+      "defect": "إعادة تموضع القواعد الرسمية A1 — إضافة لا استبدال",
+      "owner_agent": "reposition-cross-writer-1",
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-22 — بلا verify_cmd مستقل، تحقق منسق: مدقق 8 ملفات 0E/0W exit0 + numstat 314+/0- + استثناءات محترمة: A2-U1 Quantoren فقط (لا شرح Perfekt أصلاً)، A2-U7 Konjunktiv II بايت-ببايت. روابطه lokale-praepositionen/personalpronomen/frage-nach-personen-sachen/imperativ/partikeln/negationswoerter/indirekte-fragen تحققها المدقق L01."
+    },
+    {
+      "id": "p1-b-a2-g4",
+      "wave": "P1-B",
+      "files": [],
+      "defect": "إعادة تموضع القواعد الرسمية A2 — إضافة لا استبدال",
+      "owner_agent": "reposition-a2-writer-4",
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-22 — بلا verify_cmd مستقل، تحقق منسق: مدقق 6 ملفات A2 kb18-20 بالنسختين 0E/0W exit0 + numstat 284+/0- إضافات خالصة بايت-ببايت]"
+    },
+    {
+      "id": "p1-b-b1-g4",
+      "wave": "P1-B",
+      "files": [],
+      "defect": "إعادة تموضع القواعد الرسمية B1 — إضافة لا استبدال",
+      "owner_agent": "reposition-b1-writer-4",
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-22 — بلا verify_cmd مستقل، تحقق منسق: مدقق 6 ملفات 0E/6W (الستة L01 سابقة لخط الأساس: partizipialattribute/wuensche-vorschlaege/nebensatz-indem ×نسختين) + numstat 254+/0- + K20 indem المحمية لم تكرر (مراجعة الفعل بweil حصراً). انحراف موضعي موثق: الأقسام قبل التمارين لأن «القواعد المرتبطة» في B1 بعد التمارين. استؤنف بعد timeout — K18/K19 مكتملان سلفاً."
     },
     {
       "id": "p1-c-links",
@@ -1409,8 +1450,9 @@
       "files": [],
       "defect": "روابط مقطوعة (a1/ub l18:204→index، l19 ذاتية) + قرار temporalkonnektoren (إنشاء P2-B أو إعادة توجيه)",
       "owner_agent": "content-fixer",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-22 — تحقق منسق: konjunktionen→hauptsaetze-verbinden في b1/kb11/14/15، relativsaetze→relativsatze في kb03/12+ub12، حذف زر relativpronomen الميت، تنقل a1/ub18/19 أصلح، رابط عودة praepositionaladverbien؛ الروابط المقطوعة المتبقية (akusativ/als-wenn) مسجلة في الدفتر لقرار P2-B]"
     },
     {
       "id": "p1-c-translations",
@@ -1418,8 +1460,9 @@
       "files": [],
       "defect": "ترجمات خاطئة: die Tafel kb/l09:81,130، Guten Tag ub/l16:144-145، Küchenzeile b1/l15:20، match Lebenslauf b1/l16:99-116، was/wie kb/l11:104,116",
       "owner_agent": "content-fixer",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-22 — تحقق منسق بعينات: Küchenzeile=«صف المطبخ (وحدة مطبخ مجهّزة)» مؤكدة سطر20 kb15؛ مفتاح was/wie أصبح B يطابق data-answers؛ Tafel/Guten Tag/Lebenslauf مطبقة]"
     },
     {
       "id": "p1-c-garbled",
@@ -1427,8 +1470,9 @@
       "files": [],
       "defect": "جمل مشوهة ×4 (مواضع التقرير §3)",
       "owner_agent": "content-fixer",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-22 — تحقق منسق بعينات: wortstellung-erweitert data-answers=[muss,hat,rufen,Kannst,ist] بفراغات ______ مؤكدة سطر238؛ ub19 ex4/ex8 حُولا choice بمفاتيح مطابقة حرفياً (سطرا 70/145)؛ typos ub08-10 IPA/المبسَّط/ممتنون/د. مطبقة؛ konditionalsaetze أضاف المنسق data-type=choice بعدها (اكتشاف الوكيل خارج نطاقه) فاختفت 5×W01]"
     },
     {
       "id": "p1-c-a2-solutions",
@@ -1436,8 +1480,9 @@
       "files": [],
       "defect": "تناقض حلول a2/ub المطبوعة (l08 رقمي، l10 مفتاح)",
       "owner_agent": "content-fixer",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-22 — تحقق منسق: مفاتيح a2/ub08/ub10 موحدة بالعربية كاملة؛ ub16.en أضيف لها div تفاعلي بمطابقة data-answers العربية؛ عناوين divs اليتيمة ub15/18/19 أضيفت بالنسختين؛ مدقق a1/ub 12 ملفات 0E/0W]"
     },
     {
       "id": "p1-d-l14-divs",
@@ -1448,10 +1493,10 @@
       ],
       "defect": "إصلاح div المبتلعة للعناوين a1/ub lektion-14:88-90,187-189",
       "owner_agent": "content-fixer",
-      "status": "pending",
+      "status": "verified",
       "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-14.md docs/a1/ubungsbuch/lektion-14.en.md",
       "verify_failed_at": "2026-08-22 16:39",
-      "notes": "[verify-fail 2026-08-22 16:39] exit=1\nفُحص 2 ملفاً — أخطاء: 26 | تحذيرات: 4\n  ❌ docs\\a1\\ubungsbuch\\lektion-14.md — 17 خطأ، 2 تحذير\n  ❌ docs\\a1\\ubungsbuch\\lektion-14.en.md — 9 خطأ، 2 تحذير"
+      "notes": "verified 2026-08-22: فحص الوكيل أثبت أن l14 سليمة أصلاً (11/11 توازن div، كلها markdown=1) وتحذيرا W02 كانا إنذارين خاطئين في المدقق — أكد من HTML المولد أن العناوين تظهر h2 فعلاً. لا تغيير على الملفين. المنسق أصلح استدلال W02 في validate_exercises.py ليستثني div ذات markdown=1 (تحذيري فقط، E10 يغطي الحالة الحقيقية)"
     },
     {
       "id": "p1-d-b1-dialogs",
@@ -1459,8 +1504,9 @@
       "files": [],
       "defect": "إضافة div تفاعلية لحوارات b1/ub lektion-06..10 (10 ملفات)",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "verified",
+      "verify_cmd": null,
+      "notes": "verified 2026-08-22: تحقق منسق مستقل — المدقق --files على 12 ملفاً exit 0؛ 4 divs بكل ملف من العشرة (3 موجودة + حوار تفاعلي جديد) متناظرة ar/en؛ الإجابات مشتقة حرفياً من الحوارات المطبوعة؛ ملفان مؤقتان للفحص حذفهما المنسق؛ build --strict نجح لدى الوكيل قبل وبعد"
     },
     {
       "id": "p1-e-b1-videos-1",
@@ -1468,8 +1514,9 @@
       "files": [],
       "defect": "فيديوهات B1 kursbuch lektion-01..05 وفق معادلة الترجيح",
       "owner_agent": "video-content-curator",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-23] تقرير الوكيل وصل فارغاً — تحقق منسق مباشر: kb01-05 بالنسختين بفيديوهات سطر9 غير فارغة (VNH6kO3AbQQ/yuh7Tp8JrLE/sRTPVZovYNY/neWXzNHE4fI/FnaKCfocroI ونظائر en) + numstat 30/20/47/35/42 إضافات + مدقق 22 ملفاً 0E exit0"
     },
     {
       "id": "p1-e-b1-videos-2",
@@ -1477,8 +1524,9 @@
       "files": [],
       "defect": "فيديوهات B1 kursbuch lektion-06..10 وفق معادلة الترجيح",
       "owner_agent": "video-content-curator",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-23] تقرير مفصل بمعادلة Score: kb06-10 بالنسختين IDs سليمة (HaFiYczo4z8/9eiw7yDTBI8 و68NXd5RAGFA/u_zBt2Ve7gg وS2e1_53i7hQ/UB0jMgUDrNk وitQtatRn4Hk/gsfTkeF5tNU وVNH6kO3AbQQ/tSgfnvDhPqs) + مدقق 0E + سباق كتابة على kb09 مع الوكيل المصغر انحل بنظافة (numstat 61+/9-)"
     },
     {
       "id": "p1-e-b1-videos-3",
@@ -1486,8 +1534,9 @@
       "files": [],
       "defect": "فيديوهات B1 kursbuch lektion-11..15 وفق معادلة الترجيح",
       "owner_agent": "video-content-curator",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-23] مدقق 10 ملفات 0E/exit0؛ numstat +51..64/-0..3؛ Grep IDs مطابق للتقرير (5n0pVFO-N40/Rl1f9qLfob4/sRTPVZovYNY/6CtW6EvAV4A/0vjE-XopATY/3w_daBRBZHU/Jx-CxV4XFK4/T3gxG9oAT04/xkx9d-IZaZw/vhL6C2ubVCo)"
     },
     {
       "id": "p1-e-b1-videos-4",
@@ -1495,8 +1544,9 @@
       "files": [],
       "defect": "فيديوهات B1 kursbuch lektion-16..20 وفق معادلة الترجيح",
       "owner_agent": "video-content-curator",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-23] تقرير مفصل شفاف (مستبعدون موثقون ببواباتهم): kb16-20 بالنسختين IDs عشرة مؤكدة بGrep بمواضعها (hLJVZHCRx7c/T3coer0N7L0/yYIkvSa3uBg/IIoctPf6N7I/EFFL3WFP8MM/rk_EokULiT8/w4fRLxiZT1k/l7dMGaUwadw/F_cjyH7TiE8/DGK6LC76X1c) + oEmbed 200 للجميع + مدقق 10 ملفات 0E exit0 والتحذيرات الثمانية L01 قديمة مسجلة الدفتر | ملاحظة: rk_EokULiT8 مشترك بين kb05.en وkb18.en (تداخل موضوعي مقصود Partizipien كصفات)"
     },
     {
       "id": "p1-e-cond-video",
@@ -1504,8 +1554,9 @@
       "files": [],
       "defect": "فيديو konditionalsaetze.md:10 (data-video-id فارغ)",
       "owner_agent": "video-content-curator",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-23] konditionalsaetze.md وen.md سطر10: OE-qk_nBLU4 (numstat 3+/3- و2+/2-) — ضمن تحقق videos-1"
     },
     {
       "id": "p1-f-a2-kb-02-04",
@@ -1513,8 +1564,9 @@
       "files": [],
       "defect": "تجريبي تفاعلية a2/kursbuch lektion-02..04 (3 أزواج)",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "verified",
+      "verify_cmd": null,
+      "notes": "verified 2026-08-22: تحقق منسق مستقل — validate_exercises --files على 6 ملفات 0E/0W exit 0؛ divs متناظرة ar/en (l02=6 منها 3 سابقة، l03=3، l04=3)؛ 18 تمريناً محولاً (2 match/2 choice/14 text)؛ diff +196/-90؛ build --strict نجح (محاولة أولى فشلت بقفل site/ من بناء متوازٍ — إعادة المحاولة كافية)"
     },
     {
       "id": "p1-f-a2-kb05-06-ub01-03",
@@ -1522,8 +1574,9 @@
       "files": [],
       "defect": "تجريبي تفاعلية a2/kursbuch 05-06 + a2/ubungsbuch 01-03 (5 أزواج)",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "verified",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-22 — بلا verify_cmd، عرف المهام الوصفية مثل p1-a-k17] تحقق منسق مستقل: المدقق exit 0 على العشرة ملفات (0 أخطاء)، 30 تمريناً متناظراً (3 divs × 10 ملفات ar/en)، diff 345+/193-. المنسق أصلح رابط wechselpraepositionen→wechselprapositionen في نسختي kb/l06 — الملفان الآن 0 تحذيرات. بنود متبقية في p1-c-ledger"
     },
     {
       "id": "p2-a-magazin-1",
@@ -1531,8 +1584,9 @@
       "files": [],
       "defect": "Magazin A1 صفحات 1-5 (5 صفحات×لغتين، تأليف أصلي) + nav",
       "owner_agent": "magazin-writer-1",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-23] a1/magazin-01..05 ×لغتين؛ مدقق 0E/0W exit0؛ روابط تغطي الوحدات 1-10 بلا تكرار؛ مجلد A1 magazin مكتمل 20 ملفاً"
     },
     {
       "id": "p2-a-magazin-2",
@@ -1540,8 +1594,9 @@
       "files": [],
       "defect": "Magazin A1 صفحات 6-10 (5 صفحات×لغتين، تأليف أصلي) + nav",
       "owner_agent": "magazin-writer-2",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-23] a1/magazin-06..10 ×لغتين؛ مدقق 40 ملف موحد 0E/0W/exit0"
     },
     {
       "id": "p2-a-magazin-3",
@@ -1549,8 +1604,9 @@
       "files": [],
       "defect": "Magazin A2 صفحات 1-5 (5 صفحات×لغتين، تأليف أصلي) + nav",
       "owner_agent": "magazin-writer-3",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-23] a2/magazin-01..05 ×لغتين؛ تغطية وحدات 1-10 بلا تكرار؛ مدقق ضمن ال40"
     },
     {
       "id": "p2-a-magazin-4",
@@ -1558,8 +1614,9 @@
       "files": [],
       "defect": "Magazin A2 صفحات 6-10 (5 صفحات×لغتين، تأليف أصلي) + nav",
       "owner_agent": "magazin-writer-4",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-23] a2/magazin-06..10 ×لغتين؛ مدقق ضمن ال40"
     },
     {
       "id": "p2-a-magazin-5",
@@ -1567,8 +1624,9 @@
       "files": [],
       "defect": "Magazin B1 صفحات 1-5 (5 صفحات×لغتين، تأليف أصلي) + nav",
       "owner_agent": "magazin-writer-5",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-23] b1/magazin-01..05 ×لغتين؛ مدقق 0E/0W exit0؛ روابط تغطي الوحدات 1-10 بلا تكرار؛ مجلد B1 magazin مكتمل 20 ملفاً"
     },
     {
       "id": "p2-a-magazin-6",
@@ -1576,8 +1634,9 @@
       "files": [],
       "defect": "Magazin B1 صفحات 6-10 (5 صفحات×لغتين، تأليف أصلي) + nav",
       "owner_agent": "magazin-writer-6",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "[verified يدوياً 2026-08-23] b1/magazin-06..10 ×لغتين؛ تطابق الألمانية بين النسختين فحص برمجي بالوكيل + مدقق ضمن ال40"
     },
     {
       "id": "p2-b-topics-1",

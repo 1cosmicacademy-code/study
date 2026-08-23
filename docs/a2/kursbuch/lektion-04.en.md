@@ -150,34 +150,47 @@ If the sentence starts with `wenn`, the conjugated verb goes to the **end** of t
 
 ### Exercise 1: Vocabulary — Fill in the correct word
 
-(Wohnung, Nachbar, Miete, Küche, Balkon)
+Fill in the correct word from the box: (Wohnung, Nachbar, Miete, Küche, Balkon)
 
-1. Ich koche in der _____.
-2. Die _____ ist 800 Euro pro Monat.
-3. Unser _____ ist sehr freundlich.
-4. Die _____ hat drei Zimmer.
-5. Im Sommer sitze ich auf dem _____.
+<div class="exercise" markdown="1" data-answers='["küche","miete","nachbar","wohnung","balkon"]'>
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Ich koche in der _____. | ______________ |
+| 2 | Die _____ ist 800 Euro pro Monat. | ______________ |
+| 3 | Unser _____ ist sehr freundlich. | ______________ |
+| 4 | Die _____ hat drei Zimmer. | ______________ |
+| 5 | Im Sommer sitze ich auf dem _____. | ______________ |
+
+</div>
 
 ### Exercise 2: wenn-Sätze — Connect the sentences with "wenn"
 
-1. Ich habe Zeit. Ich lese ein Buch.
-   → _____
+Combine the two sentences into one using "wenn" (remember: the verb goes to the end of the wenn clause):
 
-2. Es regnet. Wir bleiben zu Hause.
-   → _____
+<div class="exercise" markdown="1" data-answers='["wenn ich zeit habe, lese ich ein buch|wenn ich zeit habe lese ich ein buch|ich lese ein buch, wenn ich zeit habe|ich lese ein buch wenn ich zeit habe","wenn es regnet, bleiben wir zu hause|wenn es regnet bleiben wir zu hause|wir bleiben zu hause, wenn es regnet|wir bleiben zu hause wenn es regnet","wenn du hilfe brauchst, ruf mich an|wenn du hilfe brauchst ruf mich an|ruf mich an, wenn du hilfe brauchst|ruf mich an wenn du hilfe brauchst","wenn der nachbar laut ist, bin ich ärgerlich|wenn der nachbar laut ist bin ich ärgerlich|ich bin ärgerlich, wenn der nachbar laut ist|ich bin ärgerlich wenn der nachbar laut ist"]'>
 
-3. Du brauchst Hilfe. Ruf mich an.
-   → _____
+| # | Two sentences | Full sentence with wenn |
+|---|---------------|-------------------------|
+| 1 | Ich habe Zeit. Ich lese ein Buch. | ______________ |
+| 2 | Es regnet. Wir bleiben zu Hause. | ______________ |
+| 3 | Du brauchst Hilfe. Ruf mich an. | ______________ |
+| 4 | Der Nachbar ist laut. Ich bin ärgerlich. | ______________ |
 
-4. Der Nachbar ist laut. Ich bin ärgerlich.
-   → _____
+</div>
 
 ### Exercise 3: Translation — Translate to German
 
-1. If the weather is nice, we go for a walk. → _____
-2. The apartment is small but cozy. → _____
-3. Do you know your neighbors? → _____
-4. The neighbor is friendly when you greet him. → _____
+<div class="exercise" markdown="1" data-answers='["wenn das wetter schön ist, gehen wir spazieren|wenn das wetter schön ist gehen wir spazieren","die wohnung ist klein, aber gemütlich|die wohnung ist klein aber gemütlich","kennst du deine nachbarn","der nachbar ist freundlich, wenn man ihn grüßt|der nachbar ist freundlich wenn man ihn grüßt|die nachbarn sind freundlich, wenn man sie grüßt|die nachbarn sind freundlich wenn man sie grüßt"]'>
+
+| # | English | German |
+|---|---------|--------|
+| 1 | If the weather is nice, we go for a walk. | ______________ |
+| 2 | The apartment is small but cozy. | ______________ |
+| 3 | Do you know your neighbors? | ______________ |
+| 4 | The neighbor is friendly when you greet him. | ______________ |
+
+</div>
 
 ### Exercise 4: Describe your apartment — Describe your apartment
 
@@ -197,6 +210,38 @@ Write 3 sentences about your apartment (or house):
    → _____
 
 ---
+
+---
+
+## 6. 🧩 Position and Direction Verbs: stellen · stehen · legen · liegen · hängen · stecken
+
+When furnishing your new apartment you will constantly use six verbs that work in opposite pairs: one verb for movement (a change of place) and one for position (a fixed state).
+
+### The idea: wohin? or wo?
+
+| Movement (wohin? + Akkusativ) | Position (wo? + Dativ) |
+|-------------------------------|------------------------|
+| **stellen** — to put something upright | **stehen** — to be standing |
+| **legen** — to lay something down | **liegen** — to be lying |
+| **hängen** — to hang something up | **hängen** — to be hanging |
+| **stecken** — to stick something into a place | **stecken** — to be stuck inside |
+
+The pairs, sentence by sentence, from the world of housing:
+
+| Movement (wohin?) | Position (wo?) |
+|-------------------|----------------|
+| Ich **stelle** den Stuhl in die Ecke. (I put the chair in the corner) | Der Stuhl **steht** in der Ecke. (The chair is in the corner) |
+| Ich **lege** das Buch auf den Tisch. (I put the book on the table) | Das Buch **liegt** auf dem Tisch. (The book is on the table) |
+| Ich **hänge** das Bild an die Wand. (I hang the picture on the wall) | Das Bild **hängt** an der Wand. (The picture is hanging on the wall) |
+| Ich **stecke** den Schlüssel in die Tasche. (I put the key in my pocket) | Der Schlüssel **steckt** in der Tasche. (The key is in the pocket) |
+
+Two notes:
+- **hängen** and **stecken** appear twice in exactly the same form — once as transitive verbs (taking a direct object: Akkusativ) and once as intransitive (a fixed state). You tell them apart from context and from the question: wohin? or wo?
+- With movement verbs the two-way preposition takes the **Akkusativ** case (in die Ecke), with fixed position the **Dativ** (in der Ecke) — the same rule you will learn in detail in the lesson on two-way prepositions.
+
+> 💡 **Golden rule:** Before choosing the preposition's case, ask yourself: does the verb describe **movement** (wohin?) or a **fixed position** (wo?)? Movement ← Akkusativ, position ← Dativ. This avoids the most common mistake in this area.
+
+📖 See the full page: [Positions- und Direktionsverben](/grammatik/positions-direktionsverben/) — the two-way prepositions they work with have their own full lesson in [Lesson 6: Auf dem Weg zur Arbeit](/a2/kursbuch/lektion-06/) and on the page [Wechselpräpositionen](/grammatik/wechselprapositionen/).
 
 ---
 

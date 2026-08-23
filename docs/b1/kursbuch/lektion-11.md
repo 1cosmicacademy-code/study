@@ -2,6 +2,10 @@
 
 ## 🎬 فيديو الدرس
 
+<div class="video-container" data-video-id="5n0pVFO-N40"></div>
+
+<!-- video-curator-rationale: أعلى Score بين المرشحين العرب (86,936 = 66,880 × (1+0.3×2438/2439)) — شرح عربي للأسئلة غير المباشرة، مسمى B1، 14:49 دقيقة، قابل للتضمين -->
+
 ---
 
 ## 1. 🎯 المفردات الجديدة
@@ -38,7 +42,7 @@
 | deutlich | [ˈdɔʏtlɪç] | واضح |
 | langsam | [ˈlaŋzaːm] | بطيء |
 | schnell | [ʃnɛl] | سريع |
-| laut | [laʊت] | مرتفع الصوت |
+| laut | [laʊt] | مرتفع الصوت |
 | leise | [ˈlaɪzə] | هادئ / خافت |
 
 > 💡 **تذكّر:** كلمة "die Sprache" مؤنثة — تستخدم مع "die" و "eine".
@@ -113,7 +117,7 @@ Nach sechs Monaten konnte ich schon viel besser kommunizieren. Ich habe gemerkt,
 </div>
 
 ✅ **الحل:**
-1. A — "was" = ماذا (سؤال عن الشيء). "was du heißt" = ما اسمك
+1. B — "wie" = كيف (سؤال ثابت عن الاسم). "wie du heißt" = ما اسمك
 2. B — "wann" = متى (سؤال عن الوقت). "wann der Unterricht beginnt" = متى يبدأ الدرس
 3. C — "was" = ماذا (سؤال عن المعنى). "was das bedeutet" = ماذا يعني هذا
 4. B — "wo" = أين (سؤال عن المكان). "wo du wohnst" = أين تسكن
@@ -156,6 +160,50 @@ Nach sechs Monaten konnte ich schon viel besser kommunizieren. Ich habe gemerkt,
 
 ---
 
+## 📝 قواعد إضافية: الكلمات المنتهية بـ ‑bar وجمل الوصول مع حروف الجر
+
+### 1) الكلمات المنتهية بـ ‑bar (قابل لل…)
+
+بإضافة **‑bar** إلى جذع الفعل تُنشأ صفة بمعنى «قابل للفعل»:
+
+| الفعل | الصفة بـ ‑bar | المعنى |
+|-------|---------------|--------|
+| essen | **essbar** | صالح للأكل |
+| trinken | **trinkbar** | صالح للشرب |
+| lesen | **lesbar** | مقروء / يمكن قراءته |
+| machen | **machbar** | قابل للتحقيق |
+| lernen | **lernbar** | قابل للتعلم |
+
+**أمثلة في سياق تعلم اللغة:**
+
+| Deutsch | المعنى |
+|---------|--------|
+| Jede Sprache ist **lernbar** — man braucht nur Übung. | كل لغة قابلة للتعلم — تحتاج فقط إلى تدريب. |
+| Der Text ist schwer, aber mit einem Wörterbuch gut **lesbar**. | النص صعب، لكن مع قاموس يمكن قراءته جيداً. |
+| Mit einem guten Plan ist das Ziel **machbar**. | بخطة جيدة يكون الهدف قابلاً للتحقيق. |
+| Ist das Leitungswasser hier **trinkbar**? | هل ماء الحنفية هنا صالح للشرب؟ |
+
+> 💡 **نصيحة:** عكس كثير من صفات ‑bar يُكوَّن بالبادئة **un‑**: essbar ↔ **unessbar**، machbar ↔ **unmachbar**.
+
+### 2) جمل الوصول مع حروف الجر (Relativsätze mit Präpositionen)
+
+إذا كان الفعل داخل جملة الوصول يطلب حرف جر، فإن حرف الجر يأتي **قبل ضمير الوصول** ولا يُحذف أبداً:
+
+| الجملة الأساسية | جملة الوصول |
+|-----------------|-------------|
+| Wir sprechen über die Sprache. | Das ist die Sprache, **über die** wir sprechen. |
+| Ich nehme am Kurs teil. | Der Kurs, **an dem** ich teilnehme, ist sehr beliebt. |
+| Ich übe viel mit der Lehrerin. | Die Lehrerin, **mit der** ich viel übe, kommt aus Leipzig. |
+| Wir sprechen heute über das Thema. | Das Thema, **über das** wir heute sprechen, ist Kommunikation. |
+
+> ⚠️ **مهم:** حرف الجر يبقى دائماً في مكانه: ✅ die Sprache, **über die** wir sprechen — ❌ ~~die Sprache, die wir sprechen über~~.
+
+> 💡 **نصيحة:** في اللغة المحكية تسمع غالباً صيغة **wo(r)-**: „Die Sprache, **worüber** wir sprechen…" — لكن في الكتابة الرسمية استخدم حرف الجر + ضمير الوصول.
+
+🔗 **للمزيد:** [Relativsätze mit Präpositionen — جمل الوصول مع حروف الجر](/grammatik/relativsaetze-mit-praepositionen/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">
@@ -164,7 +212,7 @@ Nach sechs Monaten konnte ich schon viel besser kommunizieren. Ich habe gemerkt,
 
 <a href="/grammatik/nebensatze/" class="grammar-btn">🇩🇪 🔤 الجمل الثانوية (Nebensätze)</a>
 
-<a href="/grammatik/konjunktionen/" class="grammar-btn">🇩🇪 🔤 أدوات الربط (Konjunktionen)</a>
+<a href="/grammatik/hauptsaetze-verbinden/" class="grammar-btn">🇩🇪 🔤 أدوات الربط (Konjunktionen)</a>
 
 <a href="../" class="back-btn">🔙 العودة إلى B1</a>
 

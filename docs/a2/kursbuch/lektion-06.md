@@ -126,32 +126,92 @@
 
 ## 5. ✏️ Übungen — تمارين
 
+<div class="exercise" markdown="1" data-answers='["bei|an", "auf", "zu|in", "vor"]'>
+
 ### Übung 1: Wechselpräpositionen — أكمل بحرف الجر المناسب
 
-1. Ich warte ___ der Haltestelle. (bei der Haltestelle)
-2. Der Bus fährt ___ die Straße. (auf der Straße entlang)
-3. Wir gehen ___ den Bahnhof. (zum Bahnhof)
-4. Das Taxi steht ___ dem Hotel. (vor dem Hotel)
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich warte ______ der Haltestelle. (bei der Haltestelle) | ______________ |
+| 2 | Der Bus fährt ______ die Straße. (auf der Straße entlang) | ______________ |
+| 3 | Wir gehen ______ den Bahnhof. (zum Bahnhof) | ______________ |
+| 4 | Das Taxi steht ______ dem Hotel. (vor dem Hotel) | ______________ |
+
+</div>
+
+<div class="exercise" markdown="1" data-answers='["Akkusativ", "Dativ", "Akkusativ", "Dativ"]'>
 
 ### Übung 2: Akkusativ oder Dativ?
 
 | Satz | wohin? / wo? | Kasus |
 |------|-------------|-------|
-| Ich gehe in ___ Supermarkt. (der) | wohin? | _____ |
-| Das Kind sitzt auf ___ Stuhl. (der) | wo? | _____ |
-| Sie legt das Buch auf ___ Tisch. (der) | wohin? | _____ |
-| Wir warten an ___ Haltestelle. (die) | wo? | _____ |
+| Ich gehe in ______ Supermarkt. (der) | wohin? | ______________ |
+| Das Kind sitzt auf ______ Stuhl. (der) | wo? | ______________ |
+| Sie legt das Buch auf ______ Tisch. (der) | wohin? | ______________ |
+| Wir warten an ______ Haltestelle. (die) | wo? | ______________ |
+
+</div>
+
+<div class="exercise" markdown="1" data-answers='["Wo ist die nächste U-Bahn-Station?|Wo ist die nächste Station?|Wo ist die nächste U-Bahn-Haltestelle?", "Du musst am Hauptbahnhof umsteigen.|Man muss am Hauptbahnhof umsteigen.", "Der Zug fährt um neun Uhr ab.|Der Zug fährt um 9 Uhr ab.", "Ich fahre mit dem Bus zur Arbeit."]'>
 
 ### Übung 3: Übersetze ins Deutsche — ترجم إلى الألمانية
 
-1. أين محطة المترو التالية؟
-2. يجب أن تغير الخط في المحطة الرئيسية.
-3. القطار يغادر الساعة التاسعة.
-4. أنا أذهب إلى العمل بالحافلة.
+| # | العربية | الألمانية |
+|---|---------|-----------|
+| 1 | أين محطة المترو التالية؟ | ______________ |
+| 2 | يجب أن تغير الخط في المحطة الرئيسية. | ______________ |
+| 3 | القطار يغادر الساعة التاسعة. | ______________ |
+| 4 | أنا أذهب إلى العمل بالحافلة. | ______________ |
+
+</div>
 
 ---
 
 
+
+---
+
+## 6. 🧩 Datum — كتابة التاريخ بالألمانية
+
+في الطريق إلى العمل ستقابل مواعيد كثيرة: تذكرة شهرية تبدأ في تاريخ معيّن، موعد لدى الجهات الرسمية، أول يوم عمل. إليك كيف تُقرأ التواريخ وتُكتب بالألمانية.
+
+### الترتيب: اليوم.الشهر.السنة
+
+في ألمانيا يُكتب التاريخ بهذا الترتيب: **11.06.2026** = الحادي عشر من يونيو 2026. اليوم أولاً، ثم الشهر، ثم السنة — ويُقال: „am elften Juni".
+
+### الأعداد الترتيبية للتواريخ
+
+| الرقم | الترتيبي | مع am | المعنى |
+|-------|----------|-------|--------|
+| 1. | der erste | am ersten | الأول |
+| 3. | der dritte | am dritten | الثالث |
+| 7. | der siebte | am siebten | السابع |
+| 11. | der elfte | am elften | الحادي عشر |
+| 20. | der zwanzigste | am zwanzigsten | العشرون |
+| 30. | der dreißigste | am dreißigsten | الثلاثون |
+
+القاعدة المختصرة: من 1 إلى 19 نضيف **‑ten** (der vierte ← am vierten)، ومن 20 فما فوق نضيف **‑sten** (der zwanzigste ← am zwanzigsten).
+
+### الشهور (Monate)
+
+Januar · Februar · März · April · Mai · Juni · Juli · August · September · Oktober · November · Dezember
+
+### أمثلة من الطريق إلى العمل
+
+| Deutsch | Bedeutung |
+|---------|-----------|
+| Meine Monatskarte gilt vom **1. April** bis zum **30. April**. | بطاقتي الشهرية صالحة من 1 أبريل حتى 30 أبريل. |
+| Ich habe am **14. März** einen Termin beim Bürgeramt. | لديّ موعد في مكتب شؤون المواطنين يوم 14 مارس. |
+| Mein erster Arbeitstag war am **6. Januar**. | كان أول يوم عمل لي في 6 يناير. |
+| Der Zug fährt am **21. Juni** um 8:15 Uhr ab. | القطار يغادر يوم 21 يونيو الساعة 8:15. |
+
+فرق مهم بين صيغتين:
+- **am** + ترتيبي (Dativ) = «في يوم...»: Am Freitag, **am 3. Oktober**.
+- **den** + ترتيبي (Akkusativ) = صيغة الكتابة الرسمية بعد ذكر اليوم: Ich komme am Freitag, **den 3. Oktober**.
+
+> 💡 **قاعدة ذهبية:** التاريخ الألماني يبدأ باليوم ثم الشهر — فالتاريخ 3.10 هو الثالث من أكتوبر وليس مارس العاشر! وعند التحدث استخدم دائماً العدد الترتيبي: „am dritten Oktober".
+
+📖 للأعداد الترتيبية بالتفصيل: [Ordinalzahlen](/grammatik/ordinalzahlen/) — أما جمل **wenn** الزمنية (مثل: **Wenn** der Bus zu spät kommt, nehme ich die U-Bahn.) فشرحها الكامل سبق لك في [Lektion 4: Wohnen und Nachbarn](/a2/kursbuch/lektion-04/).
 
 ---
 
@@ -159,7 +219,7 @@
 
 <div class="grammar-links">
 
-<a href="/grammatik/wechselpraepositionen/" class="grammar-btn">🇩🇪 🔤 Wechselprapositionen (Wechselprapositionen)</a>
+<a href="/grammatik/wechselprapositionen/" class="grammar-btn">🇩🇪 🔤 Wechselprapositionen (Wechselprapositionen)</a>
 <a href="/grammatik/lokale-praepositionen/" class="grammar-btn">🇩🇪 🔤 حروف الجر المكانية (wo?, wohin?, woher?) (حروف الجر المكانية (wo?, wohin?, woher?))</a>
 <a href="/grammatik/prapositionen/" class="grammar-btn">🇩🇪 🔤 الزمانية والمكانية في اللغة الألمانية (الزمانية والمكانية في اللغة الألمانية)</a>
 

@@ -170,7 +170,7 @@ Ich    werde    morgen    nach Berlin    fahren.
 | 1 | Ich ______________ (kaufe / werde kaufen) morgen ein Brot. (الأكثر شيوعاً في المحادثة) | |
 | 2 | Er ______________ (kommt / wird kommen) bestimmt heute. (توقع قوي) | |
 | 3 | Nächstes Jahr ______________ (beginne ich / werde ich beginnen) mein Studium. (نية مؤكدة) | |
-| 4 | Es ______________ (regnet / wird regnen) morden. (توقع الطقس) | |
+| 4 | Es ______________ (regnet / wird regnen) morgen. (توقع الطقس) | |
 | 5 | Wir ______________ (besuchen / werden besuchen) dich am Samstag. (وعد) | |
 </div>
 

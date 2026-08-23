@@ -177,6 +177,35 @@
 
 ---
 
+## 6. 📝 Grammatik: Adjektive mit un- — الصفات مع البادئة un-
+
+البادئة **un-** تعني "غير / عكس" — تُلحق بأول الصفة لتكوين عكس معناها، ولا تتغير أبدًا أثناء التصريف.
+
+| الصفة | مع un- | مثال | الترجمة |
+|-------|--------|------|---------|
+| freundlich (لطيف) | **unfreundlich** (غير لطيف) | Der Verkäufer war unfreundlich. | كان البائع غير لطيف. |
+| pünktlich (منضبط بالوقت) | **unpünktlich** (غير منضبط بالوقت) | Der Lieferdienst ist oft unpünktlich. | خدمة التوصيل كثيرًا ما تتأخر. |
+| bequem (مريح) | **unbequem** (غير مريح) | Diese Schuhe sind unbequem. | هذه الأحذية غير مريحة. |
+| praktisch (عملي) | **unpraktisch** (غير عملي) | Der kleine Tisch ist unpraktisch. | الطاولة الصغيرة غير عملية. |
+| fair (عادل) | **unfair** (غير عادل) | Dieser Preis ist unfair. | هذا السعر غير عادل. |
+
+> 💡 **Tipp:** البادئة un- ثابتة لا تتغير — التصريف كله يقع على **نهاية الصفة**: ein **unbequem**er Stuhl, eine **unfreundlich**e Verkäuferin.
+
+## 7. 📝 Grammatik: Superlativ vor dem Nomen — صيغة الأسمى قبل الاسم (مراجعة مصغرة)
+
+صيغة الأسمى (Superlativ) قبل الاسم تأخذ أداة تعريف وتُصرّف مثل أي صفة:
+
+| الصفة | الأسمى قبل الاسم | مثال | الترجمة |
+|-------|---------------------|------|---------|
+| billig (رخيص) | **der/die/das billigste** | Das ist **der billigste** Copyshop in der Stadt. | هذا أرخص مركز نسخ في المدينة. |
+| groß (كبير) | **der/die/das größte** | Heute gibt es **das größte** Sonderangebot. | اليوم يوجد أكبر عرض خاص. |
+| gut (جيد) | **der/die/das beste** | Das ist **der beste** Preis für diesen Pullover. | هذا أفضل سعر لهذه الكنزة. |
+| teuer (غالي) | **der/die/das teuerste** | Das ist **die teuerste** Tasche im Laden. | هذه أغلى حقيبة في المتجر. |
+
+📖 **التصريف الكامل للصفات (Komparativ و Superlativ):** تعلمته في [Lektion 9](lektion-09.md).
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

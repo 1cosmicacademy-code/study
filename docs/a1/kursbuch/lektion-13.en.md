@@ -200,6 +200,59 @@ In German, we say **"mein Kopf"** (my head) or **"meine Hand"** (my hand). The a
 
 ---
 
+## 7. ⏳ Talking About Yesterday: war / hatte (Präteritum)
+
+So far you spoke in the present tense: **Ich habe Fieber.** (I have a fever.) But what if you want to tell the doctor what happened **yesterday**? Then you need the simple past — at this level used with just two verbs: **sein → war** (was) and **haben → hatte** (had).
+
+### Conjugation
+
+| Pronoun | sein → **war** | haben → **hatte** |
+|---------|----------------|-------------------|
+| **ich** | **war** (vahr) | **hatte** (HAH-tuh) |
+| **du** | **warst** (vahrst) | **hattest** (HAH-test) |
+| **er / sie / es** | **war** (vahr) | **hatte** (HAH-tuh) |
+| **wir** | **waren** (VAH-ren) | **hatten** (HAH-ten) |
+| **ihr** | **wart** (vahrt) | **hattet** (HAH-tet) |
+| **sie** (they) / **Sie** (formal) | **waren** (VAH-ren) | **hatten** (HAH-ten) |
+
+### Examples from the doctor's office
+
+| German | Pronunciation | Meaning |
+|--------|---------------|---------|
+| **Gestern hatte ich Fieber.** | **GES-tern HAH-tuh ikh FEE-ber** | Yesterday I had a fever. |
+| **Ich war gestern beim Arzt.** | **ikh vahr GES-tern bine arst** | I was at the doctor yesterday. |
+| **Er hatte Halsschmerzen.** | **air HAH-tuh HAHLS-shmair-tsen** | He had a sore throat. |
+| **Warst du gestern krank?** | **vahrst doo GES-tern krahnk** | Were you sick yesterday? |
+| **Heute bin ich gesund.** | **HOY-teh bin ikh guh-ZOONT** | Today I am healthy again. |
+
+> 💡 **Golden note:** At A1 level we use the **Präteritum** only with **war** and **hatte** — and those two cover most everyday situations: I was there, I had... The other verbs have a different past form that you'll learn later.
+>
+> 📘 **Detailed explanation:** [Präteritum](/grammatik/prateritum/)
+
+---
+
+## 8. 📢 The Formal Imperative: Sie (Imperativ mit Sie)
+
+In the conversation the doctor said: **Machen Sie bitte den Mund auf.** This is the polite imperative form used with one person formally (with **Sie**) — the same form you'll hear at the clinic, the office, and the pharmacy.
+
+### The Rule
+
+The full verb form + **Sie**:
+
+| Verb | Formal command | Pronunciation | Meaning |
+|------|----------------|---------------|---------|
+| **bleiben** | **Bleiben Sie bitte zu Hause!** | **BLY-ben zee BIT-tuh tsoo HOW-zuh** | Please stay at home! |
+| **nehmen** | **Nehmen Sie die Tabletten dreimal am Tag!** | **NAY-men zee dee TAH-blet-en DRY-mal ahm tahk** | Take the pills three times a day! |
+| **kommen** | **Kommen Sie bitte mit!** | **KOM-men zee BIT-tuh meet** | Please come along! |
+| **trinken** | **Trinken Sie viel Wasser!** | **TRIN-ken zee feel VAH-ser** | Drink lots of water! |
+| **machen** | **Machen Sie den Mund auf!** | **MAH-khen zee deen moont owf** | Open your mouth! |
+
+> ⚠️ **Rule:** With **Sie** the verb is never shortened — it keeps its full form and **Sie** always follows it: **Bleiben Sie!** (not Bleib!). The word **bitte** makes the request even more polite, so the instruction stays courteous even though it is a command.
+>
+> 📘 **Detailed explanation:** [Imperativ](/grammatik/imperativ/)
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

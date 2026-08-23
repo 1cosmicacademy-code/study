@@ -149,27 +149,47 @@
 
 ### Exercise 1: Berufe — Match the profession to the description
 
-| Profession | Description |
-|-----------|-------------|
-| 1. Arzt | a. teaches children |
-| 2. Lehrer | b. cooks in a restaurant |
-| 3. Verkäufer | c. helps sick people |
-| 4. Koch | d. sells products |
+Match each profession to the correct description using the dropdown:
+
+<div class="exercise" markdown="1" data-type="match" data-answers='["C","A","D","B"]' data-options='["A","B","C","D"]'>
+
+| Profession | Description | Match |
+|-----------|-------------|:-----:|
+| 1. Arzt | a. teaches children | |
+| 2. Lehrer | b. cooks in a restaurant | |
+| 3. Verkäufer | c. helps sick people | |
+| 4. Koch | d. sells products | |
+
+</div>
 
 ### Exercise 2: Adjective endings — Complete with the correct ending
 
-1. Das ist ein _____ (gut) Buch.
-2. Sie ist eine _____ (freundlich) Kollegin.
-3. Der _____ (jung) Mann heißt Ahmed.
-4. Ich mag den _____ (neu) Job.
-5. Er arbeitet bei einer _____ (groß) Firma.
+Write the adjective with the correct ending:
+
+<div class="exercise" markdown="1" data-answers='["gutes","freundliche","junge","neuen","großen"]'>
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Das ist ein _____ (gut) Buch. | ______________ |
+| 2 | Sie ist eine _____ (freundlich) Kollegin. | ______________ |
+| 3 | Der _____ (jung) Mann heißt Ahmed. | ______________ |
+| 4 | Ich mag den _____ (neu) Job. | ______________ |
+| 5 | Er arbeitet bei einer _____ (groß) Firma. | ______________ |
+
+</div>
 
 ### Exercise 3: Translation — Translate to German
 
-1. I am looking for work. → _____
-2. She is a hardworking student. → _____
-3. The salary is good. → _____
-4. We are learning German. → _____
+<div class="exercise" markdown="1" data-answers='["ich suche eine arbeit|ich suche einen job","sie ist eine fleißige studentin|sie ist eine fleissige studentin","das gehalt ist gut","wir lernen deutsch"]'>
+
+| # | English | German |
+|---|---------|--------|
+| 1 | I am looking for work. | ______________ |
+| 2 | She is a hardworking student. | ______________ |
+| 3 | The salary is good. | ______________ |
+| 4 | We are learning German. | ______________ |
+
+</div>
 
 ### Exercise 4: Questions — Answer the questions
 
@@ -310,6 +330,59 @@ Transform the sentence into Perfekt: type the auxiliary verb, then three dots (.
 </div>
 
 > 💡 **Tip:** Start by memorizing the **sein** verbs because the list is short; everything else takes **haben**. After every lesson, write three sentences about what you did yesterday using Perfekt — this is how the tense sticks in your memory.
+
+---
+
+## 7. 🧩 Nouns Ending in ‑ung & Modal Verbs in the Past (Modalverben im Präteritum)
+
+Two official grammar points complete the topic "Work and Learning" — and both appear right inside this lesson's vocabulary.
+
+### Nomen auf ‑ung — Forming nouns with ‑ung
+
+You already met them in the vocabulary tables: **die Bewerbung**, **die Ausbildung**, **die Prüfung**, **die Erfahrung**. They all end in ‑ung. The trick is simple: take the verb stem and add ‑ung, and you get a noun that means the action itself or its result:
+
+| Verb | New noun | Meaning |
+|------|----------|---------|
+| sich bewerben | die Bewerbung | to apply for a job ← job application |
+| ausbilden | die Ausbildung | to train vocationally ← vocational training |
+| prüfen | die Prüfung | to test / examine ← exam |
+| erfahren | die Erfahrung | to experience ← experience |
+| wohnen | die Wohnung | to live / reside ← apartment |
+| einladen | die Einladung | to invite ← invitation |
+| hoffen | die Hoffnung | to hope ← hope |
+| bilden | die Bildung | to form / educate ← education |
+
+Examples:
+
+| Deutsch | English meaning |
+|---------|-----------------|
+| Meine Bewerbung ist schon geschrieben. | My job application is already written. |
+| Die Ausbildung dauert drei Jahre. | The vocational training lasts three years. |
+| Die Prüfung ist am Montag. | The exam is on Monday. |
+| Danke für die Einladung zum Vorstellungsgespräch! | Thanks for the invitation to the interview! |
+
+> 💡 **Golden rule:** Every noun ending in ‑ung is **always feminine** — die, even if you have never heard the word before: die Hoffnung, die Einladung, die Wohnung. And its plural is regular: ‑ungen (die Bewerbungen).
+
+📖 For more word-formation tools: [Wortbildung](/grammatik/wortbildung/)
+
+### Modal verbs in the Präteritum — a quick look
+
+In job interviews you often hear: **„Ich wollte einen neuen Job."** or **„Ich musste schnell Deutsch lernen."** Modal verbs have one short past-tense form, which is more common than Perfekt in everyday speech:
+
+| Infinitiv | Präteritum | Meaning |
+|-----------|------------|---------|
+| können | konnte | was able to |
+| müssen | musste | had to |
+| wollen | wollte | wanted to |
+| dürfen | durfte | was allowed to |
+| sollen | sollte | was supposed to |
+
+| Deutsch | English meaning |
+|---------|-----------------|
+| Ich wollte einen neuen Job und habe mich beworben. | I wanted a new job, so I applied. |
+| Letzte Woche musste ich lange arbeiten. | Last week I had to work long hours. |
+
+> 📌 **Reference:** This form is explained fully in its official place in the course: [Lesson 10: Durch die Stadt](/a2/kursbuch/lektion-10/) — reference page: [Präteritum der Modalverben](/grammatik/prateritum-modalverben/).
 
 ---
 

@@ -2,6 +2,10 @@
 
 ## 🎬 Video
 
+<div class="video-container" data-video-id="Rl1f9qLfob4"></div>
+
+<!-- video-curator-rationale: Highest Score among gate-passing English candidates (501,553 = 387,483 × (1+0.3×8261/8419)) — English explanation of Indirekte Fragesätze with ob, named A2 series, 10:46, embeddable -->
+
 ---
 
 ## 1. 🎯 New Vocabulary
@@ -38,7 +42,7 @@
 | deutlich | [ˈdɔʏtlɪç] | clear |
 | langsam | [ˈlaŋzaːm] | slow |
 | schnell | [ʃnɛl] | fast / quick |
-| laut | [laʊت] | loud |
+| laut | [laʊt] | loud |
 | leise | [ˈlaɪzə] | quiet / soft |
 
 > 💡 **Remember:** "die Sprache" is feminine — use "die" and "eine."
@@ -113,7 +117,7 @@ Indirect questions are used to ask for information more politely than direct que
 </div>
 
 ✅ **Answer:**
-1. A — "was" = what (question about something). "was du heißt" = what your name is
+1. B — "wie" = how (fixed question for names). "wie du heißt" = what your name is
 2. B — "wann" = when (question about time). "wann der Unterricht beginnt" = when the lesson starts
 3. C — "was" = what (question about meaning). "was das bedeutet" = what that means
 4. B — "wo" = where (question about place). "wo du wohnst" = where you live
@@ -156,6 +160,50 @@ Indirect questions are used to ask for information more politely than direct que
 
 ---
 
+## 📝 Additional Grammar: Words Ending in ‑bar and Relative Clauses with Prepositions
+
+### 1) Words ending in ‑bar (-able)
+
+Adding **‑bar** to a verb stem creates an adjective meaning "that can be …-ed":
+
+| Verb | Adjective with ‑bar | Meaning |
+|------|---------------------|---------|
+| essen | **essbar** | edible |
+| trinken | **trinkbar** | drinkable |
+| lesen | **lesbar** | readable / legible |
+| machen | **machbar** | feasible / doable |
+| lernen | **lernbar** | learnable |
+
+**Examples in a language-learning context:**
+
+| German | English |
+|--------|---------|
+| Jede Sprache ist **lernbar** — man braucht nur Übung. | Every language is learnable — you only need practice. |
+| Der Text ist schwer, aber mit einem Wörterbuch gut **lesbar**. | The text is difficult, but with a dictionary it reads quite well. |
+| Mit einem guten Plan ist das Ziel **machbar**. | With a good plan the goal is achievable. |
+| Ist das Leitungswasser hier **trinkbar**? | Is the tap water here drinkable? |
+
+> 💡 **Tip:** The opposite of many ‑bar adjectives is formed with the prefix **un‑**: essbar ↔ **unessbar**, machbar ↔ **unmachbar**.
+
+### 2) Relative clauses with prepositions (Relativsätze mit Präpositionen)
+
+If the verb inside the relative clause requires a preposition, the preposition comes **before the relative pronoun** and is never dropped:
+
+| Base sentence | Relative clause |
+|---------------|-----------------|
+| Wir sprechen über die Sprache. | Das ist die Sprache, **über die** wir sprechen. |
+| Ich nehme am Kurs teil. | Der Kurs, **an dem** ich teilnehme, ist sehr beliebt. |
+| Ich übe viel mit der Lehrerin. | Die Lehrerin, **mit der** ich viel übe, kommt aus Leipzig. |
+| Wir sprechen heute über das Thema. | Das Thema, **über das** wir heute sprechen, ist Kommunikation. |
+
+> ⚠️ **Important:** The preposition always stays in place: ✅ die Sprache, **über die** wir sprechen — ❌ ~~die Sprache, die wir sprechen über~~.
+
+> 💡 **Tip:** In spoken German you will often hear the **wo(r)-** form: „Die Sprache, **worüber** wir sprechen…" — but in formal writing use the preposition + relative pronoun.
+
+🔗 **For more:** [Relativsätze mit Präpositionen — Relative Clauses with Prepositions](/grammatik/relativsaetze-mit-praepositionen/)
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">
@@ -164,7 +212,7 @@ Indirect questions are used to ask for information more politely than direct que
 
 <a href="/grammatik/nebensatze/" class="grammar-btn">🔤 Subordinate Clauses (Nebensätze) in German</a>
 
-<a href="/grammatik/konjunktionen/" class="grammar-btn">🔤 Conjunctions (Konjunktionen) in German</a>
+<a href="/grammatik/hauptsaetze-verbinden/" class="grammar-btn">🔤 Conjunctions (Konjunktionen) in German</a>
 
 <a href="../" class="back-btn">🔙 Back to B1</a>
 

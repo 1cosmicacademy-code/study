@@ -161,6 +161,31 @@ Bilde indirekte Fragen mit "ob":
 
 ---
 
+## 6. 📝 Adjektive vor dem Nomen mit „ein/eine/keine" — الصفة قبل الاسم مع النكرة
+
+عندما يسبق الاسم أداة نكرة (**ein/eine**) أو كلمة **keine**، تأخذ الصفة نهايات تشبه نهايات أداة التعريف — مع استثناء واحد مهم: Akkusativ maskulin.
+
+### Nominativ und Akkusativ — الرفع والنصب
+
+| Kasus | maskulin | feminin | neutrum | Plural |
+|-------|----------|---------|---------|--------|
+| Nominativ | ein neu**er** Film | eine kurz**e** Sendung | ein gut**es** Interview | keine alt**en** Zeitungen |
+| Akkusativ | einen neu**en** Film | eine kurz**e** Sendung | ein gut**es** Interview | keine alt**en** Zeitungen |
+
+**Beispiele — أمثلة من عالم الإعلام:**
+
+| Deutsch | Bedeutung auf Arabisch |
+|---------|------------------------|
+| Das ist ein interessanter Podcast. | هذا بودكاست ممتع. |
+| Ich sehe heute einen neuen Film. | أشاهد اليوم فيلماً جديداً. |
+| Wir hören eine kurze Nachricht. | نستمع إلى خبر قصير. |
+| Wir lesen keine alten Zeitungen. | لا نقرأ صحفاً قديمة. |
+| Hast du ein gutes Buch? | هل لديك كتاب جيد؟ |
+
+> 💡 **نصيحة:** لاحظ: **ein neuer** Film (مثل der neue تماماً)، لكن في النصب: **einen neuen** Film — النهاية تظهر على الأداة والصفة معاً. التصريف الكامل للصفة تجده في **[درس 17](/a2/kursbuch/lektion-17/)**.
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

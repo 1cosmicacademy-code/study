@@ -55,8 +55,6 @@ A double conjunction consists of two parts that must appear together in the corr
 
 ✏️ **Complete the blank:** Write the full answer in the field.
 
-✏️ **Complete the blank:** Write the full answer in the field.
-
 <div class="exercise" markdown="1" data-answers='["nicht nur ... sondern auch|nicht nur...sondern auch","sowohl ... als auch|sowohl...als auch","entweder ... oder|entweder...oder","weder ... noch|weder...noch"]'>
 | # | Task | Answer |
 |---|------|--------|

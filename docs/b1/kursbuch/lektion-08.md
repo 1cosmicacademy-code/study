@@ -6,6 +6,8 @@
 
 ## 🎬 فيديو الدرس
 
+<div class="video-container" data-video-id="S2e1_53i7hQ"></div>
+
 ---
 
 ## 1. 🎯 المفردات الجديدة — المرض والعلاج
@@ -154,6 +156,33 @@ Maria hat das **Rezept** in der **Apotheke** abgeholt. Nach drei Tagen hat sie s
 2. **ج** — die Erkältung = سعال وانفاس وحرارة في الحلق
 3. **أ** — Bauchschmerzen = ألم في البطن والغثيان
 4. **د** — Kopfschmerzen = ألم في الرأس
+
+---
+
+## 📝 قواعد إضافية — المبني للمجهول مع أفعال الوضع (Passiv mit Modalverben)
+
+المبني للمجهول الأساسي (Präsens و Präteritum) تعلمته في [Lektion 2](/b1/kursbuch/lektion-02/)؛ وهنا نكمله بأفعال الوضع — وهو الشكل الأكثر شيوعاً في التعليمات الطبية والعامة:
+
+**التركيب: Modalverb + … + Partizip II + werden**
+
+| جملة معلومة (Aktiv) | جملة مبنية للمجهول (Passiv) |
+|---------------------|------------------------------|
+| Der Arzt muss den Patienten untersuchen. | Der Patient muss untersucht **werden**. |
+| Man muss das Medikament dreimal täglich nehmen. | Das Medikament muss dreimal täglich **genommen werden**. |
+| Man kann die Tabletten mit Wasser einnehmen. | Die Tabletten können mit Wasser **eingenommen werden**. |
+| Man muss das Rezept in der Apotheke vorlegen. | Das Rezept muss in der Apotheke **vorgelegt werden**. |
+
+**ترتيب الجملة:** الفعل الوضعي المصرف يبقى في المركز الثاني، ثم Partizip II، ثم **werden** غير المصرف في النهاية:
+
+| Deutsch | المعنى |
+|---------|--------|
+| Das Medikament **muss** sofort eingenommen **werden**. | يجب تناول الدواء فوراً. |
+| Die Wunde **muss** täglich verbunden **werden**. | يجب تغيير ضماد الجرح يومياً. |
+| Der Befund **kann** online abgerufen **werden**. | يمكن الاطلاع على التقرير الطبي عبر الإنترنت. |
+
+**💡 ملاحظة ذهبية:** في الجملة التبعية تتجمع ثلاثة أفعال في النهاية، والفعل الوضعي المصرف يأتي **آخراً**: Ich weiß, dass das Medikament eingenommen **werden muss**.
+
+🔗 **للمراجعة:** [Passiv — المبني للمجهول](/grammatik/passiv/) • [Passiv in der Vergangenheit — المبني للمجهول في الماضي](/grammatik/passiv-vergangenheit/)
 
 ---
 

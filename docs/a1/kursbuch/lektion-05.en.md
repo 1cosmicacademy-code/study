@@ -381,6 +381,61 @@ Now let's talk about our day from morning to night. These sentences are very sim
 
 ---
 
+## 10. ❓ New: Questions Whose Answer Is Yes or No (Ja-/Nein-Fragen)
+
+You already know how to ask with **Was? Woher? Wie? Wann?** — but there is another question type whose answer is simply **ja** or **nein**!
+
+### The Rule: Put the Verb Before the Subject
+
+In a normal sentence: subject first, then verb. In a yes/no question we **flip the order**: verb first!
+
+| Normal Sentence | Yes/No Question | Meaning |
+|-----------------|-----------------|---------|
+| **Du hast Zeit.** | **Hast du Zeit?** | Do you have time? |
+| **Du spielst Fußball.** | **Spielst du Fußball?** | Do you play soccer? |
+| **Du kommst mit.** | **Kommst du mit?** | Are you coming along? |
+| **Du hörst Musik.** | **Hörst du Musik?** | Are you listening to music? |
+
+### How Do You Answer?
+
+| Question | Answer with Yes | Answer with No |
+|----------|-----------------|----------------|
+| **Hast du heute Zeit?** | **Ja, ich habe Zeit.** | **Nein, ich habe keine Zeit.** |
+| **Spielst du gern Fußball?** | **Ja, ich spiele gern Fußball.** | **Nein, ich spiele nicht gern.** |
+| **Kommst du mit?** | **Ja, ich komme mit.** | **Nein, ich komme nicht mit.** |
+
+> 💡 **Golden note:** Look at the answer: question **Hast du...?**, answer **Ja, ich habe...** — the verb returns to its normal position next to the subject!
+
+🔗 More details on the [Fragen bilden](/grammatik/fragen-bilden/) page.
+
+---
+
+## 11. 🔄 Famous Verbs That Change Their Stem Vowel with du and er/sie (Vokalwechsel)
+
+Many verbs that appeared in this lesson change their **stem vowel** (a → ä , e → i/ie) — but only with **du** and with **er/sie/es**:
+
+| Infinitive | ich | du | er/sie/es | Meaning |
+|------------|-----|----|-----------|---------|
+| **lesen** | lese | **liest** | **liest** | to read |
+| **sehen** | sehe | **siehst** | **sieht** | to see / watch |
+| **fahren** | fahre | **fährt** | **fährt** | to drive / ride |
+| **schlafen** | schlafe | **schläfst** | **schläft** | to sleep |
+| **sprechen** | spreche | **sprichst** | **spricht** | to speak |
+| **essen** | esse | **isst** | **isst** | to eat |
+| **nehmen** | nehme | **nimmst** | **nimmt** | to take |
+
+**Examples from your day:**
+- **Ich lese ein Buch. Er liest eine Zeitung.** — I read a book and he reads a newspaper.
+- **Du sprichst sehr gut Deutsch!** — You speak German very well!
+- **Sie schläft um 22 Uhr.** — She sleeps at 10 PM.
+- **Isst du um 12 Uhr? — Ja, ich esse um 12 Uhr.** — Do you eat at 12 o'clock? — Yes, I eat at 12 o'clock.
+
+> 🎯 **Rule of thumb:** e becomes **i/ie** (lesen → liest), and a becomes **ä** (fahren → fährt). With **ich** and with **wir / ihr / Sie** the verb stays completely regular!
+
+🔗 Full table on the [Verben mit Vokalwechsel](/grammatik/verben-mit-vokalwechsel/) page.
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

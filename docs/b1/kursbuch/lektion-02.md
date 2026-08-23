@@ -6,6 +6,8 @@
 
 ## 🎬 فيديو الدرس
 
+<div class="video-container" data-video-id="yuh7Tp8JrLE"></div>
+
 ---
 
 ## 1. 🎯 المفردات الجديدة — وصف العمل
@@ -133,6 +135,24 @@ Um 17 Uhr ist mein **Feierabend**. Dann gehe ich gerne ins Fitnessstudio oder tr
 2. **أ** — das Gehalt = الراتب
 3. **ب** — der Chef = المدير
 4. **د** — das Homeoffice = العمل عن بُعد
+
+---
+
+## 5. 📐 nicht brauchen … zu = nicht müssen (و Infinitiv mit zu)
+
+بعد بعض الأفعال والصفات تأتي صيغة **zu + Infinitiv** في نهاية الجملة. ومن أكثر تعبيرات بيئة العمل فائدةً هنا: **nicht brauchen + zu + Infinitiv**، وهي بديل شائع لصيغة النفي **nicht müssen**:
+
+| الصيغة | المثال | المعنى |
+|--------|--------|--------|
+| zu + Infinitiv | Es ist wichtig, **pünktlich zu arbeiten**. | من المهم العمل بانتظام |
+| zu + Infinitiv | Er hat versprochen, **früher zu kommen**. | وعد بأن يأتي مبكراً |
+| brauchen … nicht … zu | Man **braucht hier nicht zu warten**. | لا حاجة للانتظار هنا |
+| brauchst … nicht … zu | Du **brauchst morgen nicht zu erscheinen**. | لا تحتاج إلى الحضور غداً |
+| المقارنة | Du musst nicht warten. = Du brauchst nicht zu warten. | المعنى نفسه تقريباً |
+
+**💡 ملاحظة ذهبية:** يتصرّف **brauchen** في هذا التركيب كفعل عادي تماماً (ich brauche, du brauchst, man braucht…) ويأتي **zu + Infinitiv** في آخر الجملة. موضع النفي ثابت: قبل zu — Du brauchst **nicht zu** warten.
+
+التفصيل الكامل لـ Infinitiv mit zu في موضعه الرسمي: [الدرس 9](/b1/kursbuch/lektion-09/) — والصفحة المرجعية: [/grammatik/infinitiv-mit-zu/](/grammatik/infinitiv-mit-zu/).
 
 ---
 

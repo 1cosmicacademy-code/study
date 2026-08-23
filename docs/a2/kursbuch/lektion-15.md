@@ -179,6 +179,34 @@ Richtig oder falsch؟
 
 ---
 
+## 6. 📝 Grammatik: deshalb — لذلك / لهذا السبب
+
+**deshalb** تربط جملتين: الأولى تذكر **السبب**، وما بعدها يذكر **النتيجة**. تحتل deshalb **المركز الأول** في جملتها، لذلك يأتي الفعل بعدها مباشرة في المركز الثاني.
+
+**البنية:** جملة رئيسية (السبب). **Deshalb** + الفعل + …
+
+- Der Stau ist sehr lang. **Deshalb** nehmen wir die Landstraße. — الزحام طويل جدًا، **لذلك** نأخذ الطريق الريفي.
+- Das Auto ist kaputt. **Deshalb** fahren wir mit dem Bus. — السيارة معطلة، **لذلك** نسافر بالباص.
+- Ich bin müde. **Deshalb** mache ich eine Pause. — أنا متعب، **لذلك** آخذ استراحة.
+
+> 💡 **نصيحة ذهبية:** مع deshalb تأتي النتيجة **بعد** السبب: "Es regnet, **deshalb** bleibe ich zu Hause." — وتذكّر دائمًا: الفعل يأتي بعد deshalb مباشرة.
+
+## 7. 📝 Grammatik: Präpositionen mit Akkusativ — حروف الجر مع Akkusativ
+
+هذه الحروف الخمسة تأخذ دائمًا **Akkusativ**: **für, ohne, gegen, durch, um**.
+
+| Präposition | المعنى | مثال | الترجمة |
+|-------------|--------|------|---------|
+| **für** | من أجل / لـ | Wir sparen Geld **für** den Urlaub. | نوفّر المال **من أجل** العطلة. |
+| **ohne** | بدون | **Ohne** Führerschein darf man nicht fahren. | لا يجوز القيادة **بدون** رخصة. |
+| **gegen** | ضد / على (اصطدام) | Er ist **gegen** die Wand gefahren. | لقد اصطدم **بالجدار**. |
+| **durch** | عبر / خلال | Wir fahren **durch** den Tunnel. | نمرّ **عبر** النفق. |
+| **um** | حول | **Um** die Ecke ist eine Tankstelle. | **عند** الزاوية توجد محطة وقود. |
+
+> 💡 **نصيحة ذهبية:** مع Akkusativ يظهر التغيير في المذكر فقط: der → **den** (für **den** Urlaub, durch **den** Tunnel). قارنها بحروف الجر التي تأخذ Dativ في الدرس 14.
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

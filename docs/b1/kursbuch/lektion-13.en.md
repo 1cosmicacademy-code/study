@@ -2,6 +2,10 @@
 
 ## 🎬 Video
 
+<div class="video-container" data-video-id="3w_daBRBZHU"></div>
+
+<!-- video-curator-rationale: Highest Score among gate-passing English candidates (Score = 477,459 = 368,866 × (1+0.3×0.98)) — Präteritum of modal verbs explained in English, matching the lesson's core grammar section, named A2 series, 11:18, embeddable -->
+
 ---
 
 ## 1. 🎯 New Vocabulary
@@ -172,15 +176,65 @@ In German, the simple past (Präteritum) is commonly used with **haben**, **sein
 
 ---
 
+## 📝 Additional Grammar: Unreal Conditional Clauses with wenn, während as a Preposition, and Diminutives
+
+### 1) Unreal conditional clauses with wenn (Irreale Bedingungssätze)
+
+To express a wish or a hypothesis that is not real, use Konjunktiv II in both clauses: the if-clause with **wenn**, and the main clause usually with **würde** + infinitive:
+
+| German | English |
+|--------|---------|
+| **Wenn** ich mehr Geld **hätte**, **würde** ich um die Welt reisen. | If I had more money, I would travel around the world. |
+| **Wenn** ich jünger **wäre**, **würde** ich im Ausland arbeiten. | If I were younger, I would work abroad. |
+| Was **würdest** du machen, wenn du eine Woche frei **hättest**? | What would you do if you had a week off? |
+
+> 💡 **Tip:** **hätte** and **wäre** are the Konjunktiv II forms of haben and sein — the two most common forms of this pattern, used a lot when talking about wishes and life.
+
+🔗 **For more:** the full treatment lives at its official place in [Lektion 10](/b1/kursbuch/lektion-10/) — reference page: [/grammatik/konjunktiv-2/](/grammatik/konjunktiv-2/)
+
+### 2) während as a preposition (während + Genitiv)
+
+Besides working as a clause connector, **während** also works as a preposition taking the **Genitive** case in formal language:
+
+| German | English |
+|--------|---------|
+| **Während des Studiums** lernte ich viele Leute kennen. | During my studies I met a lot of people. |
+| **Während der Reise** nach Spanien haben wir viel gelacht. | During the trip to Spain we laughed a lot. |
+| **Während des Essens** erzählte Oma alte Geschichten. | During the meal, Grandma told old stories. |
+
+> ⚠️ **Important:** Distinguish the two uses: **während + noun** (preposition: *Während des Studiums*) ≠ **während + full clause with the verb at its end** (connector: *Während ich koche, höre ich Musik*).
+
+🔗 **For more:** [/grammatik/temporale-praepositionen-2/](/grammatik/temporale-praepositionen-2/)
+
+### 3) Diminutives ‑chen / ‑lein (Diminutiva)
+
+Adding **‑chen** or **‑lein** turns a noun into a "small or cute" version of itself — and all such nouns become neuter (**das**) regardless of the original word's gender:
+
+| Base noun | Diminutive | Meaning |
+|-----------|------------|---------|
+| der Bruder | das **Brüderchen** | little brother |
+| die Schwester | das **Schwesterchen** | little sister |
+| das Haus | das **Häuschen** | little house |
+| der Hund | das **Hündchen** | little dog |
+| das Buch | das **Büchlein** | little book |
+
+You hear them a lot in childhood memories: „Als Kind spielte ich mit meinem **Hündchen** im Garten." — As a child I played with my little dog in the garden.
+
+> 💡 **Tip:** Many nouns take an Umlaut when diminished: Haus → H**ä**uschen, Hund → H**ü**ndchen, Buch → B**ü**chlein. A famous example is **das Mädchen** — because ‑chen always makes the noun neuter even when its meaning is feminine.
+
+🔗 **For more:** [/grammatik/wortbildung/](/grammatik/wortbildung/)
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">
 
-<a href="/grammatik/praeteritum-haben-sein/" class="grammar-btn">🔤 Präteritum of haben/sein in German</a>
+<a href="/grammatik/prateritum/" class="grammar-btn">🔤 Präteritum of haben/sein in German</a>
 
-<a href="/grammatik/modalverben-praeteritum/" class="grammar-btn">🔤 Präteritum of Modal Verbs in German</a>
+<a href="/grammatik/prateritum-modalverben/" class="grammar-btn">🔤 Präteritum of Modal Verbs in German</a>
 
-<a href="/grammatik/reflexivverben/" class="grammar-btn">🔤 Reflexive Verbs (Reflexivverben) in German</a>
+<a href="/grammatik/reflexive-verben/" class="grammar-btn">🔤 Reflexive Verbs (Reflexivverben) in German</a>
 
 <a href="../" class="back-btn">🔙 Back to B1</a>
 

@@ -120,9 +120,7 @@
 
 <div class="grammar-links">
 
-<a href="/grammatik/relativsaetze/" class="grammar-btn">🔤 Relative Clauses (Relativsätze)</a>
-
-<a href="/grammatik/relativpronomen/" class="grammar-btn">🔤 Relative Pronouns (Relativpronomen)</a>
+<a href="/grammatik/relativsatze/" class="grammar-btn">🔤 Relative Clauses (Relativsätze)</a>
 
 <a href="../" class="back-btn">🔙 Back to B1</a>
 

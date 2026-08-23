@@ -31,7 +31,7 @@ If the sentence is in pluperfect, use **war** + **Partizip II** + **worden**.
 | Tense | Auxiliary | Example | Translation |
 |-------|-----------|---------|-------------|
 | Perfekt | ist | Das Buch **ist** von dem Autor **geschrieben**. | The book **was written** by the author. |
-| Präteritum | war | Der Brief **war** von ihr **geschickt** worden. | The letter **had been sent** by her. |
+| Plusquamperfekt | war | Der Brief **war** von ihr **geschickt** worden. | The letter **had been sent** by her. |
 
 ---
 
@@ -39,9 +39,9 @@ If the sentence is in pluperfect, use **war** + **Partizip II** + **worden**.
 
 | German sentence | Arabic translation |
 |----------------|-------------------|
-| Das Haus **wurde** von den Nachbarn **gebaut**. | تم بناء البيت من الجيار.
-| Der Kuchen **ist** von meiner Mutter **gebacken**. | الكك محتوي من أمي.
-| Die Aufgabe **war** von uns **gelöst** worden. | كانت مهمة محلولة بنا.
+| Das Haus **wurde** von den Nachbarn **gebaut**. | تم بناء البيت من قبل الجيران. |
+| Der Kuchen **ist** von meiner Mutter **gebacken**. | الكعك مخبوز من أمي. |
+| Die Aufgabe **war** von uns **gelöst** worden. | كانت المهمة قد حُلَّت منا. |
 
 ---
 
@@ -71,7 +71,7 @@ If the sentence is in pluperfect, use **war** + **Partizip II** + **worden**.
 </div>
 ---
 
-## ملاحظات للمتعلمين
+## Notes for Learners
 
 - The passive does **not** change the case of objects; the original object becomes the subject.
 - The agent can be omitted when it is obvious or not important.

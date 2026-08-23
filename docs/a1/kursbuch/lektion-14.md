@@ -312,6 +312,62 @@
 
 ---
 
+## 7. ⏰ قبل و بعد: vor / nach (حرفا الجر للزمن)
+
+الطبيب دائماً يربط الدواء بالوقت: خذ الحبة **قبل** الأكل، اشرب الماء **بعد** الرياضة. في الألمانية نستخدم حرفي جر للزمن:
+
+| حرف الجر | المعنى | أمثلة |
+|----------|--------|-------|
+| **vor + Dativ** | **قبل** | vor **dem** Essen, vor **der** Arbeit |
+| **nach + Dativ** | **بعد** | nach **dem** Essen, nach **der** Arbeit |
+
+> ⚠️ **لاحظ:** الحرفان معهما Dativ دائماً → **dem** للمذكر والمحايد و **der** للمؤنث: vor dem Essen / vor der Arbeit.
+
+### أمثلة من العيادة
+
+| Deutsch | العربية |
+|---------|---------|
+| Nehmen Sie die Tablette **vor dem Essen**. | خذ الحبة **قبل الأكل**. |
+| Ich trinke viel Wasser **nach dem Essen**. | أشرب ماءً كثيراً **بعد الأكل**. |
+| **Vor der Arbeit** gehe ich zum Arzt. | **قبل العمل** أذهب إلى الطبيب. |
+| **Nach der Arbeit** ruhe ich mich aus. | **بعد العمل** أستريح. |
+
+> 💡 **نقطة ذهبية:** هنا **vor / nach** عن الزمن (متى؟) وليس عن المكان — نفس الكلمتان، استخدام مختلف تماماً.
+>
+> 📘 **شرح مفصّل:** [Temporal- und Lokalangaben](/grammatik/temporal-lokal-angaben/)
+
+---
+
+## 8. 🧾 تعليمات الطبيب: sollen (الفعل المساعد „sollen")
+
+تعرفتَ على **muss** (يجب — إلزام منك أنت). لكن عندما يخبرك شخص آخر بما **المفترض** أن تفعله — مثل الطبيب أو الصيدلي — نستخدم الفعل المساعد **sollen**:
+
+### التصريف (Konjugation)
+
+| الضمير | الصيغة | مثال |
+|--------|--------|------|
+| **ich** | **soll** | Was **soll** ich nehmen? |
+| **du** | **sollst** | Du **sollst** Medikamente nehmen. |
+| **er / sie / es** | **soll** | Er **soll** schlafen. |
+| **wir** | **sollen** | Wir **sollen** warten. |
+| **ihr** | **sollt** | Ihr **sollt** mehr trinken. |
+| **sie** (هم) / **Sie** (رسمي) | **sollen** | Sie **sollen** zu Hause bleiben. |
+
+### أمثلة من الروشتة
+
+| Deutsch | العربية |
+|---------|---------|
+| Du **sollst** Medikamente nehmen. | من المفترض أن تأخذ دواءً. |
+| Sie **sollen** zu Hause bleiben. | عليك البقاء في البيت. (رسمي) |
+| Du **sollst** viel Wasser trinken. | عليك شرب ماء كثير. |
+| Was **soll** ich nehmen? | ماذا يُفترض أن آخذ؟ |
+
+> 💡 **الفرق السريع:** **Ich muss bleiben** = لا خيار لديّ (ضرورة من داخلي). **Der Arzt sagt, ich soll bleiben** = الطبيب هو من يوجّهني. إذن: **muss** ضرورة داخلية، **soll** توجيه من شخص آخر.
+>
+> 📘 **شرح مفصّل:** [Modalverben](/grammatik/modalverben/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

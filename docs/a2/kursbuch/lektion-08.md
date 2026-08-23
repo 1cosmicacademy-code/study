@@ -153,6 +153,44 @@
 
 ---
 
+## 6. 📝 Reflexive Verben — الأفعال الانعكاسية
+
+الأفعال الانعكاسية هي أفعال يقوم بها الفاعل على **نفسه**، ولذلك يحتاج الفعل إلى **ضمير انعكاسي** (mich, dich, sich …). هذه الأفعال مهمة جداً عند الحديث عن السلامة والصحة والإحساس.
+
+### ضمائر الانعكاس في Akkusativ
+
+| Person | Reflexivpronomen | مثال مع sich verletzen |
+|--------|------------------|------------------------|
+| ich | **mich** | Ich hoffe, ich verletze **mich** nicht. (آمل ألا أُصاب) |
+| du | **dich** | Pass auf, sonst verletzt **du dich**! (احترس وإلا ستتأذى!) |
+| er/sie/es | **sich** | Er hat **sich** gestern verletzt. (لقد تأذى أمس) |
+| wir | **uns** | Wir wollen **uns** nicht verletzen. (لا نريد أن نتأذى) |
+| ihr | **euch** | Ihr sollt **euch** konzentrieren! (ركّزوا!) |
+| sie/Sie | **sich** | Die Arbeiter schützen **sich** mit dem Helm. (العمال يحمون أنفسهم بالخوذة) |
+
+> ⚠️ **انتبه:** الفعل نفسه يتصرف بشكل عادي (ich verletze, du verletzt …) — ما يتغير هو **الضمير**: mich / dich / sich / uns / euch / sich.
+
+### Reflexive Verben im Arbeitsalltag — أفعال انعكاسية في بيئة العمل
+
+| Verb | Beispiel | المعنى |
+|------|-----------|--------|
+| **sich** fühlen | Ich fühle **mich** heute fit. | أشعر (بحالة) |
+| **sich** verletzen | Vorsicht! Sonst verletzt **du dich**! | يتأذى / يجرح نفسه |
+| **sich** entspannen | Nach der Arbeit entspannen wir **uns**. | يسترخي / يستريح |
+| **sich** konzentrieren | Bitte konzentriert **euch** auf die Maschine! | يركّز على |
+| **sich** beeilen | Beeil **dich**, der Zug fährt gleich! | يسرع |
+| **sich** interessieren für | Sie interessiert **sich** für Arbeitssicherheit. | تهتم بـ / يهمّها |
+
+> 💡 **نصيحة:** مع الأفعال الناقصة (sollen, müssen …) يبقى الضمير الانعكاسي ملاصقاً للفاعل ويذهب المصدر إلى النهاية: **Du sollst dich konzentrieren.** / **Wir müssen uns beeilen.**
+
+<div class="grammar-links">
+
+<a href="/grammatik/reflexive-verben/" class="grammar-btn">🇩🇪 🔤 Reflexive Verben (الأفعال الانعكاسية)</a>
+
+</div>
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

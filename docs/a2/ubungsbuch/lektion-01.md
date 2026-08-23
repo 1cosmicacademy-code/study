@@ -5,18 +5,25 @@
 
 ---
 
+<div class="exercise" markdown="1" data-answers='["heiße komme|heiße,komme|heiße, komme", "wohnst wohne|wohnst,wohne|wohnst, wohne", "lernen", "ist heißt|ist,heißt|ist, heißt", "stellt stelle|stellt,stelle|stellt, stelle"]'>
+
 ## التمرين 1: املأ الفراغات 🖊️
 
 **أكمل الجمل بالأفعال الصحيحة من الصندوق (بالتصريف المناسب):**
 
-| stellen | heißen | kommen | wohnen | sein | lernen |
-|---------|--------|--------|--------|------|-------|
+> stellen — heißen — kommen — wohnen — sein — lernen
 
-1. Ich \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maria und \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ aus Spanien.
-2. Wo \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ du? — Ich \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ in Berlin.
-3. Wir \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Deutsch für den neuen Weg.
-4. Das \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ mein Bruder. Er \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Thomas.
-5. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ ihr euch bitte vor? — Ja, ich \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ mich vor.
+> ✍️ الجمل 1 و2 و4 و5 فيها فراغان: اكتب الكلمتين معاً مفصولتين بمسافة (مثال: `heiße komme`).
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich ______ Maria und ______ aus Spanien. | ______________ |
+| 2 | Wo ______ du? — Ich ______ in Berlin. | ______________ |
+| 3 | Wir ______ Deutsch für den neuen Weg. | ______________ |
+| 4 | Das ______ mein Bruder. Er ______ Thomas. | ______________ |
+| 5 | ______ ihr euch bitte vor? — Ja, ich ______ mich vor. | ______________ |
+
+</div>
 
 ✅ **الحل:**
 
@@ -30,17 +37,21 @@
 
 ---
 
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "E", "A", "B", "D"]'>
+
 ## التمرين 2: طابق السؤال مع الإجابة 🔗
 
 **صل كل سؤال بالإجابة المناسبة:**
 
-| السؤال | الإجابة |
-|--------|---------|
-| 1. Wie heißt du? | a. In München, in der Goethestraße. |
-| 2. Woher kommst du? | b. Ja, gern. Ich heiße Lena. |
-| 3. Wo wohnst du? | c. Ich heiße Ahmed. |
-| 4. Darf ich mich vorstellen? | d. Nein, ich bin Ärztin. |
-| 5. Bist du Student? | e. Aus Marokko. |
+| السؤال | الإجابة | ربط |
+|--------|---------|:---:|
+| 1. Wie heißt du? | a. In München, in der Goethestraße. | |
+| 2. Woher kommst du? | b. Ja, gern. Ich heiße Lena. | |
+| 3. Wo wohnst du? | c. Ich heiße Ahmed. | |
+| 4. Darf ich mich vorstellen? | d. Nein, ich bin Ärztin. | |
+| 5. Bist du Student? | e. Aus Marokko. | |
+
+</div>
 
 ✅ **الحل:**
 
@@ -102,24 +113,21 @@
 
 ---
 
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "D", "C", "C"]'>
+
 ## التمرين 4: اختر الإجابة الصحيحة (تصريف الأفعال) 🎯
 
 **اختر التصريف الصحيح للفعل:**
 
-1. Ich \_\_\_\_\_ (sein/sein) \_\_\_\_\_ neu hier.
-   - a) bist &emsp; b) bin &emsp; c) seid &emsp; d) ist
+| # | الجملة | a) | b) | c) | d) |
+|---|--------|----|----|----|----|
+| 1 | Ich ______ neu hier. | bist | bin | seid | ist |
+| 2 | ______ du bei deiner Familie? | Wohnst | Wohne | Wohnt | Wohnen |
+| 3 | Meine Eltern ______ in einem kleinen Dorf. | wohne | wohnst | wohnt | wohnen |
+| 4 | ______ ihr mit dem neuen Weg zufrieden? | Bin | Bist | Seid | Sind |
+| 5 | Herr Schmidt ______ aus der Schweiz. | komme | kommst | kommt | kommen |
 
-2. \_\_\_\_\_ (wohnen/wohnen) \_\_\_\_\_ du bei deiner Familie?
-   - a) Wohnst &emsp; b) Wohne &emsp; c) Wohnt &emsp; d) Wohnen
-
-3. Meine Eltern \_\_\_\_\_ (wohnen/wohnen) \_\_\_\_\_ in einem kleinen Dorf.
-   - a) wohne &emsp; b) wohnst &emsp; c) wohnt &emsp; d) wohnen
-
-4. \_\_\_\_\_ (sein/sein) \_\_\_\_\_ ihr mit dem neuen Weg zufrieden?
-   - a) Bin &emsp; b) Bist &emsp; c) Seid &emsp; d) Sind
-
-5. Herr Schmidt \_\_\_\_\_ (kommen/kommen) \_\_\_\_\_ aus der Schweiz.
-   - a) komme &emsp; b) kommst &emsp; c) kommt &emsp; d) kommen
+</div>
 
 ✅ **الحل:**
 

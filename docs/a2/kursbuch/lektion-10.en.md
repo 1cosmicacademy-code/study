@@ -173,6 +173,44 @@ In German, modal verbs use **Präteritum** for the past tense more often than **
 
 ---
 
+## 6. 📝 Präpositionen für Wege — Prepositions for City Routes
+
+To describe a route through the city precisely, you need these four prepositions:
+
+| Preposition | Meaning | Example |
+|-------------|---------|---------|
+| **an … vorbei** | past / by | Gehen Sie **an der** Kirche **vorbei**. (Walk past the church.) |
+| **gegenüber von** | opposite | Das Museum ist **gegenüber vom** Park. (The museum is opposite the park.) |
+| **durch** | through | Gehen Sie **durch den** Park. (Go through the park.) |
+| **über** | across / over | Fahren Sie **über die** Brücke. (Drive across the bridge.) |
+
+> ⚠️ **Note:** **durch** and **über** take the accusative with a noun (**durch den** Park, **über die** Brücke), while **an … vorbei** and **gegenüber von** take the dative (**an der** Kirche, **gegenüber vom** Park).
+
+**A complete route description:**
+
+| Deutsch | English |
+|---------|---------|
+| Gehen Sie geradeaus, dann **an der** Ampel **vorbei**. | Go straight ahead, then past the traffic light. |
+| Das Kino ist **gegenüber vom** Bahnhof. | The cinema is opposite the station. |
+| Dann gehen Sie **durch die** Innenstadt. | Then go through the city centre. |
+| Am Ende gehen Sie **über die** Brücke. | At the end, cross the bridge. |
+
+---
+
+## 7. 📝 Indirekte Fragen mit „ob" — Indirect Questions with "ob"
+
+When we turn a yes/no question into an indirect question, we need the word **ob** (whether/if). The verb goes to the **end** of the subordinate clause as always:
+
+| Direct Question | Indirect Question |
+|-----------------|--------------------|
+| Kommt die U-Bahn bald? | Ich weiß nicht, **ob** die U-Bahn bald **kommt**. |
+| Ist das Museum weit? | Können Sie mir sagen, **ob** das Museum weit **ist**? |
+| Fährt hier der Bus zur Kirche? | Weißt du, **ob** hier der Bus zur Kirche **fährt**? |
+
+> 💡 **Tip:** The difference is simple: if a question starts with a question word (wo, wann, wie …), that word starts the subordinate clause directly; for yes/no questions we use **ob**. You can find a detailed explanation of **dass** and **ob** together in **[Lesson 11](/a2/kursbuch/lektion-11/)**.
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

@@ -273,6 +273,25 @@ When asking about duration, use these sentences:
 
 ---
 
+## 8. 🔄 Quick Review: Separable Verbs in the Working Day (Trennbare Verben)
+
+Remember from [Lesson 5](lektion-05.en.md): a separable verb has a prefix that separates from the verb and goes to the **end of the sentence**. These verbs come up a lot in the context of working hours:
+
+| Verb | Example in a Work Day | Meaning |
+|------|-----------------------|---------|
+| **aufstehen** | Ich stehe um 6 Uhr auf. | I get up at 6 o'clock. |
+| **anfangen** | Die Arbeit fängt um 8 Uhr an. | Work starts at 8 o'clock. |
+| **anrufen** | Ich rufe den Kollegen um 10 Uhr an. | I call my colleague at 10 o'clock. |
+| **mitkommen** | Kommst du zur Besprechung mit? | Are you coming along to the meeting? |
+| **zuhören** | In der Besprechung höre ich gut zu. | In the meeting I listen carefully. |
+| **ausmachen** | Am Abend mache ich den Computer aus. | In the evening I turn off the computer. |
+
+> 🧠 **Always the same idea:** the conjugated verb stays in **position 2**, and the prefix drops to the end of the sentence: **stehe … auf** • **fängt … an** • **rufe … an** • **höre … zu** • **mache … aus**
+
+🔗 Full explanation on the [Trennbare Verben](/grammatik/trennbare-verben/) page.
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

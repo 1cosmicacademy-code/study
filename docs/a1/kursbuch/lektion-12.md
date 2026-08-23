@@ -324,6 +324,62 @@
 
 ---
 
+## ➕ قواعد إضافية
+
+قواعد رسمية من هذه الوحدة لم تُشرح بالتفصيل أعلاه — إليك ملخصاً سريعاً لها.
+
+### 🔹 الفعل الناقص wollen (يريد)
+
+تعلمنا **möchten** (أريد بأدب). والآن **wollen** — إرادة أقوى وخطة واضحة:
+
+| الضمير | wollen | مثال |
+|--------|--------|------|
+| ich | **will** | Ich **will** Lehrer werden. |
+| du | **willst** | Du **willst** Arzt werden. |
+| er / sie / es | **will** | Sie **will** Polizistin werden. |
+| wir | **wollen** | Wir **wollen** Deutsch lernen. |
+| ihr | **wollt** | Ihr **wollt** in Berlin studieren. |
+| sie / Sie | **wollen** | Sie **wollen** viel lernen. |
+
+المصدر يروح آخر الجملة زي möchte بالضبط:
+
+| السؤال | الجواب |
+|--------|--------|
+| Was willst du werden? | Ich will Koch werden. |
+| Wollt ihr in München studieren? | Ja, wir wollen in München studieren. |
+
+قارن قوة الإرادة:
+
+> **Ich möchte Arzt werden.** — أرغب أن أصبح طبيباً (بلطف).  
+> **Ich will Arzt werden.** — أريد بشدة أن أصبح طبيباً (هدف واضح وحزم).
+
+> ⚠️ **خطأ شائع:** التصريف شاذ: نقول **ich will** (مش ~~ich willst~~!) و **du willst** (مش ~~du willt~~!).
+
+> 💡 **ذهبي:** وتذكّر **können** من الدرس 8 — يعمل بنفس الطريقة تماماً: المصدر دائماً في آخر الجملة.
+
+### 🔹 حروف الجر الزمنية seit • vor • in
+
+ثلاث كلمات تحدد متى بدأ الأمر ومتى سيحدث:
+
+| حرف الجر | المعنى | مثال | الترجمة |
+|----------|--------|------|---------|
+| **seit** | منذ (ومستمر حتى الآن) | **Seit** einem Jahr lerne ich Deutsch. | أتعلم الألمانية منذ سنة. |
+| **vor** | قبل (نقطة في الماضي) | **Vor** einem Jahr war ich Schüler. | قبل سنة كنت طالباً في المدرسة. |
+| **in** | بعد (في المستقبل) | **In** einer Woche ist die Prüfung. | بعد أسبوع هو الامتحان. |
+
+على الخط الزمني:
+
+> **Vor** einem Jahr war ich Schüler. **Heute** bin ich Student. **In** einem Jahr mache ich die Prüfung.  
+> قبل سنة كنت في المدرسة. اليوم أنا طالب جامعي. وبعد سنة سأقدم الامتحان.
+
+> ⚠️ **خطأ شائع:** مع **seit** يستخدم الألمان **المضارع** وليس الماضي: **Ich wohne seit 2020 in München.** — أسكن في ميونخ منذ 2020.
+
+> 💡 **ذهبي:** **seit** + نقطة زمنية (seit Montag, seit 2020) • **vor** + مدة انقضت (vor einem Jahr, vor zwei Tagen) • **in** + مدة قادمة (in einem Monat).
+
+🔗 **روابط ذات صلة:** [⚡ Modalverben](/grammatik/modalverben/) • [⏰ Temporale Präpositionen](/grammatik/temporale-praepositionen-2/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

@@ -2,6 +2,10 @@
 
 ## 🎬 فيديو الدرس
 
+<div class="video-container" data-video-id="0vjE-XopATY"></div>
+
+<!-- video-curator-rationale: أعلى Score عربي في هذه الدفعة (581,313 = 447,211 × (1+0.3×11719/11724)) — شرح الماضي البسيط Präteritum بالعربية، سلسلة A2 مسماة، 9:06 دقائق، قابل للتضمين -->
+
 ---
 
 ## 1. 🎯 المفردات الجديدة
@@ -172,15 +176,65 @@ Heute, wenn ich an diese Reise zurückdenke, merke ich, wie wichtig sie war. Sie
 
 ---
 
+## 📝 قواعد إضافية: الشرط غير الواقعي mit wenn، و während كحرف جر، وصيغة التصغير
+
+### 1) جمل الشرط غير الواقعية mit wenn (Irreale Bedingungssätze)
+
+للتعبير عن أمنية أو فرضية لا تتحقق في الواقع نستخدم Konjunktiv II في الجملتين: جملة الشرط مع **wenn**، والجملة الرئيسية غالباً مع **würde** + مصدر:
+
+| Deutsch | المعنى |
+|---------|--------|
+| **Wenn** ich mehr Geld **hätte**, **würde** ich um die Welt reisen. | لو كان لديّ مال أكثر لتجولت حول العالم. |
+| **Wenn** ich jünger **wäre**, **würde** ich im Ausland arbeiten. | لو كنت أصغر سناً لعملت في الخارج. |
+| Was **würdest** du machen, wenn du eine Woche frei **hättest**? | ماذا كنتَ ستفعل لو كان لديك أسبوع إجازة؟ |
+
+> 💡 **نصيحة:** **hätte** و **wäre** هما صيغة Konjunktiv II من haben و sein — وهما أشهر صيغتين في هذا النمط وتُستخدمان كثيراً في الحديث عن الأمنيات والحياة.
+
+🔗 **للمزيد:** التفصيل الكامل لهذه الصيغ تجده في موضعه الرسمي [الدرس 10](/b1/kursbuch/lektion-10/) — والصفحة المرجعية: [/grammatik/konjunktiv-2/](/grammatik/konjunktiv-2/)
+
+### 2) während كحرف جر (während + Genitiv)
+
+إلى جانب عملها رابطاً للجمل، تعمل **während** كحرف جر يأخذ حالة الجر **Genitiv** في اللغة الرسمية:
+
+| Deutsch | المعنى |
+|---------|--------|
+| **Während des Studiums** lernte ich viele Leute kennen. | خلال فترة الدراسة تعرفت على أشخاص كثيرين. |
+| **Während der Reise** nach Spanien haben wir viel gelacht. | خلال الرحلة إلى إسبانيا ضحكنا كثيراً. |
+| **Während des Essens** erzählte Oma alte Geschichten. | أثناء الطعام كانت الجدة تحكي قصصاً قديمة. |
+
+> ⚠️ **مهم:** فرّق بين الاستخدامين: **während + اسم** (حرف جر: *Während des Studiums*) ≠ **während + جملة كاملة والفعل في آخرها** (رابط: *Während ich koche, höre ich Musik*).
+
+🔗 **للمزيد:** [/grammatik/temporale-praepositionen-2/](/grammatik/temporale-praepositionen-2/)
+
+### 3) صيغة التصغير ‑chen / ‑lein (Diminutiva)
+
+بإضافة **‑chen** أو **‑lein** يتحول الاسم إلى «نسخة صغيرة أو لطيفة» منه — وتصبح كل هذه الأسماء محايدة (**das**) مهما كان جنس الكلمة الأصلية:
+
+| الكلمة الأساسية | صيغة التصغير | المعنى |
+|------------------|---------------|--------|
+| der Bruder | das **Brüderchen** | الأخ الصغير |
+| die Schwester | das **Schwesterchen** | الأخت الصغيرة |
+| das Haus | das **Häuschen** | البيت الصغير |
+| der Hund | das **Hündchen** | الكلب الصغير |
+| das Buch | das **Büchlein** | الكتيّب الصغير |
+
+في ذكريات الطفولة تسمعها كثيراً: „Als Kind spielte ich mit meinem **Hündchen** im Garten." — طفلاً كنت ألعب مع كلبي الصغير في الحديقة.
+
+> 💡 **نصيحة:** كثير من الأسماء تأخذ Umlaut عند التصغير: Haus → H**ä**uschen، Hund → H**ü**ndchen، Buch → B**ü**chlein. ومثال شهير: **das Mädchen** — لأن ‑chen يجعل الاسم محايداً دائماً حتى لو كان معناه مؤنثاً.
+
+🔗 **للمزيد:** [/grammatik/wortbildung/](/grammatik/wortbildung/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">
 
-<a href="/grammatik/praeteritum-haben-sein/" class="grammar-btn">🇩🇪 🔤 الماضي من haben/sein</a>
+<a href="/grammatik/prateritum/" class="grammar-btn">🇩🇪 🔤 الماضي من haben/sein</a>
 
-<a href="/grammatik/modalverben-praeteritum/" class="grammar-btn">🇩🇪 🔤 الماضي من أفعال المساعدة (Modalverben im Präteritum)</a>
+<a href="/grammatik/prateritum-modalverben/" class="grammar-btn">🇩🇪 🔤 الماضي من أفعال المساعدة (Modalverben im Präteritum)</a>
 
-<a href="/grammatik/reflexivverben/" class="grammar-btn">🇩🇪 🔤 الأفعال الانعكاسية (Reflexivverben)</a>
+<a href="/grammatik/reflexive-verben/" class="grammar-btn">🇩🇪 🔤 الأفعال الانعكاسية (Reflexivverben)</a>
 
 <a href="../" class="back-btn">🔙 العودة إلى B1</a>
 

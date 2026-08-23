@@ -177,6 +177,34 @@ Insert the correct form:
 
 ---
 
+## 6. 📝 Grammar: deshalb — Therefore / That's Why
+
+**deshalb** connects two sentences: the first one states the **cause**, and what follows states the **result**. deshalb takes **position 1** in its sentence, so the verb comes right after it in position 2.
+
+**Structure:** Main clause (the cause). **Deshalb** + Verb + …
+
+- Der Stau ist sehr lang. **Deshalb** nehmen wir die Landstraße. — The traffic jam is very long, **so** we take the country road.
+- Das Auto ist kaputt. **Deshalb** fahren wir mit dem Bus. — The car is broken down, **so** we travel by bus.
+- Ich bin müde. **Deshalb** mache ich eine Pause. — I am tired, **so** I take a break.
+
+> 💡 **Golden tip:** With deshalb the result comes **after** the cause: "Es regnet, **deshalb** bleibe ich zu Hause." — and always remember: the verb comes immediately after deshalb.
+
+## 7. 📝 Grammar: Prepositions with Akkusativ
+
+These five prepositions always take the **Akkusativ**: **für, ohne, gegen, durch, um**.
+
+| Preposition | Meaning | Example | English |
+|-------------|---------|---------|---------|
+| **für** | for | Wir sparen Geld **für** den Urlaub. | We are saving money **for** the vacation. |
+| **ohne** | without | **Ohne** Führerschein darf man nicht fahren. | You must not drive **without** a driver's license. |
+| **gegen** | against / into (a collision) | Er ist **gegen** die Wand gefahren. | He drove **into** the wall. |
+| **durch** | through | Wir fahren **durch** den Tunnel. | We drive **through** the tunnel. |
+| **um** | around | **Um** die Ecke ist eine Tankstelle. | There is a gas station **around** the corner. |
+
+> 💡 **Golden tip:** In the Akkusativ the change shows only in the masculine: der → **den** (für **den** Urlaub, durch **den** Tunnel). Compare these with the prepositions that take the Dativ in Lesson 14.
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

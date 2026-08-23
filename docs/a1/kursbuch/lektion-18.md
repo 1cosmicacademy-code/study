@@ -361,6 +361,67 @@
 
 ---
 
+## 6. 🙏 الطلب المهذب: Könnten / Würden Sie …? (Höfliche Bitten)
+
+تعرفتَ في هذا الدرس على **Können Sie mir helfen?** لكن في الدوائر الحكومية يُفضَّل شكل أرقى وأكثر لباقة: **Könnten Sie …?** و **Würden Sie …?** — نفس المعنى، لكن بلمسة احترام إضافية:
+
+| الصيغة | النطق | المعنى |
+|--------|-------|--------|
+| **Könnten Sie …?** | **كونتن زي** — KÖN-ten zee | هل يمكنكم...؟ (مهذب) |
+| **Würden Sie …?** | **فوردن زي** — VÜR-den zee | هل تتفضلون بـ...؟ (مهذب جداً) |
+
+### أمثلة من الشباك
+
+| Deutsch | العربية |
+|---------|---------|
+| **Könnten Sie mir bitte helfen?** | هل يمكنكم مساعدتي من فضلك؟ |
+| **Könnten Sie das bitte wiederholen?** | هل يمكنكم تكرار ذلك من فضلكم؟ |
+| **Könnten Sie langsamer sprechen?** | هل يمكنكم التحدث ببطء أكثر؟ |
+| **Würden Sie bitte hier unterschreiben?** | هل تتفضلون بالتوقيع هنا؟ |
+| **Würden Sie mir Ihren Ausweis zeigen?** | هل تتفضلون بإظهار بطاقة الهوية؟ |
+
+> 💡 **نقطة ذهبية:** **Können Sie…?** صحيحة تماماً، لكن **Könnten Sie…?** تجعل طلبك أرقى — استخدمها مع الموظفين والغرباء، وستلاحظ أن الرد يصبح أكثر لطفاً!
+>
+> 📘 **شرح مفصّل:** [Modalverben](/grammatik/modalverben/)
+
+---
+
+## 7. 📅 الأعداد الترتيبية والتاريخ (Ordinalzahlen und Datum)
+
+في الدائرة تسأل دائماً عن المواعيد والتواريخ: "في أي يوم؟" — الجواب يحتاج الأعداد الترتيبية (الأول، الثاني، الثالث...):
+
+### كيف تتكوّن؟
+
+| المدى | القاعدة | أمثلة |
+|-------|---------|-------|
+| من 1 إلى 19 | الرقم + **te** | viert → **vierte**, neunt → **neunte** |
+| من 20 وما فوق | الرقم + **ste** | zwanzig → **zwanzigste**, dreißig → **dreißigste** |
+
+⚠️ الثلاثة الأولى شاذة ويجب حفظها كما هي:
+
+| الرقم | الترتيبي | النطق |
+|:-----:|----------|-------|
+| 1. | **der erste** | **دير إيرسته** — deer AIRS-tuh |
+| 2. | **der zweite** | **دير تسفايته** — deer TSVY-tuh |
+| 3. | **der dritte** | **دير دريته** — deer DRIT-tuh |
+| 4. | **der vierte** | **دير فيرته** — deer FEER-tuh |
+| 7. | **der siebte** | **دير زيبته** — deer ZEEP-tuh |
+
+### التاريخ في الموعد
+
+| Deutsch | العربية |
+|---------|---------|
+| **Der wievielte ist heute?** | اليوم كم من الشهر؟ (أي يوم هو؟) |
+| **Heute ist der 3. Oktober.** (der dritte) | اليوم هو الثالث من أكتوبر. |
+| **Ich habe am 15. Mai einen Termin.** | عندي موعد في الخامس عشر من مايو. |
+| **Das Amt ist am 3. Oktober geschlossen.** | الدائرة مغلقة في الثالث من أكتوبر. |
+
+> 💡 **نقطة ذهبية:** التاريخ يُكتب بنقطة بعد الرقم (**3. Oktober**) ويُقرأ كصفة ترتيبية: der **dritte** Oktober. ومع التواريخ نستخدم حرف الجر **am**: am ersten Mai, am zwanzigsten Juni.
+>
+> 📘 **شرح مفصّل:** [Ordinalzahlen](/grammatik/ordinalzahlen/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

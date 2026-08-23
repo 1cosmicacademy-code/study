@@ -6,6 +6,8 @@
 
 ## 🎬 فيديو الدرس
 
+<div class="video-container" data-video-id="68NXd5RAGFA"></div>
+
 ---
 
 ## 1. 🎯 المفردات الجديدة — التسوق والشراء
@@ -160,6 +162,35 @@ Experten empfehlen: **Vergleichen Sie die Preise!** Manchmal ist der **Supermark
 2. **أ** — die Qualität = الجودة
 3. **د** — der Einkauf = التسوق
 4. **ب** — das Produkt = المنتج
+
+---
+
+## 📝 قواعد إضافية — صيغة التفضيل قبل الاسم و obwohl
+
+### 1) صيغة التفضيل قبل الاسم (Superlativ vor dem Nomen)
+
+في جدول الدرس تعلمت الصيغة الظرفية **am + …sten**. أما عندما تقع صفة التفضيل **قبل الاسم** فتحتاج أداة تعريف ونهاية تصريف مثل بقية الصفات:
+
+| الصيغة الظرفية | قبل الاسم (مصرَّفة) | مثال |
+|----------------|---------------------|------|
+| am günstig | der günstigst**e** Preis | Das ist **der günstigste Preis** im Internet. |
+| am billigsten | die billigst**en** Produkte | Wir kaufen immer **die billigsten Produkte**. |
+| am besten | das best**e** Angebot | Hier finden Sie **das beste Angebot**. |
+| am schnellsten | der schnellst**e** Versand | Wir bieten **den schnellsten Versand** an. |
+
+**💡 ملاحظة ذهبية:** صيغ تفضيل غير منتظمة يجب حفظها: gut → der **beste**، hoch → der **höchste**، viel → der **meiste**، nah → der **nächste**.
+
+### 2) obwohl — رغم أن
+
+تفتح **obwohl** جملة تبعية للتنازل (تناقض مع المتوقع)، والفعل يذهب إلى **نهايتها**. درستَها بالتفصيل في [Lektion 4](/b1/kursbuch/lektion-04/) — هذا تذكير سريع في سياق الاستهلاك:
+
+| Deutsch | المعنى |
+|---------|--------|
+| **Obwohl** der Online-Preis niedriger ist, kaufen viele Menschen im Laden ein. | رغم أن سعر الإنترنت أقل، يشتري كثير من الناس من المتجر. |
+| Viele Kunden bestellen online, **obwohl** die Lieferung länger dauert. | يطلب كثير من العملاء عبر الإنترنت رغم أن التوصيل يستغرق وقتاً أطول. |
+| Er kauft lieber im Geschäft, **obwohl** es teurer ist. | يفضّل الشراء من المتجر رغم أنه أغلى. |
+
+**💡 ملاحظة:** الفرق عن **trotzdem**: obwohl تربط جملتين والفعل في نهاية جملتها، أما **trotzdem** فظرف يأتي في الموضع الأول ويجذب الفعل بعده مباشرة: Der Preis ist hoch, **trotzdem** kaufen wir.
 
 ---
 

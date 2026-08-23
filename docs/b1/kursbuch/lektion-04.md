@@ -6,6 +6,8 @@
 
 ## 🎬 فيديو الدرس
 
+<div class="video-container" data-video-id="neWXzNHE4fI"></div>
+
 ---
 
 ## 1. 🎯 المفردات الجديدة — السكن والجوار
@@ -137,11 +139,42 @@ Seitdem gibt es keine Probleme mehr. Wir haben sogar eine **Hausordnung** gemein
 
 ---
 
+## 5. 📐 الصفة قبل الاسم في حالة Dativ
+
+بعد حروف الجر **mit, bei, nach, von, seit** ونحوها يأتي الاسم في حالة **Dativ**، وتأخذ الصفة التي قبله نهايات ثابتة — مع الأداة المعرفة والنكرة على السواء:
+
+| الحالة | مع الأداة المعرفة | مع الأداة النكرة |
+|--------|--------------------|--------------------|
+| مذكر | mit **dem neuen** Nachbarn | mit **einem neuen** Nachbarn |
+| مؤنث | bei **der freundlichen** Nachbarin | bei **einer freundlichen** Nachbarin |
+| محايد | mit **dem kleinen** Kind | mit **einem kleinen** Kind |
+| جمع | mit **den hilfsbereiten** Nachbarn | mit **netten** Nachbarn |
+
+**💡 ملاحظة ذهبية:** المفتاح هو نوع الأداة: بعد **dem / einem** (مذكر ومحايد) تأخذ الصفة **-en**: einem neu**en** Nachbarn، وبعد **der / einer** (مؤنث) تأخذ **-e**: einer freundlichen Nachbarin. وفي الجمع بلا أداة تحمل الصفة النهاية بنفسها: mit netten Nachbarn.
+
+صفحة مرجعية كاملة للتصريف: [/grammatik/adjektivdeklination/](/grammatik/adjektivdeklination/).
+
+## 6. 🪞 ضمائر الانعكاس في Akkusativ و Dativ
+
+الأفعال الانعكاسية تأخذ ضميراً يعود على الفاعل. في المفرد الأول والثاني يطابق الضمير الفاعل (**mich, dich**)، وفي الغائب يكون دائماً **sich**:
+
+| الحالة | مثال Akkusativ | مثال Dativ |
+|--------|-----------------|-------------|
+| ich | Ich ärgere **mich** über den Lärm. | Ich wasche **mir** die Hände. |
+| du | Du entschuldigst **dich**. | Du kaufst **dir** eine Zeitung. |
+| er/sie/es | Er freut **sich** über die Ruhe. | Er stellt **sich** den neuen Nachbarn vor. |
+
+**💡 ملاحظة ذهبية:** القاعدة الافتراضية هي **Akkusativ** (sich freuen, sich ärgern, sich entschuldigen). لكن إذا كان للفعل مفعول به آخر فيصبح الضمير الانعكاسي في **Dativ**: ich wasche **mir** die Hände — فـ«die Hände» هي المفعول به بالأكوزاتيف، فيأخذ الانعكاسي خانة الداتيف.
+
+صفحة مرجعية: [/grammatik/reflexive-verben/](/grammatik/reflexive-verben/).
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">
 
-<a href="/grammatik/konnektoren/" class="grammar-btn">🇩🇪 🔤 Konnektoren — أدوات الوصل</a>
-<a href="/grammatik/nebensatz/" class="grammar-btn">🇩🇪 🔤 Nebensatz — الجملة الفرعية</a>
+<a href="/grammatik/hauptsaetze-verbinden/" class="grammar-btn">🇩🇪 🔤 Konnektoren — أدوات الوصل</a>
+<a href="/grammatik/nebensatze/" class="grammar-btn">🇩🇪 🔤 Nebensatz — الجملة الفرعية</a>
 <a href="../" class="back-btn">🔙 العودة إلى B1</a>
 </div>

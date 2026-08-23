@@ -179,6 +179,50 @@ Welches Fach passt zu welchem Verb؟
 
 ---
 
+## 6. 📝 Komposita: Nomen + Nomen — الكلمات المركبة
+
+الكلمة المركبة (Kompositum) تتكون من كلمتين أو أكثر تكتبان **ككلمة واحدة**. القاعدة الذهبية: **جنس الكلمة المركبة = جنس الجزء الأخير**.
+
+| Kompositum | التركيب | المعنى |
+|------------|---------|--------|
+| das Schulzeugnis | die Schule + das Zeugnis | شهادة المدرسة |
+| der Elternabend | die Eltern + der Abend | أمسية أولياء الأمور |
+| das Klassenzimmer | die Klasse + das Zimmer | غرفة الصف |
+| der Wortschatz | das Wort + der Schatz | المخزون اللغوي (المفردات) |
+| die Schulbank | die Schule + die Bank | مقعد المدرسة |
+
+> 💡 **نصيحة:** انظر إلى كلمات تعرفها أصلاً في هذا الدرس: **Hausaufgabe** = das Haus + die Aufgabe، و **Stundenplan** = die Stunde + (n) + der Plan، و **Lehrbuch** = der Lehrer + das Buch. الجنس دائماً من الجزء الأخير!
+
+<div class="grammar-links">
+
+<a href="/grammatik/komposita/" class="grammar-btn">🇩🇪 🔤 Komposita (الكلمات المركبة)</a>
+
+</div>
+
+---
+
+## 7. 📝 Verben mit festen Präpositionen — أفعال بحروف جر مثبتة
+
+بعض الأفعال ترتبط بحرف جر **مثبت** معه **حالة** محددة — احفظها معاً كزوج واحد:
+
+| Verb + Präposition | Kasus | Beispiel | المعنى |
+|--------------------|-------|----------|--------|
+| **teilnehmen an** | Dativ | Ich nehme **am** Wettbewerb **teil**. | يشارك في |
+| **denken an** | Akkusativ | Ich denke oft **an die** Prüfung. | يفكر في |
+| **warten auf** | Akkusativ | Wir warten **auf den** Lehrer. | ينتظر |
+| **fragen nach** | Dativ | Fragt er **nach der** Hausaufgabe? | يسأل عن |
+| **sich interessieren für** | Akkusativ | Sie interessiert **sich für** Geschichte. | يهتم بـ |
+
+> ⚠️ **انتبه:** الحرف هنا ليس اختيارياً ولا يُترجم حرفياً من العربية — **denken an** (يفكر في) وليس *denken über*. تعلّم الفعل مع حرفه وحالته منذ البداية.
+
+<div class="grammar-links">
+
+<a href="/grammatik/verben-mit-praepositionen/" class="grammar-btn">🇩🇪 🔤 Verben mit Präpositionen (أفعال بحروف جر)</a>
+
+</div>
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

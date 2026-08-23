@@ -272,6 +272,56 @@
 
 ---
 
+## 7. 🔗 إضافتان مهمتان: الملكية بـ **von** + لمحة صغيرة عن الأكوزاتيف
+
+### أولاً: طريقة ثانية للملكية — حرف الجر **von**
+
+صفات الملكية (mein, dein, sein...) رائعة، لكن ماذا لو أردت قول «دراجة لينا» أو «أخ ماكس»؟ هنا يساعدك حرف الجر **von**:
+
+| الجملة | المعنى |
+|--------|--------|
+| **Das ist das Fahrrad von Lena.** | هذه دراجةُ لينا. |
+| **Der Bruder von Max heißt Tom.** | أخو ماكس اسمه توم. |
+| **Die Mutter von Anna ist Lehrerin.** | أمّ آنا مدرّسة. |
+
+بعد **von** يأتي الاسم بصيغة Dativ — حالة نحوية ستتعرف عليها في مستوى لاحق. مع الأدوات تتغير هكذا:
+
+| قبل von | تصير | مثال |
+|---------|------|------|
+| der Vater | von **dem** Vater | Das Auto von dem Vater. |
+| die Mutter | von **der** Mutter | Das Auto von der Mutter. |
+| das Kind | von **dem** Kind | Das Buch von dem Kind. |
+
+> 💡 **اختصار شائع جداً:** von dem تصير غالباً **vom**: Das Auto **vom** Chef. — سيارة المدير.
+
+### ثانياً: لماذا نقول **einen** Bruder وليس ein Bruder؟
+
+في هذا الدرس ظهرت جمل مثل: **Ich habe einen Bruder.** السبب: **Bruder** هنا ليس فاعلاً بل **مفعولاً به** — الشيء الذي «يُملَك». ومع المذكر يتغير التنكير:
+
+| الحالة | مذكر | مؤنث | محايد |
+|--------|------|------|-------|
+| فاعل (Nominativ) | **ein** Bruder | eine Schwester | ein Kind |
+| مفعول به (Akkusativ) | **einen** Bruder | eine Schwester | ein Kind |
+
+**أمثلة:**
+- **Ich habe einen Bruder.** — عندي أخ.
+- **Er hat einen Hund.** — عنده كلب.
+- **Sie hat eine Schwester.** — عندها أخت. *(مؤنث: لا تغيير!)*
+- **Wir haben ein Kind.** — عندنا طفل. *(محايد: لا تغيير!)*
+
+نفس الفكرة مع صفات الملكية — والتغيير للمذكر فقط: mein → **meinen**:
+- **Ich liebe meinen Vater.** — أحب والدي.
+
+> 🎯 **الخلاصة الآن:** احفظ تغييراً واحداً فقط: **ein / mein → einen / meinen** مع المذكر. المؤنث والمحايد يبقيان كما هما!
+
+### ثالثاً: إلى أين نكمل؟
+
+- تصريف الفعل **haben** كاملاً في [📝 الدرس 5](lektion-05.md)
+- جمع الأسماء (Kinder, Bücher...) في [📝 الدرس 7](lektion-07.md)
+- صفحات القواعد: [Akkusativ](/grammatik/akkusativ/) • [Plural](/grammatik/plural/) • [Präpositionen](/grammatik/prapositionen/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

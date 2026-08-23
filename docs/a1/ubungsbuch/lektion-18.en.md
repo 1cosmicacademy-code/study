@@ -85,6 +85,10 @@
 
 </div>
 
+## 💬 Exercise 5: Dialogue at the Government Office
+
+**Complete the dialogue with the correct word:**
+
 <div class="exercise" markdown="1" data-answers='["Termin","Pass","Ausweis","müssen","unterschreiben","Gebühr","bezahlen","vier"]'>
 
 | Speaker | Text | Answer |
@@ -201,7 +205,7 @@
 | 8 | Fill out a passport application form | ⬜ |
 
 > 🎉 **Well done!** If you solved all the exercises, you're ready to visit any Amt in Germany and communicate with government officials in German!
-> 👉 Go to the next lesson: [Lektion 19: Reisen in Deutschland](index.md)
+> 👉 Go to the next lesson: [Lektion 19: Reisen in Deutschland](lektion-19.en.md)
 
 ---
 

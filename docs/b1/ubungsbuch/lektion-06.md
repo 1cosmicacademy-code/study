@@ -122,6 +122,27 @@ Ich habe drei Versicherungen: eine Krankenversicherung, eine Haftpflichtversiche
 
 ---
 
+<div class="exercise" markdown="1" data-answers='["Versicherung","Hausratversicherung|Versicherung","Hausratversicherung","vergleichen","Prämie","Prämie","Schaden","Schaden"]'>
+
+## 🎯 التمرين 6: أكمل الحوار تفاعلياً
+
+**اقرأ الحوار في التمرين 4 ثم املأ الفراغات بالكلمات المناسبة:**
+
+| المتحدث | النص | الإجابة |
+|---------|------|---------|
+| Kunde | Guten Tag! Ich möchte eine neue ______ abschließen. | |
+| Mitarbeiter | Sehr gerne! Was für eine ______ suchen Sie? | |
+| Kunde | Ich brauche eine ______ für meine Wohnung. | |
+| Mitarbeiter | Verstehen Sie. Möchten Sie ______ mit anderen Anbietern? | |
+| Kunde | Ja, natürlich! Was kostet die ______ pro Monat? | |
+| Mitarbeiter | Die ______ beträgt 25 Euro im Monat. | |
+| Kunde | Was muss ich tun, wenn ein ______ in meiner Wohnung passiert? | |
+| Mitarbeiter | Dann müssen Sie den ______ sofort uns melden. | |
+
+</div>
+
+---
+
 ## 📝 مفردات الدرس
 
 | Deutsch | Aussprache (النطق) | المعنى |

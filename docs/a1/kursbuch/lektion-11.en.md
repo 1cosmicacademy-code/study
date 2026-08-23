@@ -300,6 +300,41 @@ When you ask **"Wo ist ...?"** (Where is ...?), the answer uses the **Dativ** ca
 
 ---
 
+## ➕ Additional Grammar
+
+Official grammar points from this unit that were not covered in detail above — here is a quick summary.
+
+### 🔹 The possessives unser and euer (Possessivartikel)
+
+You already know **mein** (my) and **dein** (your). Today two more — perfect for a shared home:
+- **unser** = our
+- **euer** = your (plural)
+
+Same rule as mein/dein: the ending changes according to the word that follows:
+
+| Owner | der-noun (masc.) | die-noun (fem.) | das-noun (neut.) | Plural |
+|-------|------------------|-----------------|-------------------|--------|
+| we — **unser** | **unser** Garten | **unsere** Wohnung | **unser** Bad | **unsere** Kinder |
+| you (pl.) — **euer** | **euer** Garten | **eure** Küche | **euer** Zimmer | **eure** Kinder |
+
+Examples:
+
+| Deutsch | English |
+|---------|---------|
+| **Unsere** Wohnung ist groß. | Our apartment is big. |
+| **Unser** Garten ist klein. | Our garden is small. |
+| **Euer** Schlafzimmer ist neben dem Wohnzimmer. | Your bedroom is next to the living room. |
+| **Unsere** Kinder sind im Garten. | Our children are in the garden. |
+| Ist das **euer** Bad? | Is this your bathroom? |
+
+> ⚠️ **Common mistake:** When an ending is added, euer drops its inner e: we say **eure** Küche (NOT ~~euere~~!). Without an ending it stays as it is: **euer** Bad.
+
+> 💡 **Golden tip:** The same endings work with all possessive words: mein, dein, sein, ihr, unser, euer — the ending comes from the word that follows, not from the owner.
+
+🔗 **Related links:** [🧑‍🤝‍🧑 Possessive Articles](/grammatik/possessivartikel/)
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

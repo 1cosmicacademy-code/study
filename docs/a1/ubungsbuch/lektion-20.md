@@ -59,11 +59,11 @@
 
 ## التمرين 4: اختر الإجابة الصحيحة 🎯
 
-**اختر أ أو ب أو ج:**
+**اختر A أو B أو C:**
 
 <div class="exercise" data-type="choice" markdown="1" data-answers='["A","B","C","B","B","C"]'>
 
-| # | الجملة | أ | ب | ج |
+| # | الجملة | A | B | C |
 |---|--------|---|---|---|
 | 1 | Ich ___________ meine Freunde ein. | lade | ladet | laden |
 | 2 | Du ___________ Geburtstag. | haben | hast | habt |

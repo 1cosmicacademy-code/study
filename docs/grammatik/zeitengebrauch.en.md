@@ -66,8 +66,6 @@ An instructional video explaining this grammar topic with practical examples.
 
 ✏️ **Choose the correct option:**
 
-✏️ **Choose the correct option:**
-
 <div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","C","D","E"]'>
 | # | Sentence | Präsens | Perfekt | Präteritum | Futur I | Futur II |
 |---|----------|---------|---------|------------|---------|----------|
@@ -77,8 +75,6 @@ An instructional video explaining this grammar topic with practical examples.
 | 4 | ___ (Sie / morgen / das Projekt beenden) — She will finish the project tomorrow. | | | | | |
 | 5 | ___ (Ich / in einem Jahr / die Prüfung bestanden haben) — I will have passed the exam in a year. | | | | | |
 </div>
-
-✏️ **Choose the correct option:**
 
 ✏️ **Choose the correct option:**
 

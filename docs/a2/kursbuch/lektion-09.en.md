@@ -177,6 +177,54 @@
 
 ---
 
+## 6. 📝 Adjektive vor dem Nomen (der/die/das) — Adjectives Before Nouns with the Definite Article
+
+In this lesson we used the adjective after the verb: **Das Auto ist schnell**. But when the adjective comes **before the noun**, it needs an **ending**. With the definite article (der/die/das) the endings are very easy:
+
+### Nominativ und Akkusativ — Nominative and Accusative
+
+| Case | masculine | feminine | neuter | plural |
+|------|-----------|----------|--------|--------|
+| Nominativ | der groß**e** Koffer | die klein**e** Tasche | das billig**e** Handy | die rot**en** Schuhe |
+| Akkusativ | den groß**en** Koffer | die klein**e** Tasche | das billig**e** Handy | die rot**en** Schuhe |
+
+**Examples:**
+
+| Deutsch | English |
+|---------|---------|
+| Der große Koffer ist zu schwer. | The big suitcase is too heavy. |
+| Ich nehme die kleine Tasche. | I'll take the small bag. |
+| Das billige Handy funktioniert gut. | The cheap phone works well. |
+| Kennst du den neuen Laden? | Do you know the new shop? |
+
+> 💡 **Tip:** This is only a mini introduction — you can find the full adjective declension (with indefinite articles and the other cases) in **[Lesson 17](/a2/kursbuch/lektion-17/)** and on the [Adjective Declension](/grammatik/adjektivdeklination/) page.
+
+---
+
+## 7. 📝 Präposition „aus" für Material — The Preposition "aus" for Material
+
+The preposition **aus** means "from" for places (Ich komme aus Syrien), and it is also used to indicate the **material or substance** something is made of:
+
+| Deutsch | English |
+|---------|---------|
+| eine Tasche **aus** Leder | a bag made of leather |
+| ein Ring **aus** Gold | a ring made of gold |
+| ein Tisch **aus** Holz | a table made of wood |
+| eine Flasche **aus** Plastik | a bottle made of plastic |
+| eine Kette **aus** Silber | a chain made of silver |
+| ein Becher **aus** Papier | a cup made of paper |
+
+**Question and answer:**
+
+| Frage | Antwort |
+|-------|---------|
+| Aus was ist die Tasche? | Sie ist **aus** Leder. (It's made of leather.) |
+| Ist der Ring echt? | Ja, er ist **aus** Gold. (Yes, it's made of gold.) |
+
+> ⚠️ **Note:** After "aus" in the material sense, no article is used: **aus Holz**, **aus Gold** — not *aus dem Holz*.
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

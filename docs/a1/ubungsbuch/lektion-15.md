@@ -64,7 +64,13 @@
 | 10 | Vielen Dank! | J | عفواً! | |
 
 </div>
+
 ---
+
+## 🧩 التمرين 4: رتّب الكلمات لتكوّن جملة
+
+**رتّب الكلمات لتكون جملة صحيحة:**
+
 <div class="exercise" markdown="1" data-answers='["Wie komme ich zum Bahnhof?","Gehen Sie geradeaus.","Wo ist die Post?","An der Ampel links.","Das Café ist um die Ecke.","Wie komme ich zur Schule?","Das ist nicht weit.","Gehen Sie dann links."]'>
 
 | # | الكلمات | الجملة الصحيحة |

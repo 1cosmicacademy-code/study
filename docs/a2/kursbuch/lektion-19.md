@@ -190,6 +190,31 @@
 | Was hast du gegessen? | Ich _____ |
 | Was hast du besichtigt? | Ich _____ |
 
+## 6. ✨ Adjektive vor Nomen ohne Artikel — الصفة قبل اسم بلا أداة (Nom/Akk)
+
+إذا لم يسبق الاسم أي أداة — كما في الجمع العام ومع الكميات غير المعدودة — تأخذ الصفة نهايات **قوية** تشبه نهايات كلمة **der** حسب جنس الاسم وعدده وحالته.
+
+### Endungen ohne Artikel — النهايات بلا أداة (Nominativ/Akkusativ)
+
+| Genus | Nominativ | Akkusativ |
+|-------|-----------|-----------|
+| Maskulin (der Wein) | gut**er** Wein | gut**en** Wein |
+| Feminin (die Luft) | gut**e** Luft | gut**e** Luft |
+| Neutrum (das Wetter) | gut**es** Wetter | gut**es** Wetter |
+| Plural (die Hotels) | gut**e** Hotels | gut**e** Hotels |
+
+### Beispiele aus dem Reisekontext — أمثلة من سياق السفر
+
+| Deutsch | العربية |
+|---------|---------|
+| **Gutes** Wetter macht **gute** Laune. | الطقس الجيد يحسن المزاج. |
+| Ich mag **deutsches** Brot. | أحب الخبز الألماني. |
+| Wir suchen **günstige** Hotels. | نبحث عن فنادق رخيصة. |
+| Die Stadt hat **alte** Häuser und **enge** Gassen. | في المدينة بيوتٌ قديمة وأزقةٌ ضيقة. |
+| Auf Reisen brauchen wir **warmes** Wetter und **bequeme** Schuhe. | في الرحلات نحتاج طقساً دافئاً وأحذية مريحة. |
+
+> 💡 **Tipp:** الصفة بلا أداة تتكرر في حديث السفر مع كلمات غير معدودة مثل: Geld, Gepäck, Wetter, Glück.
+
 ---
 
 ---

@@ -6,6 +6,8 @@
 
 ## 🎬 Video
 
+<div class="video-container" data-video-id="5DcelIoemzA"></div>
+
 ---
 
 ## 1. 🎯 New Vocabulary — Describing Work
@@ -133,6 +135,24 @@ In German workplace language, we often need to talk about what "is done" rather 
 2. **a** — das Gehalt = salary
 3. **d** — der Chef = boss
 4. **b** — das Homeoffice = remote work
+
+---
+
+## 5. 📐 nicht brauchen … zu = nicht müssen (and Infinitiv mit zu)
+
+After certain verbs and adjectives, the construction **zu + Infinitiv** appears at the end of the sentence. One of the most useful workplace expressions here is **nicht brauchen + zu + Infinitiv** — a very common alternative to the negative form **nicht müssen**:
+
+| Form | Example | Meaning |
+|------|---------|---------|
+| zu + Infinitiv | Es ist wichtig, **pünktlich zu arbeiten**. | It is important to work punctually |
+| zu + Infinitiv | Er hat versprochen, **früher zu kommen**. | He promised to come earlier |
+| brauchen … nicht … zu | Man **braucht hier nicht zu warten**. | There is no need to wait here |
+| brauchst … nicht … zu | Du **brauchst morgen nicht zu erscheinen**. | You don't need to show up tomorrow |
+| Comparison | Du musst nicht warten. = Du brauchst nicht zu warten. | Roughly the same meaning |
+
+**💡 Golden note:** In this construction **brauchen** behaves exactly like a regular verb (ich brauche, du brauchst, man braucht…) and **zu + Infinitiv** goes to the end of the sentence. The negation has a fixed position: before zu — Du brauchst **nicht zu** warten.
+
+The full treatment of Infinitiv mit zu lives at its official place: [Lektion 9](/b1/kursbuch/lektion-09/) — reference page: [/grammatik/infinitiv-mit-zu/](/grammatik/infinitiv-mit-zu/).
 
 ---
 

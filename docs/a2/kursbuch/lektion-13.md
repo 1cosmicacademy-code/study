@@ -164,6 +164,39 @@ Bilde Sätze mit folgenden Wörtern:
 
 ---
 
+## 6. 📝 Grammatik: Relativsätze — جمل الوصل (Nominativ و Akkusativ)
+
+### القاعدة الأساسية
+
+**جملة الوصل** (Relativsatz) جملة ثانوية تشرح اسمًا قبله (الاسم الموصوف) وتأتي بعده مباشرة. تبدأ بضمير وصل يطابق **جنس** و**عدد** الاسم الموصوف، أما حالته فيحددها **دوره داخل جملة الوصل**. الفعل يذهب دائمًا إلى **نهاية** جملة الوصل.
+
+### ضمائر الوصل
+
+| Kasus | maskulin | feminin | neutral | Plural |
+|-------|----------|---------|---------|--------|
+| **Nominativ** (فاعل) | der | die | das | die |
+| **Akkusativ** (مفعول به) | **den** | die | das | die |
+
+### أمثلة — Nominativ (الضمير فاعل في جملة الوصل)
+
+- Das ist der Kollege, **der** selbstständig arbeitet. — هذا هو الزميل **الذي** يعمل بشكل مستقل.
+- Das ist die Präsentation, **die** morgen beginnt. — هذا هو العرض **الذي** يبدأ غدًا.
+- Das ist das Projekt, **das** gut läuft. — هذا هو المشروع **الذي** يسير جيدًا.
+- Das sind die Aufgaben, **die** wir heute erledigen. — هذه هي المهام **التي** ننجزها اليوم.
+
+### أمثلة — Akkusativ (الضمير مفعولًا به في جملة الوصل)
+
+- Der Kollege, **den** ich anrufe, ist im Termin. — الزميل **الذي** أتصل به في اجتماع.
+- Die Präsentation, **die** sie vorbereitet, ist fertig. — العرض **الذي** تحضّره جاهز.
+- Das Projekt, **das** wir besprechen, ist neu. — المشروع **الذي** نناقشه جديد.
+- Die Recherche, **die** er macht, ist gründlich. — البحث **الذي** يجريه دقيق.
+
+> 💡 **نصيحة ذهبية:** اسأل نفسك: ما دور ضمير الوصل **داخل جملة الوصل**؟ فاعل → Nominativ (der/die/das). مفعول به → Akkusativ (den/die/das). التغيير الوحيد يظهر في المذكر: der → **den**.
+
+📖 **قاعدة موسّعة:** [جمل الوصل (Relativsätze)](/grammatik/relativsatze/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

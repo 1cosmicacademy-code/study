@@ -1,6 +1,10 @@
 # 📕 Lektion 20: Veränderungen — Changes
 
 ## 🎬 Video
+
+<div class="video-container" data-video-id="DGK6LC76X1c"></div>
+
+<!-- video-curator-rationale: Highest-score English B1 explanation of indem / dadurch, dass (10:17, 198K views) -->
 ---
 
 ## 1. 🎯 New Vocabulary
@@ -52,6 +56,43 @@ We use `indem` to express the way in which something happens (manner/Sammelart):
 
 **Note:** `indem` replaces `durch` + accusative:
 - durch das Lernen = indem man lernt
+
+### Die irgend-Wörter (Vague "somewhere/somehow" Words)
+
+The prefix `irgend-` turns precise words into vague, indefinite ones — useful when you cannot remember the details exactly:
+
+| Word | Meaning | Example |
+|------|---------|---------|
+| irgendwo | somewhere | Meine Unterlagen sind **irgendwo** im Büro. |
+| irgendwann | sometime / one day | **Irgendwann** passt sich jeder neuen Technologien an. |
+| irgendwie | somehow / in some way | Das Leben ist **irgendwie** anders geworden. |
+| irgendjemand | anyone/someone (subject) | Kann mir **irgendjemand** helfen? |
+| irgendein- | some / any | Am Ende bleibt **irgendeine** Gewohnheit übrig. |
+
+**Additional examples:**
+- Viele alte Gewohnheiten verschwinden **irgendwann** einfach. (Many old habits simply disappear at some point)
+- Das neue System ist **irgendwie** besser als das alte. (The new system is somehow better than the old one)
+
+**💡 Golden note:** The opposite of the `irgend-` family is the set of all-inclusive words: überall (everywhere), immer (always), alles (everything). Notice the difference: **Irgendwo** regnet es (it is raining somewhere) ≠ Es regnet **überall** (it is raining everywhere).
+
+### Review: Verb Position
+
+Before finishing level B1, a quick review of the most important sentence-building rule: where does the conjugated verb stand?
+
+| Sentence type | Position of the conjugated verb | Example |
+|---------------|--------------------------------|---------|
+| Aussagesatz (statement) | position 2 | Die Digitalisierung **verändert** unser Leben. |
+| Ja/Nein-Frage (yes/no question) | position 1 | **Verändert** die Digitalisierung unser Leben? |
+| W-Frage (question with a question word) | position 2 after the question word | Wie **verändert** die Digitalisierung unser Leben? |
+| Nebensatz (subordinate clause) | at the end of the subordinate clause | Viele Menschen bleiben optimistisch, weil sich vieles verändert. |
+
+**Examples:**
+- Der Wandel **bietet** neue Chancen. → **Bietet** der Wandel neue Chancen? (statement → question)
+- Viele Chancen entstehen, weil der Wandel neue Wege **bietet**. (In the subordinate clause the verb moves to the end)
+
+**💡 Golden note:** With compound tenses in a subordinate clause, the auxiliary verb (haben/sein/modal verb) stands at the very end, and the Partizip II or infinitive comes before it: ..., weil sich vieles verändert **hat**.
+
+📖 See the full page: [Wortstellung erweitert](/grammatik/wortstellung-erweitert/)
 
 ## 4. 🏋️ Interactive Exercises
 

@@ -153,6 +153,44 @@ The verb **sollen** means "should / be supposed to" and is used for **advice**, 
 
 ---
 
+## 6. 📝 Reflexive Verben — Reflexive Verbs
+
+Reflexive verbs describe actions that the subject performs **on itself**. That is why they need a **reflexive pronoun** (mich, dich, sich …). These verbs are very important when talking about safety, health, and feelings.
+
+### Reflexive pronouns in the accusative
+
+| Person | Reflexive Pronoun | Example with sich verletzen |
+|--------|-------------------|------------------------------|
+| ich | **mich** | Ich hoffe, ich verletze **mich** nicht. (I hope I don't hurt myself) |
+| du | **dich** | Pass auf, sonst verletzt **du dich**! (Careful, or you'll hurt yourself!) |
+| er/sie/es | **sich** | Er hat **sich** gestern verletzt. (He injured himself yesterday) |
+| wir | **uns** | Wir wollen **uns** nicht verletzen. (We don't want to hurt ourselves) |
+| ihr | **euch** | Ihr sollt **euch** konzentrieren! (You should concentrate!) |
+| sie/Sie | **sich** | Die Arbeiter schützen **sich** mit dem Helm. (The workers protect themselves with the helmet) |
+
+> ⚠️ **Note:** The verb itself conjugates normally (ich verletze, du verletzt …) — what changes is the **pronoun**: mich / dich / sich / uns / euch / sich.
+
+### Reflexive verbs at work
+
+| Verb | Example | English |
+|------|---------|---------|
+| **sich** fühlen | Ich fühle **mich** heute fit. | to feel (I feel fit today) |
+| **sich** verletzen | Vorsicht! Sonst verletzt **du dich**! | to injure oneself |
+| **sich** entspannen | Nach der Arbeit entspannen wir **uns**. | to relax |
+| **sich** konzentrieren | Bitte konzentriert **euch** auf die Maschine! | to concentrate on |
+| **sich** beeilen | Beeil **dich**, der Zug fährt gleich! | to hurry up |
+| **sich** interessieren für | Sie interessiert **sich** für Arbeitssicherheit. | to be interested in |
+
+> 💡 **Tip:** With modal verbs (sollen, müssen …) the reflexive pronoun stays with the subject and the infinitive goes to the end: **Du sollst dich konzentrieren.** / **Wir müssen uns beeilen.**
+
+<div class="grammar-links">
+
+<a href="/grammatik/reflexive-verben/" class="grammar-btn">🔤 Reflexive Verbs (Reflexive Verben) in German</a>
+
+</div>
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

@@ -274,6 +274,58 @@ Notice:
 
 ---
 
+## ➕ Additional Grammar
+
+Official grammar points from this unit that were not covered in detail above — here is a quick summary.
+
+### 🔹 Position 1 — starting the sentence with something else
+
+The verb always stays in **position 2** — whatever element starts the sentence takes position 1, and swaps places with the subject:
+
+| Starts with | Sentence | Who is the subject? |
+|-------------|----------|---------------------|
+| Subject | Ich fahre mit dem Bus. | ich |
+| Time | Heute fahre ich mit dem Bus. | ich |
+| Time | Um 14 Uhr fährt der Zug von Gleis 3. | der Zug |
+| Means | Mit dem Fahrrad komme ich zur Arbeit. | ich |
+| Place | Am Bahnhof kaufen wir eine Fahrkarte. | wir |
+
+Compare:
+
+> **Ich fahre morgen mit dem Zug nach Berlin.** ← **Morgen fahre ich mit dem Zug nach Berlin.** — same meaning; only what starts the sentence changes.
+
+> 💡 **Golden tip:** No matter what you start the sentence with, the verb never leaves position 2. This is the foundation of German word order.
+
+### 🔹 in and bei with transport and places
+
+| Preposition | Usage | Example | Translation |
+|-------------|-------|---------|-------------|
+| **in + dem = im** | inside a closed / defined place | Ich warte **im** Bahnhof. | I am waiting in the station. |
+| **in + dem = im** | | **Im** Zug lese ich den Fahrplan. | On the train I read the timetable. |
+| **bei + dem = beim** | at / working for | Ich arbeite **bei** der Bahn. | I work for the railway company. |
+| **bei + dem = beim** | | Er ist **beim** Arzt. | He is at the doctor's. |
+
+With feminine nouns:
+
+> **Ich frage bei der Information.** — I ask at the information desk.
+
+> 💡 **Golden tip:** im is short for in + dem, and beim is short for bei + dem. With feminine nouns: **in der Bahn**, **bei der Information**.
+
+### 🔹 A glimpse of dürfen
+
+**dürfen** = to be allowed to / may. You will meet it fully in Lesson 18 — here are two sentences you will hear a lot in public transport:
+
+| Deutsch | English |
+|---------|---------|
+| Darf ich hier parken? | May I park here? |
+| Hier darf man nicht rauchen. | Smoking is not allowed here. |
+
+👉 Full explanation in [Lektion 18](lektion-18.md).
+
+🔗 **Related links:** [🏗️ Satzbau](/grammatik/satzbau/) • [📍 Präpositionen](/grammatik/prapositionen/)
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

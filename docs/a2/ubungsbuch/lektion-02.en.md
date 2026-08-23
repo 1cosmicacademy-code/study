@@ -5,19 +5,24 @@
 
 ---
 
+<div class="exercise" markdown="1" data-answers='["die Krankenschwester", "der Ingenieur|die Ingenieurin", "der Verkäufer", "die Programmiererin|der Programmierer", "der Arzt", "die Lehrerin"]'>
+
 ## Exercise 1: Profession Vocabulary 🖊️
 
 **Fill in the blanks with the correct profession from the box:**
 
-| der Arzt | die Ingenieurin | der Verkäufer | die Lehrerin | der Programmierer | die Krankenschwester |
-|----------|----------------|---------------|--------------|-------------------|----------------------|
+> der Arzt — die Ingenieurin — der Verkäufer — die Lehrerin — der Programmierer — die Krankenschwester
 
-1. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ works in a hospital and cares for patients.
-2. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ designs buildings and bridges.
-3. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ sells products in a shop.
-4. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ writes computer programs.
-5. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ treats patients at a clinic.
-6. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ teaches German at a school.
+| # | Description | Answer |
+|---|-------------|--------|
+| 1 | works in a hospital and cares for patients. | ______________ |
+| 2 | designs buildings and bridges. | ______________ |
+| 3 | sells products in a shop. | ______________ |
+| 4 | writes computer programs. | ______________ |
+| 5 | treats patients at a clinic. | ______________ |
+| 6 | teaches German at a school. | ______________ |
+
+</div>
 
 ✅ **Solution:**
 
@@ -32,17 +37,21 @@
 
 ---
 
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "C", "A", "E", "D"]'>
+
 ## Exercise 2: Match Traits to Jobs 🔗
 
 **Match each trait to the appropriate profession:**
 
-| Trait | Profession |
-|-------|------------|
-| 1. creative | a. police officer |
-| 2. helpful | b. artist |
-| 3. brave | c. nurse / caregiver |
-| 4. patient | d. manager |
-| 5. organized | e. teacher |
+| Trait | Profession | Match |
+|-------|------------|:-----:|
+| 1. creative | a. police officer | |
+| 2. helpful | b. artist | |
+| 3. brave | c. nurse / caregiver | |
+| 4. patient | d. manager | |
+| 5. organized | e. teacher | |
+
+</div>
 
 ✅ **Solution:**
 
@@ -56,16 +65,22 @@
 
 ---
 
+<div class="exercise" markdown="1" data-answers='["neuer", "freundliche", "geduldiger", "interessanten", "kleine", "motivierten"]'>
+
 ## Exercise 3: Adjective Endings (Adjektivdeklination) ✍️
 
-**Complete the sentences with the correct adjective ending:**
+**Complete the sentences with the correct adjective ending (type the full adjective with its ending):**
 
-1. Das ist ein \_\_\_\_\_\_ (neu) Weg für mich.
-2. Die \_\_\_\_\_\_ (freundlich) Kollegin hilft mir immer.
-3. Er ist ein \_\_\_\_\_\_ (geduldig) Lehrer.
-4. Ich suche einen \_\_\_\_\_\_ (interessant) Job.
-5. Das \_\_\_\_\_\_ (klein) Unternehmen sucht neue Mitarbeiter.
-6. Sie arbeitet mit \_\_\_\_\_\_ (motiviert) Menschen zusammen.
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Das ist ein ______ (neu) Weg für mich. | ______________ |
+| 2 | Die ______ (freundlich) Kollegin hilft mir immer. | ______________ |
+| 3 | Er ist ein ______ (geduldig) Lehrer. | ______________ |
+| 4 | Ich suche einen ______ (interessant) Job. | ______________ |
+| 5 | Das ______ (klein) Unternehmen sucht neue Mitarbeiter. | ______________ |
+| 6 | Sie arbeitet mit ______ (motiviert) Menschen zusammen. | ______________ |
+
+</div>
 
 ✅ **Solution:**
 

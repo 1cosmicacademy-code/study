@@ -158,6 +158,38 @@
 
 **Waiter:** Thank you very much! That's very kind.
 
+## 6. 🧩 Verbs with Dativ and Akkusativ — Two Objects: Person & Thing
+
+Some German verbs take two objects at once: the **person** receiving something stands in the **Dativ**, while the **thing** itself stands in the **Akkusativ**. These verbs appear constantly in banking and money contexts.
+
+| Question about the person | Question about the thing |
+|---------------------------|--------------------------|
+| **Wem?** — to whom? → **Dativ** | **Was?** — what? → **Akkusativ** |
+
+### Typical Verbs in a Money Context
+
+| Verb | Example | English |
+|------|---------|---------|
+| erklären | Die Bankangestellte erklärt **dem Kunden** die Gebühren. | The bank clerk explains the fees to the customer. |
+| geben | Der Mitarbeiter gibt **Ihnen** Ihre neue EC-Karte. | The employee gives you your new debit card. |
+| schicken | Ich schicke **dir** morgen das Geld. | I'll send you the money tomorrow. |
+| empfehlen | Meine Schwester empfiehlt **mir** diese Sparkasse. | My sister recommends this savings bank to me. |
+| leihen | Kannst du **mir** 50 Euro leihen? | Can you lend me 50 euros? |
+| zeigen | Er zeigt **seiner Frau** den Kontoauszug. | He shows his wife the account statement. |
+
+### With Pronouns
+
+If the **thing** is a short pronoun (es / ihn / sie ...), it is placed **before the person**:
+
+| Deutsch | English |
+|---------|---------|
+| Ich gebe **es dir** morgen. | I'll give it to you tomorrow. |
+| Kannst du **sie mir** erklären? | Can you explain it to me? |
+
+> ⚠️ **Note:** When in doubt, ask yourself: **to whom? (Wem?)** → Dativ for the person, and **what? (Was?)** → Akkusativ for the thing.
+
+🔗 Full explanation on the grammar page: [Verbs taking both Akkusativ and Dativ](/grammatik/verben-mit-akkusativ-dativ/)
+
 ---
 
 ---

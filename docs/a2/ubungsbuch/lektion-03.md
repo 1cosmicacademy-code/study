@@ -5,19 +5,24 @@
 
 ---
 
+<div class="exercise" markdown="1" data-answers='["spiele Fußball|spiele", "höre", "spielt Fußball|spielt", "reisen", "lese", "Kochst"]'>
+
 ## التمرين 1: مفردات الهوايات 🖊️
 
 **أكمل الجمل بكلمة الهواية المناسبة من الصندوق:**
 
-| Fußball spielen | Musik hören | ein Buch lesen | fotografieren | kochen | reisen |
-|-----------------|-------------|----------------|---------------|--------|--------|
+> Fußball spielen — Musik hören — ein Buch lesen — fotografieren — kochen — reisen
 
-1. Am Wochenende \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ gern im Park.
-2. Ich \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ am liebsten Rockmusik.
-3. Meine Schwester \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ mit Freunden.
-4. Wir \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ jeden Sommer ins Ausland.
-5. In meiner Freizeit \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ ich einen Roman.
-6. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ du gern italienisch?
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Am Wochenende ______ gern im Park. | ______________ |
+| 2 | Ich ______ am liebsten Rockmusik. | ______________ |
+| 3 | Meine Schwester ______ mit Freunden. | ______________ |
+| 4 | Wir ______ jeden Sommer ins Ausland. | ______________ |
+| 5 | In meiner Freizeit ______ ich einen Roman. | ______________ |
+| 6 | ______ du gern italienisch? | ______________ |
+
+</div>
 
 ✅ **الحل:**
 
@@ -32,16 +37,24 @@
 
 ---
 
+<div class="exercise" markdown="1" data-answers='["stehe auf|stehe,auf|stehe, auf", "kauft ein|kauft,ein|kauft, ein", "siehst fern|siehst,fern|siehst, fern", "laden ein|laden,ein|laden, ein", "kommt mit|kommt,mit|kommt, mit"]'>
+
 ## التمرين 2: الأفعال المنفصلة (Trennbare Verben) 🔗
 
 **أكمل الجمل بصيغة الفعل المنفصل الصحيحة. الأفعال:**
 **aufstehen** (يستيقظ)، **einkaufen** (يتسوق)، **fernsehen** (يشاهد التلفاز)، **einladen** (يدعو)، **mitkommen** (يرافق)
 
-1. Ich \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ morgen früh \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_. (aufstehen)
-2. Meine Mutter \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ am Samstag \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_. (einkaufen)
-3. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ du heute Abend \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_? (fernsehen)
-4. Wir \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ unsere Freunde zum Essen \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_. (einladen)
-5. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ ihr zum Konzert \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_? (mitkommen)
+> ✍️ كل جملة فيها فراغان: اكتب الفعل والبادئة معاً مفصولين بمسافة (مثال: `stehe auf`).
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich ______ morgen früh ______. (aufstehen) | ______________ |
+| 2 | Meine Mutter ______ am Samstag ______. (einkaufen) | ______________ |
+| 3 | ______ du heute Abend ______? (fernsehen) | ______________ |
+| 4 | Wir ______ unsere Freunde zum Essen ______. (einladen) | ______________ |
+| 5 | ______ ihr zum Konzert ______? (mitkommen) | ______________ |
+
+</div>
 
 ✅ **الحل:**
 
@@ -55,15 +68,21 @@
 
 ---
 
+<div class="exercise" markdown="1" data-answers='["Am Abend sehe ich gern fern.", "Wann stehst du morgen auf?", "Sie kauft jeden Samstag im Supermarkt ein.", "Kommt ihr zum Fußball mit?", "Wir laden unsere Freunde zum Geburtstag ein."]'>
+
 ## التمرين 3: رتب الجملة ✍️
 
-**رتب الكلمات لتكوين جملة صحيحة:**
+**رتب الكلمات لتكوين جملة صحيحة (اكتب الجملة كاملة مع علامة الترقيم):**
 
-1. ich / Am Abend / sehe / fern / gern / .
-2. du / Wann / auf / morgen / stehst / ?
-3. kauft / Sie / im Supermarkt / ein / jeden Samstag / .
-4. zum Fußball / kommen / ihr / mit / ?
-5. laden / zum Geburtstag / wir / unsere Freunde / ein / .
+| # | الكلمات | الجملة الصحيحة |
+|---|---------|----------------|
+| 1 | ich / Am Abend / sehe / fern / gern / . | ______________ |
+| 2 | du / Wann / auf / morgen / stehst / ? | ______________ |
+| 3 | kauft / Sie / im Supermarkt / ein / jeden Samstag / . | ______________ |
+| 4 | zum Fußball / kommen / ihr / mit / ? | ______________ |
+| 5 | laden / zum Geburtstag / wir / unsere Freunde / ein / . | ______________ |
+
+</div>
 
 ✅ **الحل:**
 

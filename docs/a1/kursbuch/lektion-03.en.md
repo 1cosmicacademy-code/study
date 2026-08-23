@@ -283,6 +283,27 @@ And the answer is always: **Das ist...** (dahs ist) = **That is...**
 
 ---
 
+## 7. 👤 New: The Pronouns er / es / sie — Instead of Repeating the Noun
+
+Instead of repeating the noun every time, use a small pronoun. Choose the pronoun based on the noun's **article**:
+
+| Article | Pronoun | Example | Meaning |
+|---------|---------|---------|---------|
+| **der** 🟦 | **er** | Der Park ist schön. → **Er** ist schön. | he / it |
+| **die** 🟥 | **sie** | Die Schule ist groß. → **Sie** ist groß. | she / it |
+| **das** 🟩 | **es** | Das Haus ist klein. → **Es** ist klein. | it |
+
+**More examples:**
+- **Wo ist der Computer? — Er ist hier.** — Where is the computer? — It is here.
+- **Ist die Tasche neu? — Ja, sie ist neu.** — Is the bag new? — Yes, it is new.
+- **Das ist ein Buch. Es ist interessant.** — This is a book. It is interesting.
+
+> 💡 **Golden rule:** der → **er** • die → **sie** • das → **es** — the pronoun takes the gender of the noun, even for objects! A computer is not male, but it is **er** because its article is der.
+
+🔗 More details on the [Personalpronomen](/grammatik/personalpronomen/) page.
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

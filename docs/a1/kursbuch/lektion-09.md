@@ -307,6 +307,70 @@
 
 ---
 
+## ➕ قواعد إضافية
+
+قواعد رسمية من هذه الوحدة لم تُشرح بالتفصيل أعلاه — إليك ملخصاً سريعاً لها.
+
+### 🔹 الفعل الناقص müssen
+
+**müssen** = يجب عليه / مضطر إلى. مثل können: يأتي المصدر **في نهاية الجملة**:
+
+| الضمير | müssen | مثال |
+|--------|--------|-------|
+| ich | **muss** | Ich muss am Montag arbeiten. |
+| du | **musst** | Du musst zum Arzt gehen. |
+| er/sie/es | **muss** | Er muss um 9 Uhr kommen. |
+| wir | **müssen** | Wir müssen lernen. |
+| ihr | **müsst** | Ihr müsst pünktlich sein. |
+| sie/Sie | **müssen** | Sie müssen warten. |
+
+سؤال به:
+
+| السؤال | الجواب |
+|--------|--------|
+| Muss ich um 9 Uhr kommen? | Ja, du musst. / Nein, du musst nicht. |
+| Was musst du morgen machen? | Ich muss arbeiten. |
+
+> 💡 **ذهبي:** مثل können — يتغير فقط الضمير du (musst)، وich وer/sie/es كلها **muss**. والمصدر دائماً في آخر الجملة.
+
+### 🔹 حروف الجر الزمنية ab • bis • zwischen • zu
+
+| حرف الجر | المعنى | مثال | الترجمة |
+|----------|--------|------|---------|
+| **ab** | ابتداءً من | **ab** Montag | من الاثنين وطبعاً بعدُ |
+| **bis** | حتى | **bis** Freitag | حتى الجمعة |
+| **zwischen** | بين (وقتين) | **zwischen** 10 und 12 Uhr | بين الساعة 10 و12 |
+| **zu + dem = zum** | إلى | Ich gehe **zum** Arzt. | أذهب إلى الطبيب. |
+| **zu + der = zur** | إلى | Kommst du **zur** Party? | هل تأتي إلى الحفلة؟ |
+
+في جملة واحدة:
+
+> **Ich habe von Montag bis Freitag Zeit, aber zwischen 12 und 14 Uhr nicht.** — عندي وقت من الاثنين إلى الجمعة، ولكن ليس بين 12 و2 ظهراً.
+
+> ⚠️ **تنبيه:** **ab** تعني نقطة البداية، و**bis** تعني نقطة النهاية: ab 8 Uhr bis 17 Uhr = من 8 صباحاً حتى 5 مساءً. وzum/zur اختصارات لـ zu + dem/der.
+
+### 🔹 ضمائر المفعول به (Personalpronomen im Akkusativ)
+
+عندما يكون الضمير مفعولاً به يتغير شكله:
+
+| الفاعل (Nominativ) | المفعول به (Akkusativ) | مثال |
+|--------------------|------------------------|-------|
+| ich | **mich** | Siehst du **mich**? |
+| du | **dich** | Ich frage **dich** später. |
+| er | **ihn** | Ich treffe **ihn** um 12 Uhr. |
+| sie (مفرد) | **sie** | Ich sehe **sie** am Montag. |
+| es | **es** | Ich kaufe **es** morgen. |
+| wir | **uns** | Sie besucht **uns** morgen. |
+| ihr | **euch** | Wir treffen **euch** im Café. |
+| sie (جمع) | **sie** | Ich lade **sie** ein. |
+| Sie (مهذبة) | **Sie** | Ich frage **Sie** dann. |
+
+> 💡 **ذهبي:** يتغير الشكل بوضوح فقط مع المذكر المفرد: er → **ihn**. الباقي إما لا يتغير أو يشبه شكله الأصلي.
+
+🔗 **روابط ذات صلة:** [🎯 Akkusativ](/grammatik/akkusativ/) • [👤 Personalpronomen](/grammatik/personalpronomen-akk-dat/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

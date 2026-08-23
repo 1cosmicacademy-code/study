@@ -157,17 +157,31 @@
 
 اختر الجملة الصحيحة:
 
-1. a) Ich lese gern Bücher. / b) Ich gern lese Bücher.
-2. a) Sie fern sieht gern. / b) Sie sieht gern fern.
-3. a) Wir kaufen am Samstag ein. / b) Wir einkaufen am Samstag.
-4. a) Er spielt gern Fußball. / b) Er gern Fußball spielt.
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","A","A"]'>
+
+| # | القاعدة | a) | b) |
+|---|---------|----|----|
+| 1 | ترتيب الكلمات | Ich lese gern Bücher. | Ich gern lese Bücher. |
+| 2 | فعل منفصل | Sie fern sieht gern. | Sie sieht gern fern. |
+| 3 | فعل منفصل | Wir kaufen am Samstag ein. | Wir einkaufen am Samstag. |
+| 4 | ترتيب الكلمات | Er spielt gern Fußball. | Er gern Fußball spielt. |
+
+</div>
 
 ### Übung 2: Trennbare Verben — أكمل الجمل
 
-1. Ich _____ (aufstehen) um 6 Uhr.
-2. Wann _____ der Film _____ (anfangen)?
-3. Wir _____ (einkaufen) morgen.
-4. _____ du mich _____ (anrufen)?
+أكمل الجمل بالأفعال المنفصلة. في الجمل ذات فراغين: اكتب الفعل المصرف ثم ثلاث نقاط (...) ثم البادئة — هكذا: `stehe...auf`
+
+<div class="exercise" markdown="1" data-answers='["stehe...auf","fängt...an","kaufe...ein","rufst...an"]'>
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich _____ um 6 Uhr _____ (aufstehen). | ______________ |
+| 2 | Wann _____ der Film _____ (anfangen)? | ______________ |
+| 3 | Wir _____ morgen _____ (einkaufen). | ______________ |
+| 4 | _____ du mich _____ (anrufen)? | ______________ |
+
+</div>
 
 ### Übung 3: Fragen — أجب بالتفصيل
 
@@ -180,10 +194,16 @@
 
 ### Übung 4: Übersetzung — ترجم إلى الألمانية
 
-1. أنا أحب السفر. → _____
-2. هل تحب القراءة؟ → _____
-3. هو يستيقظ متأخراً. → _____
-4. نحن نلتقي بالأصدقاء يوم الجمعة. → _____
+<div class="exercise" markdown="1" data-answers='["ich reise gern","liest du gern","er steht spät auf","wir treffen uns mit freunden am freitag|am freitag treffen wir uns mit freunden|wir treffen uns am freitag mit freunden"]'>
+
+| # | العربية | الألمانية |
+|---|---------|-----------|
+| 1 | أنا أحب السفر. | ______________ |
+| 2 | هل تحب القراءة؟ | ______________ |
+| 3 | هو يستيقظ متأخراً. | ______________ |
+| 4 | نحن نلتقي بالأصدقاء يوم الجمعة. | ______________ |
+
+</div>
 
 ### Übung 5: Dialog — أكمل الحوار
 
@@ -192,6 +212,44 @@
 **A:** Ja, gern! _____ Uhr?
 
 ---
+
+---
+
+## 6. 🧩 Nebensätze mit „weil" — جمل السبب
+
+في الحوار قالت Lisa „Ich möchte schwimmen gehen" — وكل واحد منّا له أسبابه. ولأنّ الألمان يحبون تفسير أسبابهم (خاصة عند الحديث عن الهوايات!) تحتاج إلى الأداة **weil** = «لأنّ».
+
+### القاعدة
+
+`weil` ربط ثانوي (Subjunktion): بعده يذهب الفعل المصرف إلى **نهاية الجملة الثانوية** — تماماً كما رأيت أعلاه في قسم «في الجمل الثانوية»، حيث لا تنفصل البادئة المنفصلة:
+
+| Hauptsatz | weil + Nebensatz |
+|-----------|------------------|
+| Ich lerne Deutsch, | **weil** ich in Deutschland arbeite. |
+| Er bleibt heute zu Hause, | **weil** er müde ist. |
+
+أمثلة من عالم الهوايات — ولاحظ فعلين جديدَين مهمَّين: **basteln** (يصنع بيديه / يعمل حِرَفياً) و **sammeln** (يجمع):
+
+| Deutsch | Bedeutung (Arabisch) |
+|---------|---------------------|
+| Ich bastle gern, **weil** ich kreativ bin. | أحب الصنع اليدوي لأنني مبدع. |
+| Er sammelt Briefmarken, **weil** es ihm Spaß macht. | يجمع الطوابع لأنها تسليه. |
+| Wir schwimmen nicht gern, **weil** das Wasser zu kalt ist. | لا نحب السباحة لأن الماء بارد جداً. |
+| Sie geht joggen, **weil** sie fit bleiben will. | تركض لأنها تريد الحفاظ على لياقتها. |
+| Warum lernst du Deutsch? – **Weil** ich hier studiere. | لماذا تتعلم الألمانية؟ – لأنني أدرس هنا. |
+
+### إذا بدأت الجملة بـ weil
+
+تأتي الجملة الرئيسية بعدها وتبدأ بالفعل مباشرة:
+
+| weil-Satz am Anfang | Hauptsatz |
+|---------------------|-----------|
+| **Weil** das Wetter schön ist, | **gehen** wir in den Park. |
+| **Weil** er gern fotografiert, | **kauft** er sich eine neue Kamera. |
+
+> 💡 **قاعدة ذهبية:** سؤال «Warum?» (لماذا؟) يجيب عنه `weil`. وبعد weil لا تنسَ أبداً: الفعل إلى آخر الجملة — Weil ich Zeit **habe**, ... وليس: ❌ «Weil ich habe Zeit».
+
+📖 راجع الصفحة الكاملة: [Nebensätze](/grammatik/nebensatze/) — وأدوات ثانوية أخرى بانتظارك: wenn في [Lektion 4](/a2/kursbuch/lektion-04/) و dass في [Lektion 11](/a2/kursbuch/lektion-11/).
 
 ---
 

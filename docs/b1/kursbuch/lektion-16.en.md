@@ -1,6 +1,10 @@
 # 📕 Lektion 16: Arbeit und Mobilität — Work and Mobility
 
 ## 🎬 Video
+
+<div class="video-container" data-video-id="T3coer0N7L0"></div>
+
+<!-- video-curator-rationale: Highest score among English-explained candidates covering bevor/nachdem/während at B1 (14:14, 61K views) -->
 ---
 
 ## 1. 🎯 New Vocabulary
@@ -100,20 +104,61 @@ We use these connectors to create temporal subordinate clauses:
 
 | # | German | English |
 |---|--------|---------|
-| 1 | der Lebenslauf | apartment search |
-| 2 | die Wohnungssuche | work experience |
-| 3 | die Berufserfahrung | résumé / CV |
-| 4 | der Aufenthaltstitel | residence permit |
-| 5 | der Arbeitsvertrag | employment contract |
+| 1 | der Lebenslauf | a. apartment search |
+| 2 | die Wohnungssuche | b. work experience |
+| 3 | die Berufserfahrung | c. résumé / CV |
+| 4 | der Aufenthaltstitel | d. residence permit |
+| 5 | der Arbeitsvertrag | e. employment contract |
 
 </div>
 
 ✅ **Solution:**
-1. b — apartment search
-2. a — work experience
-3. c — résumé / CV
-4. d — residence permit
-5. e — employment contract
+1. c — der Lebenslauf = résumé / CV
+2. a — die Wohnungssuche = apartment search
+3. b — die Berufserfahrung = work experience
+4. d — der Aufenthaltstitel = residence permit
+5. e — der Arbeitsvertrag = employment contract
+
+---
+
+## 📝 Additional Grammar: wegen and innerhalb/außerhalb, and the Past Perfect with nachdem
+
+### 1) wegen and inside/outside the place: innerhalb / außerhalb (+ Genitiv)
+
+These prepositions take the **Genitive** case and serve two important functions in a work-and-mobility context: **wegen** gives the reason, and **innerhalb / außerhalb** define the location:
+
+| German | English |
+|--------|---------|
+| **Wegen des Streiks** fuhren heute keine Züge. | Because of the strike, no trains ran today. |
+| **Wegen des Umzugs** hat Thomas diese Woche wenig Zeit. | Because of the move, Thomas has little time this week. |
+| Er arbeitet **innerhalb der Stadt**, wohnt aber **außerhalb**. | He works within the city but lives outside it. |
+| **Außerhalb des Zentrums** sind die Mieten deutlich niedriger. | Outside the center, rents are significantly lower. |
+
+> 💡 **Tip:** In everyday speech you often hear wegen + Dativ (*wegen dem Streik*) — but in formal writing **Genitive** remains the correct form.
+
+The **temporal** use of innerhalb/außerhalb (*innerhalb von drei Tagen*) you saw in [Lektion 6](/b1/kursbuch/lektion-06/) — here it is the **local** use.
+
+🔗 **For more:** [/grammatik/praepositionen-genitiv/](/grammatik/praepositionen-genitiv/)
+
+### 2) nachdem with the Past Perfect (Plusquamperfekt)
+
+When narrating in the past, the event that happened **first** goes into the subordinate clause with **nachdem** in the Plusquamperfekt: **hatte / war + Partizip II**:
+
+| Auxiliary verb | Example | Meaning |
+|----------------|---------|---------|
+| **hatte** | Nachdem er die Wohnung **gefunden hatte**, unterschrieb er den Mietvertrag. | After he had found the apartment, he signed the rental contract. |
+| **war** | Nachdem ich **eingezogen war**, richtete ich die Zimmer ein. | After I had moved in, I furnished the rooms. |
+
+Compare talking about plans versus narrating the past:
+
+| Context | Subordinate clause | Main clause |
+|---------|--------------------|-------------|
+| plans / present | Nachdem ich eingezogen **bin**, | richte ich die Wohnung **ein**. |
+| narration / past | Nachdem ich eingezogen **war**, | richtete ich die Wohnung **ein**. |
+
+> ⚠️ **Important:** After **nachdem** the two clauses never take the same tense — the subordinate clause is always one step earlier: **Plusquamperfekt** in narration, **Perfekt** when talking about plans.
+
+🔗 **For more:** [/grammatik/plusquamperfekt/](/grammatik/plusquamperfekt/)
 
 ---
 

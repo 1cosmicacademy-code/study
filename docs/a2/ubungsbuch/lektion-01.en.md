@@ -5,18 +5,25 @@
 
 ---
 
+<div class="exercise" markdown="1" data-answers='["heiße komme|heiße,komme|heiße, komme", "wohnst wohne|wohnst,wohne|wohnst, wohne", "lernen", "ist heißt|ist,heißt|ist, heißt", "stellt stelle|stellt,stelle|stellt, stelle"]'>
+
 ## Exercise 1: Fill in the Blanks 🖊️
 
 **Complete the sentences with the correct conjugated verbs from the box:**
 
-| stellen | heißen | kommen | wohnen | sein | lernen |
-|---------|--------|--------|--------|------|-------|
+> stellen — heißen — kommen — wohnen — sein — lernen
 
-1. Ich \_\_\_\_\_\_\_\_\_\_\_\_\_ Maria and \_\_\_\_\_\_\_\_\_\_\_\_\_ from Spain.
-2. Where \_\_\_\_\_\_\_\_\_\_\_\_\_ you? — I \_\_\_\_\_\_\_\_\_\_\_\_\_ in Berlin.
-3. We \_\_\_\_\_\_\_\_\_\_\_\_\_ German for our new path.
-4. That \_\_\_\_\_\_\_\_\_\_\_\_\_ my brother. He \_\_\_\_\_\_\_\_\_\_\_\_\_ Thomas.
-5. \_\_\_\_\_\_\_\_\_\_\_\_\_ you (pl.) introduce yourselves? — Yes, I \_\_\_\_\_\_\_\_\_\_\_\_\_ myself.
+> ✍️ Sentences 1, 2, 4 and 5 have two blanks each: type both words separated by a space (example: `heiße komme`).
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Ich ______ Maria und ______ aus Spanien. | ______________ |
+| 2 | Wo ______ du? — Ich ______ in Berlin. | ______________ |
+| 3 | Wir ______ Deutsch für den neuen Weg. | ______________ |
+| 4 | Das ______ mein Bruder. Er ______ Thomas. | ______________ |
+| 5 | ______ ihr euch bitte vor? — Ja, ich ______ mich vor. | ______________ |
+
+</div>
 
 ✅ **Solution:**
 
@@ -30,17 +37,21 @@
 
 ---
 
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "E", "A", "B", "D"]'>
+
 ## Exercise 2: Match Question & Answer 🔗
 
 **Match each question to the correct answer:**
 
-| Question | Answer |
-|----------|--------|
-| 1. Wie heißt du? | a. In Munich, on Goethestraße. |
-| 2. Woher kommst du? | b. Yes, gladly. My name is Lena. |
-| 3. Wo wohnst du? | c. My name is Ahmed. |
-| 4. Darf ich mich vorstellen? | d. No, I'm a doctor. |
-| 5. Bist du Student? | e. From Morocco. |
+| Question | Answer | Match |
+|----------|--------|:-----:|
+| 1. Wie heißt du? | a. In Munich, on Goethestraße. | |
+| 2. Woher kommst du? | b. Yes, gladly. My name is Lena. | |
+| 3. Wo wohnst du? | c. My name is Ahmed. | |
+| 4. Darf ich mich vorstellen? | d. No, I'm a doctor. | |
+| 5. Bist du Student? | e. From Morocco. | |
+
+</div>
 
 ✅ **Solution:**
 
@@ -102,24 +113,21 @@
 
 ---
 
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "D", "C", "C"]'>
+
 ## Exercise 4: Multiple Choice (Verb Conjugation) 🎯
 
 **Choose the correct verb conjugation:**
 
-1. Ich \_\_\_\_\_ (to be) \_\_\_\_\_ new here.
-   - a) bist &emsp; b) **bin** &emsp; c) seid &emsp; d) ist
+| # | Sentence | a) | b) | c) | d) |
+|---|----------|----|----|----|----|
+| 1 | Ich ______ neu hier. | bist | bin | seid | ist |
+| 2 | ______ du bei deiner Familie? | Wohnst | Wohne | Wohnt | Wohnen |
+| 3 | Meine Eltern ______ in einem kleinen Dorf. | wohne | wohnst | wohnt | wohnen |
+| 4 | ______ ihr mit dem neuen Weg zufrieden? | Bin | Bist | Seid | Sind |
+| 5 | Herr Schmidt ______ aus der Schweiz. | komme | kommst | kommt | kommen |
 
-2. \_\_\_\_\_ (to live) \_\_\_\_\_ you with your family?
-   - a) **Wohnst** &emsp; b) Wohne &emsp; c) Wohnt &emsp; d) Wohnen
-
-3. My parents \_\_\_\_\_ (to live) \_\_\_\_\_ in a small village.
-   - a) wohne &emsp; b) wohnst &emsp; c) wohnt &emsp; d) **wohnen**
-
-4. \_\_\_\_\_ (to be) \_\_\_\_\_ you (pl.) satisfied with the new path?
-   - a) Bin &emsp; b) Bist &emsp; c) **Seid** &emsp; d) Sind
-
-5. Herr Schmidt \_\_\_\_\_ (to come) \_\_\_\_\_ from Switzerland.
-   - a) komme &emsp; b) kommst &emsp; c) **kommt** &emsp; d) kommen
+</div>
 
 ✅ **Solution:**
 

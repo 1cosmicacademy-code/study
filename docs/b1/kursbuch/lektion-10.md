@@ -6,6 +6,8 @@
 
 ## 🎬 فيديو الدرس
 
+<div class="video-container" data-video-id="VNH6kO3AbQQ"></div>
+
 ---
 
 ## 1. 🎯 المفردات الجديدة — الأمنيات والتخطيط
@@ -162,6 +164,33 @@ Sarah ist 25 Jahre alt und studiert Medizin. Ihr größter **Traum** ist es, als
 2. **ج** — Ich möchte gesund sein = أريد أن أكون صحياً → gesund essen und Sport treiben
 3. **أ** — Ich möchte eine gute Note bekommen = أريد درجة جيدة → viel lernen
 4. **d** — Ich möchte eine Sprache lernen = أريد تعلم لغة → oft üben
+
+---
+
+## 📝 قواعد إضافية — التعبير عن الرغبات: würde gern / wäre gern / hätte gern
+
+في الدرس تعلمتَ الجمل الشرطية الوهمية mit **wenn**. لكن الألمانية لديها أيضاً ثلاث صيغ ثابتة للتعبير عن **الرغبة** مباشرة — وكلها من Konjunktiv II:
+
+| الصيغة | البنية | المعنى |
+|--------|--------|--------|
+| **würde gern** | würde gern + Infinitiv | أودّ أن أفعل (فعل) |
+| **wäre gern** | wäre gern + اسم أو صفة | أودّ أن أكون (مهنة / صفة / حالة) |
+| **hätte gern** | hätte gern + اسم | أودّ أن يكون لديّ (شيء) |
+
+**أمثلة:**
+
+| Deutsch | المعنى |
+|---------|--------|
+| Ich **würde gern** um die Welt reisen. | أودّ أن أسافر حول العالم. |
+| Er **würde gern** seinen Traumjob finden. | يودّ أن يجد وظيفة أحلامه. |
+| Sie **wäre gern** Ärztin. | تتمنى أن تصبح طبيبة. |
+| Ich **wäre gern** selbstständig. | أودّ أن أعمل لحسابي الخاص. |
+| Wir **hätten gern** mehr Zeit für unsere Hobbys. | نودّ أن يكون لدينا وقت أكثر لهواياتنا. |
+| Ich **wäre gern** verliebt. | أتمنى أن أعيش قصة حب. |
+
+**💡 ملاحظة ذهبية:** **wäre gern** تعبّر عن رغبة، لا عن واقع: Ich **bin** Lehrerin. (أنا معلمة — واقع) ↔ Ich **wäre gern** Lehrerin. (أودّ أن أصبح معلمة — رغبة).
+
+🔗 **للمراجعة:** صيغ الاقتراح والنصح المهذبة بـ Konjunktiv II (könnten, müssten, sollten) تجدها في [Lektion 19](/b1/kursbuch/lektion-19/).
 
 ---
 

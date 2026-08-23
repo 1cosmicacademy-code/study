@@ -33,7 +33,9 @@
 
 ✅ **Solution:**
 
-1-d, 2-c, 3-b, 4-a, 5-e, 6-g, 7-h, 8-j, 9-i, 10-the safety shoes, 11-k, 12-l, 13-m, 14-n, 15-o, 16-p, 17-q, 18-r
+1-d, 2-c, 3-b, 4-a, 5-e, 6-g, 7-h, 8-j, 9-i, 10-no matching option (see note), 11-k, 12-l, 13-m, 14-n, 15-o, 16-p, 17-q, 18-r
+
+*Note: Item 10 (die Sicherheitsschuhe — safety shoes) has no matching option in the list, and options "f" and "n" are identical (first aid); "f" was used for item 14.*
 
 ---
 

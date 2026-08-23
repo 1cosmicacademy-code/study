@@ -6,6 +6,8 @@
 
 ## 🎬 Video
 
+<div class="video-container" data-video-id="XchW3E0kTPk"></div>
+
 ---
 
 ## 1. 🎯 New Vocabulary — Media
@@ -138,11 +140,55 @@ In German, we use relative clauses to connect two nouns and define their meaning
 
 ---
 
+## 5. 📐 Prepositional Adverbs — da(r) + Präposition
+
+When we want to refer to a non-person after a preposition inside a sentence, German uses the construction **da(r) + preposition**. If the preposition starts with a vowel, an **r** is inserted to make pronunciation easier:
+
+| Prepositional adverb | = da(r) + | Example | Meaning |
+|----------------------|-----------|---------|---------|
+| darüber | über | Der Artikel berichtet **darüber**, dass die Wahl überraschend war. | The article reports that the election was surprising |
+| darauf | auf | Ich freue mich **darauf**, die Schlagzeilen zu lesen. | I'm looking forward to reading the headlines |
+| daran | an | Die Leser zweifeln **daran**, dass die Quelle stimmt. | Readers doubt that the source is correct |
+| darunter | unter | Viele Journalisten kamen zur Pressekonferenz. **Darunter** war auch Thomas Weber. | Many journalists came to the press conference, among them Thomas Weber |
+
+**💡 Golden note:** This construction is for things and ideas only. For people, use the preposition + personal pronoun directly: „Ich freue mich auf **dich**." — not darauf!
+
+## 6. ❓ Question Words with Prepositions — Fragewörter mit Präpositionen
+
+The same logic applies in questions: ask about things with **wo(r) + preposition**, and about people with preposition + **wen/wem**:
+
+| Question | Asks about | Possible answer |
+|----------|------------|-----------------|
+| **Worüber** berichtet die Zeitung? | a topic (non-person) | Sie berichtet **über die Wahl**. |
+| **Worauf** freust du dich? | something coming up | Ich freue mich **auf das Wochenende**. |
+| **Woran** zweifelst du? | an issue or source | Ich zweifle **an der Quelle**. |
+| **An wen** denkst du? | a person | Ich denke **an meinen Freund**. |
+| **Mit wem** hast du gesprochen? | a person | Mit **dem Journalisten**. |
+
+**💡 Note:** The letter **r** appears only when the preposition starts with a vowel, to ease pronunciation: wor-über, wor-auf, wor-an. With people, wo is never used: an wen?, mit wem?
+
+## 7. 🔤 etwas/nichts + Adjective as Noun
+
+With the words **etwas**, **nichts**, **alles**, **viel**, the adjective becomes a noun, is capitalized, and keeps its neuter ending:
+
+| Word | Example | Meaning |
+|------|---------|---------|
+| nichts + adjective | Der Artikel enthält **nichts Neues**. | The article contains nothing new |
+| etwas + adjective | Ich habe **etwas Interessantes** gelesen. | I read something interesting |
+| alles + adjective | **Alles Wichtige** steht in der Überschrift. | Everything important is in the headline |
+| viel + adjective | Der Bericht enthält **viel Spannendes**. | The report contains lots of exciting material |
+
+**💡 Golden note:** The endings are fixed: after **etwas / nichts / viel / wenig** the adjective takes **-es** (nichts Neu**es**), after **alles** it takes **-e** (alles Wichtig**e**) — it declines like a singular neuter noun.
+
+Useful reference page: [/grammatik/adjektive-als-nomen/](/grammatik/adjektive-als-nomen/) — and for prepositional adverbs: [/grammatik/praepositionaladverbien/](/grammatik/praepositionaladverbien/).
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">
 
-<a href="/grammatik/relativsaetze/" class="grammar-btn">🔤 Relativsätze — Relative Clauses</a>
-<a href="/grammatik/akusativ/" class="grammar-btn">🔤 Akkusativ — Accusative Case</a>
+<a href="/grammatik/relativsatze/" class="grammar-btn">🔤 Relativsätze — Relative Clauses</a>
+<a href="/grammatik/akkusativ/" class="grammar-btn">🔤 Akkusativ — Accusative Case</a>
 <a href="../" class="back-btn">🔙 Back to B1</a>
 </div>

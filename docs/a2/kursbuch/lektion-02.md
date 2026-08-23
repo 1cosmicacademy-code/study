@@ -149,27 +149,47 @@
 
 ### Übung 1: Berufe — اربط المهنة بالوصف
 
-| المهنة | الوصف |
-|-------|-------|
-| 1. Arzt | a. unterrichtet Kinder |
-| 2. Lehrer | b. kocht im Restaurant |
-| 3. Verkäufer | c. hilft kranken Menschen |
-| 4. Koch | d. verkauft Produkte |
+اربط كل مهنة بالوصف المناسب عبر القائمة المنسدلة:
+
+<div class="exercise" markdown="1" data-type="match" data-answers='["C","A","D","B"]' data-options='["A","B","C","D"]'>
+
+| المهنة | الوصف | ربط |
+|-------|-------|:---:|
+| 1. Arzt | a. unterrichtet Kinder | |
+| 2. Lehrer | b. kocht im Restaurant | |
+| 3. Verkäufer | c. hilft kranken Menschen | |
+| 4. Koch | d. verkauft Produkte | |
+
+</div>
 
 ### Übung 2: Adjektivendungen — أكمل الصفة بشكل صحيح
 
-1. Das ist ein _____ (gut) Buch.
-2. Sie ist eine _____ (freundlich) Kollegin.
-3. Der _____ (jung) Mann heißt Ahmed.
-4. Ich mag den _____ (neu) Job.
-5. Er arbeitet bei einer _____ (groß) Firma.
+اكتب الصفة بالنهاية الصحيحة:
+
+<div class="exercise" markdown="1" data-answers='["gutes","freundliche","junge","neuen","großen"]'>
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Das ist ein _____ (gut) Buch. | ______________ |
+| 2 | Sie ist eine _____ (freundlich) Kollegin. | ______________ |
+| 3 | Der _____ (jung) Mann heißt Ahmed. | ______________ |
+| 4 | Ich mag den _____ (neu) Job. | ______________ |
+| 5 | Er arbeitet bei einer _____ (groß) Firma. | ______________ |
+
+</div>
 
 ### Übung 3: Übersetzung — ترجم إلى الألمانية
 
-1. أنا أبحث عن عمل. → _____
-2. هي طالبة مجتهدة. → _____
-3. الراتب جيد. → _____
-4. نحن نتعلم الألمانية. → _____
+<div class="exercise" markdown="1" data-answers='["ich suche eine arbeit|ich suche einen job","sie ist eine fleißige studentin|sie ist eine fleissige studentin","das gehalt ist gut","wir lernen deutsch"]'>
+
+| # | العربية | الألمانية |
+|---|---------|-----------|
+| 1 | أنا أبحث عن عمل. | ______________ |
+| 2 | هي طالبة مجتهدة. | ______________ |
+| 3 | الراتب جيد. | ______________ |
+| 4 | نحن نتعلم الألمانية. | ______________ |
+
+</div>
 
 ### Übung 4: Fragen — أجب عن الأسئلة
 
@@ -310,6 +330,59 @@ Mein Kollege / Meine Kollegin ist _____, _____ und _____.
 </div>
 
 > 💡 **نصيحة:** احفظ أولاً قائمة أفعال **sein** لأنها قصيرة ومحدودة؛ كل ما تبقى يأخذ **haben**. وبعد كل درس اكتب ثلاث جمل عمّا فعلته أمس باستخدام Perfekt — هكذا يثبت الزمن في ذاكرتك.
+
+---
+
+## 7. 🧩 الأسماء المنتهية بـ ‑ung وماضي أفعال التأثير (Modalverben im Präteritum)
+
+نقطتان قواعديتان رسميتان تكمّلان موضوع «العمل والتعلّم» — وكلتاهما تظهر في مفردات هذا الدرس نفسه.
+
+### Nomen auf ‑ung — تكوين الأسماء بـ ‑ung
+
+لاحظتَ في جداول المفردات: **die Bewerbung**، **die Ausbildung**، **die Prüfung**، **die Erfahrung**. كلها أسماء تنتهي بالنهاية ‑ung. السرّ بسيط: خذ جذع الفعل وأضف ‑ung، فينشأ اسم يعني «الفعل ذاته أو نتيجته»:
+
+| الفعل | الاسم الناتج | المعنى |
+|-------|--------------|--------|
+| sich bewerben | die Bewerbung | يتقدّم لوظيفة ← طلب التوظيف |
+| ausbilden | die Ausbildung | يدرَّب مهنياً ← التكوين المهني |
+| prüfen | die Prüfung | يمتحن ← الامتحان |
+| erfahren | die Erfahrung | يكتسب خبرة ← الخبرة |
+| wohnen | die Wohnung | يسكن ← السكن / الشقة |
+| einladen | die Einladung | يدعو ← الدعوة |
+| hoffen | die Hoffnung | يرجو ← الأمل |
+| bilden | die Bildung | يعلّم ويكوّن ← التعليم والثقافة |
+
+أمثلة:
+
+| Deutsch | Bedeutung (Arabisch) |
+|---------|---------------------|
+| Meine Bewerbung ist schon geschrieben. | طلبي للتوظيف مكتوب بالفعل. |
+| Die Ausbildung dauert drei Jahre. | يستمر التكوين المهني ثلاث سنوات. |
+| Die Prüfung ist am Montag. | الامتحان يوم الاثنين. |
+| Danke für die Einladung zum Vorstellungsgespräch! | شكراً على دعوة مقابلة العمل! |
+
+> 💡 **قاعدة ذهبية:** كل اسم ينتهي بـ ‑ung **مؤنث دائماً** — die، حتى لو لم تسمع الكلمة من قبل: die Hoffnung، die Einladung، die Wohnung. وجمعها منتظم: ‑ungen (die Bewerbungen).
+
+📖 لمزيد من وسائل تكوين الكلمات: [Wortbildung](/grammatik/wortbildung/)
+
+### Modalverben في الماضي (Präteritum) — نظرة سريعة
+
+في مقابلات العمل تسمع كثيراً: **„Ich wollte einen neuen Job."** أو **„Ich musste schnell Deutsch lernen."** أفعال التأثير لها صيغة ماضٍ واحدة قصيرة، وهي في الكلام اليومي أشيع من Perfekt:
+
+| Infinitiv | Präteritum | المعنى |
+|-----------|------------|--------|
+| können | konnte | استطاع |
+| müssen | musste | اضطرّ |
+| wollen | wollte | أراد |
+| dürfen | durfte | سُمح له |
+| sollen | sollte | كان عليه |
+
+| Deutsch | Bedeutung (Arabisch) |
+|---------|---------------------|
+| Ich wollte einen neuen Job und habe mich beworben. | أردتُ وظيفة جديدة فتقدّمت للتوظيف. |
+| Letzte Woche musste ich lange arbeiten. | الأسبوع الماضي اضطررتُ للعمل طويلاً. |
+
+> 📌 **إحالة:** الشرح الكامل لهذه الصيغة في موضعها الرسمي بالمقرر: [Lektion 10: Durch die Stadt](/a2/kursbuch/lektion-10/) — والصفحة المرجعية: [Präteritum der Modalverben](/grammatik/prateritum-modalverben/).
 
 ---
 

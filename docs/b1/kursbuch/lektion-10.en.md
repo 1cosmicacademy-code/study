@@ -6,6 +6,8 @@
 
 ## 🎬 Video
 
+<div class="video-container" data-video-id="tSgfnvDhPqs"></div>
+
 ---
 
 ## 1. 🎯 New Vocabulary — Wishes and Planning
@@ -161,6 +163,33 @@ In German, we use "wenn" with Konjunktiv II to express wishes or hypothetical si
 2. **c** — Ich möchte gesund sein = I want to be healthy → eat healthy and exercise
 3. **a** — Ich möchte eine gute Note bekommen = I want a good grade → learn a lot
 4. **d** — Ich möchte eine Sprache lernen = I want to learn a language → practice often
+
+---
+
+## 📝 Additional Grammar — Expressing Wishes: würde gern / wäre gern / hätte gern
+
+In this lesson you learned unreal conditional sentences with **wenn**. German also has three set phrases for expressing a **wish** directly — all of them forms of Konjunktiv II:
+
+| Form | Structure | Meaning |
+|------|-----------|---------|
+| **würde gern** | würde gern + infinitive | I'd like to do something (action) |
+| **wäre gern** | wäre gern + noun or adjective | I'd like to be (profession / quality / state) |
+| **hätte gern** | hätte gern + noun | I'd like to have something |
+
+**Examples:**
+
+| German | English |
+|--------|---------|
+| Ich **würde gern** um die Welt reisen. | I'd like to travel around the world. |
+| Er **würde gern** seinen Traumjob finden. | He'd like to find his dream job. |
+| Sie **wäre gern** Ärztin. | She would like to become a doctor. |
+| Ich **wäre gern** selbstständig. | I'd like to be self-employed. |
+| Wir **hätten gern** mehr Zeit für unsere Hobbys. | We'd like to have more time for our hobbies. |
+| Ich **wäre gern** verliebt. | I'd like to fall in love. |
+
+**💡 Golden tip:** **wäre gern** expresses a wish, not a fact: Ich **bin** Lehrerin. (I am a teacher — fact) ↔ Ich **wäre gern** Lehrerin. (I would like to be a teacher — wish).
+
+🔗 **For review:** polite suggestions and advice with Konjunktiv II (könnten, müssten, sollten) are covered in [Lektion 19](/b1/kursbuch/lektion-19/).
 
 ---
 

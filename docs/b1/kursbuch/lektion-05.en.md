@@ -6,6 +6,8 @@
 
 ## 🎬 Video
 
+<div class="video-container" data-video-id="rk_EokULiT8"></div>
+
 ---
 
 ## 1. 🎯 New Vocabulary — Environment and Climate
@@ -146,11 +148,51 @@ In German, you can use the two verb forms (Partizip) as adjectives to describe n
 
 ---
 
+## 5. 🧩 Word Formation: Nouns with -heit / -keit / -ion
+
+Many abstract nouns — especially in the field of environment and society — are formed from an adjective or verb plus a suffix. Nouns with these three suffixes are **always feminine (die)**:
+
+| Suffix | Base word | Resulting noun | Meaning |
+|--------|-----------|----------------|---------|
+| -heit | gesund | **die Gesundheit** | health |
+| -heit | wahr | **die Wahrheit** | truth |
+| -keit | möglich | **die Möglichkeit** | possibility |
+| -keit | sauber | **die Sauberkeit** | cleanliness |
+| -ion | diskutieren | **die Diskussion** | discussion |
+| -ion | informieren | **die Information** | information |
+
+Examples in the context of this lesson:
+- Es gibt viele **Möglichkeiten**, die Umwelt zu schützen.
+- Die **Diskussion** über den Klimawandel dauert an.
+- Die **Gesundheit** der Wälder hängt von der **Sauberkeit** der Luft ab.
+
+**💡 Golden note:** Nouns in ‑heit and ‑keit usually derive from adjectives (möglich → die Möglichkeit), while nouns in ‑ion usually derive from verbs ending in ‑ieren (informieren → die Information). The suffix ‑ion is stressed on its last syllable: Diskussi**on**, Informati**on**.
+
+Reference page: [/grammatik/wortbildung/](/grammatik/wortbildung/).
+
+## 6. 🔮 The Future Tense — Futur I (werden + Infinitiv)
+
+To express a future event or a supposition, conjugate **werden** in position two and place the infinitive at the end of the sentence:
+
+| Pronoun | werden | Example | Meaning |
+|---------|--------|---------|---------|
+| ich | werde | Ich **werde** mehr öffentliche Verkehrsmittel **nutzen**. | I will use public transport more |
+| du | wirst | Du **wirst** den Unterschied **sehen**. | You will see the difference yourself |
+| er/sie/es | wird | Der Treibhauseffekt **wird sich verstärken**. | The greenhouse effect will intensify |
+| wir | werden | Wir **werden** erneuerbare Energien **ausbauen**. | We will expand renewable energies |
+| sie/Sie | werden | Die Wissenschaftler **werden** neue Daten **veröffentlichen**. | The scientists will publish new data |
+
+**💡 Golden note:** In everyday speech, the present tense often replaces the future (Morgen fahren wir mit dem Rad.). Futur I remains useful for suppositions and formal promises: „Er **wird wohl recht haben**." — "He is probably right."
+
+Reference page: [/grammatik/futur-i/](/grammatik/futur-i/).
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">
 
-<a href="/grammatik/partizipien/" class="grammar-btn">🔤 Partizipien — Verb Forms as Adjectives</a>
-<a href="/grammatik/adjektive/" class="grammar-btn">🔤 Adjektive — Adjectives</a>
+<a href="/grammatik/partizip-1-als-adjektiv/" class="grammar-btn">🔤 Partizipien — Verb Forms as Adjectives</a>
+<a href="/grammatik/adjektivdeklination/" class="grammar-btn">🔤 Adjektive — Adjectives</a>
 <a href="../" class="back-btn">🔙 Back to B1</a>
 </div>

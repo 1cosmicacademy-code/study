@@ -324,6 +324,62 @@ And the answer is simple:
 
 ---
 
+## ➕ Additional Grammar
+
+Official grammar points from this unit that were not covered in detail above — here is a quick summary.
+
+### 🔹 The modal verb wollen (to want)
+
+You learned **möchten** (would like — polite). Now **wollen** — a stronger wish, a clear plan:
+
+| Pronoun | wollen | Example |
+|---------|--------|---------|
+| ich | **will** | Ich **will** Lehrer werden. |
+| du | **willst** | Du **willst** Arzt werden. |
+| er / sie / es | **will** | Sie **will** Polizistin werden. |
+| wir | **wollen** | Wir **wollen** Deutsch lernen. |
+| ihr | **wollt** | Ihr **wollt** in Berlin studieren. |
+| sie / Sie | **wollen** | Sie **wollen** viel lernen. |
+
+The infinitive goes to the end, exactly like möchte:
+
+| Question | Answer |
+|----------|--------|
+| Was willst du werden? | Ich will Koch werden. |
+| Wollt ihr in München studieren? | Ja, wir wollen in München studieren. |
+
+Compare the strength of the wish:
+
+> **Ich möchte Arzt werden.** — I would like to become a doctor (polite).  
+> **Ich will Arzt werden.** — I want to become a doctor (a clear, firm goal).
+
+> ⚠️ **Common mistake:** The conjugation is irregular: we say **ich will** (NOT ~~ich willst~~!) and **du willst** (NOT ~~du willt~~!).
+
+> 💡 **Golden tip:** And remember **können** from Lesson 8 — it works exactly the same way: the infinitive always goes at the end of the sentence.
+
+### 🔹 Temporal prepositions seit • vor • in
+
+Three words that tell when something started and when it will happen:
+
+| Preposition | Meaning | Example | Translation |
+|-------------|---------|---------|-------------|
+| **seit** | since / for (still going on) | **Seit** einem Jahr lerne ich Deutsch. | I have been learning German for a year. |
+| **vor** | ago (a point in the past) | **Vor** einem Jahr war ich Schüler. | A year ago I was a school student. |
+| **in** | in (in the future) | **In** einer Woche ist die Prüfung. | The exam is in one week. |
+
+On the timeline:
+
+> **Vor** einem Jahr war ich Schüler. **Heute** bin ich Student. **In** einem Jahr mache ich die Prüfung.  
+> A year ago I was at school. Today I am a university student. And in a year I will take the exam.
+
+> ⚠️ **Common mistake:** With **seit**, Germans use the **present tense**, not the past: **Ich wohne seit 2020 in München.** — I have been living in Munich since 2020.
+
+> 💡 **Golden tip:** **seit** + time point (seit Montag, seit 2020) • **vor** + elapsed period (vor einem Jahr, vor zwei Tagen) • **in** + upcoming period (in einem Monat).
+
+🔗 **Related links:** [⚡ Modal Verbs](/grammatik/modalverben/) • [⏰ Temporal Prepositions](/grammatik/temporale-praepositionen-2/)
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

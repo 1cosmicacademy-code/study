@@ -127,7 +127,7 @@
 | **Thomas** | Sie ist schön, aber die blaue ist **schöner**. | إنها جميلة، لكن الزرقاء أجمل. |
 | **Maria** | Ja, aber die blaue ist auch **teurer**. | نعم، لكن الزرقاء أغلى أيضاً. |
 | **Thomas** | Wie **teuer** ist sie denn? | بكم ثمنها إذاً؟ |
-| **Maria** | 120 Euro. Die rote kostet nur 80 Euro. ه | 120 يورو. الحمراء ثمنها 80 يورو فقط. |
+| **Maria** | 120 Euro. Die rote kostet nur 80 Euro. | 120 يورو. الحمراء ثمنها 80 يورو فقط. |
 | **Thomas** | 120 Euro ist **billiger** als die grüne von gestern. Die war 150 Euro | 120 يورو أرخص من الخضراء التي رأيناها أمس. كانت 150 يورو. |
 | **Maria** | Stimmt. Welche findest du **am besten**? | صحيح. أي واحدة تفضّلها (تجدها الأفضل)؟ |
 | **Thomas** | Ich finde die blaue **am besten**. Sie ist modern und passt dir gut. | أنا أجد الزرقاء الأفضل. إنها عصرية وتناسبك. |
@@ -174,6 +174,54 @@
 ---
 
 
+
+---
+
+## 6. 📝 Adjektive vor dem Nomen (der/die/das) — الصفة قبل الاسم مع أداة التعريف
+
+في هذا الدرس استخدمنا الصفة بعد الفعل: **Das Auto ist schnell**. لكن عندما تأتي الصفة **قبل الاسم**، تحتاج إلى **نهاية**. مع أداة التعريف (der/die/das) النهايات سهلة جداً:
+
+### Nominativ und Akkusativ — الرفع والنصب
+
+| Kasus | maskulin | feminin | neutrum | Plural |
+|-------|----------|---------|---------|--------|
+| Nominativ | der groß**e** Koffer | die klein**e** Tasche | das billig**e** Handy | die rot**en** Schuhe |
+| Akkusativ | den groß**en** Koffer | die klein**e** Tasche | das billig**e** Handy | die rot**en** Schuhe |
+
+**Beispiele — أمثلة:**
+
+| Deutsch | Bedeutung |
+|---------|-----------|
+| Der große Koffer ist zu schwer. | الحقيبة الكبيرة أثقل من اللازم. |
+| Ich nehme die kleine Tasche. | سآخذ الحقيبة الصغيرة. |
+| Das billige Handy funktioniert gut. | الهاتف الرخيص يعمل جيداً. |
+| Kennst du den neuen Laden? | هل تعرف المتجر الجديد؟ |
+
+> 💡 **نصيحة:** هذه مقدمة مصغّرة فقط — التصريف الكامل للصفة (مع النكرة وباقي الحالات) تجده في **[درس 17](/a2/kursbuch/lektion-17/)** وفي صفحة [تصريف الصفات](/grammatik/adjektivdeklination/).
+
+---
+
+## 7. 📝 Präposition „aus" für Material — حرف الجر aus للمادة
+
+حرف الجر **aus** يعني «من» للمكان (Ich komme aus Syrien)، ويستخدم أيضاً للدلالة على **المادة أو الخامة** التي صُنع منها الشيء:
+
+| Deutsch | Bedeutung |
+|---------|-----------|
+| eine Tasche **aus** Leder | حقيبة من الجلد |
+| ein Ring **aus** Gold | خاتم من الذهب |
+| ein Tisch **aus** Holz | طاولة من الخشب |
+| eine Flasche **aus** Plastik | زجاجة من البلاستيك |
+| eine Kette **aus** Silber | سلسلة من الفضة |
+| ein Becher **aus** Papier | كوب من الورق |
+
+**Frage und Antwort — سؤال وجواب:**
+
+| Frage | Antwort |
+|-------|---------|
+| Aus was ist die Tasche? | Sie ist **aus** Leder. (إنها من الجلد.) |
+| Ist der Ring echt? | Ja, er ist **aus** Gold. (نعم، إنه من الذهب.) |
+
+> ⚠️ **انتبه:** بعد aus بمعنى المادة لا نستخدم أي أداة: **aus Holz**, **aus Gold** — وليس *aus dem Holz*.
 
 ---
 

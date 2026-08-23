@@ -326,6 +326,62 @@ We use **weh tun** (to hurt) + **Dativ**:
 
 ---
 
+## 7. ⏰ Before and After: vor / nach (Präpositionen für die Zeit)
+
+The doctor always connects medicine to time: take the pill **before** eating, drink water **after** exercise. German uses two prepositions for time:
+
+| Preposition | Meaning | Examples |
+|-------------|---------|----------|
+| **vor + Dativ** | **before** | vor **dem** Essen, vor **der** Arbeit |
+| **nach + Dativ** | **after** | nach **dem** Essen, nach **der** Arbeit |
+
+> ⚠️ **Notice:** Both prepositions always take the **Dative** → **dem** for der/das and **der** for die: vor dem Essen / vor der Arbeit.
+
+### Examples from the doctor's office
+
+| Deutsch | English |
+|---------|---------|
+| Nehmen Sie die Tablette **vor dem Essen**. | Take the pill **before eating**. |
+| Ich trinke viel Wasser **nach dem Essen**. | I drink lots of water **after eating**. |
+| **Vor der Arbeit** gehe ich zum Arzt. | **Before work** I go to the doctor. |
+| **Nach der Arbeit** ruhe ich mich aus. | **After work** I rest. |
+
+> 💡 **Golden note:** Here **vor / nach** refer to time ("when?") and not to place — same words, completely different use.
+>
+> 📘 **Detailed explanation:** [Temporal Expressions](/grammatik/temporal-lokal-angaben/)
+
+---
+
+## 8. 🧾 The Doctor's Instructions: sollen (Das Modalverb „sollen")
+
+You already know **muss** (must — an obligation coming from you). But when another person tells you what you are **supposed** to do — like a doctor or a pharmacist — we use the modal verb **sollen**:
+
+### Conjugation
+
+| Pronoun | Form | Example |
+|---------|------|---------|
+| **ich** | **soll** | Was **soll** ich nehmen? |
+| **du** | **sollst** | Du **sollst** Medikamente nehmen. |
+| **er / sie / es** | **soll** | Er **soll** schlafen. |
+| **wir** | **sollen** | Wir **sollen** warten. |
+| **ihr** | **sollt** | Ihr **sollt** mehr trinken. |
+| **sie** (they) / **Sie** (formal) | **sollen** | Sie **sollen** zu Hause bleiben. |
+
+### Examples from the prescription
+
+| Deutsch | English |
+|---------|---------|
+| Du **sollst** Medikamente nehmen. | You are supposed to take medication. |
+| Sie **sollen** zu Hause bleiben. | You should stay at home. (formal) |
+| Du **sollst** viel Wasser trinken. | You should drink lots of water. |
+| Was **soll** ich nehmen? | What am I supposed to take? |
+
+> 💡 **Quick difference:** **Ich muss bleiben** = I have no choice (my own necessity). **Der Arzt sagt, ich soll bleiben** = it is the doctor who instructs me. **muss** = internal necessity, **soll** = instruction from someone else.
+>
+> 📘 **Detailed explanation:** [Modal Verbs](/grammatik/modalverben/)
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

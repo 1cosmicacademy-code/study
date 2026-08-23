@@ -123,6 +123,23 @@ Letzten Monat war ich sehr krank. Ich hatte Kopfschmerzen, Fieber und fühlte mi
 
 ---
 
+<div class="exercise" markdown="1" data-answers='["Arzt","Symptome","Untersuchung","Grippe"]'>
+
+## 🎯 Exercise 6: Complete the Dialogue Interactively
+
+**Read the dialogue in Exercise 4, then fill in the blanks with the appropriate words:**
+
+| Speaker | Text | Answer |
+|---------|------|--------|
+| Patient | Guten Tag, ______! Ich fühle mich nicht gut. | |
+| Arzt | Erzählen Sie mir Ihre ______. | |
+| Arzt | Ich mache zuerst eine ______. | |
+| Arzt | Sie haben eine ______. Keine Sorge! | |
+
+</div>
+
+---
+
 ## 📝 Lesson Vocabulary
 
 | German | Pronunciation | English |

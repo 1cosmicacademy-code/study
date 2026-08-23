@@ -119,6 +119,24 @@ Letztes Wochenende habe ich einen neuen Laptop gekauft. Zuerst habe ich die Prei
 
 ---
 
+<div class="exercise" markdown="1" data-answers='["Angebote","vergleichen","billiger","Preis","Preis"]'>
+
+## 🎯 التمرين 6: أكمل الحوار تفاعلياً
+
+**اقرأ الحوار في التمرين 4 ثم املأ الفراغات بالكلمات المناسبة:**
+
+| المتحدث | النص | الإجابة |
+|---------|------|---------|
+| Verkäufer | Wir haben viele ______! | |
+| Verkäufer | Möchten Sie es ______ mit anderen Geschäften? | |
+| Verkäufer | Es kostet 499 Euro. Aber im Internet ist es oft ______. | |
+| Verkäufer | Das verstehe ich. Qualität ist wichtiger als ______! | |
+| Kunde | Genau! Ich kaufe es hier, weil der ______ fair ist. | |
+
+</div>
+
+---
+
 ## 📝 مفردات الدرس
 
 | Deutsch | Aussprache (النطق) | المعنى |

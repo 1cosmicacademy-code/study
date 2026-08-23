@@ -149,30 +149,48 @@ Präteritum هو زمن الماضي البسيط. في اللغة المحكي�
 
 ## 5. ✏️ Übungen — تمارين
 
+<div class="exercise" markdown="1" data-answers='["war", "hatten", "war", "Hattest", "waren"]'>
+
 ### Übung 1: Präteritum — حول الجمل إلى الماضي
 
-1. Ich bin im Büro. → Ich _____ im Büro.
-2. Wir haben einen Termin. → Wir _____ einen Termin.
-3. Sie ist bei der Firma. → Sie _____ bei der Firma.
-4. Hast du Zeit? → _____ du Zeit?
-5. Die Kollegen sind freundlich. → Die Kollegen _____ freundlich.
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich bin im Büro. → Ich ______ im Büro. | ______________ |
+| 2 | Wir haben einen Termin. → Wir ______ einen Termin. | ______________ |
+| 3 | Sie ist bei der Firma. → Sie ______ bei der Firma. | ______________ |
+| 4 | Hast du Zeit? → ______ du Zeit? | ______________ |
+| 5 | Die Kollegen sind freundlich. → Die Kollegen ______ freundlich. | ______________ |
+
+</div>
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "A", "B", "E", "D"]'>
 
 ### Übung 2: Berufe — اربط المهنة بمكان العمل
 
-| Beruf | Arbeitsplatz |
-|-------|-------------|
-| 1. Koch | a. in der Schule |
-| 2. Lehrer | b. im Krankenhaus |
-| 3. Arzt | c. im Restaurant |
-| 4. Verkäufer | d. im Büro |
-| 5. Programmierer | e. im Geschäft |
+**اربط كل مهنة بمكان العمل المناسب:**
+
+| Beruf | Arbeitsplatz | ربط |
+|:------|:-------------|:---:|
+| 1. Koch | a. in der Schule | |
+| 2. Lehrer | b. im Krankenhaus | |
+| 3. Arzt | c. im Restaurant | |
+| 4. Verkäufer | d. im Büro | |
+| 5. Programmierer | e. im Geschäft | |
+
+</div>
+
+<div class="exercise" markdown="1" data-answers='["Ich war zwei Jahre in Berlin.", "Hattest du Erfahrung im Verkauf?|Hatten Sie Erfahrung im Verkauf?", "Ich suche eine neue Stelle.|Ich suche einen neuen Job.", "Wann war dein Vorstellungsgespräch?|Wann war Ihr Vorstellungsgespräch?"]'>
 
 ### Übung 3: Übersetzung — ترجم إلى الألمانية
 
-1. كنت في برلين لمدة سنتين. → _____
-2. هل كان لديك خبرة في المبيعات؟ → _____
-3. أنا أبحث عن وظيفة جديدة. → _____
-4. متى كانت مقابلتك؟ → _____
+| # | العربية | الألمانية |
+|---|---------|-----------|
+| 1 | كنت في برلين لمدة سنتين. | ______________ |
+| 2 | هل كان لديك خبرة في المبيعات؟ | ______________ |
+| 3 | أنا أبحث عن وظيفة جديدة. | ______________ |
+| 4 | متى كانت مقابلتك؟ | ______________ |
+
+</div>
 
 ### Übung 4: Bewerbungsgespräch — أكمل مقابلة العمل
 
@@ -195,6 +213,45 @@ Präteritum هو زمن الماضي البسيط. في اللغة المحكي�
 4. _____
 
 ---
+
+---
+
+## 6. 🧩 welch‑ und dies‑ قبل الاسم — أيّ؟ وهذا / هذه
+
+في مقابلة العمل يسألك الموظف بدقة: أيّ خبرة؟ أيّ وظيفة؟ وهنا تحتاج **welch‑** (أيّ؟). وللحديث عن شيء محدد أمامك تحتاج **dies‑** (هذا / هذه). كلاهما يوضع قبل الاسم ويأخذ نهايات الأداة المعرفة der/die/das.
+
+### welch‑ — السؤال عن الاختيار
+
+| Kasus | Maskulin | Feminin | Neutrum | Plural |
+|-------|----------|---------|---------|--------|
+| Nominativ | welcher Job | welche Stelle | welches Gehalt | welche Kollegen |
+| Akkusativ | welchen Job | welche Stelle | welches Gehalt | welche Kollegen |
+
+| Deutsch | Bedeutung (Arabisch) |
+|---------|---------------------|
+| **Welchen** Job möchten Sie? | أيّ وظيفة تريد؟ |
+| **Welche** Stelle passt zu Ihnen? | أيّ منصب يناسبك؟ |
+| **Welches** Gehalt erwarten Sie? | كم تتوقع من راتب؟ |
+
+### dies‑ — الإشارة إلى المحدد
+
+| Kasus | Maskulin | Feminin | Neutrum | Plural |
+|-------|----------|---------|---------|--------|
+| Nominativ | dieser Job | diese Firma | dieses Büro | diese Kollegen |
+| Akkusativ | diesen Job | diese Firma | dieses Büro | diese Kollegen |
+
+| Deutsch | Bedeutung (Arabisch) |
+|---------|---------------------|
+| **Dieser** Job ist interessant. | هذه الوظيفة مثيرة للاهتمام. |
+| Ich möchte **diese** Stelle haben. | أريد هذا المنصب. |
+| **Dieses** Büro ist hell und groß. | هذا المكتب مشرق وكبير. |
+| Kennen Sie **diesen** Kollegen? | هل تعرف هذا الزميل؟ |
+
+> 💡 **قاعدة ذهبية:** `welch‑` يسأل و `dies‑` يشير، لكن كليهما يأخذ نفس نهايات der/die/das: مذكر مفعول به ← welchen/diesen (den!)، مؤنث ← welche/diese، محيّد ← welches/dieses.
+
+### نظرة سريعة على ما ينتظرك: Nebensatz mit „dass"
+
+في الحوار قالت Clara: „Ich möchte mich beruflich weiterentwickeln." ويمكن صياغة الأمل في النتيجة بجملة ثانوية: **Ich hoffe, dass ich die Stelle bekomme.** (آمل أن أحصل على الوظيفة). لاحظ الفعل **bekomme** انتقل إلى آخر الجملة الثانوية. الشرح الكامل لجمل dass في موضعها الرسمي: [Lektion 11](/a2/kursbuch/lektion-11/) — والصفحة العامة للجمل الثانوية: [Nebensätze](/grammatik/nebensatze/).
 
 ---
 

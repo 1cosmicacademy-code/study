@@ -233,14 +233,15 @@ TE — KA — MO — LO
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" markdown="1" data-answers='["Ich [muss] heute einkaufen [gehen].","Er [hat] gestern einen Film [gesehen].","Wir [rufen] dich morgen [an].","[Kannst] du mir bitte [helfen]?","Sie [ist] nach Berlin [gefahren]."]'>
+<!-- exercise-fixer: sentences were complete with bracketed answers [muss] that the text checker rejects — converted to blanks with the single-word answer matching data-answers -->
+<div class="exercise" markdown="1" data-answers='["muss","hat","rufen","Kannst","ist"]'>
 | # | Sentence | Answer |
 |---|----------|--------|
-| 1 | Ich muss heute einkaufen gehen. | |
-| 2 | Er hat gestern einen Film gesehen. | |
-| 3 | Wir rufen dich morgen an. | |
-| 4 | Kannst du mir bitte helfen? | |
-| 5 | Sie ist nach Berlin gefahren. | |
+| 1 | Ich ______ heute einkaufen gehen. | |
+| 2 | Er ______ gestern einen Film gesehen. | |
+| 3 | Wir ______ dich morgen an. | |
+| 4 | ______ du mir bitte helfen? | |
+| 5 | Sie ______ nach Berlin gefahren. | |
 </div>
 ✏️ **Choose the correct option:**
 

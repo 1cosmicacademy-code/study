@@ -273,6 +273,25 @@
 
 ---
 
+## 8. 🔄 مراجعة سريعة: الأفعال المنفصلة في دوام العمل (Trennbare Verben)
+
+تذكر من [الدرس 5](lektion-05.md): الفعل المنفصل له بادئة تنفصل عن الفعل وتذهب إلى **آخر الجملة**. وهذه الأفعال موجودة بكثرة في سياق دوام العمل:
+
+| الفعل | مثال في يوم العمل | المعنى |
+|-------|--------------------|--------|
+| **aufstehen** | Ich stehe um 6 Uhr auf. | أستيقظ الساعة 6. |
+| **anfangen** | Die Arbeit fängt um 8 Uhr an. | العمل يبدأ الساعة 8. |
+| **anrufen** | Ich rufe den Kollegen um 10 Uhr an. | أتصل بالزميل الساعة 10. |
+| **mitkommen** | Kommst du zur Besprechung mit? | هل تأتي معنا إلى الاجتماع؟ |
+| **zuhören** | In der Besprechung höre ich gut zu. | في الاجتماع أنصت جيداً. |
+| **ausmachen** | Am Abend mache ich den Computer aus. | في المساء أُطفئ الكمبيوتر. |
+
+> 🧠 **الفكرة نفسها دائماً:** الفعل المصرَّف يبقى في **المركز الثاني**، والبادئة تنزل إلى آخر الجملة: **stehe … auf** • **fängt … an** • **rufe … an** • **höre … zu** • **mache … aus**
+
+🔗 الشرح الكامل في صفحة [Trennbare Verben](/grammatik/trennbare-verben/).
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

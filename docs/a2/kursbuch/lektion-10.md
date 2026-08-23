@@ -173,6 +173,44 @@
 
 ---
 
+## 6. 📝 Präpositionen für Wege — حروف جر المسارات في المدينة
+
+لوصف الطريق داخل المدينة بدقة، تحتاج هذه الحروف الأربعة:
+
+| Präposition | Bedeutung | Beispiel |
+|-------------|-----------|----------|
+| **an … vorbei** | بجانب / مروراً بـ | Gehen Sie **an der** Kirche **vorbei**. (امشِ مروراً بالكنيسة) |
+| **gegenüber von** | مقابل | Das Museum ist **gegenüber vom** Park. (المتحف مقابل الحديقة) |
+| **durch** | عبر / خلال | Gehen Sie **durch den** Park. (اعبر عبر الحديقة) |
+| **über** | فوق / عبور | Fahren Sie **über die** Brücke. (اعبر فوق الجسر) |
+
+> ⚠️ **انتبه:** **durch** و **über** مع اسم تأخذان Akkusativ (**durch den** Park, **über die** Brücke)، بينما **an … vorbei** و **gegenüber von** تأخذان Dativ (**an der** Kirche, **gegenüber vom** Park).
+
+**Eine Wegbeschreibung — وصف طريق كامل:**
+
+| Deutsch | Bedeutung |
+|---------|-----------|
+| Gehen Sie geradeaus, dann **an der** Ampel **vorbei**. | اذهب للأمام ثم مروراً بإشارة المرور. |
+| Das Kino ist **gegenüber vom** Bahnhof. | السينما مقابل المحطة. |
+| Dann gehen Sie **durch die** Innenstadt. | ثم اعبر وسط المدينة. |
+| Am Ende gehen Sie **über die** Brücke. | في النهاية تعبر الجسر. |
+
+---
+
+## 7. 📝 Indirekte Fragen mit „ob" — الأسئلة غير المباشرة بـ ob
+
+حين نحوّل سؤالاً يجيب عنه بنعم أو لا (Ja/Nein-Frage) إلى جملة غير مباشرة، نحتاج كلمة **ob** (هل). والفعل يذهب كما دائماً إلى **نهاية** الجملة الثانوية:
+
+| السؤال المباشر | السؤال غير المباشر |
+|----------------|---------------------|
+| Kommt die U-Bahn bald? | Ich weiß nicht, **ob** die U-Bahn bald **kommt**. |
+| Ist das Museum weit? | Können Sie mir sagen, **ob** das Museum weit **ist**? |
+| Fährt hier der Bus zur Kirche? | Weißt du, **ob** hier der Bus zur Kirche **fährt**? |
+
+> 💡 **نصيحة:** الفرق بسيط: إذا كان السؤال يبدأ بكلمة استفهام (wo, wann, wie …) فهي تبدأ الجملة الثانوية مباشرة، أما سؤال نعم/لا فنستخدم **ob**. ستجد شرح **dass** و **ob** معاً بالتفصيل في **[درس 11](/a2/kursbuch/lektion-11/)**.
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

@@ -7,7 +7,7 @@
 ## 📺 Instructional Video
 An instructional video explaining this grammar topic with practical examples.
 
-<div class="video-container" data-video-id=""></div>
+<div class="video-container" data-video-id="TrYNDG5ipvc"></div>
 
 ## 💡 Basic Structure
 
@@ -95,7 +95,7 @@ The condition is **not possible** or **purely imaginary**; we use **Konjunktiv I
 
 ✏️ **Choose the correct answer (A or B):**
 
-<div class="exercise" markdown="1" data-answers='["A","A","B","A","A"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","A","B","A","A"]'>
 | # | Sentence | A | B | |
 |---|----------|---|---|---|
 | 1 | Wenn ich morgen Zeit habe, ___ ich vorbei. | komme | kommen | |

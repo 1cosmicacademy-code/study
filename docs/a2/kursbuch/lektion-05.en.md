@@ -149,30 +149,48 @@ Präteritum is the simple past tense. In spoken German, it is used mainly with t
 
 ## 5. ✏️ Übungen — Exercises
 
+<div class="exercise" markdown="1" data-answers='["war", "hatten", "war", "Hattest", "waren"]'>
+
 ### Exercise 1: Präteritum — Change the sentences to the past tense
 
-1. Ich bin im Büro. → Ich _____ im Büro.
-2. Wir haben einen Termin. → Wir _____ einen Termin.
-3. Sie ist bei der Firma. → Sie _____ bei der Firma.
-4. Hast du Zeit? → _____ du Zeit?
-5. Die Kollegen sind freundlich. → Die Kollegen _____ freundlich.
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Ich bin im Büro. → Ich ______ im Büro. | ______________ |
+| 2 | Wir haben einen Termin. → Wir ______ einen Termin. | ______________ |
+| 3 | Sie ist bei der Firma. → Sie ______ bei der Firma. | ______________ |
+| 4 | Hast du Zeit? → ______ du Zeit? | ______________ |
+| 5 | Die Kollegen sind freundlich. → Die Kollegen ______ freundlich. | ______________ |
+
+</div>
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "A", "B", "E", "D"]'>
 
 ### Exercise 2: Berufe — Match the profession to the workplace
 
-| Profession | Workplace |
-|-----------|-----------|
-| 1. Koch (cook) | a. in the school |
-| 2. Lehrer (teacher) | b. in the hospital |
-| 3. Arzt (doctor) | c. in the restaurant |
-| 4. Verkäufer (salesperson) | d. in the office |
-| 5. Programmierer (programmer) | e. in the shop |
+**Match each profession to the correct workplace:**
+
+| Profession | Workplace | Match |
+|:-----------|:----------|:-----:|
+| 1. Koch (cook) | a. in the school | |
+| 2. Lehrer (teacher) | b. in the hospital | |
+| 3. Arzt (doctor) | c. in the restaurant | |
+| 4. Verkäufer (salesperson) | d. in the office | |
+| 5. Programmierer (programmer) | e. in the shop | |
+
+</div>
+
+<div class="exercise" markdown="1" data-answers='["Ich war zwei Jahre in Berlin.", "Hattest du Erfahrung im Verkauf?|Hatten Sie Erfahrung im Verkauf?", "Ich suche eine neue Stelle.|Ich suche einen neuen Job.", "Wann war dein Vorstellungsgespräch?|Wann war Ihr Vorstellungsgespräch?"]'>
 
 ### Exercise 3: Translation — Translate to German
 
-1. I was in Berlin for two years. → _____
-2. Did you have experience in sales? → _____
-3. I am looking for a new job. → _____
-4. When was your interview? → _____
+| # | English | German |
+|---|---------|--------|
+| 1 | I was in Berlin for two years. | ______________ |
+| 2 | Did you have experience in sales? | ______________ |
+| 3 | I am looking for a new job. | ______________ |
+| 4 | When was your interview? | ______________ |
+
+</div>
 
 ### Exercise 4: Interview — Complete the job interview
 
@@ -195,6 +213,45 @@ Write 3-4 sentences about your dream job:
 4. _____
 
 ---
+
+---
+
+## 6. 🧩 welch- and dies- Before Nouns — Which? / This
+
+In a job interview the HR manager asks you precisely: which experience? which position? For that you need **welch-** (which?). And to talk about a specific thing in front of you, you need **dies-** (this). Both go before the noun and take the endings of the definite articles der/die/das.
+
+### welch- — Asking about a choice
+
+| Case | Masculine | Feminine | Neuter | Plural |
+|------|-----------|----------|--------|--------|
+| Nominativ | welcher Job | welche Stelle | welches Gehalt | welche Kollegen |
+| Akkusativ | welchen Job | welche Stelle | welches Gehalt | welche Kollegen |
+
+| Deutsch | English meaning |
+|---------|-----------------|
+| **Welchen** Job möchten Sie? | Which job would you like? |
+| **Welche** Stelle passt zu Ihnen? | Which position suits you? |
+| **Welches** Gehalt erwarten Sie? | What salary do you expect? |
+
+### dies- — Pointing to something specific
+
+| Case | Masculine | Feminine | Neuter | Plural |
+|------|-----------|----------|--------|--------|
+| Nominativ | dieser Job | diese Firma | dieses Büro | diese Kollegen |
+| Akkusativ | diesen Job | diese Firma | dieses Büro | diese Kollegen |
+
+| Deutsch | English meaning |
+|---------|-----------------|
+| **Dieser** Job ist interessant. | This job is interesting. |
+| Ich möchte **diese** Stelle haben. | I want this position. |
+| **Dieses** Büro ist hell und groß. | This office is bright and big. |
+| Kennen Sie **diesen** Kollegen? | Do you know this colleague? |
+
+> 💡 **Golden rule:** `welch-` asks and `dies-` points, but both take exactly the endings of der/die/das: masculine object ← welchen/diesen (den!), feminine ← welche/diese, neuter ← welches/dieses.
+
+### A quick look ahead: Nebensatz mit „dass"
+
+In the dialogue Clara says: „Ich möchte mich beruflich weiterentwickeln." You can phrase your hope for the outcome with a subordinate clause: **Ich hoffe, dass ich die Stelle bekomme.** (I hope I get the job.) Notice how the verb **bekomme** moves to the end of the subordinate clause. The full explanation of dass clauses in its official place: [Lesson 11](/a2/kursbuch/lektion-11/) — general page on subordinate clauses: [Nebensätze](/grammatik/nebensatze/).
 
 ---
 

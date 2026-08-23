@@ -2,6 +2,10 @@
 
 ## 🎬 فيديو الدرس
 
+<div class="video-container" data-video-id="Jx-CxV4XFK4"></div>
+
+<!-- video-curator-rationale: أعلى Score بين المرشحين العرب (279,728 = 215,779 × (1+0.3×7004/7090)) — الفرق بين als و wenn بالعربية، سلسلة A2 مسماة، 12:43 دقيقة، قابل للتضمين -->
+
 ---
 
 ## 1. 🎯 المفردات جديدة
@@ -149,6 +153,39 @@ Ich denke, dass Technologie unser Leben einfacher gemacht hat. Aber manchmal mus
 
 ---
 
+## 📝 قواعد إضافية: جمل الغرض mit um … zu والروابط المزدوجة sowohl … als auch و weder … noch
+
+### 1) جمل الغرض mit um … zu (Infinitivsätze)
+
+عندما يكون الفاعل واحداً في الجملتين ونريد بيان **الهدف**، نستخدم **um + zu + مصدر**. الفعل بعد zu يبقى مصدراً ولا يتصرف أبداً:
+
+| Deutsch | المعنى |
+|---------|--------|
+| Ich nutze die App, **um** Nachrichten **zu prüfen**. | أستخدم التطبيق لكي أفحص الرسائل. |
+| **Um** fit **zu bleiben**, mache ich jeden Morgen Online-Yoga. | لكي أبقى لائقاً، أمارس اليوغا عبر الإنترنت كل صباح. |
+| Ich lade die Datei herunter, **um** sie offline **zu lesen**. | أُنزّل الملف لأقرأه دون اتصال. |
+
+> ⚠️ **مهم:** إذا اختلف الفاعل بين الجملتين لا تعمل صيغة um … zu — نحتاج حينها إلى **damit**: *Ich erkläre es langsam, **damit** die Kinder alles verstehen.*
+
+🔗 **للمزيد:** [/grammatik/finalsaetze/](/grammatik/finalsaetze/)
+
+### 2) الروابط المزدوجة: sowohl … als auch / weder … noch (Doppelkonjunktionen)
+
+تربط هاتان الصيغتان عنصرين متكافئين داخل الجملة نفسها — والفعل يبقى في مكانه الطبيعي (المركز الثاني) لأنهما لا تفتحان جملة ثانوية:
+
+| Deutsch | المعنى |
+|---------|--------|
+| Ich nutze **sowohl** mein Smartphone **als auch** meinen Laptop für die Arbeit. | أستخدم للعمل هاتفي الذكي وحاسوبي المحمول معاً. |
+| Die neue App ist **sowohl** praktisch **als auch** kostenlos. | التطبيق الجديد عملي ومجاني معاً. |
+| **Weder** meine Großeltern **noch** meine Eltern benutzen Social Media. | لا أجدادي ولا والداي يستخدمون وسائل التواصل. |
+| Ich habe **weder** Zeit **noch** Lust, den ganzen Tag online zu sein. | لا وقت لي ولا رغبة في البقاء متصلاً طول اليوم. |
+
+> 💡 **نصيحة:** **sowohl … als auch** تُثبت العنصرين معاً (معنى إيجابي)، و**weder … noch** تنفيهما معاً (معنى سلبي) — ولا يجوز خلطهما.
+
+🔗 **للمزيد:** [/grammatik/doppelkonnektoren/](/grammatik/doppelkonnektoren/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">
@@ -157,7 +194,7 @@ Ich denke, dass Technologie unser Leben einfacher gemacht hat. Aber manchmal mus
 
 <a href="/grammatik/nebensatze/" class="grammar-btn">🇩🇪 🔤 الجمل الثانوية (Nebensätze)</a>
 
-<a href="/grammatik/konjunktionen/" class="grammar-btn">🇩🇪 🔤 أدوات الربط (Konjunktionen)</a>
+<a href="/grammatik/hauptsaetze-verbinden/" class="grammar-btn">🇩🇪 🔤 أدوات الربط (Konjunktionen)</a>
 
 <a href="../" class="back-btn">🔙 العودة إلى B1</a>
 

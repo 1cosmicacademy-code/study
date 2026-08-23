@@ -296,6 +296,74 @@ This is a conversation between **Ahmed** (customer) and **Mrs. Müller** (the sa
 
 ---
 
+## 5. 🎁 "Liking" Verbs with the Dative: gefallen, passen, stehen (Verben mit Dativ)
+
+In the shop the salesperson asks: **Wie gefällt Ihnen der Mantel?** (How do you like the coat?). These three verbs take the **Dative** case — the person who likes something is in the Dative, not the subject:
+
+| Verb | Pronunciation | Meaning | Example |
+|------|---------------|---------|---------|
+| **gefallen** | **ge-FEL-len** | to be pleasing / to like | Der Mantel **gefällt** mir. |
+| **passen** | **PAS-sen** | to fit (size) | Die Schuhe **passen** gut. |
+| **stehen** | **SHTEH-en** | to suit (look good on) | Der Hut **steht** dir! |
+
+> ⚠️ **Notice:** With **ich** the verb changes to **gefällt** (a → ä): Das Kleid **gefällt** mir.
+
+### The Pronouns in the Dative
+
+| Nominative | Dative | Example |
+|------------|--------|---------|
+| **ich** | **mir** | Der Mantel gefällt **mir**. |
+| **du** | **dir** | Passt **dir** die Jacke? |
+| **er / sie / es** | **ihm / ihr / ihm** | Das Hemd steht **ihm** gut. |
+| **wir** | **uns** | Die Schuhe passen **uns**. |
+| **ihr** | **euch** | Gefällt **euch** das Geschäft? |
+| **sie** (they) / **Sie** (formal) | **ihnen / Ihnen** | Wie gefällt **Ihnen** der Laden? |
+
+### Examples from the shop
+
+| German | Pronunciation | English |
+|--------|---------------|---------|
+| **Der Mantel gefällt mir.** | **deer MAHN-tel ge-FELT meer** | I like the coat. |
+| **Passt dir die Größe?** | **past deer dee GRÖ-suh** | Does the size fit you? |
+| **Die Schuhe passen mir nicht.** | **dee SHOO-uh PAS-en meer nikht** | The shoes don't fit me. |
+| **Der Hut steht Ihnen!** | **deer hoot SHTEET EE-nen** | That hat suits you! |
+| **Kann ich Ihnen helfen?** | **kan ikh EE-nen HEL-fen** | Can I help you? (same sentence as the salesperson in the dialogue above) |
+
+> ⚠️ **Golden rule:** In English you say "I like it" (I am the subject), but German turns it around: **mir gefällt...** = "it pleases me" — you are in the Dative and the thing is the subject.
+>
+> 📘 **Detailed explanation:** [Dative Case](/grammatik/dativ/) • [Personal Pronouns in the Dative](/grammatik/personalpronomen-akk-dat/)
+
+---
+
+## 6. ❓ Which One? welch- and Pointing with der/die/das (welche- und der, das, die)
+
+When choosing between several things you ask "which?" — in German: **welch-**. Its ending changes with gender and case exactly like the definite articles:
+
+### welch- changes like der/die/das
+
+| Gender | Question (Nominative) | Question about the chosen item (Accusative) |
+|--------|----------------------|----------------------------------------------|
+| **der** (masculine) | Welcher Pullover ist billig? | **Welchen** Mantel nehmen Sie? |
+| **die** (feminine) | Welche Farbe gefällt Ihnen? | Welche Farbe möchten Sie? |
+| **das** (neuter) | Welches Hemd passt? | Welches Hemd möchten Sie? |
+| **die** (plural) | Welche Schuhe sind schön? | Welche Schuhe passen mir? |
+
+### Pointing inside the shop: der / die / das
+
+In a shop you point with your finger and use the article itself for pointing ("this one!" / "that one!"):
+
+| German | English |
+|--------|---------|
+| **Der da, bitte.** | This one (masculine), please. |
+| **Ich nehme die da.** | I'll take that one. |
+| **Das dort ist auch schön.** | That one over there is nice too. |
+
+> 💡 **Tip:** **Welcher/Welche/Welches** = which one of a group (a choice question), while **der/die/das** together with a word like **da / dort** is a direct pointer to a specific thing.
+>
+> 📘 **Detailed explanation:** [Interrogative & Demonstrative Articles](/grammatik/artikel-interrogativ-demonstrativ/)
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">
