@@ -32,18 +32,18 @@
 
 <div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "C", "B", "B", "B", "B", "B", "B"]'>
 
-| # | الجملة | الاختيارات |
-|---|--------|------------|
-| 1 | Ich ______________ ein Formular ausfüllen. (يجب أن) | a) muss / b) darf / c) kann |
-| 2 | ______________ ich hereinkommen? (هل يُسمح لي) | a) Muss / b) Darf / c) Soll |
-| 3 | Sie ______________ Ihren Pass mitbringen. (من المفترض) | a) müssen / b) dürfen / c) sollen |
-| 4 | ______________ Sie mir bitte helfen? (هل تستطيع) | a) Müssen / b) Dürfen / c) Können |
-| 5 | Hier ______________ Sie nicht parken. (غير مسموح) | a) müssen / b) dürfen / c) können |
-| 6 | Der ______________ ist am Schalter 4. (الشباك / الكاونتر) | a) Antrag / b) Schalter / c) Termin |
-| 7 | Ich möchte einen ______________ machen. (موعد) | a) Antrag / b) Termin / c) Ausweis |
-| 8 | Die ______________ für den Pass ist 60 Euro. (الرسوم) | a) Unterschrift / b) Gebühr / c) Öffnungszeiten |
-| 9 | Sie ______________ das Formular ausfüllen. (يجب - رسمي مع Sie) | a) musst / b) müssen / c) müsst |
-| 10 | ______________ ich morgen kommen? (هل يستطيع - ich) | a) Darf / b) Kann / c) Soll |
+| # | الجملة | a) | b) | c) |
+|---|--------|----|----|----|
+| 1 | Ich ______________ ein Formular ausfüllen. (يجب أن) | muss | darf | kann |
+| 2 | ______________ ich hereinkommen? (هل يُسمح لي) | Muss | Darf | Soll |
+| 3 | Sie ______________ Ihren Pass mitbringen. (من المفترض) | müssen | dürfen | sollen |
+| 4 | ______________ Sie mir bitte helfen? (هل تستطيع) | Müssen | Dürfen | Können |
+| 5 | Hier ______________ Sie nicht parken. (غير مسموح) | müssen | dürfen | können |
+| 6 | Der ______________ ist am Schalter 4. (الشباك / الكاونتر) | Antrag | Schalter | Termin |
+| 7 | Ich möchte einen ______________ machen. (موعد) | Antrag | Termin | Ausweis |
+| 8 | Die ______________ für den Pass ist 60 Euro. (الرسوم) | Unterschrift | Gebühr | Öffnungszeiten |
+| 9 | Sie ______________ das Formular ausfüllen. (يجب - رسمي مع Sie) | musst | müssen | müsst |
+| 10 | ______________ ich morgen kommen? (هل يستطيع - ich) | Darf | Kann | Soll |
 
 </div>
 
@@ -51,18 +51,18 @@
 
 **صِل العبارة الألمانية بالمعنى العربي:**
 
-<div class="exercise" data-type="match" markdown="1" data-answers='["ج", "د", "ه", "ز", "و", "ح", "ب", "أ"]'>
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "D", "E", "G", "F", "H", "B", "A"]'>
 
-| # | الألمانية | العربية |
-|---|-----------|---------|
-| 1. Ich muss zum Amt. | أ. هل معك بطاقة هوية؟ |
-| 2. Können Sie mir helfen? | ب. أين الشباك؟ |
-| 3. Ich möchte einen Pass beantragen. | ج. أنا مضطر أروح للدائرة. |
-| 4. Haben Sie einen Termin? | د. هل تستطيع مساعدتي؟ |
-| 5. Bitte füllen Sie das Formular aus. | ه. أريد تقديم طلب جواز سفر. |
-| 6. Hier ist Ihr Antrag. | و. من فضلك املأ الاستمارة. |
-| 7. Wo ist der Schalter? | ز. هل عندك موعد؟ |
-| 8. Haben Sie Ihren Ausweis dabei? | ح. هذا طلبك. |
+| الألمانية | العربية | ربط |
+|-----------|---------|-----|
+| 1. Ich muss zum Amt. | A. هل معك بطاقة هوية؟ | |
+| 2. Können Sie mir helfen? | B. أين الشباك؟ | |
+| 3. Ich möchte einen Pass beantragen. | C. أنا مضطر أروح للدائرة. | |
+| 4. Haben Sie einen Termin? | D. هل تستطيع مساعدتي؟ | |
+| 5. Bitte füllen Sie das Formular aus. | E. أريد تقديم طلب جواز سفر. | |
+| 6. Hier ist Ihr Antrag. | F. من فضلك املأ الاستمارة. | |
+| 7. Wo ist der Schalter? | G. هل عندك موعد؟ | |
+| 8. Haben Sie Ihren Ausweis dabei? | H. هذا طلبك. | |
 
 </div>
 
@@ -105,20 +105,20 @@
 
 **هل الجملة صحيحة (✅) أم خطأ (❌)؟**
 
-<div class="exercise" data-type="choice" markdown="1" data-answers='["✅", "\"مسموح لك الوقوف هنا\"", "✅", "✅", "✅", "die Gebühr = الرسوم", "✅", "✅", "✅", "der Antrag = الطلب"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "A", "A", "A", "B", "A", "A", "A", "B"]'>
 
-| # | الجملة | صح/خطأ |
-|---|--------|:-------:|
-| 1 | Ich muss ein Formular ausfüllen. (أنا مضطر أملأ استمارة) | |
-| 2 | Du darfst hier parken. معناها "غير مسموح لك الوقوف هنا" | |
-| 3 | Können Sie mir bitte helfen? (هل تستطيع مساعدتي من فضلك؟) | |
-| 4 | Sie sollen den Pass mitbringen. (من المفترض أن تحضر جواز السفر) | |
-| 5 | Der Beamte = الموظف الحكومي | |
-| 6 | Die Gebühr kostet 20 Euro. معناها "الموعد" | |
-| 7 | Wo ist der Schalter? (أين الشباك/الكاونتر؟) | |
-| 8 | Ich möchte einen Termin machen. (أريد حجز موعد) | |
-| 9 | Die Öffnungszeiten = ساعات العمل | |
-| 10 | Der Antrag = التوقيع | |
+| # | الجملة | ✅ صح | ❌ خطأ |
+|---|--------|:-----:|:------:|
+| 1 | Ich muss ein Formular ausfüllen. (أنا مضطر أملأ استمارة) | ○ | ○ |
+| 2 | Du darfst hier parken. معناها "غير مسموح لك الوقوف هنا" | ○ | ○ |
+| 3 | Können Sie mir bitte helfen? (هل تستطيع مساعدتي من فضلك؟) | ○ | ○ |
+| 4 | Sie sollen den Pass mitbringen. (من المفترض أن تحضر جواز السفر) | ○ | ○ |
+| 5 | Der Beamte = الموظف الحكومي | ○ | ○ |
+| 6 | Die Gebühr kostet 20 Euro. معناها "الموعد" | ○ | ○ |
+| 7 | Wo ist der Schalter? (أين الشباك/الكاونتر؟) | ○ | ○ |
+| 8 | Ich möchte einen Termin machen. (أريد حجز موعد) | ○ | ○ |
+| 9 | Die Öffnungszeiten = ساعات العمل | ○ | ○ |
+| 10 | Der Antrag = التوقيع | ○ | ○ |
 
 </div>
 

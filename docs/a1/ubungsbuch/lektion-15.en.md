@@ -30,55 +30,18 @@
 **Choose a, b or c:**
 
 <div class="exercise" markdown="1" data-type="choice" data-answers='["B", "C", "B", "B", "B", "A", "C", "C", "A", "B"]'>
-1. Entschuldigung! Wie komme ich ___ Bahnhof?
-   - a) zur
-   - b) zum
-   - c) zu der
-
-2. Gehen Sie ___. (straight)
-   - a) links
-   - b) rechts
-   - c) geradeaus
-
-3. An der ___ (traffic light) links.
-   - a) Kreuzung
-   - b) Ampel
-   - c) Ecke
-
-4. Wie komme ich ___ Post?
-   - a) zum
-   - b) zur
-   - c) zu den
-
-5. ___ (Then) gehen Sie rechts.
-   - a) Aber
-   - b) Dann
-   - c) Und
-
-6. Es ist nicht ___ (far).
-   - a) weit
-   - b) kalt
-   - c) groß
-
-7. "You're welcome!" in German:
-   - a) Danke!
-   - b) Entschuldigung!
-   - c) Bitte schön!
-
-8. Wo ist ___ Kino?
-   - a) der
-   - b) die
-   - c) das
-
-9. Gehen Sie ___ (at the intersection) rechts.
-   - a) an der Kreuzung
-   - b) an der Ampel
-   - c) um die Ecke
-
-10. Danke! — The reply:
-    - a) Tschüss!
-    - b) Bitte schön!
-    - c) Hallo!
+| # | Sentence | a) | b) | c) |
+|---|----------|----|----|----|
+| 1 | Entschuldigung! Wie komme ich ___ Bahnhof? | zur | zum | zu der |
+| 2 | Gehen Sie ___. (straight) | links | rechts | geradeaus |
+| 3 | An der ___ (traffic light) links. | Kreuzung | Ampel | Ecke |
+| 4 | Wie komme ich ___ Post? | zum | zur | zu den |
+| 5 | ___ (Then) gehen Sie rechts. | Aber | Dann | Und |
+| 6 | Es ist nicht ___ (far). | weit | kalt | groß |
+| 7 | "You're welcome!" in German: | Danke! | Entschuldigung! | Bitte schön! |
+| 8 | Wo ist ___ Kino? | der | die | das |
+| 9 | Gehen Sie ___ (at the intersection) rechts. | an der Kreuzung | an der Ampel | um die Ecke |
+| 10 | Danke! — The reply: | Tschüss! | Bitte schön! | Hallo! |
 
 </div>
 ---
@@ -87,18 +50,18 @@
 **Match the German sentence with the correct English translation:**
 
 <div class="exercise" markdown="1" data-type="match" data-answers='["E", "A", "B", "C", "D", "G", "F", "J", "H", "I"]'>
-| # | Deutsch | # | English |
-|---|---------|---|---------|
-| 1 | Wie komme ich zum Bahnhof? | A | Go straight, then left. |
-| 2 | Gehen Sie geradeaus, dann links. | B | Where is the supermarket? |
-| 3 | Wo ist der Supermarkt? | C | The hospital is around the corner. |
-| 4 | Das Krankenhaus ist um die Ecke. | D | Right at the traffic light. |
-| 5 | An der Ampel rechts. | E | How do I get to the train station? |
-| 6 | Es ist nicht weit. | F | The station is on the right. |
-| 7 | Der Bahnhof ist rechts. | G | It is not far. |
-| 8 | Entschuldigung! | H | Is that far? |
-| 9 | Ist das weit? | I | Thank you very much! |
-| 10 | Vielen Dank! | J | Excuse me! |
+| # | Deutsch | # | English | Match |
+|---|---------|---|---------|-------|
+| 1 | Wie komme ich zum Bahnhof? | A | Go straight, then left. | |
+| 2 | Gehen Sie geradeaus, dann links. | B | Where is the supermarket? | |
+| 3 | Wo ist der Supermarkt? | C | The hospital is around the corner. | |
+| 4 | Das Krankenhaus ist um die Ecke. | D | Right at the traffic light. | |
+| 5 | An der Ampel rechts. | E | How do I get to the train station? | |
+| 6 | Es ist nicht weit. | F | The station is on the right. | |
+| 7 | Der Bahnhof ist rechts. | G | It is not far. | |
+| 8 | Entschuldigung! | H | Is that far? | |
+| 9 | Ist das weit? | I | Thank you very much! | |
+| 10 | Vielen Dank! | J | Excuse me! | |
 
 </div>
 ---
@@ -192,35 +155,18 @@
 **Each sentence has one missing word. Complete it:**
 
 <div class="exercise" markdown="1" data-answers='["zum", "geradeaus", "Ampel", "Um", "weit", "Entschuldigung", "Vielen", "zweite", "in", "zur"]'>
-1. Wie komme ich ___ Bahnhof? (zu + dem)
-   → **______**
-
-2. Gehen Sie ___ . (straight)
-   → **______**
-
-3. An der ___ links. (traffic light)
-   → **______**
-
-4. ___ die Ecke. (around)
-   → **______**
-
-5. Es ist nicht ___ . (far)
-   → **______**
-
-6. ___ ! (Excuse me)
-   → **______**
-
-7. ___ Dank! (many / much)
-   → **______**
-
-8. Gehen Sie die ___ Straße rechts. (second)
-   → **______**
-
-9. Der Supermarkt ist ___ der Bahnhofstraße. (in)
-   → **______**
-
-10. Wie komme ich ___ Post? (zu + der)
-    → **______**
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Wie komme ich ___ Bahnhof? (zu + dem) | |
+| 2 | Gehen Sie ___ . (straight) | |
+| 3 | An der ___ links. (traffic light) | |
+| 4 | ___ die Ecke. (around) | |
+| 5 | Es ist nicht ___ . (far) | |
+| 6 | ___ ! (Excuse me) | |
+| 7 | ___ Dank! (many / much) | |
+| 8 | Gehen Sie die ___ Straße rechts. (second) | |
+| 9 | Der Supermarkt ist ___ der Bahnhofstraße. (in) | |
+| 10 | Wie komme ich ___ Post? (zu + der) | |
 
 </div>
 ---
@@ -252,11 +198,19 @@
 
 **Complete the sentences:**
 
-<div class="exercise" markdown="1" data-answers='["geradeaus", "geradeaus", "geradeaus", "links"]'>
-1. From **der Markt** to **die Post**: "Gehen Sie _____, then at the _____ turn left."
-2. From **der Markt** to **der Bahnhof**: "Gehen Sie _____, then at the traffic light go _____, then at the intersection turn _____."
-3. From **der Markt** to **das Kino**: "Gehen Sie _____, then at the traffic light turn _____, the cinema is then on the _____."
-4. From **der Markt** to **die Kirche**: "Gehen Sie _____, the church is on the _____."
+<div class="exercise" markdown="1" data-answers='["geradeaus", "Ampel", "geradeaus", "geradeaus", "links", "geradeaus", "geradeaus", "rechts", "links", "gegenüber"]'>
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | From **der Markt** to **die Post**: "Gehen Sie _____ | |
+| 2 | … then at the _____ turn left." | |
+| 3 | From **der Markt** to **der Bahnhof**: "Gehen Sie _____ | |
+| 4 | … then at the traffic light go _____ | |
+| 5 | … then at the intersection turn _____." | |
+| 6 | From **der Markt** to **das Kino**: "Gehen Sie _____ | |
+| 7 | … then at the traffic light turn _____ | |
+| 8 | … the cinema is then on the _____." | |
+| 9 | From **der Markt** to **die Kirche**: "Gehen Sie _____ | |
+| 10 | … the church is on the _____." | |
 
 </div>
 ---

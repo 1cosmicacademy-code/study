@@ -64,10 +64,12 @@
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<div class="exercise" data-answers='["lassen","zu","reflexive","Objekt"]'>
-1. اختر الصيغة الصحيحة: "Ich ___ das Fenster schließen." (السماح)
-2. أكمل الجملة: "Er lässt das Buch ___ lesen." (zu + Infinitiv)
-3. أي صيغة تُستعمل في: "Sie ___ sich das Haar schneiden." (reflexive)
-4. حدد الصيغة في: "Der Trainer lässt die Spieler trainieren." (Objekt + Infinitiv)
+<div class="exercise" markdown="1" data-answers='["lasse","zu","reflexive","Objekt"]'>
+| # | السؤال | الإجابة |
+|---|--------|---------|
+| 1 | اختر الصيغة الصحيحة: "Ich ___ das Fenster schließen." (السماح) | |
+| 2 | أكمل الجملة: "Er lässt das Buch ___ lesen." (zu + Infinitiv) | |
+| 3 | أي صيغة تُستعمل في: "Sie lässt sich das Haar schneiden." (reflexive) | |
+| 4 | حدد الصيغة في: "Der Trainer lässt die Spieler trainieren." (Objekt + Infinitiv) | |
 </div>
 

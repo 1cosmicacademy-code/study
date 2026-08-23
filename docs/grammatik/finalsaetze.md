@@ -61,9 +61,11 @@
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<div class="exercise" data-answers='["um zu", "damit"]'>
-1. أكمِل الجملة باستخدام "um...zu": "Ich spare Geld, ______ ein neues Fahrrad kaufen."
-2. أكمِل الجملة باستخدام "damit": "Er schenkt ihr ein Buch, ______ sie besser Deutsch lernen kann."
-3. حوِّل الجملة: "Sie übt jeden Tag, damit sie die Prüfung besteht." إلى بنية "um...zu".
+<div class="exercise" markdown="1" data-answers='["um","damit","Sie übt jeden Tag, um die Prüfung zu bestehen."]'>
+| # | المهمة | الإجابة |
+|---|--------|---------|
+| 1 | أكمِل الجملة باستخدام "um...zu": "Ich spare Geld, ______ ein neues Fahrrad kaufen." | |
+| 2 | أكمِل الجملة باستخدام "damit": "Er schenkt ihr ein Buch, ______ sie besser Deutsch lernen kann." | |
+| 3 | حوِّل الجملة: "Sie übt jeden Tag, damit sie die Prüfung besteht." إلى بنية "um...zu". | |
 </div>
 

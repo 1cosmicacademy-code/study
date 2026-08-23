@@ -166,7 +166,7 @@ von den Frau-en-n → from the women
 </div>
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" markdown="1" data-answers='["Der Vater bringt dem Kind ein Spielzeug."]'>
+<div class="exercise" markdown="1" data-answers='["Ich gebe dem Mann das Buch.|Ich gebe dem Mann das Buch","Er kauft seiner Frau ein Geschenk.|Er kauft seiner Frau ein Geschenk","Sie zeigt dem Touristen die Stadt.|Sie zeigt dem Touristen die Stadt","Wir schicken dem Freund eine Karte.|Wir schicken dem Freund eine Karte","Der Vater bringt dem Kind ein Spielzeug.|Der Vater bringt dem Kind ein Spielzeug"]'>
 | # | Sentence | Answer |
 |---|----------|--------|
 | 1 | Ich / geben / der Mann / das Buch | |

@@ -59,21 +59,25 @@
 
 ✏️ **اختر الإجابة الصحيحة من الخيارات:**
 
-<div class="exercise" data-answers='["Präsens", "Perfekt", "Präteritum", "Futur I", "Futur II"]'>
-1. ___ (Ich / jetzt / ein Buch lesen) — أقرأ الآن كتابًا.  
-2. ___ (Er / gestern / nach Berlin fahren) — سافر إلى برلين أمس.  
-3. ___ (Wir / früher / oft / im Park spielen) — كنا نلعب كثيرًا في الحديقة.  
-4. ___ (Sie / morgen / das Projekt beenden) — ستنهي المشروع غدًا.  
-5. ___ (Ich / in einem Jahr / die Prüfung bestanden haben) — سأكون قد نجحت في الامتحان بعد عام.
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","C","D","E"]'>
+| # | الجملة | Präsens | Perfekt | Präteritum | Futur I | Futur II |
+|---|--------|---------|---------|------------|---------|----------|
+| 1 | ___ (Ich / jetzt / ein Buch lesen) — أقرأ الآن كتابًا. | | | | | |
+| 2 | ___ (Er / gestern / nach Berlin fahren) — سافر إلى برلين أمس. | | | | | |
+| 3 | ___ (Wir / früher / oft / im Park spielen) — كنا نلعب كثيرًا في الحديقة. | | | | | |
+| 4 | ___ (Sie / morgen / das Projekt beenden) — ستنهي المشروع غدًا. | | | | | |
+| 5 | ___ (Ich / in einem Jahr / die Prüfung bestanden haben) — سأكون قد نجحت في الامتحان بعد عام. | | | | | |
 </div>
 
 ✏️ **اختر الإجابة الصحيحة من الخيارات:**
 
 ✏️ **اختر الإجابة الصحيحة من الخيارات:**
 
-<div class="exercise" data-answers='["Präsens", "Perfekt", "Futur I"]'>
-1. ___ (Du / jedes Jahr / nach Spanien reisen) — تسافر إلى إسبانيا كل عام.  
-2. ___ (Er / gerade / das Essen kochen) — يطبخ الطعام الآن.  
-3. ___ (Wir / später / das Haus renovieren) — سنجدد المنزل لاحقًا.
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","C"]'>
+| # | الجملة | Präsens | Perfekt | Futur I |
+|---|--------|---------|---------|---------|
+| 1 | ___ (Du / jedes Jahr / nach Spanien reisen) — تسافر إلى إسبانيا كل عام. | | | |
+| 2 | ___ (Er / gerade / das Essen kochen) — يطبخ الطعام الآن. | | | |
+| 3 | ___ (Wir / später / das Haus renovieren) — سنجدد المنزل لاحقًا. | | | |
 </div>
 

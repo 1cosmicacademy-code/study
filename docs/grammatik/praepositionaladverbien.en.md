@@ -60,11 +60,13 @@ Präpositionaladverbs are words that stand in for a prepositional phrase. They a
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" data-answers='["darauf","womit","darüber","daran","darauf"]'>
-1. I am excited ___ (about the gift).\
-2. ___ (with which train) are you traveling to Berlin?\
-3. She talks ___ (about the problem).\
-4. He remembers ___ (the appointment).\
-5. We wait ___ (for the result).
+<div class="exercise" markdown="1" data-answers='["darauf","womit","darüber","daran","darauf"]'>
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | I am excited ___ (about the gift). | |
+| 2 | ___ (with which train) are you traveling to Berlin? | |
+| 3 | She talks ___ (about the problem). | |
+| 4 | He remembers ___ (the appointment). | |
+| 5 | We wait ___ (for the result). | |
 </div>
 

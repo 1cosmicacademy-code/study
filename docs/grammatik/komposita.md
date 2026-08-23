@@ -61,21 +61,27 @@
 
 ✏️ **ترجم الجملة إلى الألمانية:**
 
-<div class="exercise" data-answers='["Wohnzimmer", "Sonnenblume", "Staubsauger", "Kindergarten"]'>
-1. ما هو الاسم المركب لكلمة *غرفة* + *صالة*؟
-2. ما هو الاسم المركب لكلمة *شمس* + *زهرة*؟
-3. ما هو الاسم المركب لكلمة *غبار* + *ممسك*؟
-4. ما هو الاسم المركب لكلمة *أطفال* + *حدائق*؟
+<!-- exercise-fixer: E10+E03 — تحويل الأسئلة المرقمة إلى جدول داخل div وإضافة markdown="1" حتى يُصيَّر الجدول ويعمل التمرين؛ الإجابات مطابقة لأمثلة الدرس نفسه (Wohnzimmer, Sonnenblume, Staubsauger, Kindergarten) -->
+<div class="exercise" markdown="1" data-answers='["Wohnzimmer", "Sonnenblume", "Staubsauger", "Kindergarten"]'>
+| # | السؤال | الإجابة |
+|---|--------|---------|
+| 1 | ما هو الاسم المركب لكلمة *غرفة* + *صالة*؟ | |
+| 2 | ما هو الاسم المركب لكلمة *شمس* + *زهرة*؟ | |
+| 3 | ما هو الاسم المركب لكلمة *غبار* + *ممسك*؟ | |
+| 4 | ما هو الاسم المركب لكلمة *أطفال* + *حدائق*؟ | |
 </div>
 
 ✏️ **ترجم الجملة إلى الألمانية:**
 
 ✏️ **ترجم الجملة إلى الألمانية:**
 
-<div class="exercise" data-answers='["Kraftfahrzeug", "Fahrrad", "Waschmaschine", "Geschwindigkeitsbegrenzung"]'>
-1. إنشاء اسم مركب من *قوة* + *مركبة*.
-2. إنشاء اسم مركب من *دراجة* (Fahrrad) (أدخل الاسم بألمانية).
-3. إنشاء اسم مركب من *غسل* + *آلة*.
-4. إنشاء اسم مركب من *سرعة* + *حد*.
+<!-- exercise-fixer: E10+E03 — نفس الإصلاح البنيوي؛ الإجابات دلالياً صحيحة (Kraft = قوة، Wasch+Maschine، Geschwindigkeit+Begrenzung = سرعة + حد) -->
+<div class="exercise" markdown="1" data-answers='["Kraftfahrzeug", "Fahrrad", "Waschmaschine", "Geschwindigkeitsbegrenzung"]'>
+| # | السؤال | الإجابة |
+|---|--------|---------|
+| 1 | إنشاء اسم مركب من *قوة* + *مركبة*. | |
+| 2 | إنشاء اسم مركب من *دراجة* (Fahrrad) (أدخل الاسم بألمانية). | |
+| 3 | إنشاء اسم مركب من *غسل* + *آلة*. | |
+| 4 | إنشاء اسم مركب من *سرعة* + *حد*. | |
 </div>
 

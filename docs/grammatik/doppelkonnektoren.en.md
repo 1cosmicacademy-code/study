@@ -57,10 +57,12 @@ A double conjunction consists of two parts that must appear together in the corr
 
 ✏️ **Complete the blank:** Write the full answer in the field.
 
-<div class="exercise" data-answers='["sowohl ... als auch","nicht nur ... sondern auch","entweder ... oder","weder ... noch"]'>
-1. Fill the blanks with the correct double conjunction: "___ die Prüfung bestanden, ___ er sehr glücklich war."
-2. Choose the right pair: "___ das Wetter gut ist, ___ wir spazieren gehen können."
-3. Write a sentence using **entweder ... oder** to express a choice between coffee and tea.
-4. Write a sentence using **weder ... noch** to deny both rain and snow.
+<div class="exercise" markdown="1" data-answers='["nicht nur ... sondern auch|nicht nur...sondern auch","sowohl ... als auch|sowohl...als auch","entweder ... oder|entweder...oder","weder ... noch|weder...noch"]'>
+| # | Task | Answer |
+|---|------|--------|
+| 1 | Fill in the blanks with the correct pair: "___ die Prüfung bestanden, ___ er sehr glücklich war." | |
+| 2 | Fill in the blanks with the correct pair: "___ das Wetter ___ die Stimmung sind gut." | |
+| 3 | To express a choice between coffee and tea we use the pair: | |
+| 4 | To negate both food and drink we use the pair: | |
 </div>
 

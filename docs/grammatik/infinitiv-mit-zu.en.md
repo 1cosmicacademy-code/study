@@ -58,11 +58,13 @@ The infinitive with **zu** is used after certain verbs (e.g., *versuchen*, *verg
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" data-answers='["zu lernen","zu kaufen","zu planen","zu verdienen","zu lösen"]'>
-1. It is important, German ___ .\
-2. I forgot ___ the book.\
-3. We start ___ the project.\
-4. The possibility ___ more money is attractive.\
-5. The attempt ___ the problem was successful.
+<div class="exercise" markdown="1" data-answers='["zu lernen","zu kaufen","zu planen","zu verdienen","zu lösen"]'>
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | It is important, German ___ . | |
+| 2 | I forgot ___ the book. | |
+| 3 | We start ___ the project. | |
+| 4 | The possibility ___ more money is attractive. | |
+| 5 | The attempt ___ the problem was successful. | |
 </div>
 

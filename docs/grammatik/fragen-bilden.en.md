@@ -69,28 +69,28 @@ Simply place the **finite verb** at the beginning of the sentence, then follow w
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" markdown="1" data-answers='["Wer","Was","Wo","Bist","Hast"]'>
-| # | Fill in the correct W‑word |
-|---|---------------------------|
-| 1 | ___ kommt aus Deutschland? |
-| 2 | ___ kostet das Buch? |
-| 3 | ___ ist die Schule? |
-| 4 | ___ beginnt die Stunde? |
-| 5 | ___ geht es dir? |
-| 6 | ___ lernst du Deutsch? |
+<div class="exercise" markdown="1" data-answers='["Wer","Was","Wo","Wann","Wie","Warum"]'>
+| # | Fill in the correct W‑word | Your answer |
+|---|----------------------------|-------------|
+| 1 | ___ kommt aus Deutschland? | |
+| 2 | ___ kostet das Buch? | |
+| 3 | ___ ist die Schule? | |
+| 4 | ___ beginnt die Stunde? | |
+| 5 | ___ geht es dir? | |
+| 6 | ___ lernst du Deutsch? | |
 </div>
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
 <div class="exercise" markdown="1" data-answers='["Bist","Hast","Kommt","Geht","Kann","Musst"]'>
-| # | Turn the statement into a Yes/No question |
-|---|-------------------------------------------|
-| 1 | Du **bist** müde. |
-| 2 | Du **hast** einen Stift. |
-| 3 | Er **kommt** später. |
-| 4 | Wir **gehen** nach Hause. |
-| 5 | Ich **kann** schwimmen. |
-| 6 | Wir **müssen** lernen. |
+| # | Turn the statement into a Yes/No question | Your answer |
+|---|--------------------------------------------|-------------|
+| 1 | Du **bist** müde. | |
+| 2 | Du **hast** einen Stift. | |
+| 3 | Er **kommt** später. | |
+| 4 | Wir **gehen** nach Hause. | |
+| 5 | Ich **kann** schwimmen. | |
+| 6 | Wir **müssen** lernen. | |
 </div>
 
 

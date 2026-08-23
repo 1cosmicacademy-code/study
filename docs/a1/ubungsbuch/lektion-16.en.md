@@ -27,16 +27,16 @@
 **Choose the correct word:**
 
 <div class="exercise" markdown="1" data-type="choice" data-answers='["B","B","B","B","B","C","B","B"]'>
-| # | Sentence | Choices |
-|---|----------|---------|
-| 1 | Die Banane ________ 30 Cent. | a) kosten / b) kostet / c) kaufen |
-| 2 | Die Äpfel ________ 3 Euro. | a) kostet / b) kosten / c) kauft |
-| 3 | Wie viel ________ die Tomaten? | a) kostet / b) kosten / c) kauft |
-| 4 | ________ Sie Milch? | a) Habe / b) Haben / c) Hast |
-| 5 | Ich ________ ein Kilo Kartoffeln, bitte. | a) suche / b) möchte / c) kostet |
-| 6 | Der Supermarkt ist ________ (closed). | a) offen / b) geöffnet / c) geschlossen |
-| 7 | Das ist aber ________! (expensive!) | a) billig / b) teuer / c) lecker |
-| 8 | Kann ich mit ________ zahlen? | a) Tüte / b) Karte / c) Regal |
+| # | Sentence | a) | b) | c) |
+|---|----------|----|----|----|
+| 1 | Die Banane ________ 30 Cent. | kosten | kostet | kaufen |
+| 2 | Die Äpfel ________ 3 Euro. | kostet | kosten | kauft |
+| 3 | Wie viel ________ die Tomaten? | kostet | kosten | kauft |
+| 4 | ________ Sie Milch? | Habe | Haben | Hast |
+| 5 | Ich ________ ein Kilo Kartoffeln, bitte. | suche | möchte | kostet |
+| 6 | Der Supermarkt ist ________ (closed). | offen | geöffnet | geschlossen |
+| 7 | Das ist aber ________! (expensive!) | billig | teuer | lecker |
+| 8 | Kann ich mit ________ zahlen? | Tüte | Karte | Regal |
 
 </div>
 ---
@@ -44,19 +44,19 @@
 
 **Connect the German word with the English meaning:**
 
-<div class="exercise" markdown="1" data-type="match" data-answers='["d", "h", "f", "a", "b", "g", "e", "c", "i", "j"]'>
-| German | English |
-|--------|---------|
-| 1. der Verkäufer | a. the shopping basket |
-| 2. das Angebot | b. cheap |
-| 3. die Quittung | c. the customer |
-| 4. der Einkaufskorb | d. the salesperson (male) |
-| 5. billig | e. the price |
-| 6. teuer | f. the receipt |
-| 7. der Preis | g. expensive |
-| 8. der Kunde | h. the offer / sale |
-| 9. der Bäcker | i. the baker |
-| 10. die Kasse | j. the cash register / checkout |
+<div class="exercise" markdown="1" data-type="match" data-answers='["D", "H", "F", "A", "B", "G", "E", "C", "I", "J"]'>
+| German | English | Match |
+|--------|---------|-------|
+| 1. der Verkäufer | A. the shopping basket | |
+| 2. das Angebot | B. cheap | |
+| 3. die Quittung | C. the customer | |
+| 4. der Einkaufskorb | D. the salesperson (male) | |
+| 5. billig | E. the price | |
+| 6. teuer | F. the receipt | |
+| 7. der Preis | G. expensive | |
+| 8. der Kunde | H. the offer / sale | |
+| 9. der Bäcker | I. the baker | |
+| 10. die Kasse | J. the cash register / checkout | |
 
 </div>
 ---
@@ -125,19 +125,19 @@
 
 **Is the sentence correct (✅) or wrong (❌)?**
 
-<div class="exercise" markdown="1" data-type="choice" data-answers='["kostet", "kosten", "kostet"]'>
-| # | Sentence | Correct/Wrong |
-|---|----------|:-------------:|
-| 1 | Der Apfel kosten 1 Euro. (The apple costs 1 euro) | |
-| 2 | Wie viel kostet die Banane? (How much is the banana?) | |
-| 3 | Die Äpfel kostet 3 Euro. (The apples cost 3 euros) | |
-| 4 | Ich möchte ein Kilo Kartoffeln, bitte. (I'd like a kilo of potatoes, please) | |
-| 5 | Haben Sie eine Tüte? (Do you have a bag?) | |
-| 6 | Wo ist die Kasse? (Where is the checkout?) | |
-| 7 | Das ist alles. (That's everything) | |
-| 8 | Kann ich mit Bargeld zahlen? (Can I pay with cash?) | |
-| 9 | Die Tüte kosten 10 Cent. (The bag costs 10 cents) | |
-| 10 | Der Supermarkt ist offen. (The supermarket is open) | |
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","A","B","A","A","A","A","A","B","A"]'>
+| # | Sentence | ✅ Correct | ❌ Wrong |
+|---|----------|:---------:|:--------:|
+| 1 | Der Apfel kosten 1 Euro. (The apple costs 1 euro) | ○ | ○ |
+| 2 | Wie viel kostet die Banane? (How much is the banana?) | ○ | ○ |
+| 3 | Die Äpfel kostet 3 Euro. (The apples cost 3 euros) | ○ | ○ |
+| 4 | Ich möchte ein Kilo Kartoffeln, bitte. (I'd like a kilo of potatoes, please) | ○ | ○ |
+| 5 | Haben Sie eine Tüte? (Do you have a bag?) | ○ | ○ |
+| 6 | Wo ist die Kasse? (Where is the checkout?) | ○ | ○ |
+| 7 | Das ist alles. (That's everything) | ○ | ○ |
+| 8 | Kann ich mit Bargeld zahlen? (Can I pay with cash?) | ○ | ○ |
+| 9 | Die Tüte kosten 10 Cent. (The bag costs 10 cents) | ○ | ○ |
+| 10 | Der Supermarkt ist offen. (The supermarket is open) | ○ | ○ |
 
 </div>
 ---

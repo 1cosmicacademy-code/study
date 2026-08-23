@@ -57,17 +57,21 @@ An instructional video explaining this grammar topic with practical examples.
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" data-answers='["und", "aber", "sondern"]'>
-1. Ich habe Hunger, ______ ich esse ein Sandwich. (but)
-2. Sie spricht Deutsch, ______ sie versteht es nicht gut. (but)
-3. Er trinkt keinen Kaffee, ______ er trinkt Tee. (instead)
+<div class="exercise" markdown="1" data-answers='["aber","aber","sondern"]'>
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Ich habe Hunger, ______ ich esse ein Sandwich. (but) | |
+| 2 | Sie spricht Deutsch, ______ sie versteht es nicht gut. (but) | |
+| 3 | Er trinkt keinen Kaffee, ______ er trinkt Tee. (instead) | |
 </div>
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" data-answers='["oder", "denn", "und"]'>
-1. Willst du Tee ______ Kaffee? (or)
-2. Wir bleiben zu Hause, ______ es regnet. (because)
-3. Ich lerne Deutsch ______ Englisch. (and)
+<div class="exercise" markdown="1" data-answers='["oder","denn","und"]'>
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Willst du Tee ______ Kaffee? (or) | |
+| 2 | Wir bleiben zu Hause, ______ es regnet. (because) | |
+| 3 | Ich lerne Deutsch ______ Englisch. (and) | |
 </div>
 

@@ -57,17 +57,21 @@
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<div class="exercise" data-answers='["und", "aber", "sondern"]'>
-1. Ich habe Hunger, ______ ich esse ein Sandwich. (but)
-2. Sie spricht Deutsch, ______ sie versteht es nicht gut. (but)
-3. Er trinkt keinen Kaffee, ______ er trinkt Tee. (instead)
+<div class="exercise" markdown="1" data-answers='["aber","aber","sondern"]'>
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich habe Hunger, ______ ich esse ein Sandwich. (but) | |
+| 2 | Sie spricht Deutsch, ______ sie versteht es nicht gut. (but) | |
+| 3 | Er trinkt keinen Kaffee, ______ er trinkt Tee. (instead) | |
 </div>
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<div class="exercise" data-answers='["oder", "denn", "und"]'>
-1. Willst du Tee ______ Kaffee? (or)
-2. Wir bleiben zu Hause, ______ es regnet. (because)
-3. Ich lerne Deutsch ______ Englisch. (and)
+<div class="exercise" markdown="1" data-answers='["oder","denn","und"]'>
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Willst du Tee ______ Kaffee? (or) | |
+| 2 | Wir bleiben zu Hause, ______ es regnet. (because) | |
+| 3 | Ich lerne Deutsch ______ Englisch. (and) | |
 </div>
 

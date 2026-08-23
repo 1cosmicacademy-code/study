@@ -60,10 +60,12 @@
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<div class="exercise" data-answers='["stellen","liegen","stehen","legen"]'>
-1. اختر الفعل المناسب: "Er ___ das Glas **auf** den Tisch." (حركة وضع)
-2. أكمل الجملة: "Das Buch ___ **auf** dem Regal." (حالة مستوية)
-3. أي فعل يُستَخدم مع "auf" عندما يكون الشيء في وضع واقف؟
-4. أكمل: "Sie ___ das Kind **auf** den Stuhl."
+<div class="exercise" markdown="1" data-answers='["stellt","liegt","steht","legt"]'>
+| # | اختر الفعل الصحيح | إجابتك |
+|---|-------------------|---------|
+| 1 | اختر الفعل المناسب: "Er ___ das Glas **auf** den Tisch." (حركة وضع) | |
+| 2 | أكمل الجملة: "Das Buch ___ **auf** dem Regal." (حالة مستوية) | |
+| 3 | أي فعل يُستَخدم مع "auf" عندما يكون الشيء في وضع واقف؟ | |
+| 4 | أكمل: "Sie ___ das Kind **auf** den Stuhl." | |
 </div>
 

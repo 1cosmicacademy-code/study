@@ -161,7 +161,7 @@
 </div>
 ✏️ **أكمل الفراغ:** اكتب الإجابة كاملة في الخانة.
 
-<div class="exercise" markdown="1" data-answers='["unter **dem** Tisch (Dativ)"]'>
+<div class="exercise" markdown="1" data-answers='["dem Stuhl","den Stuhl","der Vase","die Vase","dem Tisch"]'>
 | # | الجملة | الإجابة |
 |---|--------|---------|
 | 1 | Das Kind sitzt auf _______ (der Stuhl). (Dativ — ثابت) | |
@@ -183,7 +183,7 @@
 </div>
 ✏️ **ترجم الجملة إلى الألمانية:**
 
-<div class="exercise" markdown="1" data-answers='["Von Montag bis Freitag arbeite ich im Büro."]'>
+<div class="exercise" markdown="1" data-answers='["Ich wohne seit drei Jahren in Deutschland.|Ich wohne seit drei Jahren in Deutschland.|Seit drei Jahren wohne ich in Deutschland.|Seit drei Jahren wohne ich in Deutschland.|Ich lebe seit drei Jahren in Deutschland.|Ich lebe seit drei Jahren in Deutschland.|Seit drei Jahren lebe ich in Deutschland.|Seit drei Jahren lebe ich in Deutschland.","Im Sommer fahren wir mit dem Zug nach Österreich.|Im Sommer fahren wir mit dem Zug nach Österreich.|Wir fahren im Sommer mit dem Zug nach Österreich.|Wir fahren im Sommer mit dem Zug nach Österreich.|Im Sommer reisen wir mit dem Zug nach Österreich.|Im Sommer reisen wir mit dem Zug nach Österreich.","Ich lege das Buch auf den Tisch.|Ich lege das Buch auf den Tisch","Die Katze ist unter dem Bett.|Die Katze liegt unter dem Bett.|Die Katze ist unter dem Bett|Die Katze liegt unter dem Bett","Von Montag bis Freitag arbeite ich im Büro.|Von Montag bis Freitag arbeite ich im Büro"]'>
 | # | الجملة | الإجابة |
 |---|--------|---------|
 | 1 | أنا أعيش في ألمانيا منذ ثلاث سنوات. | |

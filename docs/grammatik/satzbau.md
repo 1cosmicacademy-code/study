@@ -98,7 +98,7 @@ Ja/Nein-Frage:     الفعل في الموضع 1
 
 ✏️ **رتّب الكلمات لتكوين جملة صحيحة:**
 
-<div class="exercise" markdown="1" data-answers='["... weil ich Deutsch lerne."]'>
+<div class="exercise" markdown="1" data-answers='["Ich lerne Deutsch.|Ich lerne Deutsch","Wo wohnst du?|Wo wohnst du","Hast du Kinder?|Hast du Kinder","Heute kaufe ich ein Brot.|Heute kaufe ich ein Brot","... weil ich Deutsch lerne.|weil ich Deutsch lerne.|... weil ich Deutsch lerne|weil ich Deutsch lerne"]'>
 | # | الجملة | الإجابة |
 |---|--------|---------|
 | 1 | (lerne / Ich / Deutsch) → ___ | |

@@ -60,11 +60,13 @@
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<div class="exercise" data-answers='["darauf","womit","darüber","daran","darauf"]'>
-1. Ich freue mich ___ (über das Geschenk).\
-2. ___ (mit welchem Zug) fährst du nach Berlin?\
-3. Sie spricht ___ (über das Problem).\
-4. Er erinnert sich ___ (an den Termin).\
-5. Wir warten ___ (auf das Ergebnis).
+<div class="exercise" markdown="1" data-answers='["darauf","womit","darüber","daran","darauf"]'>
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich freue mich ___ (auf das Geschenk). | |
+| 2 | ___ (mit welchem Zug) fährst du nach Berlin? | |
+| 3 | Sie spricht ___ (über das Problem). | |
+| 4 | Er erinnert sich ___ (an den Termin). | |
+| 5 | Wir warten ___ (auf das Ergebnis). | |
 </div>
 

@@ -9,8 +9,6 @@
 
 **اختر وسيلة النقل المناسبة للجملة:**
 
-<div class="exercise" markdown="1">
-
 | # | وسيلة النقل |
 |---|-------------|
 | **أ** | **der Bus** — الباص |
@@ -20,18 +18,16 @@
 | **هـ** | **das Flugzeug** — الطيارة |
 | **و** | **das Schiff** — السفينة |
 
-</div>
-
 <div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","C","E","F","D"]'>
 
-| # | الجملة | الإجابة |
-|---|--------|---------|
-| 1 | Ich fahre mit dem ___________ zur Schule. (وسيلة في الشارع) | **____** |
-| 2 | Wir fahren mit dem ___________ nach Berlin. (وسيلة سريعة على السكة) | **____** |
-| 3 | Sie fährt mit der ___________ in die Stadt. (تحت الأرض) | **____** |
-| 4 | Er fährt mit dem ___________ nach Ägypten. (في السماء) | **____** |
-| 5 | Ich fahre mit dem ___________ zum Strand. (على الماء) | **____** |
-| 6 | Kinder fahren mit dem ___________ zur Schule. (رياضة — دوستين) | **____** |
+| # | الجملة | der Bus | der Zug | die U-Bahn | das Fahrrad | das Flugzeug | das Schiff |
+|---|--------|---------|---------|------------|-------------|--------------|------------|
+| 1 | Ich fahre mit dem ___________ zur Schule. (وسيلة في الشارع) | der Bus | der Zug | die U-Bahn | das Fahrrad | das Flugzeug | das Schiff |
+| 2 | Wir fahren mit dem ___________ nach Berlin. (وسيلة سريعة على السكة) | der Bus | der Zug | die U-Bahn | das Fahrrad | das Flugzeug | das Schiff |
+| 3 | Sie fährt mit der ___________ in die Stadt. (تحت الأرض) | der Bus | der Zug | die U-Bahn | das Fahrrad | das Flugzeug | das Schiff |
+| 4 | Er fährt mit dem ___________ nach Ägypten. (في السماء) | der Bus | der Zug | die U-Bahn | das Fahrrad | das Flugzeug | das Schiff |
+| 5 | Ich fahre mit dem ___________ zum Strand. (على الماء) | der Bus | der Zug | die U-Bahn | das Fahrrad | das Flugzeug | das Schiff |
+| 6 | Kinder fahren mit dem ___________ zur Schule. (رياضة — دوستين) | der Bus | der Zug | die U-Bahn | das Fahrrad | das Flugzeug | das Schiff |
 
 </div>
 

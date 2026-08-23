@@ -49,11 +49,13 @@
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<div class="exercise" data-answers='["zu lernen","zu kaufen","zu planen","zu verdienen","zu lösen"]'>
-1. Es ist wichtig, Deutsch ___ .\
-2. Ich habe vergessen, das Buch ___ .\
-3. Wir beginnen, das Projekt ___ .\
-4. Die Möglichkeit, mehr ___ , ist attraktiv.\
-5. Der Versuch, das Problem ___ , war erfolgreich.
+<div class="exercise" markdown="1" data-answers='["zu lernen","zu kaufen","zu planen","zu verdienen","zu lösen"]'>
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Es ist wichtig, Deutsch ___ . | |
+| 2 | Ich habe vergessen, das Buch ___ . | |
+| 3 | Wir beginnen, das Projekt ___ . | |
+| 4 | Die Möglichkeit, mehr ___ , ist attraktiv. | |
+| 5 | Der Versuch, das Problem ___ , war erfolgreich. | |
 </div>
 

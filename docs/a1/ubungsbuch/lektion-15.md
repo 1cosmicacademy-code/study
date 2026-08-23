@@ -30,55 +30,18 @@
 **اختر a, b أو c:**
 
 <div class="exercise" markdown="1" data-type="choice" data-answers='["B", "C", "B", "B", "B", "A", "C", "C", "A", "B"]'>
-1. Entschuldigung! Wie komme ich ___ Bahnhof?
-   - a) zur
-   - b) zum
-   - c) zu der
-
-2. Gehen Sie ___ (مباشرة).
-   - a) links
-   - b) rechts
-   - c) geradeaus
-
-3. An der ___ (traffic light) links.
-   - a) Kreuzung
-   - b) Ampel
-   - c) Ecke
-
-4. Wie komme ich ___ Post?
-   - a) zum
-   - b) zur
-   - c) zu den
-
-5. ___ (Then) gehen Sie rechts.
-   - a) Aber
-   - b) Dann
-   - c) Und
-
-6. Es ist nicht ___ (far).
-   - a) weit
-   - b) kalt
-   - c) groß
-
-7. "You're welcome!" auf Deutsch:
-   - a) Danke!
-   - b) Entschuldigung!
-   - c) Bitte schön!
-
-8. Wo ist ___ Kino?
-   - a) der
-   - b) die
-   - c) das
-
-9. Gehen Sie ___ (at the intersection) rechts.
-   - a) an der Kreuzung
-   - b) an der Ampel
-   - c) um die Ecke
-
-10. Danke! — Die Antwort (الرد):
-    - a) Tschüss!
-    - b) Bitte schön!
-    - c) Hallo!
+| # | الجملة | a) | b) | c) |
+|---|--------|----|----|----|
+| 1 | Entschuldigung! Wie komme ich ___ Bahnhof? | zur | zum | zu der |
+| 2 | Gehen Sie ___ (مباشرة). | links | rechts | geradeaus |
+| 3 | An der ___ (traffic light) links. | Kreuzung | Ampel | Ecke |
+| 4 | Wie komme ich ___ Post? | zum | zur | zu den |
+| 5 | ___ (Then) gehen Sie rechts. | Aber | Dann | Und |
+| 6 | Es ist nicht ___ (far). | weit | kalt | groß |
+| 7 | "You're welcome!" auf Deutsch: | Danke! | Entschuldigung! | Bitte schön! |
+| 8 | Wo ist ___ Kino? | der | die | das |
+| 9 | Gehen Sie ___ (at the intersection) rechts. | an der Kreuzung | an der Ampel | um die Ecke |
+| 10 | Danke! — Die Antwort (الرد): | Tschüss! | Bitte schön! | Hallo! |
 
 </div>
 ---
@@ -86,19 +49,19 @@
 
 **صِل الجملة الألمانية بالترجمة العربية الصحيحة:**
 
-<div class="exercise" markdown="1" data-type="match" data-answers='["ه", "أ", "ب", "ج", "د", "ز", "و", "ي", "ح", "ط"]'>
-| # | Deutsch | # | Arabisch |
-|---|---------|---|----------|
-| 1 | Wie komme ich zum Bahnhof? | أ | اذهب مباشرة، بعدين يسار. |
-| 2 | Gehen Sie geradeaus, dann links. | ب | أين السوبرماركت؟ |
-| 3 | Wo ist der Supermarkt? | ج | المستشفى عند الزاوية. |
-| 4 | Das Krankenhaus ist um die Ecke. | د | عند الإشارة يمين. |
-| 5 | An der Ampel rechts. | ه | كيف أوصل لمحطة القطار؟ |
-| 6 | Es ist nicht weit. | و | المحطة على اليمين. |
-| 7 | Der Bahnhof ist rechts. | ز | ليس بعيداً. |
-| 8 | Entschuldigung! | ح | هل هذا بعيد؟ |
-| 9 | Ist das weit? | ط | شكراً جزيلاً! |
-| 10 | Vielen Dank! | ي | عفواً! |
+<div class="exercise" markdown="1" data-type="match" data-answers='["E", "A", "B", "C", "D", "G", "F", "J", "H", "I"]'>
+| # | Deutsch | # | Arabisch | ربط |
+|---|---------|---|----------|-----|
+| 1 | Wie komme ich zum Bahnhof? | A | اذهب مباشرة، بعدين يسار. | |
+| 2 | Gehen Sie geradeaus, dann links. | B | أين السوبرماركت؟ | |
+| 3 | Wo ist der Supermarkt? | C | المستشفى عند الزاوية. | |
+| 4 | Das Krankenhaus ist um die Ecke. | D | عند الإشارة يمين. | |
+| 5 | An der Ampel rechts. | E | كيف أوصل لمحطة القطار؟ | |
+| 6 | Es ist nicht weit. | F | المحطة على اليمين. | |
+| 7 | Der Bahnhof ist rechts. | G | ليس بعيداً. | |
+| 8 | Entschuldigung! | H | هل هذا بعيد؟ | |
+| 9 | Ist das weit? | I | شكراً جزيلاً! | |
+| 10 | Vielen Dank! | J | عفواً! | |
 
 </div>
 ---
@@ -192,35 +155,18 @@
 **في كل جملة كلمة ناقصة. أكملها:**
 
 <div class="exercise" markdown="1" data-answers='["zum", "geradeaus", "Ampel", "Um", "weit", "Entschuldigung", "Vielen", "zweite", "in", "zur"]'>
-1. Wie komme ich ___ Bahnhof? (zu + dem)
-   → **______**
-
-2. Gehen Sie ___ . (مباشرة)
-   → **______**
-
-3. An der ___ links. (traffic light)
-   → **______**
-
-4. ___ die Ecke. (around)
-   → **______**
-
-5. Es ist nicht ___ . (far)
-   → **______**
-
-6. ___ ! (Excuse me)
-   → **______**
-
-7. ___ Dank! (many / much)
-   → **______**
-
-8. Gehen Sie die ___ Straße rechts. (second)
-   → **______**
-
-9. Der Supermarkt ist ___ der Bahnhofstraße. (in)
-   → **______**
-
-10. Wie komme ich ___ Post? (zu + der)
-    → **______**
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Wie komme ich ___ Bahnhof? (zu + dem) | |
+| 2 | Gehen Sie ___ . (مباشرة) | |
+| 3 | An der ___ links. (traffic light) | |
+| 4 | ___ die Ecke. (around) | |
+| 5 | Es ist nicht ___ . (far) | |
+| 6 | ___ ! (Excuse me) | |
+| 7 | ___ Dank! (many / much) | |
+| 8 | Gehen Sie die ___ Straße rechts. (second) | |
+| 9 | Der Supermarkt ist ___ der Bahnhofstraße. (in) | |
+| 10 | Wie komme ich ___ Post? (zu + der) | |
 
 </div>
 ---
@@ -252,11 +198,19 @@
 
 **أكمل الجمل:**
 
-<div class="exercise" markdown="1" data-answers='["geradeaus", "geradeaus", "geradeaus", "links"]'>
-1. Von (من) **dem Markt** zur **Post**: "Gehen Sie _____, dann an der _____ links."
-2. Von **dem Markt** zum **Bahnhof**: "Gehen Sie _____, dann an der Ampel _____, dann an der Kreuzung _____."
-3. Von **dem Markt** zum **Kino**: "Gehen Sie _____, dann an der Ampel _____, das Kino ist dann _____."
-4. Von **dem Markt** zur **Kirche**: "Gehen Sie _____, die Kirche ist _____."
+<div class="exercise" markdown="1" data-answers='["geradeaus", "Ampel", "geradeaus", "geradeaus", "links", "geradeaus", "geradeaus", "rechts", "links", "gegenüber"]'>
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Von (من) **dem Markt** zur **Post**: "Gehen Sie _____ | |
+| 2 | … dann an der _____ links." | |
+| 3 | Von **dem Markt** zum **Bahnhof**: "Gehen Sie _____ | |
+| 4 | … dann an der Ampel _____ | |
+| 5 | … dann an der Kreuzung _____." | |
+| 6 | Von **dem Markt** zum **Kino**: "Gehen Sie _____ | |
+| 7 | … dann an der Ampel _____ | |
+| 8 | … das Kino ist dann _____." | |
+| 9 | Von **dem Markt** zur **Kirche**: "Gehen Sie _____ | |
+| 10 | … die Kirche ist _____." | |
 
 </div>
 ---

@@ -11,15 +11,15 @@
 
 > feiern 🎉 | schenken 🎁 | einladen 💌 | gratulieren 🎊 | wünschen ✨
 
-<div class="exercise" data-type="choice" markdown="1" data-answers='["A","A","A","A","A"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A","C","B","E","D"]'>
 
-| # | الجملة | الكلمة المناسبة |
-|---|--------|----------------|
-| 1. Ich ___________ meinen Geburtstag. (احتفل) | _______________ |
-| 2. Ich ___________ dich zur Party. (أدعوك) | _______________ |
-| 3. Ich ___________ dir eine Blume. (أهديك) | _______________ |
-| 4. Ich ___________ dir alles Gute. (أتمنى) | _______________ |
-| 5. Ich ___________ dir zum Geburtstag. (أهنئك) | _______________ |
+| # | الجملة | a) | b) | c) | d) | e) |
+|---|--------|----|----|----|----|----|
+| 1 | Ich ___________ meinen Geburtstag. (احتفل) | feiern | schenken | einladen | gratulieren | wünschen |
+| 2 | Ich ___________ dich zur Party. (أدعوك) | feiern | schenken | einladen | gratulieren | wünschen |
+| 3 | Ich ___________ dir eine Blume. (أهديك) | feiern | schenken | einladen | gratulieren | wünschen |
+| 4 | Ich ___________ dir alles Gute. (أتمنى) | feiern | schenken | einladen | gratulieren | wünschen |
+| 5 | Ich ___________ dir zum Geburtstag. (أهنئك) | feiern | schenken | einladen | gratulieren | wünschen |
 
 </div>
 
@@ -27,15 +27,15 @@
 
 **صِل العيد الألماني بالترجمة العربية:**
 
-<div class="exercise" data-type="match" markdown="1" data-answers='["ج", "د", "أ", "ه", "ب"]'>
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "D", "A", "E", "B"]'>
 
-| الألمانية | العربية |
-|-----------|---------|
-| 1. Weihnachten | أ. رأس السنة |
-| 2. Ostern | ب. عيد الميلاد (الشخصي) |
-| 3. Silvester | ج. الكريسماس |
-| 4. Neujahr | د. عيد الفصح |
-| 5. der Geburtstag | ه. السنة الجديدة |
+| الألمانية | العربية | ربط |
+|-----------|---------|-----|
+| 1. Weihnachten | A. رأس السنة | |
+| 2. Ostern | B. عيد الميلاد (الشخصي) | |
+| 3. Silvester | C. الكريسماس | |
+| 4. Neujahr | D. عيد الفصح | |
+| 5. der Geburtstag | E. السنة الجديدة | |
 
 </div>
 
@@ -45,15 +45,15 @@
 
 > Herzlichen Glückwunsch 🎂 | Frohe Weihnachten 🎄 | Guten Rutsch ins neue Jahr 🎆 | Frohe Ostern 🐣 | Alles Gute zum Geburtstag 🎈
 
-<div class="exercise" data-type="choice" markdown="1" data-answers='["A","A","A","A","A"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["E","B","C","D","E"]'>
 
-| # | الموقف | التهنئة المناسبة |
-|---|--------|----------------|
-| 1. صديقك عنده عيد ميلاد | _______________ |
-| 2. يوم 24 ديسمبر | _______________ |
-| 3. يوم 31 ديسمبر مساءً | _______________ |
-| 4. الربيع — عيد الفصح | _______________ |
-| 5. صديقتك عندها عيد ميلاد — تهنئة رسمية حلوة | _______________ |
+| # | الموقف | a) | b) | c) | d) | e) |
+|---|--------|----|----|----|----|----|
+| 1 | صديقك عنده عيد ميلاد | Herzlichen Glückwunsch 🎂 | Frohe Weihnachten 🎄 | Guten Rutsch ins neue Jahr 🎆 | Frohe Ostern 🐣 | Alles Gute zum Geburtstag 🎈 |
+| 2 | يوم 24 ديسمبر | Herzlichen Glückwunsch 🎂 | Frohe Weihnachten 🎄 | Guten Rutsch ins neue Jahr 🎆 | Frohe Ostern 🐣 | Alles Gute zum Geburtstag 🎈 |
+| 3 | يوم 31 ديسمبر مساءً | Herzlichen Glückwunsch 🎂 | Frohe Weihnachten 🎄 | Guten Rutsch ins neue Jahr 🎆 | Frohe Ostern 🐣 | Alles Gute zum Geburtstag 🎈 |
+| 4 | الربيع — عيد الفصح | Herzlichen Glückwunsch 🎂 | Frohe Weihnachten 🎄 | Guten Rutsch ins neue Jahr 🎆 | Frohe Ostern 🐣 | Alles Gute zum Geburtstag 🎈 |
+| 5 | صديقتك عندها عيد ميلاد — تهنئة رسمية حلوة | Herzlichen Glückwunsch 🎂 | Frohe Weihnachten 🎄 | Guten Rutsch ins neue Jahr 🎆 | Frohe Ostern 🐣 | Alles Gute zum Geburtstag 🎈 |
 
 </div>
 
@@ -126,15 +126,15 @@
 
 **في كل مجموعة، كلمة واحدة مختلفة عن الباقي. ضع خط تحتها:**
 
-<div class="exercise" data-type="choice" markdown="1" data-answers='["A","A","A","A","A"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["C","D","D","D","C"]'>
 
-| # | المجموعة | الكلمة المختلفة |
-|---|----------|----------------|
-| 1 | Geburtstag — Weihnachten — Geschenk — Ostern | _______________ |
-| 2 | feiern — tanzen — singen — Geschenk | _______________ |
-| 3 | Blume — Kuchen — Kerze — Gast | _______________ |
-| 4 | wünschen — schenken — gratulieren — Party | _______________ |
-| 5 | Januar — März — Party — Dezember | _______________ |
+| # | المجموعة | a) | b) | c) | d) |
+|---|----------|----|----|----|----|
+| 1 | Geburtstag — Weihnachten — Geschenk — Ostern | Geburtstag | Weihnachten | Geschenk | Ostern |
+| 2 | feiern — tanzen — singen — Geschenk | feiern | tanzen | singen | Geschenk |
+| 3 | Blume — Kuchen — Kerze — Gast | Blume | Kuchen | Kerze | Gast |
+| 4 | wünschen — schenken — gratulieren — Party | wünschen | schenken | gratulieren | Party |
+| 5 | Januar — März — Party — Dezember | Januar | März | Party | Dezember |
 
 </div>
 
@@ -148,7 +148,8 @@
 |---------|------|---------|
 | A | Hallo Lisa! Ich habe am Samstag ___________________. *(مرحباً ليسا! عندي عيد ميلاد يوم السبت.)* | |
 | B | Oh, wirklich? Herzlichen ___________________! 🎂 *(أوه، حقاً؟ تهانينا الحارة!)* | |
-| A | Danke! Ich ___________________ dich ein. Kommst du zur ___________________? *(شكراً! أدعوك. هل ستأتي إلى الحفلة؟)* | |
+| A | Danke! Ich ___________________ dich ein. *(شكراً! أدعوك.)* | |
+| A | Kommst du zur ___________________? *(هل ستأتي إلى الحفلة؟)* | |
 | B | Ja, ___________________! Wann ist die Party? *(نعم، بكل سرور! متى الحفلة؟)* | |
 | A | ___________________ Samstag um 15 Uhr. *(يوم السبت الساعة 3.)* | |
 | B | Super! Ich bringe einen ___________________ mit. *(ممتاز! سأحضر كعكة.)* | |
@@ -160,15 +161,15 @@
 
 ## التمرين 10: اربط السؤال بالجواب 🔗
 
-<div class="exercise" data-type="match" markdown="1" data-answers='["ج", "أ", "د", "ه", "ب"]'>
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "A", "D", "E", "B"]'>
 
-| # | السؤال | الجواب | الإجابة |
-|---|--------|--------|---------|
-| 1 | Wann hast du Geburtstag? | أ. Ja, gerne! | 1 → ____ |
-| 2 | Kommst du zur Party? | ب. Ich wünsche dir alles Gute! | 2 → ____ |
-| 3 | Was schenkst du mir? | ج. Am 15. März. | 3 → ____ |
-| 4 | Was wünschst du dir? | د. Ich schenke dir eine Blume. | 4 → ____ |
-| 5 | Herzlichen Glückwunsch! | ه. Ich wünsche mir Blumen. | 5 → ____ |
+| # | السؤال | الجواب | ربط |
+|---|--------|--------|-----|
+| 1 | Wann hast du Geburtstag? | A. Ja, gerne! | |
+| 2 | Kommst du zur Party? | B. Ich wünsche dir alles Gute! | |
+| 3 | Was schenkst du mir? | C. Am 15. März. | |
+| 4 | Was wünschst du dir? | D. Ich schenke dir eine Blume. | |
+| 5 | Herzlichen Glückwunsch! | E. Ich wünsche mir Blumen. | |
 
 </div>
 

@@ -62,9 +62,11 @@ An instructional video explaining this grammar topic with practical examples.
 
 ✏️ **Rearrange the words to form a correct sentence:**
 
-<div class="exercise" data-answers='["um zu", "damit"]'>
-1. Complete the sentence with **um...zu**: "I save money, ______ buy a new bike."
-2. Complete the sentence with **damit**: "He gives her a book, ______ she can improve her German."
-3. Rewrite this sentence using the other construction: "She practices every day, **damit** she passes the exam." → change to **um...zu**.
+<div class="exercise" markdown="1" data-answers='["um","damit","Sie übt jeden Tag, um die Prüfung zu bestehen."]'>
+| # | Task | Answer |
+|---|------|--------|
+| 1 | Complete the sentence with **um...zu**: "I save money, ______ buy a new bike." | |
+| 2 | Complete the sentence with **damit**: "He gives her a book, ______ she can improve her German." | |
+| 3 | Rewrite this sentence using the other construction: "She practices every day, **damit** she passes the exam." → change to **um...zu**. | |
 </div>
 

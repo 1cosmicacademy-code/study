@@ -71,11 +71,14 @@
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<div class="exercise" data-answers='["den Studenten","einen Studenten","dem Studenten","des Studenten","den Namen"]'>
-1. Ich sehe ___ (der Student) im Park.\
-2. Wir haben ___ (ein Student) kennengelernt.\
-3. Sie gibt ___ (der Student) das Buch.\
-4. Das ist das Haus ___ (der Student).\
-5. Ich kenne ___ (der Name) nicht.
+<!-- exercise-fixer: E10+E03 — تحويل الأسطر إلى جدول داخل div وإضافة markdown="1" وحذف الشرطة المائلة للفصل بين الأسطر (لا حاجة لها داخل خلايا الجدول)؛ الإجابات صحيحة نحوياً: Akkusativ den/einen Studenten، Dativ dem Studenten، Genitiv des Studenten، Akkusativ den Namen -->
+<div class="exercise" markdown="1" data-answers='["den Studenten","einen Studenten","dem Studenten","des Studenten","den Namen"]'>
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich sehe ___ (der Student) im Park. | |
+| 2 | Wir haben ___ (ein Student) kennengelernt. | |
+| 3 | Sie gibt ___ (der Student) das Buch. | |
+| 4 | Das ist das Haus ___ (der Student). | |
+| 5 | Ich kenne ___ (der Name) nicht. | |
 </div>
 

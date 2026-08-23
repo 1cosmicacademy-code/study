@@ -62,21 +62,27 @@ German nouns are masculine (der), feminine (die) or neuter (das). The gender is 
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" data-answers='["der","die","das","die","der"]'>
-1. ___ Baum (tree)  
-2. ___ Lampe (lamp)  
-3. ___ Auto (car)  
-4. ___ Schule (school)  
-5. ___ Freund (friend)
+<!-- exercise-fixer: E10+E03 — converted numbered lines into a table inside the div and added markdown="1"; existing answers verified correct (der Baum, die Lampe, das Auto, die Schule, der Freund) -->
+<div class="exercise" markdown="1" data-answers='["der","die","das","die","der"]'>
+| # | Noun | Answer |
+|---|--------|---------|
+| 1 | ___ Baum (tree) | |
+| 2 | ___ Lampe (lamp) | |
+| 3 | ___ Auto (car) | |
+| 4 | ___ Schule (school) | |
+| 5 | ___ Freund (friend) | |
 </div>
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" data-answers='["die","das","der","die","das"]'>
-1. ___ Stadt (city)  
-2. ___ Kind (child)  
-3. ___ Computer (computer)  
-4. ___ Blume (flower)  
-5. ___ Meer (sea)
+<!-- exercise-fixer: E10+E03 — same structural fix; existing answers verified correct (die Stadt, das Kind, der Computer, die Blume, das Meer) -->
+<div class="exercise" markdown="1" data-answers='["die","das","der","die","das"]'>
+| # | Noun | Answer |
+|---|--------|---------|
+| 1 | ___ Stadt (city) | |
+| 2 | ___ Kind (child) | |
+| 3 | ___ Computer (computer) | |
+| 4 | ___ Blume (flower) | |
+| 5 | ___ Meer (sea) | |
 </div>
 

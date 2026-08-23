@@ -20,14 +20,14 @@
 
 <div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","C","E","F","D"]'>
 
-| # | Sentence | Answer |
-|---|----------|--------|
-| 1 | Ich fahre mit dem ___________ zur Schule. (a road vehicle) | |
-| 2 | Wir fahren mit dem ___________ nach Berlin. (fast, on rails) | |
-| 3 | Sie fährt mit der ___________ in die Stadt. (underground) | |
-| 4 | Er fährt mit dem ___________ nach Ägypten. (in the sky) | |
-| 5 | Ich fahre mit dem ___________ zum Strand. (on water) | |
-| 6 | Kinder fahren mit dem ___________ zur Schule. (sporty — two wheels) | |
+| # | Sentence | der Bus | der Zug | die U-Bahn | das Fahrrad | das Flugzeug | das Schiff |
+|---|----------|---------|---------|------------|-------------|--------------|------------|
+| 1 | Ich fahre mit dem ___________ zur Schule. (a road vehicle) | der Bus | der Zug | die U-Bahn | das Fahrrad | das Flugzeug | das Schiff |
+| 2 | Wir fahren mit dem ___________ nach Berlin. (fast, on rails) | der Bus | der Zug | die U-Bahn | das Fahrrad | das Flugzeug | das Schiff |
+| 3 | Sie fährt mit der ___________ in die Stadt. (underground) | der Bus | der Zug | die U-Bahn | das Fahrrad | das Flugzeug | das Schiff |
+| 4 | Er fährt mit dem ___________ nach Ägypten. (in the sky) | der Bus | der Zug | die U-Bahn | das Fahrrad | das Flugzeug | das Schiff |
+| 5 | Ich fahre mit dem ___________ zum Strand. (on water) | der Bus | der Zug | die U-Bahn | das Fahrrad | das Flugzeug | das Schiff |
+| 6 | Kinder fahren mit dem ___________ zur Schule. (sporty — two wheels) | der Bus | der Zug | die U-Bahn | das Fahrrad | das Flugzeug | das Schiff |
 
 </div>
 

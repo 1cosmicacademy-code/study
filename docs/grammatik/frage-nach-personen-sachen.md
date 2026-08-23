@@ -50,19 +50,23 @@
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<div class="exercise" data-answers='["Wer", "Was", "Welcher", "Welche", "Welches"]'>
-1. ___? ist dein Lehrer? (who)  
-2. ___? liegt auf dem Boden? (what)  
-3. ___? Zug fährt nach Berlin? (which masculine)  
-4. ___? Blumen hast du gekauft? (which feminine, plural)  
-5. ___? Auto ist rot? (which neuter)
+<div class="exercise" markdown="1" data-answers='["Wer", "Was", "Welcher", "Welche", "Welches"]'>
+| # | السؤال | الإجابة |
+|---|--------|---------|
+| 1 | ___? ist dein Lehrer? (who) | |
+| 2 | ___? liegt auf dem Boden? (what) | |
+| 3 | ___? Zug fährt nach Berlin? (which masculine) | |
+| 4 | ___? Blumen hast du gekauft? (which feminine, plural) | |
+| 5 | ___? Auto ist rot? (which neuter) | |
 </div>
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<div class="exercise" data-answers='["Wer", "Was", "Welcher"]'>
-1. ___? hat den Ball? (who)  
-2. ___? ist das Geräusch? (what)  
-3. ___? Straße führt zum Park? (which masculine)
+<div class="exercise" markdown="1" data-answers='["Wer", "Was", "Welche"]'>
+| # | السؤال | الإجابة |
+|---|--------|---------|
+| 1 | ___? hat den Ball? (who) | |
+| 2 | ___? ist das Geräusch? (what) | |
+| 3 | ___? Straße führt zum Park? (which feminine) | |
 </div>
 

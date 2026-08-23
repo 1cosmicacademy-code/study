@@ -63,17 +63,23 @@ An instructional video explaining this grammar topic with practical examples.
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" data-answers='["am besten", "am teuersten", "am kleinsten"]'>
-1. Write the superlative of *gut*: ______
-2. Turn *teuer* into the superlative: ______
-3. Write the superlative of *klein*: ______
+<!-- exercise-fixer: E10+E03 — converted numbered lines into a table inside the div and added markdown="1"; forms verified against the lesson table (irregular am besten, am teuersten, am kleinsten) -->
+<div class="exercise" markdown="1" data-answers='["am besten", "am teuersten", "am kleinsten"]'>
+| # | Question | Answer |
+|---|----------|--------|
+| 1 | Write the superlative of *gut*: ______ | |
+| 2 | Turn *teuer* into the superlative: ______ | |
+| 3 | Write the superlative of *klein*: ______ | |
 </div>
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" data-answers='["am lautesten", "am schnellsten", "am freundlichsten"]'>
-1. Superlative of *laut*: ______
-2. Superlative of *schnell*: ______
-3. Superlative of *freundlich*: ______
+<!-- exercise-fixer: E10+E03 — same structural fix; forms correct per -esten rule for stems ending in -t/-n and -lich adjectives -->
+<div class="exercise" markdown="1" data-answers='["am lautesten", "am schnellsten", "am freundlichsten"]'>
+| # | Question | Answer |
+|---|----------|--------|
+| 1 | Superlative of *laut*: ______ | |
+| 2 | Superlative of *schnell*: ______ | |
+| 3 | Superlative of *freundlich*: ______ | |
 </div>
 

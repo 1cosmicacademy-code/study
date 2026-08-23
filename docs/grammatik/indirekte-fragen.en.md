@@ -100,7 +100,7 @@ Indirect question: Er fragt, ob ich Zeit habe.
 
 ✏️ **Rearrange the words to form a correct sentence:**
 
-<div class="exercise" markdown="1" data-answers='["Er will wissen","warum du Deutsch lernst."]'>
+<div class="exercise" markdown="1" data-answers='["wo er wohnt","wann der Bus kommt","was du machst","wie viel das kostet","warum du Deutsch lernst"]'>
 | # | Sentence | Answer |
 |---|----------|--------|
 | 1 | Wo wohnt er? → Ich weiß nicht, ______________. | |
@@ -111,7 +111,7 @@ Indirect question: Er fragt, ob ich Zeit habe.
 </div>
 ✏️ **Rearrange the words to form a correct sentence:**
 
-<div class="exercise" markdown="1" data-answers='["Ich frage mich","ob sie gut kochen kann."]'>
+<div class="exercise" markdown="1" data-answers='["ob er heute kommt","ob ich Zeit habe","ob der Zug pünktlich ist","ob ich Kaffee mag","ob sie gut kochen kann"]'>
 | # | Sentence | Answer |
 |---|----------|--------|
 | 1 | Kommt er heute? → Ich frage mich, ______________. | |
@@ -134,7 +134,7 @@ Indirect question: Er fragt, ob ich Zeit habe.
 </div>
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" markdown="1" data-answers='["Er will wissen","warum du Deutsch lernst."]'>
+<div class="exercise" markdown="1" data-answers='["Ich weiß nicht, wo er wohnt.","Ich frage mich, ob er heute kommt.","Können Sie mir sagen, wann der Zug kommt?","Er will wissen, warum du Deutsch lernst."]'>
 | # | Sentence | Answer |
 |---|----------|--------|
 | 1 | wo / Ich / er / weiß / wohnt / nicht | |

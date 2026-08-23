@@ -11,15 +11,15 @@
 
 > feiern 🎉 | schenken 🎁 | einladen 💌 | gratulieren 🎊 | wünschen ✨
 
-<div class="exercise" data-type="choice" markdown="1" data-answers='["feiere", "lade ... ein", "schenke", "wünsche", "gratuliere"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A","C","B","E","D"]'>
 
-| # | Sentence | Correct Word |
-|---|----------|--------------|
-| 1. Ich ___________ meinen Geburtstag. (celebrate) | _______________ |
-| 2. Ich ___________ dich zur Party. (invite) | _______________ |
-| 3. Ich ___________ dir eine Blume. (give as gift) | _______________ |
-| 4. Ich ___________ dir alles Gute. (wish) | _______________ |
-| 5. Ich ___________ dir zum Geburtstag. (congratulate) | _______________ |
+| # | Sentence | a) | b) | c) | d) | e) |
+|---|--------|----|----|----|----|----|
+| 1 | Ich ___________ meinen Geburtstag. (celebrate) | feiern | schenken | einladen | gratulieren | wünschen |
+| 2 | Ich ___________ dich zur Party. (invite) | feiern | schenken | einladen | gratulieren | wünschen |
+| 3 | Ich ___________ dir eine Blume. (give as gift) | feiern | schenken | einladen | gratulieren | wünschen |
+| 4 | Ich ___________ dir alles Gute. (wish) | feiern | schenken | einladen | gratulieren | wünschen |
+| 5 | Ich ___________ dir zum Geburtstag. (congratulate) | feiern | schenken | einladen | gratulieren | wünschen |
 
 </div>
 
@@ -29,13 +29,13 @@
 
 <div class="exercise" data-type="match" markdown="1" data-answers='["C", "D", "A", "E", "B"]'>
 
-| German | English |
-|--------|---------|
-| 1. Weihnachten | A. New Year's Eve |
-| 2. Ostern | B. Birthday |
-| 3. Silvester | C. Christmas |
-| 4. Neujahr | D. Easter |
-| 5. der Geburtstag | E. New Year |
+| German | English | Match |
+|--------|---------|-------|
+| 1. Weihnachten | A. New Year's Eve | |
+| 2. Ostern | B. Birthday | |
+| 3. Silvester | C. Christmas | |
+| 4. Neujahr | D. Easter | |
+| 5. der Geburtstag | E. New Year | |
 
 </div>
 
@@ -45,15 +45,15 @@
 
 > Herzlichen Glückwunsch 🎂 | Frohe Weihnachten 🎄 | Guten Rutsch ins neue Jahr 🎆 | Frohe Ostern 🐣 | Alles Gute zum Geburtstag 🎈
 
-<div class="exercise" data-type="choice" markdown="1" data-answers='["Alles Gute zum Geburtstag!", "Frohe Weihnachten!", "Guten Rutsch ins neue Jahr!", "Frohe Ostern!", "Alles Gute zum Geburtstag!"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["E","B","C","D","E"]'>
 
-| # | Situation | Right Greeting |
-|---|-----------|----------------|
-| 1. Your friend has a birthday | _______________ |
-| 2. December 24th | _______________ |
-| 3. December 31st evening | _______________ |
-| 4. Spring — Easter | _______________ |
-| 5. Your friend's birthday — a nice greeting | _______________ |
+| # | Situation | a) | b) | c) | d) | e) |
+|---|-----------|----|----|----|----|----|
+| 1 | Your friend has a birthday | Herzlichen Glückwunsch 🎂 | Frohe Weihnachten 🎄 | Guten Rutsch ins neue Jahr 🎆 | Frohe Ostern 🐣 | Alles Gute zum Geburtstag 🎈 |
+| 2 | December 24th | Herzlichen Glückwunsch 🎂 | Frohe Weihnachten 🎄 | Guten Rutsch ins neue Jahr 🎆 | Frohe Ostern 🐣 | Alles Gute zum Geburtstag 🎈 |
+| 3 | December 31st evening | Herzlichen Glückwunsch 🎂 | Frohe Weihnachten 🎄 | Guten Rutsch ins neue Jahr 🎆 | Frohe Ostern 🐣 | Alles Gute zum Geburtstag 🎈 |
+| 4 | Spring — Easter | Herzlichen Glückwunsch 🎂 | Frohe Weihnachten 🎄 | Guten Rutsch ins neue Jahr 🎆 | Frohe Ostern 🐣 | Alles Gute zum Geburtstag 🎈 |
+| 5 | Your friend's birthday — a nice greeting | Herzlichen Glückwunsch 🎂 | Frohe Weihnachten 🎄 | Guten Rutsch ins neue Jahr 🎆 | Frohe Ostern 🐣 | Alles Gute zum Geburtstag 🎈 |
 
 </div>
 
@@ -126,15 +126,15 @@
 
 **In each group, one word is different. Underline it:**
 
-<div class="exercise" data-type="choice" markdown="1" data-answers='["Geschenk", "Geschenk", "Gast", "Party", "Party"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["C","D","D","D","C"]'>
 
-| # | Group | Odd Word |
-|---|-------|----------|
-| 1 | Geburtstag — Weihnachten — Geschenk — Ostern | _______________ |
-| 2 | feiern — tanzen — singen — Geschenk | _______________ |
-| 3 | Blume — Kuchen — Kerze — Gast | _______________ |
-| 4 | wünschen — schenken — gratulieren — Party | _______________ |
-| 5 | Januar — März — Party — Dezember | _______________ |
+| # | Group | a) | b) | c) | d) |
+|---|-------|----|----|----|----|
+| 1 | Geburtstag — Weihnachten — Geschenk — Ostern | Geburtstag | Weihnachten | Geschenk | Ostern |
+| 2 | feiern — tanzen — singen — Geschenk | feiern | tanzen | singen | Geschenk |
+| 3 | Blume — Kuchen — Kerze — Gast | Blume | Kuchen | Kerze | Gast |
+| 4 | wünschen — schenken — gratulieren — Party | wünschen | schenken | gratulieren | Party |
+| 5 | Januar — März — Party — Dezember | Januar | März | Party | Dezember |
 
 </div>
 
@@ -148,7 +148,8 @@
 |---------|------|--------|
 | A | Hallo Lisa! Ich habe am Samstag ___________________. *(Hello Lisa! I have a birthday on Saturday.)* | |
 | B | Oh, wirklich? Herzlichen ___________________! 🎂 *(Oh, really? Congratulations!)* | |
-| A | Danke! Ich ___________________ dich ein. Kommst du zur ___________________? *(Thanks! I invite you. Are you coming to the party?)* | |
+| A | Danke! Ich ___________________ dich ein. *(Thanks! I invite you.)* | |
+| A | Kommst du zur ___________________? *(Are you coming to the party?)* | |
 | B | Ja, ___________________! Wann ist die Party? *(Yes, with pleasure! When is the party?)* | |
 | A | ___________________ Samstag um 15 Uhr. *(On Saturday at 3 PM.)* | |
 | B | Super! Ich bringe einen ___________________ mit. *(Great! I'll bring a cake.)* | |

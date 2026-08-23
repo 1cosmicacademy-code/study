@@ -60,10 +60,12 @@
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<div class="exercise" data-answers='["geworden","wird","wird","wird"]'>
-1. الموسمة: "Er ___ müde ___." (Zustand)
-2. الجملة بالمبين: "Das Haus ___ gebaut ___." (Passiv)
-3. الفعل المستقبل: "Wir ___ morgen fahren ___." (Vorgang)
-4. التطور: "Der Baum ___ groß ___." (Entwicklung)
+<div class="exercise" markdown="1" data-answers='["geworden","wird","werden","wird"]'>
+| # | السؤال | الإجابة |
+|---|--------|---------|
+| 1 | الموسمة: "Er ___ müde ___." (Zustand) | |
+| 2 | الجملة بالمبين: "Das Haus ___ gebaut ___." (Passiv) | |
+| 3 | الفعل المستقبل: "Wir ___ morgen fahren ___." (Vorgang) | |
+| 4 | التطور: "Der Baum ___ groß ___." (Entwicklung) | |
 </div>
 

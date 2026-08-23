@@ -68,21 +68,25 @@ An instructional video explaining this grammar topic with practical examples.
 
 ✏️ **Choose the correct option:**
 
-<div class="exercise" data-answers='["Präsens", "Perfekt", "Präteritum", "Futur I", "Futur II"]'>
-1. ___ (Ich / jetzt / ein Buch lesen) — I am reading a book now.  
-2. ___ (Er / gestern / nach Berlin fahren) — He drove to Berlin yesterday.  
-3. ___ (Wir / früher / oft / im Park spielen) — We used to play often in the park.  
-4. ___ (Sie / morgen / das Projekt beenden) — She will finish the project tomorrow.  
-5. ___ (Ich / in einem Jahr / die Prüfung bestanden haben) — I will have passed the exam in a year.
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","C","D","E"]'>
+| # | Sentence | Präsens | Perfekt | Präteritum | Futur I | Futur II |
+|---|----------|---------|---------|------------|---------|----------|
+| 1 | ___ (Ich / jetzt / ein Buch lesen) — I am reading a book now. | | | | | |
+| 2 | ___ (Er / gestern / nach Berlin fahren) — He drove to Berlin yesterday. | | | | | |
+| 3 | ___ (Wir / früher / oft / im Park spielen) — We used to play often in the park. | | | | | |
+| 4 | ___ (Sie / morgen / das Projekt beenden) — She will finish the project tomorrow. | | | | | |
+| 5 | ___ (Ich / in einem Jahr / die Prüfung bestanden haben) — I will have passed the exam in a year. | | | | | |
 </div>
 
 ✏️ **Choose the correct option:**
 
 ✏️ **Choose the correct option:**
 
-<div class="exercise" data-answers='["Präsens", "Perfekt", "Futur I"]'>
-1. ___ (Du / jedes Jahr / nach Spanien reisen) — You travel to Spain every year.  
-2. ___ (Er / gerade / das Essen kochen) — He is cooking the food right now.  
-3. ___ (Wir / später / das Haus renovieren) — We will renovate the house later.
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","C"]'>
+| # | Sentence | Präsens | Perfekt | Futur I |
+|---|----------|---------|---------|---------|
+| 1 | ___ (Du / jedes Jahr / nach Spanien reisen) — You travel to Spain every year. | | | |
+| 2 | ___ (Er / gerade / das Essen kochen) — He is cooking the food right now. | | | |
+| 3 | ___ (Wir / später / das Haus renovieren) — We will renovate the house later. | | | |
 </div>
 

@@ -65,19 +65,25 @@
 
 ✏️ **رتّب الكلمات لتكوين جملة صحيحة:**
 
-<div class="exercise" data-answers='["am besten", "am teuersten", "am kleinsten"]'>
-1. أكتب صيغة التفضيل للمقارنة: *gut* → ______
-2. ضع الصفة *teuer* في صيغة التفضيل: ______
-3. صِف أصغر حجم: *klein* → ______
+<!-- exercise-fixer: E10+E03 — تحويل الأسطر إلى جدول داخل div وإضافة markdown="1"؛ الصيغ صحيحة وفق جدول الدرس (am besten شاذة، am teuersten، am kleinsten) -->
+<div class="exercise" markdown="1" data-answers='["am besten", "am teuersten", "am kleinsten"]'>
+| # | السؤال | الإجابة |
+|---|--------|---------|
+| 1 | أكتب صيغة التفضيل للمقارنة: *gut* → ______ | |
+| 2 | ضع الصفة *teuer* في صيغة التفضيل: ______ | |
+| 3 | صِف أصغر حجم: *klein* → ______ | |
 </div>
 
 ✏️ **رتّب الكلمات لتكوين جملة صحيحة:**
 
 ✏️ **رتّب الكلمات لتكوين جملة صحيحة:**
 
-<div class="exercise" data-answers='["am lautesten", "am schnellsten", "am freundlichsten"]'>
-1. صِف أعلى صوت: *laut* → ______
-2. صِف أسرع عدّاء: *schnell* → ______
-3. صِف أكثر شخص ودود: *freundlich* → ______
+<!-- exercise-fixer: E10+E03 — نفس الإصلاح البنيوي؛ الصيغ صحيحة (am lautesten، am schnellsten، am freundlichsten) وفق قاعدة -est- للجذور المنتهية بـ -t/-n وصفات -lich -->
+<div class="exercise" markdown="1" data-answers='["am lautesten", "am schnellsten", "am freundlichsten"]'>
+| # | السؤال | الإجابة |
+|---|--------|---------|
+| 1 | صِف أعلى صوت: *laut* → ______ | |
+| 2 | صِف أسرع عدّاء: *schnell* → ______ | |
+| 3 | صِف أكثر شخص ودود: *freundlich* → ______ | |
 </div>
 

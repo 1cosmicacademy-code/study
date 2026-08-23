@@ -50,11 +50,13 @@
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<div class="exercise" data-answers='["schwimmen","essen","hören","lernen","machen"]'>
-1. Ich ___ (schwimmen) im See.\
-2. Wir ___ (essen) im Restaurant.\
-3. Sie ___ (hören) die Musik nicht.\
-4. Er ___ (lernen) Deutsch.\
-5. Sie ___ (machen) das Projekt.
+<div class="exercise" markdown="1" data-answers='["schwimmen","essen","hören","lernen","machen"]'>
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich ___ (schwimmen) im See. | |
+| 2 | Wir ___ (essen) im Restaurant. | |
+| 3 | Sie ___ (hören) die Musik nicht. | |
+| 4 | Er ___ (lernen) Deutsch. | |
+| 5 | Sie ___ (machen) das Projekt. | |
 </div>
 

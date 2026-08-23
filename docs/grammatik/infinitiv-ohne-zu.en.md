@@ -64,11 +64,13 @@ Certain verbs require the infinitive **without** "zu". This mainly includes the 
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" data-answers='["schwimmen","essen","hören","lernen","machen"]'>
-1. I ___ (swim) in the lake.\
-2. We ___ (eat) at the restaurant.\
-3. She ___ (hear) the music not.\
-4. He ___ (learn) German.\
-5. They ___ (do) the project.
+<div class="exercise" markdown="1" data-answers='["schwimmen","essen","hören","lernen","machen"]'>
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | I ___ (swim) in the lake. | |
+| 2 | We ___ (eat) at the restaurant. | |
+| 3 | She ___ (hear) the music not. | |
+| 4 | He ___ (learn) German. | |
+| 5 | They ___ (do) the project. | |
 </div>
 

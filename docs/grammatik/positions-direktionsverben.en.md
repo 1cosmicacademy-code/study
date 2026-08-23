@@ -61,10 +61,12 @@ An instructional video explaining this grammar topic with practical examples.
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" data-answers='["stellt","liegt","steht","legt"]'>
-1. Choose the correct verb: "He ___ the glass **on** the table." (movement, upright)
-2. Complete the sentence: "The sheet ___ **on** the paper." (state, horizontal)
-3. Which verb describes a static upright object? "The vase ___ on the table."
-4. Fill in the verb: "She ___ the child **on** the chair."
+<div class="exercise" markdown="1" data-answers='["stellt","liegt","steht","legt"]'>
+| # | Choose the correct verb | Your answer |
+|---|-------------------------|-------------|
+| 1 | Choose the correct verb: "He ___ the glass **on** the table." (movement, upright) | |
+| 2 | Complete the sentence: "The sheet ___ **on** the paper." (state, horizontal) | |
+| 3 | Which verb describes a static upright object? "The vase ___ on the table." | |
+| 4 | Fill in the verb: "She ___ the child **on** the chair." | |
 </div>
 

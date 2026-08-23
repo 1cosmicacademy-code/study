@@ -70,15 +70,19 @@
 
 ## 📝 تمارين
 
-<div class="exercise" data-answers='["welcher", "diese", "dieses", "welchen", "diesem"]'>
-1. ___ (____) (Mantel) ist deiner? — (اكتب السؤال مع أداة الاستفهام المناسبة)
-2. ___ (____) (Buch) liegt auf dem Tisch. — (اكتب الجملة مع أداة الإشارة المناسبة)
-3. Ich kaufe ___ (____) (Auto) morgen. — (اختر أداة الإشارة أو الاستفهام المطلوبة في حالة Akkusativ)
-4. ___ (____) (Kind) hat das Spielzeug? — (استخدم أداة الاستفهام في حالة Dativ)
+<div class="exercise" markdown="1" data-answers='["welcher","dieses","dieses|welches","welches"]'>
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | ___ (Mantel) ist deiner? — اكتب أداة الاستفهام المناسبة | |
+| 2 | ___ (Buch) liegt auf dem Tisch. — اكتب أداة الإشارة المناسبة | |
+| 3 | Ich kaufe ___ (Auto) morgen. — اختر أداة الإشارة أو الاستفهام في حالة Akkusativ | |
+| 4 | ___ (Kind) hat das Spielzeug? — اكتب أداة الاستفهام المناسبة | |
 </div>
 
-<div class="exercise" data-answers='["dieser", "welche", "welches"]'>
-5. ___ (____) (Stuhl) ist bequem? — (اكتب السؤال باستخدام الفعل المناسب)
-6. Sie mag ___ (____) (Blume) nicht. — (اكتب الجملة مع أداة الإشارة في حالة Akkusativ)
+<div class="exercise" markdown="1" data-answers='["welcher","diese"]'>
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 5 | ___ (Stuhl) ist bequem? — اكتب السؤال بأداة الاستفهام المناسبة | |
+| 6 | Sie mag ___ (Blume) nicht. — اكتب أداة الإشارة في حالة Akkusativ | |
 </div>
 

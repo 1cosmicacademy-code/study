@@ -27,16 +27,16 @@
 **اختر الكلمة الصحيحة:**
 
 <div class="exercise" markdown="1" data-type="choice" data-answers='["B","B","B","B","B","C","B","B"]'>
-| # | الجملة | الاختيارات |
-|---|--------|------------|
-| 1 | Die Banane ________ 30 Cent. | a) kosten / b) kostet / c) kaufen |
-| 2 | Die Äpfel ________ 3 Euro. | a) kostet / b) kosten / c) kauft |
-| 3 | Wie viel ________ die Tomaten? | a) kostet / b) kosten / c) kauft |
-| 4 | ________ Sie Milch? | a) Habe / b) Haben / c) Hast |
-| 5 | Ich ________ ein Kilo Kartoffeln, bitte. | a) suche / b) möchte / c) kostet |
-| 6 | Der Supermarkt ist ________ (مغلق). | a) offen / b) geöffnet / c) geschlossen |
-| 7 | Das ist aber ________! (غالي!) | a) billig / b) teuer / c) lecker |
-| 8 | Kann ich mit ________ zahlen? | a) Tüte / b) Karte / c) Regal |
+| # | الجملة | a) | b) | c) |
+|---|--------|----|----|----|
+| 1 | Die Banane ________ 30 Cent. | kosten | kostet | kaufen |
+| 2 | Die Äpfel ________ 3 Euro. | kostet | kosten | kauft |
+| 3 | Wie viel ________ die Tomaten? | kostet | kosten | kauft |
+| 4 | ________ Sie Milch? | Habe | Haben | Hast |
+| 5 | Ich ________ ein Kilo Kartoffeln, bitte. | suche | möchte | kostet |
+| 6 | Der Supermarkt ist ________ (مغلق). | offen | geöffnet | geschlossen |
+| 7 | Das ist aber ________! (غالي!) | billig | teuer | lecker |
+| 8 | Kann ich mit ________ zahlen? | Tüte | Karte | Regal |
 
 </div>
 ---
@@ -44,19 +44,19 @@
 
 **صِل الكلمة الألمانية بالمعنى العربي:**
 
-<div class="exercise" markdown="1" data-type="match" data-answers='["د", "ح", "و", "أ", "ب", "ز", "ه", "ج", "ط", "ي"]'>
-| الألمانية | العربية |
-|-----------|---------|
-| 1. der Verkäufer | أ. سلة التسوق |
-| 2. das Angebot | ب. رخيص |
-| 3. die Quittung | ج. الزبون |
-| 4. der Einkaufskorb | د. البايع |
-| 5. billig | ه. سعر |
-| 6. teuer | و. الإيصال / الفاتورة |
-| 7. der Preis | ز. غالي |
-| 8. der Kunde | ح. العرض / التخفيض |
-| 9. der Bäcker | ط. الخباز |
-| 10. die Kasse | ي. الكاشير |
+<div class="exercise" markdown="1" data-type="match" data-answers='["D", "H", "F", "A", "B", "G", "E", "C", "I", "J"]'>
+| الألمانية | العربية | ربط |
+|-----------|---------|-----|
+| 1. der Verkäufer | A. سلة التسوق | |
+| 2. das Angebot | B. رخيص | |
+| 3. die Quittung | C. الزبون | |
+| 4. der Einkaufskorb | D. البايع | |
+| 5. billig | E. سعر | |
+| 6. teuer | F. الإيصال / الفاتورة | |
+| 7. der Preis | G. غالي | |
+| 8. der Kunde | H. العرض / التخفيض | |
+| 9. der Bäcker | I. الخباز | |
+| 10. die Kasse | J. الكاشير | |
 
 </div>
 ---
