@@ -314,6 +314,13 @@ nav:
       - 'Magazin 8 - Mit dem Zug nach Berlin': a1/magazin/magazin-08.md
       - 'Magazin 9 - Karims erster Arbeitstag': a1/magazin/magazin-09.md
       - 'Magazin 10 - Weihnachten bei Familie Schneider': a1/magazin/magazin-10.md
+    - Tests:
+      - Tests Overview: a1/tests/index.md
+      - 'Test Lektion 1-5': a1/tests/test-05.md
+      - 'Test Lektion 6-10': a1/tests/test-10.md
+      - 'Test Lektion 11-15': a1/tests/test-15.md
+      - 'Test Lektion 16-20': a1/tests/test-20.md
+      - 'Alles klar! (Gesamttest)': a1/tests/alles-klar.md
   - Level A2:
     - A2 Overview: a2/index.md
     - Coursebook:
@@ -371,6 +378,13 @@ nav:
       - 'Magazin 8 - Mit dem Auto zum See': a2/magazin/magazin-08.md
       - 'Magazin 9 - Klug einkaufen, mehr sparen': a2/magazin/magazin-09.md
       - 'Magazin 10 - Alte Fotos, neue Träume': a2/magazin/magazin-10.md
+    - Tests:
+      - Tests Overview: a2/tests/index.md
+      - 'Test Lektion 1-5': a2/tests/test-05.md
+      - 'Test Lektion 6-10': a2/tests/test-10.md
+      - 'Test Lektion 11-15': a2/tests/test-15.md
+      - 'Test Lektion 16-20': a2/tests/test-20.md
+      - 'Alles klar! (Gesamttest)': a2/tests/alles-klar.md
   - Level B1:
     - B1 Overview: b1/index.md
     - Coursebook:
@@ -428,6 +442,13 @@ nav:
       - 'Magazin 8 - Ein neuer Schlüssel, dreihundert Kilometer weit': b1/magazin/magazin-08.md
       - 'Magazin 9 - Wie unser Viertel sich selbst half': b1/magazin/magazin-09.md
       - 'Magazin 10 - Ein Formular, das alles verändert': b1/magazin/magazin-10.md
+    - Tests:
+      - Tests Overview: b1/tests/index.md
+      - 'Test Lektion 1-5': b1/tests/test-05.md
+      - 'Test Lektion 6-10': b1/tests/test-10.md
+      - 'Test Lektion 11-15': b1/tests/test-15.md
+      - 'Test Lektion 16-20': b1/tests/test-20.md
+      - 'Alles klar! (Gesamttest)': b1/tests/alles-klar.md
   - 📘 Grammar:
     - 📖 Grammar Overview: grammatik/index.md
     - '1. Verben 1 — الأفعال 1':
@@ -452,6 +473,8 @@ nav:
       - Genusregeln: grammatik/genusregeln.md
       - 'Personalpronomen (Akk./Dat.)': grammatik/personalpronomen-akk-dat.md
       - 'Artikel (interrogativ/demonstrativ)': grammatik/artikel-interrogativ-demonstrativ.md
+      - Indefinitpronomen: grammatik/indefinitpronomen.md
+      - 'Irgend-Pronomen': grammatik/irgend-pronomen.md
     - '4. Verben 2 — الأفعال 2':
       - Dativ: grammatik/dativ.md
       - 'Verben mit Akk. & Dat.': grammatik/verben-mit-akkusativ-dativ.md
@@ -469,10 +492,17 @@ nav:
       - Vergleiche: grammatik/vergleiche.md
       - Superlativ: grammatik/superlativ.md
       - 'Ordinalzahlen & Datum': grammatik/ordinalzahlen.md
+      - Kardinalzahlen: grammatik/kardinalzahlen.md
+      - 'Uhrzeit (halb & viertel)': grammatik/uhrzeit-halb-viertel.md
     - '7. Sätze & Satzverbindungen 1 — الجمل والروابط 1':
       - 'Hauptsätze verbinden': grammatik/hauptsaetze-verbinden.md
       - Nebensätze: grammatik/nebensatze.md
       - 'Temporale Nebensätze': grammatik/temporale-nebensaatze.md
+      - Konditionalsätze: grammatik/konditionalsaetze.md
+      - 'Als & Wenn': grammatik/als-wenn.md
+      - Seitdem: grammatik/seitdem.md
+      - 'Nachdem & Plusquamperfekt': grammatik/nachdem-plusquamperfekt.md
+      - 'Temporale Konnektoren': grammatik/temporal-konnektoren.md
     - '8. Wörter & Wortbildung — الكلمات وتكوينها':
       - Komposita: grammatik/komposita.md
       - Wortbildung: grammatik/wortbildung.md
@@ -481,6 +511,9 @@ nav:
       - Adverbien: grammatik/adverbien.md
       - 'Temporal- & Lokalangaben': grammatik/temporal-lokal-angaben.md
       - 'Lokale Adverbien': grammatik/lokale-adverbien.md
+      - Adjektivsuffixe: grammatik/adjektivsuffixe.md
+      - Nominalisierungssuffixe: grammatik/nominalisierungssuffixe.md
+      - Diminutiva: grammatik/diminutiva.md
     - '9. Verben 3 — الأفعال 3':
       - 'Reflexive Verben': grammatik/reflexive-verben.md
       - 'Verben mit Präpositionen': grammatik/verben-mit-praepositionen.md
@@ -490,6 +523,8 @@ nav:
       - 'Futur I': grammatik/futur-i.md
       - 'Wortstellung (erweitert)': grammatik/wortstellung-erweitert.md
       - 'Kausal- & Konzessivsätze': grammatik/kausal-konzessivsatze.md
+      - 'Nebensatz mit indem': grammatik/nebensatz-indem.md
+      - 'brauchen nicht zu': grammatik/brauchen-nicht-zu.md
       - Relativsätze: grammatik/relativsatze.md
       - Finalsätze: grammatik/finalsaetze.md
       - Doppelkonnektoren: grammatik/doppelkonnektoren.md
@@ -500,11 +535,15 @@ nav:
     - '10. Nomen 2 — الأسماء 2':
       - 'Adjektive als Nomen': grammatik/adjektive-als-nomen.md
       - n-Deklination: grammatik/n-deklination.md
+      - 'Nomen mit Präpositionen': grammatik/nomen-mit-praeposition.md
       - Genitiv: grammatik/genitiv.md
       - Präpositionaladverbien: grammatik/praepositionaladverbien.md
     - '11. Sätze & Satzverbindungen 2 — الجمل والروابط 2':
       - 'Infinitiv mit zu': grammatik/infinitiv-mit-zu.md
       - 'Infinitiv ohne zu': grammatik/infinitiv-ohne-zu.md
+      - 'ohne / statt ... zu': grammatik/ohne-statt-zu.md
+      - 'Je ... desto': grammatik/je-desto.md
+      - 'Wünsche & Vorschläge': grammatik/wuensche-vorschlaege.md
       - 'Konjunktiv 2': grammatik/konjunktiv-2.md
       - 'Konjunktiv 1': grammatik/konjunktiv-1.md
       - 'Funktionen von werden': grammatik/funktionen-von-werden.md
@@ -518,6 +557,9 @@ nav:
       - 'Temporale Präpositionen (2)': grammatik/temporale-praepositionen-2.md
     - '13. Adjektive 2 — الصفات 2':
       - 'Partizip 1 als Adjektiv': grammatik/partizip-1-als-adjektiv.md
+      - 'Partizip 2 als Adjektiv': grammatik/partizip-2-als-adjektiv.md
+      - Partizipialattribute: grammatik/partizipialattribute.md
+      - 'Adjektive mit Präpositionen': grammatik/adjektive-mit-praeposition.md
   - Study Plan:
     - Overview: plan/index.md
     - 🚀 Smart Track: plan/smart.md

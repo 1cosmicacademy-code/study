@@ -108,7 +108,7 @@ This structure links two things that increase together: the more the first happe
 
 💡 **umso** is an exact alternative to **desto** and very common in spoken German.
 
-<!-- Organizational note: the je … desto explanation is intentionally fully inline in this lesson without external links; a dedicated grammar page will be created later in wave P2-B with mutual linking -->
+📖 **Full rule:** see the [je … desto / umso](/grammatik/je-desto/) grammar page for more examples and interactive exercises.
 
 ### Third: anstatt … zu — instead of doing...
 

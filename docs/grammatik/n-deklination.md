@@ -4,7 +4,8 @@
 ## 📺 فيديو توضيحي
 فيديو تعليمي يشرح هذه القاعدة بشكل مبسط مع أمثلة تطبيقية.
 
-<div class="video-container" data-video-id="7dCuh5F25co"></div>
+<div class="video-container" data-video-id="FZ_Jq0NYe2U"></div>
+<!-- video-curator-rationale: استبدال 7dCuh5F25co المعطل للتضمين (oEmbed 401). فيديو عربي مطابق لموضوع تصريف n مع الأسماء المذكرة الضعيفة، 8:03، 217,606 مشاهدة، أعلى Score بين المرشحين العرب | Score=282887 | تاريخ 2026-08-23 -->
 
 
 ## 🎯 أهداف الدرس

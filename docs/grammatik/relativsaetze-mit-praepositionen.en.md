@@ -7,7 +7,8 @@
 ## 📺 Instructional Video
 An instructional video explaining this grammar topic with practical examples.
 
-<div class="video-container" data-video-id=""></div>
+<div class="video-container" data-video-id="apc6LqSQU-4"></div>
+<!-- video-curator-rationale: English B1 lesson dedicated to relative clauses with prepositions (Akkusativ & Dativ), exact topic match, trusted channel; 10:29, 112,456 views | Score=146192 | تاريخ 2026-08-23 -->
 
 ## 💡 Basic Structure
 

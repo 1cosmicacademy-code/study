@@ -7,7 +7,8 @@
 ## 📺 فيديو توضيحي
 فيديو تعليمي يشرح هذه القاعدة بشكل مبسط مع أمثلة تطبيقية.
 
-<div class="video-container" data-video-id=""></div>
+<div class="video-container" data-video-id="uey1KwNzvK0"></div>
+<!-- video-curator-rationale: شرح عربي مختصر لـ Konjunktiv 1 (الخطاب غير المباشر)، 5:07، 68,828 مشاهدة، أعلى Score بين المرشحين العرب المطابقين للغة والموضوع | Score=89476 | تاريخ 2026-08-23 -->
 
 ## 💡 من الكلام المباشر إلى غير المباشر
 
