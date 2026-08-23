@@ -44,7 +44,7 @@ extra:
 copyright: Copyright &copy; 2026 Ahmad Sharf
 
 extra_css:
-  - assets/stylesheets/fonts.css
+  # fonts.css أُزيل: لم يُنشأ قط والموقع يعمل بخطوط النظام (كان يعطي 404)
   - assets/stylesheets/extra.css
 
 extra_javascript:
