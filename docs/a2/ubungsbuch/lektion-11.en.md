@@ -186,7 +186,89 @@ Ich habe gestern im Radio eine interessante Nachricht gehört. Die Nachricht sag
 
 ---
 
+## Übungen / Additional Interactive Exercises
 
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "B", "A"]'>
+
+## Exercise 6: Subordinate Clauses with "dass" and "ob" — Choose the Correct Conjunction 🎯
+
+**Choose the correct conjunction to complete each subordinate clause:**
+
+| # | Sentence | a) | b) | c) |
+|---|----------|----|----|----|
+| 1 | Ich denke, ______ der Film spannend ist. | dass | ob | wenn |
+| 2 | Ich weiß nicht, ______ er heute kommt. | dass | ob | denn |
+| 3 | Sie sagt, ______ sie morgen Zeit hat. | ob | wenn | dass |
+| 4 | Er fragt, ______ die Sendung interessant ist. | dass | ob | aber |
+| 5 | Wir hoffen, ______ das Wetter morgen schön wird. | dass | ob | deshalb |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | a) Ich denke, **dass** der Film spannend ist. (I think that the film is exciting.) |
+| 2 | b) Ich weiß nicht, **ob** er heute kommt. (I don't know whether he is coming today.) |
+| 3 | c) Sie sagt, **dass** sie morgen Zeit hat. (She says that she has time tomorrow.) |
+| 4 | b) Er fragt, **ob** die Sendung interessant ist. (He asks whether the program is interesting.) |
+| 5 | a) Wir hoffen, **dass** das Wetter morgen schön wird. (We hope that the weather will be nice tomorrow.) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Zeitung", "Sendung", "Bericht", "Internet", "Zuschauer"]'>
+
+## Exercise 7: Fill in the Media Vocabulary 🖊️
+
+**Complete the sentences with the correct word:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Meine Eltern lesen jeden Tag die ______. | ______________ |
+| 2 | Die ______ beginnt um 20 Uhr. | ______________ |
+| 3 | Der ______ über das Wetter ist sehr interessant. | ______________ |
+| 4 | Im ______ finde ich viele Informationen. | ______________ |
+| 5 | Viele ______ sehen die Show im Fernsehen. | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | Zeitung (newspaper) |
+| 2 | Sendung (program/broadcast) |
+| 3 | Bericht (report) |
+| 4 | Internet (internet) |
+| 5 | Zuschauer (viewers) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "D", "A", "C", "E"]'>
+
+## Exercise 8: Match Media Word to Meaning 🔗
+
+**Match each media word to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. die Zeitung | a. viewer | |
+| 2. der Radiosender | b. newspaper | |
+| 3. der Zuschauer | c. magazine | |
+| 4. die Zeitschrift | d. radio station | |
+| 5. das Internet | e. internet | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | b (newspaper) |
+| 2 | d (radio station) |
+| 3 | a (viewer) |
+| 4 | c (magazine) |
+| 5 | e (internet) |
 
 ---
 

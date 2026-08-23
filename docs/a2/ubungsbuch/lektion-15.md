@@ -239,7 +239,89 @@ Meine Traumreise mit dem Auto geht durch Europa. Ich möchte mit meinen Freunden
 
 ---
 
+## Übungen / تمارين تفاعلية
 
+<div class="exercise" data-type="choice" markdown="1" data-answers='["C", "B", "B", "D", "B"]'>
+
+## التمرين 6: اختر شكل أداة الإشارة الصحيح 🎯
+
+**اختر الشكل الصحيح من dieser/diese/dieses حسب الجنس والحالة:**
+
+| # | الجملة | a) | b) | c) | d) |
+|---|--------|----|----|----|----|
+| 1 | ______ Auto ist sehr schnell. | Dieser | Diese | Dieses | Diesen |
+| 2 | ______ Straße führt nach München. | Dieser | Diese | Dieses | Diesen |
+| 3 | Ich kaufe ______ Wagen. (Akkusativ) | dieser | diesen | diesem | dieses |
+| 4 | Mit ______ Auto fahren wir nach Berlin. (Dativ) | dieser | dieses | diesen | diesem |
+| 5 | Wir tanken an ______ Tankstelle. (Dativ) | diese | dieser | dieses | diesen |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | c) **Dieses** Auto ist sehr schnell. (das Auto — محايد، Nominativ) |
+| 2 | b) **Diese** Straße führt nach München. (die Straße — مؤنث، Nominativ) |
+| 3 | b) Ich kaufe **diesen** Wagen. (der Wagen — مذكر، Akkusativ) |
+| 4 | d) Mit **diesem** Auto fahren wir nach Berlin. (das Auto — محايد، Dativ) |
+| 5 | b) Wir tanken an **dieser** Tankstelle. (die Tankstelle — مؤنث، Dativ) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["der Fahrer|Fahrer", "die Tankstelle|Tankstelle", "die Autobahn|Autobahn", "das Benzin|Benzin", "die Panne|Panne"]'>
+
+## التمرين 7: املأ الفراغ بمفردات السفر والسيارة 🖊️
+
+**أكمل الجمل بالكلمة المناسبة (مع أداة التعريف):**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Der ______ muss vorsichtig sein. | ______________ |
+| 2 | Wir müssen zur ______, der Tank ist fast leer. | ______________ |
+| 3 | Auf der ______ dürfen wir schnell fahren. | ______________ |
+| 4 | Das ______ ist sehr teuer geworden. | ______________ |
+| 5 | Leider hatten wir eine ______ auf der Autobahn. | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | der Fahrer |
+| 2 | die Tankstelle |
+| 3 | die Autobahn |
+| 4 | das Benzin |
+| 5 | die Panne |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "D", "A", "B", "E"]'>
+
+## التمرين 8: طابق الكلمة الألمانية مع معناها 🔗
+
+**صل كل كلمة ألمانية بمعناها الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. der Verkehr | a. الرحلة | |
+| 2. die Landkarte | b. محطة البنزين | |
+| 3. die Reise | c. المرور | |
+| 4. die Tankstelle | d. خريطة الطريق | |
+| 5. der Stau | e. الازدحام المروري | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | c (المرور) |
+| 2 | d (خريطة الطريق) |
+| 3 | a (الرحلة) |
+| 4 | b (محطة البنزين) |
+| 5 | e (الازدحام المروري) |
 
 ---
 

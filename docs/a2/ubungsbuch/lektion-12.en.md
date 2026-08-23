@@ -169,6 +169,82 @@ Mein Lieblingsfach ist Englisch. Ich mag Englisch, weil ich Sprachen interessant
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["C", "B", "A", "B", "C"]'>
+
+## Exercise 6: Word Order & Time Expressions — Choose the Correct Option 🎯
+
+**Choose the correct option to complete the sentence:**
+
+| # | Sentence | a) | b) | c) |
+|---|----------|----|----|----|
+| 1 | Zuerst habe ich Mathe, ______ habe ich Englisch. | deshalb | trotzdem | danach |
+| 2 | ______ hast du heute in der ersten Stunde? | Was Fach | Welches Fach | Welche Fach |
+| 3 | In der großen Pause essen wir unser Frühstück und ______ mit Freunden. | reden | redet | rede |
+| 4 | Der Schüler meldet ______, denn er hat eine Frage. | ihn | sich | ihm |
+| 5 | Am Nachmittag ______ ich meine Hausaufgaben. | machen | macht | mache |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | c) Zuerst habe ich Mathe, **danach** habe ich Englisch. |
+| 2 | b) **Welches Fach** hast du heute in der ersten Stunde? |
+| 3 | a) ...essen wir unser Frühstück und **reden** mit Freunden. |
+| 4 | b) Der Schüler meldet **sich**, denn er hat eine Frage. |
+| 5 | c) Am Nachmittag **mache** ich meine Hausaufgaben. |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Fächer|Schulfächer", "Pause", "Lehrer", "Heft", "Hausaufgaben"]'>
+
+## Exercise 7: Fill in the Blank with School Vocabulary 🖊️
+
+**Complete the sentences with the correct word:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Mathe, Deutsch und Englisch sind meine ______. | ______________ |
+| 2 | Um 10 Uhr haben wir eine große ______. | ______________ |
+| 3 | Der ______ erklärt die Grammatik vor der Tafel. | ______________ |
+| 4 | Wir schreiben neue Wörter ins ______. | ______________ |
+| 5 | Nach der Schule mache ich meine ______. | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | Fächer / Schulfächer (school subjects) |
+| 2 | Pause (break) |
+| 3 | Lehrer (teacher) |
+| 4 | Heft (notebook) |
+| 5 | Hausaufgaben (homework) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "A", "E", "B", "D"]'>
+
+## Exercise 8: Match the School Subject with Its Description 🔗
+
+**Match each school subject with its correct description:**
+
+| Deutsch | Description | Match |
+|---------|-------------|:-----:|
+| 1. Mathematik | a. History and past events | |
+| 2. Geschichte | b. Plants, animals and the human body | |
+| 3. Erdkunde | c. Numbers and arithmetic | |
+| 4. Biologie | d. Laws of nature and experiments | |
+| 5. Physik | e. Countries, continents and maps | |
+
+</div>
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

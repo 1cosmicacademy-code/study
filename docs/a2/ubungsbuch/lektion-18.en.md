@@ -153,6 +153,92 @@
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "C", "D", "B", "C"]'>
+
+## Exercise 6: Choose the Correct Assumption Expression 🎯
+
+**Choose the correct expression according to the level of assumption (Vermutung):**
+
+| # | Sentence | a) | b) | c) | d) |
+|---|----------|----|----|----|----|
+| 1 | Er ______ viel Geld gespart haben. (probably) | könnte | wird | müsste | darf |
+| 2 | Die Bank ______ geschlossen sein. (maybe) | wird | müsste | könnte | darf |
+| 3 | Sie ______ ein neues Auto kaufen. (must be) | könnte | wird | darf | müsste |
+| 4 | Das ist ______ so. (100% certain) | vielleicht | bestimmt | wohl | möglich |
+| 5 | Er ______ morgen zur Bank gehen. (probably) | könnte | müsste | wird | darf |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | b) Er **wird** viel Geld gespart haben. (werden = probably / strong assumption) |
+| 2 | c) Die Bank **könnte** geschlossen sein. (könnten = maybe / possibility) |
+| 3 | d) Sie **müsste** ein neues Auto kaufen. (müsste = must be) |
+| 4 | b) Das ist **bestimmt** so. (full certainty / Sicherheit) |
+| 5 | c) Er **wird** morgen zur Bank gehen. (werden = probably) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["der Automat|Automat", "der Zinssatz|Zinssatz", "die Rechnung|Rechnung", "die Ausgabe|Ausgabe", "die Spardose|Spardose"]'>
+
+## Exercise 7: Fill in the Blank with Money Vocabulary 🖊️
+
+**Complete the sentences with the correct word:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Der ______ an der Wand gibt rund um die Uhr Geld. (ATM / cash machine) | ______________ |
+| 2 | Der ______ bei der Bank ist im Moment niedrig. (interest rate) | ______________ |
+| 3 | Die ______ für den Strom ist schon gekommen. (bill) | ______________ |
+| 4 | Die ______ für die Miete ist jeden Monat hoch. (expense) | ______________ |
+| 5 | Kinder sparen oft mit einer ______. (money box / piggy bank) | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | der Automat (cash machine) |
+| 2 | der Zinssatz (interest rate) |
+| 3 | die Rechnung (bill) |
+| 4 | die Ausgabe (expense) |
+| 5 | die Spardose (money box) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["D", "E", "B", "C", "A"]'>
+
+## Exercise 8: Match German Word to Meaning 🔗
+
+**Match each German word to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. das Bargeld | a. income | |
+| 2. die Überweisung | b. account | |
+| 3. das Konto | c. loan / credit | |
+| 4. der Kredit | d. cash | |
+| 5. die Einnahme | e. bank transfer | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | d (cash) |
+| 2 | e (bank transfer) |
+| 3 | b (account) |
+| 4 | c (loan / credit) |
+| 5 | a (income) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

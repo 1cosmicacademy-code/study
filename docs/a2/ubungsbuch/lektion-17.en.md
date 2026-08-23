@@ -156,6 +156,92 @@
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["C", "D", "C", "D", "B"]'>
+
+## Exercise 6: Choose the Correct Adjective Ending 🎯
+
+**Choose the correct adjective ending (Adjektivdeklination):**
+
+| # | Sentence | a) | b) | c) | d) |
+|---|----------|----|----|----|----|
+| 1 | Ich kaufe ein ______ Auto. (neu) | neue | neuer | neues | neuen |
+| 2 | Das ist der ______ Tisch von meiner Oma. (alt) | alter | altes | alten | alte |
+| 3 | Ich wohne in einem ______ Haus. (groß) | großes | große | großen | großer |
+| 4 | Die ______ Bluse gefällt mir sehr gut. (rot) | rotes | roten | roter | rote |
+| 5 | Wir fahren mit dem ______ Zug. (schnell) | schnelles | schnellen | schnelle | schneller |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | c) Ich kaufe ein **neues** Auto. (neuter with ein → -es) |
+| 2 | d) Das ist der **alte** Tisch von meiner Oma. (masculine with der in Nominativ → -e) |
+| 3 | c) Ich wohne in einem **großen** Haus. (Dativ → -en) |
+| 4 | d) Die **rote** Bluse gefällt mir sehr gut. (feminine with die in Nominativ → -e) |
+| 5 | b) Wir fahren mit dem **schnellen** Zug. (Dativ → -en) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["die Kasse|Kasse", "der Preis|Preis", "die Tüte|Tüte", "der Einkaufswagen|Einkaufswagen", "die Quittung|Quittung"]'>
+
+## Exercise 7: Fill in the Blank with Shopping Vocabulary 🖊️
+
+**Complete the sentences with the correct word:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | An der ______ bezahlen wir die Einkäufe. (cash register / checkout) | ______________ |
+| 2 | Der ______ für die Jacke ist 89 Euro. (price) | ______________ |
+| 3 | Ich brauche eine ______ für die Einkäufe. (bag) | ______________ |
+| 4 | Im Supermarkt schiebe ich den ______ durch die Gänge. (shopping cart) | ______________ |
+| 5 | Kann ich eine ______ bekommen? (receipt) | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | die Kasse (checkout) |
+| 2 | der Preis (price) |
+| 3 | die Tüte (bag) |
+| 4 | der Einkaufswagen (shopping cart) |
+| 5 | die Quittung (receipt) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "E", "A", "B", "D"]'>
+
+## Exercise 8: Match German Shop to Meaning 🔗
+
+**Match each German shop to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. die Bäckerei | a. pharmacy | |
+| 2. die Metzgerei | b. bookshop | |
+| 3. die Apotheke | c. bakery | |
+| 4. die Buchhandlung | d. supermarket | |
+| 5. der Supermarkt | e. butcher shop | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | c (bakery) |
+| 2 | e (butcher shop) |
+| 3 | a (pharmacy) |
+| 4 | b (bookshop) |
+| 5 | d (supermarket) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

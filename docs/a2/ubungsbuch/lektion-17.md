@@ -156,6 +156,92 @@
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["C", "D", "C", "D", "B"]'>
+
+## التمرين 6: اختر نهاية الصفة الصحيحة 🎯
+
+**اختر النهاية الصحيحة للصفة (Adjektivdeklination):**
+
+| # | الجملة | a) | b) | c) | d) |
+|---|--------|----|----|----|----|
+| 1 | Ich kaufe ein ______ Auto. (neu) | neue | neuer | neues | neuen |
+| 2 | Das ist der ______ Tisch von meiner Oma. (alt) | alter | altes | alten | alte |
+| 3 | Ich wohne in einem ______ Haus. (groß) | großes | große | großen | großer |
+| 4 | Die ______ Bluse gefällt mir sehr gut. (rot) | rotes | roten | roter | rote |
+| 5 | Wir fahren mit dem ______ Zug. (schnell) | schnelles | schnellen | schnelle | schneller |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | c) Ich kaufe ein **neues** Auto. (محايد مع ein → -es) |
+| 2 | d) Das ist der **alte** Tisch von meiner Oma. (مذكر مع der في Nominativ → -e) |
+| 3 | c) Ich wohne in einem **großen** Haus. (Dativ → -en) |
+| 4 | d) Die **rote** Bluse gefällt mir sehr gut. (مؤنث مع die في Nominativ → -e) |
+| 5 | b) Wir fahren mit dem **schnellen** Zug. (Dativ → -en) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["die Kasse|Kasse", "der Preis|Preis", "die Tüte|Tüte", "der Einkaufswagen|Einkaufswagen", "die Quittung|Quittung"]'>
+
+## التمرين 7: املأ الفراغ بمفردات التسوق 🖊️
+
+**أكمل الجمل بالكلمة المناسبة:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | An der ______ bezahlen wir die Einkäufe. (الكاسة) | ______________ |
+| 2 | Der ______ für die Jacke ist 89 Euro. (السعر) | ______________ |
+| 3 | Ich brauche eine ______ für die Einkäufe. (الكيس) | ______________ |
+| 4 | Im Supermarkt schiebe ich den ______ durch die Gänge. (عربة التسوق) | ______________ |
+| 5 | Kann ich eine ______ bekommen? (الفاتورة) | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | die Kasse |
+| 2 | der Preis |
+| 3 | die Tüte |
+| 4 | der Einkaufswagen |
+| 5 | die Quittung |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "E", "A", "B", "D"]'>
+
+## التمرين 8: طابق المحل الألماني مع معناه 🔗
+
+**صل كل محل تجاري ألماني بمعناه الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. die Bäckerei | a. الصيدلية | |
+| 2. die Metzgerei | b. مكتبة / محل كتب | |
+| 3. die Apotheke | c. المخبز | |
+| 4. die Buchhandlung | d. السوبر ماركت | |
+| 5. der Supermarkt | e. المحل الجزري (اللحوم) | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | c (المخبز) |
+| 2 | e (المحل الجزري) |
+| 3 | a (الصيدلية) |
+| 4 | b (مكتبة / محل كتب) |
+| 5 | d (السوبر ماركت) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

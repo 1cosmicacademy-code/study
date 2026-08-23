@@ -211,6 +211,90 @@ Ein idealer Mitbewohner sollte freundlich und sauber sein. Das Wichtigste ist, d
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "B", "D"]'>
+
+## Exercise 6: Choose the Correct Word or Connector 🎯
+
+**Choose the correct option (um...zu / damit and shared-apartment vocabulary):**
+
+| # | Sentence | a) | b) | c) | d) |
+|---|----------|----|----|----|----|
+| 1 | Ich lerne Deutsch, ______ in Deutschland zu studieren. | um | damit | weil | dass |
+| 2 | Ich putze die Küche, ______ meine Mitbewohner zufrieden sind. | um...zu | damit | ohne...zu | statt...zu |
+| 3 | Wir haben einen ______ für die ganze Wohnung. | Lärm | Ruhe | Putzplan | Nebenkosten |
+| 4 | Die ______ sind in der Miete nicht enthalten. | Hausarbeit | Nebenkosten | Mitbewohner | Zimmer |
+| 5 | Nach 22 Uhr ist ______ im Haus. | Lärm | Musik | Party | Ruhe |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | a) Ich lerne Deutsch, **um** in Deutschland **zu** studieren. (same subject: ich) |
+| 2 | b) Ich putze die Küche, **damit** meine Mitbewohner zufrieden sind. (different subjects: ich → die Mitbewohner) |
+| 3 | c) Wir haben einen **Putzplan** für die ganze Wohnung. (cleaning schedule) |
+| 4 | b) Die **Nebenkosten** sind in der Miete nicht enthalten. (additional costs) |
+| 5 | d) Nach 22 Uhr ist **Ruhe** im Haus. (quiet) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["der Mitbewohner|Mitbewohner", "die Miete|Miete", "die Ruhe|Ruhe", "die Hausarbeit|Hausarbeit", "der Lärm|Lärm"]'>
+
+## Exercise 7: Fill in the Blank with Shared-Apartment Vocabulary 🖊️
+
+**Complete the sentences with the correct word (including the definite article):**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Der ______ hilft mir beim Putzen. (roommate) | ______________ |
+| 2 | Die ______ ist 500 Euro pro Monat. (rent) | ______________ |
+| 3 | Am Abend mag ich die ______. (quiet) | ______________ |
+| 4 | Jede Woche mache ich die ______. (housework) | ______________ |
+| 5 | Am Wochenende gibt es oft ______ in der WG. (noise) | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | der Mitbewohner (roommate) |
+| 2 | die Miete (rent) |
+| 3 | die Ruhe (quiet) |
+| 4 | die Hausarbeit (housework) |
+| 5 | der Lärm (noise) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "D", "B", "E", "A"]'>
+
+## Exercise 8: Match German Word to Meaning 🔗
+
+**Match each German word to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. der Mitbewohner | a. noise | |
+| 2. die Nebenkosten | b. cleaning schedule | |
+| 3. der Putzplan | c. roommate | |
+| 4. die Ruhe | d. additional costs | |
+| 5. der Lärm | e. quiet / peace | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | c (roommate) |
+| 2 | d (additional costs) |
+| 3 | b (cleaning schedule) |
+| 4 | e (quiet / peace) |
+| 5 | a (noise) |
+
 ---
 
 ## 📚 Related Grammar

@@ -32,7 +32,7 @@
       "V": "التحقق النهائي والإغلاق",
       "DEFERRED": "بنود مؤجلة بقرار صريح (خارج النسب)"
     },
-    "last_updated": "2026-08-23 04:18"
+    "last_updated": "2026-08-23 05:31"
   },
   "tasks": [
     {
@@ -1684,8 +1684,9 @@
       "files": [],
       "defect": "مراجع جامعة ×2 لغة: Unregelmäßige Verben، Redemittel (الكانوني)، Wortliste مصغرة",
       "owner_agent": "reference-writer",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "verified",
+      "verify_cmd": null,
+      "result": "6 ملفات مراجع منجزة ومتحقق منها 2026-08-23: unregelmaessige-verben.md/.en.md (69 فعلاً، مدقق أصلح 3 عيوب حدية)، redemittel.md/.en.md (197 سطراً و85 تعبيراً في 6 وظائف)، wortliste.md/.en.md (404 أسطر و276 كلمة في 10 حقول). مسجلة في mkdocs.yml قسم 📚 References."
     },
     {
       "id": "p2-d-phonetik",
@@ -1742,8 +1743,9 @@
       "files": [],
       "defect": "rebalance Einstufungstest (رفع وزن A2/B1) في question-bank.js (3576 سطراً)",
       "owner_agent": "qa-tester",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "verified",
+      "verify_cmd": null,
+      "result": "تحليل كامل 2026-08-23: البنك 200 سؤال، كل خلية من 18 خلية (6 أقسام×3 مستويات) فيها 8-16 سؤالاً — الحد الأدنى المطلوب 2-3. لا حاجة لإعادة توازن."
     },
     {
       "id": "p2-f-meta",
@@ -1751,7 +1753,7 @@
       "files": [],
       "defect": "mkdocs.yml site_description→A1–B1 + تصحيح ادعاء 77 موضوعاً + نص ~200 سؤال",
       "owner_agent": "content-fixer",
-      "status": "pending",
+      "status": "verified",
       "verify_cmd": null
     },
     {

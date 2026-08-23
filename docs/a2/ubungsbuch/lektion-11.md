@@ -186,7 +186,89 @@ Ich habe gestern im Radio eine interessante Nachricht gehört. Die Nachricht sag
 
 ---
 
+## Übungen / تمارين تفاعلية
 
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "B", "A"]'>
+
+## التمرين 6: الجمل الثانوية مع "dass" و"ob" — اختر الأداة الصحيحة 🎯
+
+**اختر أداة الربط الصحيحة لإكمال الجملة الثانوية:**
+
+| # | الجملة | a) | b) | c) |
+|---|--------|----|----|----|
+| 1 | Ich denke, ______ der Film spannend ist. | dass | ob | wenn |
+| 2 | Ich weiß nicht, ______ er heute kommt. | dass | ob | denn |
+| 3 | Sie sagt, ______ sie morgen Zeit hat. | ob | wenn | dass |
+| 4 | Er fragt, ______ die Sendung interessant ist. | dass | ob | aber |
+| 5 | Wir hoffen, ______ das Wetter morgen schön wird. | dass | ob | deshalb |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | a) Ich denke, **dass** der Film spannend ist. |
+| 2 | b) Ich weiß nicht, **ob** er heute kommt. |
+| 3 | c) Sie sagt, **dass** sie morgen Zeit hat. |
+| 4 | b) Er fragt, **ob** die Sendung interessant ist. |
+| 5 | a) Wir hoffen, **dass** das Wetter morgen schön wird. |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Zeitung", "Sendung", "Bericht", "Internet", "Zuschauer"]'>
+
+## التمرين 7: املأ الفراغ بمفردات الإعلام 🖊️
+
+**أكمل الجمل بالكلمة المناسبة:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Meine Eltern lesen jeden Tag die ______. | ______________ |
+| 2 | Die ______ beginnt um 20 Uhr. | ______________ |
+| 3 | Der ______ über das Wetter ist sehr interessant. | ______________ |
+| 4 | Im ______ finde ich viele Informationen. | ______________ |
+| 5 | Viele ______ sehen die Show im Fernsehen. | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | Zeitung (الصحيفة) |
+| 2 | Sendung (البرنامج) |
+| 3 | Bericht (التقرير) |
+| 4 | Internet (الإنترنت) |
+| 5 | Zuschauer (المشاهدون) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "D", "A", "C", "E"]'>
+
+## التمرين 8: طابق كلمة الإعلام مع معناها 🔗
+
+**صل كل كلمة إعلامية بمعناها الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. die Zeitung | a. المشاهد | |
+| 2. der Radiosender | b. الصحيفة | |
+| 3. der Zuschauer | c. المجلة | |
+| 4. die Zeitschrift | d. محطة الراديو | |
+| 5. das Internet | e. الإنترنت | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | b (الصحيفة) |
+| 2 | d (محطة الراديو) |
+| 3 | a (المشاهد) |
+| 4 | c (المجلة) |
+| 5 | e (الإنترنت) |
 
 ---
 

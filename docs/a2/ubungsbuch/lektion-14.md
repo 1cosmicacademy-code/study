@@ -211,6 +211,90 @@ Ein idealer Mitbewohner sollte freundlich und sauber sein. Das Wichtigste ist, d
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "B", "D"]'>
+
+## التمرين 6: اختر الكلمة أو أداة الربط الصحيحة 🎯
+
+**اختر الخيار الصحيح (um...zu / damit ومفردات السكن المشترك):**
+
+| # | الجملة | a) | b) | c) | d) |
+|---|--------|----|----|----|----|
+| 1 | Ich lerne Deutsch, ______ in Deutschland zu studieren. | um | damit | weil | dass |
+| 2 | Ich putze die Küche, ______ meine Mitbewohner zufrieden sind. | um...zu | damit | ohne...zu | statt...zu |
+| 3 | Wir haben einen ______ für die ganze Wohnung. | Lärm | Ruhe | Putzplan | Nebenkosten |
+| 4 | Die ______ sind in der Miete nicht enthalten. | Hausarbeit | Nebenkosten | Mitbewohner | Zimmer |
+| 5 | Nach 22 Uhr ist ______ im Haus. | Lärm | Musik | Party | Ruhe |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | a) Ich lerne Deutsch, **um** in Deutschland **zu** studieren. (فاعل واحد: ich) |
+| 2 | b) Ich putze die Küche, **damit** meine Mitbewohner zufrieden sind. (فاعلان مختلفان: ich → die Mitbewohner) |
+| 3 | c) Wir haben einen **Putzplan** für die ganze Wohnung. |
+| 4 | b) Die **Nebenkosten** sind in der Miete nicht enthalten. |
+| 5 | d) Nach 22 Uhr ist **Ruhe** im Haus. |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["der Mitbewohner|Mitbewohner", "die Miete|Miete", "die Ruhe|Ruhe", "die Hausarbeit|Hausarbeit", "der Lärm|Lärm"]'>
+
+## التمرين 7: املأ الفراغ بمفردات السكن المشترك 🖊️
+
+**أكمل الجمل بالكلمة المناسبة (مع أداة التعريف):**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Der ______ hilft mir beim Putzen. | ______________ |
+| 2 | Die ______ ist 500 Euro pro Monat. | ______________ |
+| 3 | Am Abend mag ich die ______. | ______________ |
+| 4 | Jede Woche mache ich die ______. | ______________ |
+| 5 | Am Wochenende gibt es oft ______ in der WG. | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | der Mitbewohner |
+| 2 | die Miete |
+| 3 | die Ruhe |
+| 4 | die Hausarbeit |
+| 5 | der Lärm |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "D", "B", "E", "A"]'>
+
+## التمرين 8: طابق الكلمة الألمانية مع معناها 🔗
+
+**صل كل كلمة ألمانية بمعناها الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. der Mitbewohner | a. الضوضاء | |
+| 2. die Nebenkosten | b. جدول التنظيف | |
+| 3. der Putzplan | c. زميل السكن | |
+| 4. die Ruhe | d. النفقات الإضافية | |
+| 5. der Lärm | e. الهدوء | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | c (زميل السكن) |
+| 2 | d (النفقات الإضافية) |
+| 3 | b (جدول التنظيف) |
+| 4 | e (الهدوء) |
+| 5 | a (الضوضاء) |
+
 ---
 
 ## 📚 القواعد المرتبطة

@@ -163,6 +163,92 @@
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "B", "C", "D"]'>
+
+## Exercise 6: Präteritum — Choose the Correct Form 🎯
+
+**Choose the correct simple past form of sein or haben:**
+
+| # | Sentence | a) | b) | c) | d) |
+|---|----------|----|----|----|----|
+| 1 | Ich ______ gestern im Büro. | war | hatte | wart | waren |
+| 2 | Wir ______ letzte Woche sehr viel Arbeit. | warst | hatten | war | hattest |
+| 3 | Du ______ früher in Berlin, oder? | wart | warst | hast | bist |
+| 4 | Meine Kollegen ______ alle sehr nett. | war | hatten | waren | wart |
+| 5 | Das Gehalt ______ letztes Jahr höher. | hattet | hatten | wart | war |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | a) Ich **war** gestern im Büro. (I was at the office yesterday.) |
+| 2 | b) Wir **hatten** letzte Woche sehr viel Arbeit. (We had a lot of work last week.) |
+| 3 | b) Du **warst** früher in Berlin, oder? (You used to live in Berlin, right?) |
+| 4 | c) Meine Kollegen **waren** alle sehr nett. (My colleagues were all very nice.) |
+| 5 | d) Das Gehalt **war** letztes Jahr höher. (The salary was higher last year.) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["war", "waren", "war", "hatten", "warst"]'>
+
+## Exercise 7: Fill in sein or haben in the Präteritum 🖊️
+
+**Complete the sentences with the correct simple past form:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Früher ______ ich in einer kleinen Firma. | ______________ |
+| 2 | Meine Eltern ______ letztes Jahr in der Türkei. | ______________ |
+| 3 | Mein erster Arbeitstag ______ wirklich spannend. | ______________ |
+| 4 | Wir ______ zum Glück genug Zeit für das Projekt. | ______________ |
+| 5 | Wie lange ______ du arbeitslos? | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | war (Earlier I worked in a small company.) |
+| 2 | waren (My parents were in Turkey last year.) |
+| 3 | war (My first day at work was really exciting.) |
+| 4 | hatten (Luckily we had enough time for the project.) |
+| 5 | warst (How long were you unemployed?) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "D", "E", "A", "C"]'>
+
+## Exercise 8: Match Job Vocabulary to Meaning 🔗
+
+**Match each German job word to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. die Bewerbung | a. appointment | |
+| 2. das Gehalt | b. application | |
+| 3. die Abteilung | c. strength | |
+| 4. der Termin | d. salary | |
+| 5. die Stärke | e. department | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | b (application) |
+| 2 | d (salary) |
+| 3 | e (department) |
+| 4 | a (appointment) |
+| 5 | c (strength) |
+
+---
+
 ## Lesson Vocabulary 📖
 
 | Deutsch | English |

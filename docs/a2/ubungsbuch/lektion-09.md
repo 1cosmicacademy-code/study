@@ -211,6 +211,92 @@
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["C", "A", "B", "A", "B"]'>
+
+## التمرين 6: Komparativ — اختر الصيغة الصحيحة 🎯
+
+**اختر صيغة المقارنة (Komparativ) الصحيحة للصفة بين القوسين:**
+
+| # | الجملة | a) | b) | c) | d) |
+|---|--------|----|----|----|----|
+| 1 | Ein Auto ist ______ (schnell) als ein Fahrrad. | schnell | schnelle | schneller | am schnellsten |
+| 2 | Mein Bruder ist ______ (jung) als ich. | jünger | junger | jung | am jüngsten |
+| 3 | Der Winter ist ______ (kalt) als der Herbst. | kalter | kälter | kalt | am kältesten |
+| 4 | Der Löwe ist ______ (stark) als der Fuchs. | stärker | starke | stark | am stärksten |
+| 5 | Dieses Restaurant ist ______ (teuer) als das andere. | teuerer | teurer | das teuerste | am teuerste |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | c) Ein Auto ist **schneller** als ein Fahrrad. |
+| 2 | a) Mein Bruder ist **jünger** als ich. |
+| 3 | b) Der Winter ist **kälter** als der Herbst. |
+| 4 | a) Der Löwe ist **stärker** als der Fuchs. |
+| 5 | b) Dieses Restaurant ist **teurer** als das andere. |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["am schnellsten", "am wärmsten", "am besten", "am kältesten", "am höchsten"]'>
+
+## التمرين 7: Superlativ مع "am" — املأ الفراغ 🖊️
+
+**أكمل الجمل بصيغة Superlativ الصحيحة مع "am":**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Dieses Auto fährt ______ . (schnell) | ______________ |
+| 2 | Im Sommer ist es ______ . (warm) | ______________ |
+| 3 | Er singt ______ . (gut) | ______________ |
+| 4 | Im Januar ist es ______ . (kalt) | ______________ |
+| 5 | Der Mount Everest ist ______ . (hoch) | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | am schnellsten |
+| 2 | am wärmsten |
+| 3 | am besten |
+| 4 | am kältesten |
+| 5 | am höchsten |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "A", "D", "E", "C"]'>
+
+## التمرين 8: طابق الصفة مع معناها 🔗
+
+**صل كل صفة ألمانية بمعناها الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. langsam | a. بارد | |
+| 2. kalt | b. بطيء | |
+| 3. warm | c. ضعيف | |
+| 4. nah | d. دافئ | |
+| 5. schwach | e. قريب | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | b (بطيء) |
+| 2 | a (بارد) |
+| 3 | d (دافئ) |
+| 4 | e (قريب) |
+| 5 | c (ضعيف) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

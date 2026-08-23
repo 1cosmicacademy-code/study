@@ -149,6 +149,92 @@
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "D", "A", "C", "D"]'>
+
+## Exercise 6: sollen — Choose the Correct Form 🎯
+
+**Choose the correct present tense form of "sollen":**
+
+| # | Sentence | a) | b) | c) | d) |
+|---|----------|----|----|----|----|
+| 1 | Du ______ die Schutzbrille anziehen. | soll | sollst | sollt | sollen |
+| 2 | Wir ______ den Notausgang kennen. | sollst | soll | sollt | sollen |
+| 3 | Ihr ______ die Vorschriften lesen. | sollt | sollst | sollen | soll |
+| 4 | Ich ______ jeden Tag einen Helm tragen. | sollst | sollt | soll | sollen |
+| 5 | Die Arbeiter ______ vorsichtig sein. | soll | sollt | sollst | sollen |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | b) Du **sollst** die Schutzbrille anziehen. (You must put on the safety goggles.) |
+| 2 | d) Wir **sollen** den Notausgang kennen. (We must know the emergency exit.) |
+| 3 | a) Ihr **sollt** die Vorschriften lesen. (You must read the regulations.) |
+| 4 | c) Ich **soll** jeden Tag einen Helm tragen. (I must wear a helmet every day.) |
+| 5 | d) Die Arbeiter **sollen** vorsichtig sein. (The workers must be careful.) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Helm", "Feueralarm", "Notausgang", "Feuerlöscher", "Verletzung"]'>
+
+## Exercise 7: Fill in the Safety Vocabulary 🖊️
+
+**Complete the sentences with the correct word:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Auf der Baustelle muss man einen ______ tragen. | ______________ |
+| 2 | Im Brandfall drückt man sofort auf den ______. | ______________ |
+| 3 | Im Notfall geht man schnell zum ______. | ______________ |
+| 4 | Der Techniker löscht das kleine Feuer mit dem ______. | ______________ |
+| 5 | Nach dem Unfall hatte der Arbeiter eine schwere ______. | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | der Helm (helmet) |
+| 2 | der Feueralarm (fire alarm) |
+| 3 | der Notausgang (emergency exit) |
+| 4 | der Feuerlöscher (fire extinguisher) |
+| 5 | die Verletzung (injury) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "C", "D", "A", "E"]'>
+
+## Exercise 8: Match Safety Word to Meaning 🔗
+
+**Match each German safety word to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. die Schutzbrille | a. injury | |
+| 2. der Feuerlöscher | b. safety goggles | |
+| 3. die Warnweste | c. fire extinguisher | |
+| 4. die Verletzung | d. safety vest / reflective vest | |
+| 5. die Vorschrift | e. regulation / instruction | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | b (safety goggles) |
+| 2 | c (fire extinguisher) |
+| 3 | d (safety vest / reflective vest) |
+| 4 | a (injury) |
+| 5 | e (regulation / instruction) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">
