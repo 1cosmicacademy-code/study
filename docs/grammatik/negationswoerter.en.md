@@ -12,7 +12,7 @@ An instructional video explaining this grammar topic with practical examples.
 
 ## 🎯 Lesson Goals
 
-- Identify the three main negation words used at A2 level.
+- Identify the three main negation words used at B1 level.
 - Understand how to place them correctly in a sentence.
 - Recognize the difference between negating a person, a thing, or an action.
 - Use them in everyday contexts.

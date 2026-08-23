@@ -1,6 +1,10 @@
 # 📕 Lektion 18: Zusammenarbeit — التعاون
 
 ## 🎬 فيديو الدرس
+
+<div class="video-container" data-video-id="EFFL3WFP8MM"></div>
+
+<!-- video-curator-rationale: شرح عربي مطابق تماماً لموضوع الدرس Partizipien als Adjektive بمستوى B1 (12:28، 13.6 ألف مشاهدة) -->
 ---
 
 ## 1. 🎯 المفردات الجديدة
@@ -52,6 +56,60 @@ Das wichtigste bei der Zusammenarbeit ist, dass man zuhört und die Meinung der 
 
 **ملاحظة:** Partizipialattribute تحل محل جملة فرعية:
 - Der von uns entwickelte Plan = Der Plan, den wir entwickelt haben
+
+### Doppelkonjunktion "zwar ... aber" (الرابط المزدوج للمقابلة)
+
+الرابط البسيط `aber` يقابل شيئين فقط، أما الرابط المزدوج `zwar ... aber` فيعترف أولاً بجزء من الحقيقة ثم يقابله بما يخالفه:
+
+| التركيب | المعنى | مثال |
+|---------|--------|------|
+| Hauptsatz, **aber** + Hauptsatz | لكن… | Er ist jung, **aber** erfahren. |
+| **Zwar** ..., **aber** ... | صحيح أن… لكن… | Er ist **zwar** jung, **aber** unerfahren. |
+
+**أمثلة من سياق التعاون:**
+- Das Projekt war **zwar** schwierig, **aber** das Team hat es geschafft. (صحيح أن المشروع كان صعباً، لكن الفريق أنجحه)
+- **Zwar** arbeitet jedes Mitglied allein, **aber** sie treffen sich jeden Freitag. (صحيح أن كل عضو يعمل بمفرده، لكنهم يلتقون كل جمعة)
+- Man muss **zwar** Kompromisse eingehen, **aber** am Ende ist das Ergebnis besser. (صحيح أنه يجب الدخول في تسويات، لكن النتيجة تصبح أفضل في النهاية)
+
+**💡 ملاحظة ذهبية:** `zwar` لا تأتي أبداً وحدها — تحتاج شريكها `aber` دائماً. وإذا بدأت الجملة بكلمة `zwar` (المركز الأول) جاء الفعل المصروف بعدها مباشرة: **Zwar** war es anfangs schwer, ...
+
+📖 راجع الصفحة الكاملة: [adversative Konnektoren](/grammatik/adversative-konnektoren/)
+
+### Infinitivsätze mit "ohne ... zu" (جمل "دون أن")
+
+نستخدم `ohne ... zu` حين يحدث فعلٌ دون أن يقع الفعل المتوقَّع معه:
+
+| التركيب | المعنى | مثال |
+|---------|--------|------|
+| Hauptsatz, ohne + **zu** + Infinitiv | دون أن… | Er verlässt das Meeting, **ohne sich zu verabschieden**. |
+| **Ohne** + **zu** + Infinitiv, Hauptsatz | دون أن… | **Ohne den Fehler zuzugeben**, wird es schwer, im Team zu arbeiten. |
+
+**أمثلة:**
+- Sie hat die Aufgabe übernommen, **ohne lange nachzudenken**. (قبلت المهمة دون تفكير طويل)
+- Man erreicht kein gutes Ergebnis, **ohne zusammenzuarbeiten**. (لا تصل إلى نتيجة جيدة دون تعاون)
+
+**ملاحظة:** مع الأفعال المنفصلة توضع `zu` بين البادئة والفعل: zusammenarbeiten → ohne zusammen**zu**arbeiten.
+
+**💡 ملاحظة ذهبية:** إذا اختلفت الفاعل بين الجملتين لا نستخدم `ohne ... zu` بل `ohne dass`: Er ging, **ohne dass** jemand ihn bemerkte. (ذهب دون أن ينتبه إليه أحد)
+
+📖 راجع الصفحة الكاملة: [Infinitiv ohne zu](/grammatik/infinitiv-ohne-zu/)
+
+### Komposita mit Fugen-s (المركبات بحرف الوصل ‑s)
+
+عند تركيب اسمين قد يظهر بينهما حرف وصل، وأشهرها ‑s. لاحظ كيف تتكوّن كلمات مهمة من عالم العمل:
+
+| الكلمة المركبة | التكوين | المعنى |
+|----------------|---------|--------|
+| der Lebenslauf | das Leben + s + der Lauf | السيرة الذاتية |
+| der Arbeitsplatz | die Arbeit + s + der Platz | مكان العمل |
+| die Arbeitsgruppe | die Arbeit + s + die Gruppe | فريق العمل |
+| der Verantwortungsbereich | die Verantwortung + s + der Bereich | مجال المسؤولية |
+
+**أمثلة:**
+- Im **Lebenslauf** beschreibt man seine Erfahrungen. (في السيرة الذاتية يصف الإنسان خبراته)
+- Jedes Mitglied hat seinen eigenen **Verantwortungsbereich**. (لكل عضو مجال مسؤوليته الخاص)
+
+**💡 ملاحظة ذهبية:** ليست هناك قاعدة مطلقة لحرف الوصل — بعض المركبات تأتي بلا وصلة إطلاقاً: das **Teammitglied**, die **Zusammenarbeit**. لذلك تُحفظ الكلمة المركبة كوحدة واحدة كما هي.
 
 ## 4. 🏋️ تمارين تفاعلية
 

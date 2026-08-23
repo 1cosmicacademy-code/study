@@ -377,6 +377,67 @@ Fill in the blanks with the correct words: (Formular — Termin — Anliegen —
 
 ---
 
+## 6. 🙏 Polite Requests: Könnten / Würden Sie …? (Höfliche Bitten)
+
+In this lesson you learned **Können Sie mir helfen?** — but at government offices a more elevated, more polite form is preferred: **Könnten Sie …?** and **Würden Sie …?** Same meaning, but with an extra layer of courtesy:
+
+| Form | Pronunciation | Meaning |
+|------|---------------|---------|
+| **Könnten Sie …?** | **KÖN-ten zee** | Could you ...? (polite) |
+| **Würden Sie …?** | **VÜR-den zee** | Would you ...? (very polite) |
+
+### Examples at the counter
+
+| German | English |
+|--------|---------|
+| **Könnten Sie mir bitte helfen?** | Could you help me, please? |
+| **Könnten Sie das bitte wiederholen?** | Could you repeat that, please? |
+| **Könnten Sie langsamer sprechen?** | Could you speak more slowly? |
+| **Würden Sie bitte hier unterschreiben?** | Would you please sign here? |
+| **Würden Sie mir Ihren Ausweis zeigen?** | Would you show me your ID card? |
+
+> 💡 **Golden note:** **Können Sie…?** is perfectly correct, but **Könnten Sie…?** makes your request sound finer — use it with officials and strangers, and you'll notice the answers become friendlier!
+>
+> 📘 **Detailed explanation:** [Modal Verbs](/grammatik/modalverben/)
+
+---
+
+## 7. 📅 Ordinal Numbers and Dates (Ordinalzahlen und Datum)
+
+At the office you constantly deal with appointments and dates: "on which day?" — the answer needs ordinal numbers (first, second, third...):
+
+### How are they formed?
+
+| Range | Rule | Examples |
+|-------|------|----------|
+| 1 to 19 | number + **te** | viert → **vierte**, neunt → **neunte** |
+| 20 and above | number + **ste** | zwanzig → **zwanzigste**, dreißig → **dreißigste** |
+
+⚠️ The first three are irregular and must be memorized as they are:
+
+| Number | Ordinal | Pronunciation |
+|:------:|---------|---------------|
+| 1. | **der erste** | **deer AIRS-tuh** |
+| 2. | **der zweite** | **deer TSVY-tuh** |
+| 3. | **der dritte** | **deer DRIT-tuh** |
+| 4. | **der vierte** | **deer FEER-tuh** |
+| 7. | **der siebte** | **deer ZEEP-tuh** |
+
+### Dates in your appointment
+
+| German | English |
+|--------|---------|
+| **Der wievielte ist heute?** | What's the date today? (Which day of the month is it?) |
+| **Heute ist der 3. Oktober.** (der dritte) | Today is the third of October. |
+| **Ich habe am 15. Mai einen Termin.** | I have an appointment on May fifteenth. |
+| **Das Amt ist am 3. Oktober geschlossen.** | The office is closed on October third. |
+
+> 💡 **Golden note:** Dates are written with a dot after the number (**3. Oktober**) and read as an ordinal adjective: der **dritte** Oktober. With dates we use the preposition **am**: am ersten Mai, am zwanzigsten Juni.
+>
+> 📘 **Detailed explanation:** [Ordinal Numbers](/grammatik/ordinalzahlen/)
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

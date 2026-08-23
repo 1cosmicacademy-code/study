@@ -319,6 +319,70 @@ We need the verb **haben** (to have) to talk about appointments:
 
 ---
 
+## ➕ Additional Grammar
+
+Official grammar points from this unit that were not covered in detail above — here is a quick summary.
+
+### 🔹 The modal verb müssen
+
+**müssen** = must / to have to. Like können: the infinitive goes **to the end of the sentence**:
+
+| Pronoun | müssen | Example |
+|---------|--------|---------|
+| ich | **muss** | Ich muss am Montag arbeiten. |
+| du | **musst** | Du musst zum Arzt gehen. |
+| er/sie/es | **muss** | Er muss um 9 Uhr kommen. |
+| wir | **müssen** | Wir müssen lernen. |
+| ihr | **müsst** | Ihr müsst pünktlich sein. |
+| sie/Sie | **müssen** | Sie müssen warten. |
+
+Questions with it:
+
+| Question | Answer |
+|----------|--------|
+| Muss ich um 9 Uhr kommen? | Ja, du musst. / Nein, du musst nicht. |
+| Was musst du morgen machen? | Ich muss arbeiten. |
+
+> 💡 **Golden tip:** Like können — only du changes (musst), and ich and er/sie/es are all **muss**. And the infinitive always goes at the end of the sentence.
+
+### 🔹 Temporal prepositions ab • bis • zwischen • zu
+
+| Preposition | Meaning | Example | Translation |
+|-------------|---------|---------|-------------|
+| **ab** | starting from | **ab** Montag | from Monday on |
+| **bis** | until | **bis** Freitag | until Friday |
+| **zwischen** | between (two times) | **zwischen** 10 und 12 Uhr | between 10 and 12 o'clock |
+| **zu + dem = zum** | to | Ich gehe **zum** Arzt. | I'm going to the doctor. |
+| **zu + der = zur** | to | Kommst du **zur** Party? | Are you coming to the party? |
+
+In one sentence:
+
+> **Ich habe von Montag bis Freitag Zeit, aber zwischen 12 und 14 Uhr nicht.** — I have time from Monday to Friday, but not between 12 and 2 pm.
+
+> ⚠️ **Note:** **ab** marks the starting point, and **bis** marks the end: ab 8 Uhr bis 17 Uhr = from 8 am until 5 pm. And zum/zur are contractions of zu + dem/der.
+
+### 🔹 Personal pronouns in the accusative (Personalpronomen im Akkusativ)
+
+When a personal pronoun is a direct object, its form changes:
+
+| Subject (Nominativ) | Direct object (Akkusativ) | Example |
+|---------------------|---------------------------|---------|
+| ich | **mich** | Siehst du **mich**? |
+| du | **dich** | Ich frage **dich** später. |
+| er | **ihn** | Ich treffe **ihn** um 12 Uhr. |
+| sie (singular) | **sie** | Ich sehe **sie** am Montag. |
+| es | **es** | Ich kaufe **es** morgen. |
+| wir | **uns** | Sie besucht **uns** morgen. |
+| ihr | **euch** | Wir treffen **euch** im Café. |
+| sie (plural) | **sie** | Ich lade **sie** ein. |
+| Sie (polite) | **Sie** | Ich frage **Sie** dann. |
+
+> 💡 **Golden tip:** Only masculine singular clearly changes: er → **ihn**. The rest either don't change or resemble their original form.
+
+🔗 **Related links:** [🎯 Accusative](/grammatik/akkusativ/) • [👤 Personal Pronouns](/grammatik/personalpronomen-akk-dat/)
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

@@ -304,6 +304,32 @@ This is a conversation between **Leila** and **Karim** getting to know each othe
 
 ---
 
+## 5. 🔗 Giving Reasons with denn (Sätze mit denn)
+
+In a job interview — or between friends — you often need to explain **why** you do something: I'm learning German **because** I need a job. To connect the reason and the result we use the connector **denn** (because):
+
+| German | Pronunciation | English |
+|--------|---------------|---------|
+| **Ich lerne Deutsch, denn ich brauche einen Job.** | **ikh LER-ne doych, den ikh BROW-khuh EYE-nen job** | I'm learning German, **because** I need a job. |
+| **Karim arbeitet viel, denn er verdient gut.** | **kah-REEM AR-bite feel, den air fer-DEE-nen goot** | Karim works a lot, **because** he earns well. |
+| **Ich bleibe heute zu Hause, denn ich bin müde.** | **ikh BLY-buh HOY-tuh tsoo HOW-zuh, den ikh bin MÜ-duh** | I'm staying home today, **because** I'm tired. |
+| **Leila hilft Menschen, denn sie ist Ärztin.** | **LY-lah HELPT men-shen, den zee ist ER-tsin** | Leila helps people, **because** she's a doctor. |
+| **Wir lernen zusammen, denn die Prüfung kommt.** | **veer LER-nen tsoo-ZAH-men, den dee PRÜ-fong komt** | We're studying together, **because** the exam is coming. |
+
+### How is the sentence built?
+
+| Part | Example |
+|------|---------|
+| First clause (the result) | **Ich lerne Deutsch** |
+| Comma + **denn** | **, denn** |
+| Second complete clause (the reason) | **ich brauche einen Job** |
+
+> 💡 **Golden note:** After **denn** comes a complete clause with its normal word order — the verb stays in its second position: ..., denn **ich brauche** einen Job (not: denn ich einen Job brauche). A comma before **denn** is always recommended.
+>
+> 📘 **Detailed explanation:** [Connecting Main Clauses](/grammatik/hauptsaetze-verbinden/)
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

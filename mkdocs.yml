@@ -146,6 +146,38 @@ plugins:
             Lektion 18 - Zusammenarbeit: الدرس 18 - التعاون
             Lektion 19 - Ämter und Behörden: الدرس 19 - المكاتب الحكومية
             Lektion 20 - Veränderungen: الدرس 20 - التغييرات
+            ## Magazin
+            Magazin: المجلة
+            Magazin 1 - Hallo, München!: المجلة 1 - أهلاً يا ميونخ!
+            Magazin 2 - Familie Schneider in Hamburg: المجلة 2 - عائلة شنايدر في هامبورغ
+            Magazin 3 - Lenas Party: المجلة 3 - حفلة لينا
+            Magazin 4 - Ein Tag mit Sami: المجلة 4 - يوم مع سامي
+            Magazin 5 - Mit dem Zug nach Heidelberg: المجلة 5 - بالقطار إلى هايدلبرغ
+            Magazin 6 - Lenas Einkaufstag: المجلة 6 - يوم تسوق لينا
+            Magazin 7 - Omar beim Arzt: المجلة 7 - عمر عند الطبيب
+            Magazin 8 - Mit dem Zug nach Berlin: المجلة 8 - رحلة بالقطار إلى برلين
+            Magazin 9 - Karims erster Arbeitstag: المجلة 9 - أول يوم عمل لكريم
+            Magazin 10 - Weihnachten bei Familie Schneider: المجلة 10 - عيد الميلاد عند عائلة شنايدر
+            Magazin 1 - Die erste Wohnung: المجلة 1 - الشقة الأولى
+            Magazin 2 - Der erste Arbeitstag: المجلة 2 - أول يوم عمل
+            Magazin 3 - Unterwegs zur Arbeit: المجلة 3 - في الطريق إلى العمل
+            Magazin 4 - Gesund durch den Winter: المجلة 4 - بصحة طوال الشتاء
+            Magazin 5 - Sicherheit zuerst: المجلة 5 - السلامة أولاً
+            Magazin 6 - Das Klassen-Podcast: المجلة 6 - بودكاست الصف
+            Magazin 7 - Von der Idee zum kleinen Projekt: المجلة 7 - من الفكرة إلى المشروع الصغير
+            Magazin 8 - Mit dem Auto zum See: المجلة 8 - إلى البحيرة بالسيارة
+            Magazin 9 - Klug einkaufen, mehr sparen: المجلة 9 - تسوّق بذكاء، وفّر أكثر
+            Magazin 10 - Alte Fotos, neue Träume: المجلة 10 - صور قديمة وأحلام جديدة
+            Magazin 1 - Die Freundin aus dem dritten Stock: المجلة 1 - الصديقة من الطابق الثالث
+            Magazin 2 - Zweite Hand statt neu: المجلة 2 - مستعملٌ بدلاً من الجديد
+            Magazin 3 - Vom ersten Gehalt bis zur Rente: المجلة 3 - من أول راتب إلى المعاش
+            Magazin 4 - Zwei Stunden, die beiden helfen: المجلة 4 - ساعتان تنفعان الطرفين
+            Magazin 5 - Eine Nachricht, die Mut macht: المجلة 5 - خبرٌ يزرع الشجاعة
+            Magazin 6 - Vom Vokabelheft zum ersten Job: المجلة 6 - من دفتر المفردات إلى أول وظيفة
+            Magazin 7 - Mein Opa entdeckt das Internet: المجلة 7 - جدّي يكتشف الإنترنت
+            Magazin 8 - Ein neuer Schlüssel, dreihundert Kilometer weit: المجلة 8 - مفتاح جديد على بعد ثلاثمئة كيلومتر
+            Magazin 9 - Wie unser Viertel sich selbst half: المجلة 9 - حين يقرّر الحيّ بنفسه
+            Magazin 10 - Ein Formular, das alles verändert: المجلة 10 - ورقة تُغيّر حياة
         - locale: en
           name: English
           build: true
@@ -157,6 +189,7 @@ plugins:
             Coursebook Overview: Coursebook Overview
             Exercise Book: Exercise Book
             Exercise Book Overview: Exercise Book Overview
+            Magazin: Magazine
             Level A2: Level A2
             A2 Overview: A2 Overview
             📘 Grammar: 📘 Grammar
@@ -270,6 +303,17 @@ nav:
       - 'Lektion 18 - Beim Amt': a1/ubungsbuch/lektion-18.md
       - 'Lektion 19 - Reisen in Deutschland': a1/ubungsbuch/lektion-19.md
       - 'Lektion 20 - Feste und Feiern': a1/ubungsbuch/lektion-20.md
+    - Magazin:
+      - 'Magazin 1 - Hallo, München!': a1/magazin/magazin-01.md
+      - 'Magazin 2 - Familie Schneider in Hamburg': a1/magazin/magazin-02.md
+      - 'Magazin 3 - Lenas Party': a1/magazin/magazin-03.md
+      - 'Magazin 4 - Ein Tag mit Sami': a1/magazin/magazin-04.md
+      - 'Magazin 5 - Mit dem Zug nach Heidelberg': a1/magazin/magazin-05.md
+      - 'Magazin 6 - Lenas Einkaufstag': a1/magazin/magazin-06.md
+      - 'Magazin 7 - Omar beim Arzt': a1/magazin/magazin-07.md
+      - 'Magazin 8 - Mit dem Zug nach Berlin': a1/magazin/magazin-08.md
+      - 'Magazin 9 - Karims erster Arbeitstag': a1/magazin/magazin-09.md
+      - 'Magazin 10 - Weihnachten bei Familie Schneider': a1/magazin/magazin-10.md
   - Level A2:
     - A2 Overview: a2/index.md
     - Coursebook:
@@ -316,6 +360,17 @@ nav:
       - 'Lektion 18 - Alles über Geld': a2/ubungsbuch/lektion-18.md
       - 'Lektion 19 - Unterwegs': a2/ubungsbuch/lektion-19.md
       - 'Lektion 20 - Erinnerungen und Wünsche': a2/ubungsbuch/lektion-20.md
+    - Magazin:
+      - 'Magazin 1 - Die erste Wohnung': a2/magazin/magazin-01.md
+      - 'Magazin 2 - Der erste Arbeitstag': a2/magazin/magazin-02.md
+      - 'Magazin 3 - Unterwegs zur Arbeit': a2/magazin/magazin-03.md
+      - 'Magazin 4 - Gesund durch den Winter': a2/magazin/magazin-04.md
+      - 'Magazin 5 - Sicherheit zuerst': a2/magazin/magazin-05.md
+      - 'Magazin 6 - Das Klassen-Podcast': a2/magazin/magazin-06.md
+      - 'Magazin 7 - Von der Idee zum kleinen Projekt': a2/magazin/magazin-07.md
+      - 'Magazin 8 - Mit dem Auto zum See': a2/magazin/magazin-08.md
+      - 'Magazin 9 - Klug einkaufen, mehr sparen': a2/magazin/magazin-09.md
+      - 'Magazin 10 - Alte Fotos, neue Träume': a2/magazin/magazin-10.md
   - Level B1:
     - B1 Overview: b1/index.md
     - Coursebook:
@@ -362,6 +417,17 @@ nav:
       - 'Lektion 18 - Zusammenarbeit': b1/ubungsbuch/lektion-18.md
       - 'Lektion 19 - Ämter und Behörden': b1/ubungsbuch/lektion-19.md
       - 'Lektion 20 - Veränderungen': b1/ubungsbuch/lektion-20.md
+    - Magazin:
+      - 'Magazin 1 - Die Freundin aus dem dritten Stock': b1/magazin/magazin-01.md
+      - 'Magazin 2 - Zweite Hand statt neu': b1/magazin/magazin-02.md
+      - 'Magazin 3 - Vom ersten Gehalt bis zur Rente': b1/magazin/magazin-03.md
+      - 'Magazin 4 - Zwei Stunden, die beiden helfen': b1/magazin/magazin-04.md
+      - 'Magazin 5 - Eine Nachricht, die Mut macht': b1/magazin/magazin-05.md
+      - 'Magazin 6 - Vom Vokabelheft zum ersten Job': b1/magazin/magazin-06.md
+      - 'Magazin 7 - Mein Opa entdeckt das Internet': b1/magazin/magazin-07.md
+      - 'Magazin 8 - Ein neuer Schlüssel, dreihundert Kilometer weit': b1/magazin/magazin-08.md
+      - 'Magazin 9 - Wie unser Viertel sich selbst half': b1/magazin/magazin-09.md
+      - 'Magazin 10 - Ein Formular, das alles verändert': b1/magazin/magazin-10.md
   - 📘 Grammar:
     - 📖 Grammar Overview: grammatik/index.md
     - '1. Verben 1 — الأفعال 1':
@@ -428,6 +494,9 @@ nav:
       - Finalsätze: grammatik/finalsaetze.md
       - Doppelkonnektoren: grammatik/doppelkonnektoren.md
       - Plusquamperfekt: grammatik/plusquamperfekt.md
+      - 'Adversative Konnektoren': grammatik/adversative-konnektoren.md
+      - 'Konsekutivsätze': grammatik/konsekutivsaetze.md
+      - 'Relativsätze mit Präpositionen': grammatik/relativsaetze-mit-praepositionen.md
     - '10. Nomen 2 — الأسماء 2':
       - 'Adjektive als Nomen': grammatik/adjektive-als-nomen.md
       - n-Deklination: grammatik/n-deklination.md
@@ -437,11 +506,13 @@ nav:
       - 'Infinitiv mit zu': grammatik/infinitiv-mit-zu.md
       - 'Infinitiv ohne zu': grammatik/infinitiv-ohne-zu.md
       - 'Konjunktiv 2': grammatik/konjunktiv-2.md
+      - 'Konjunktiv 1': grammatik/konjunktiv-1.md
       - 'Funktionen von werden': grammatik/funktionen-von-werden.md
       - 'Das Verb lassen': grammatik/das-verb-lassen.md
       - 'Positions- & Direktionsverben': grammatik/positions-direktionsverben.md
       - Passiv: grammatik/passiv.md
       - 'Passiv (Vergangenheit)': grammatik/passiv-vergangenheit.md
+      - 'Passiversatzformen': grammatik/passiv-ersatzformen.md
     - '12. Präpositionen 2 — حروف الجر 2':
       - 'Präpositionen mit Genitiv': grammatik/praepositionen-genitiv.md
       - 'Temporale Präpositionen (2)': grammatik/temporale-praepositionen-2.md

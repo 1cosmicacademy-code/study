@@ -2,6 +2,10 @@
 
 ## 🎬 فيديو الدرس
 
+<div class="video-container" data-video-id="xkx9d-IZaZw"></div>
+
+<!-- video-curator-rationale: أعلى Score بين المرشحين العرب المجتازين للبوابات (115,534 = 89,794 × (1+0.3×3003/3143)) — استخدام bevor في الجملة بالعربية، سلسلة A2.2 مسماة، 11:05 دقائق، قابل للتضمين. درس Mira B1 عن nachdem أعلى مستوى مطابقة لكنه 16:00 تجاوز بوابة المدة -->
+
 ---
 
 ## 1. 🎯 المفردات الجديدة
@@ -17,7 +21,7 @@
 | die Kaution | [kaʊˈtsi̯oːn] | التأمين / الكفالة |
 | umziehen | [ˈʊmˌtsiːən] | ينتقل (من شقة لشقة) |
 | der Mietvertrag | [ˈmiːt.fɛɐ̯tʁaːk] | عقد الإيجار |
-| die Küchenzeile | [ˈkyːçn̩t͡saɪlə] | مطبخ صغير (مجهّز) |
+| die Küchenzeile | [ˈkyːçn̩t͡saɪlə] | صف المطبخ (وحدة مطبخ مجهّزة) |
 | dieWaschmaschine | [ˈvaʃmaʃiːnə] | غسالة الملابس |
 | der Balkon | [balˈkoːن] | الشرفة |
 | der Keller | [ˈkɛlɐ] | القبو / الطابق السفلي |
@@ -154,6 +158,64 @@ Wir haben den Mietvertrag unterschrieben und ziehen nächsten Monat ein. Ich fre
 
 ---
 
+## 📝 قواعد إضافية: جمل الوصول mit wo و was، وتصريف الأسماء الضعيفة، و falls
+
+### 1) جمل الوصول mit wo و was (Relativsätze mit wo und was)
+
+بعد أسماء الأماكن يمكن استخدام **wo** كضمير وصول بدل حرف الجر + الضمير، وبعد الضمائر اللامحدودة (**alles**, **etwas**, **nichts**, **vieles**) نستخدم **was** دائماً:
+
+| Deutsch | المعنى |
+|---------|--------|
+| Berlin ist die Stadt, **wo** ich aufgewachsen bin. | برلين هي المدينة التي كبرت فيها. |
+| Wir suchen eine Wohnung, **wo** es einen Balkon gibt. | نبحث عن شقة يوجد فيها شرفة. |
+| Alles, **was** im Mietvertrag steht, sollten wir genau lesen. | كل ما هو مكتوب في عقد الإيجار يجب أن نقرأه بدقة. |
+| Es gibt nichts, **was** mich an dieser Wohnung stört. | لا يوجد شيء يزعجني في هذه الشقة. |
+
+> 💡 **نصيحة:** الصيغة الرسمية البديلة لـ wo هي حرف الجر + ضمير الوصول: *die Stadt, **in der** ich wohne* — وكلاهما صحيح.
+
+🔗 **للمزيد:** [/grammatik/relativsatze/](/grammatik/relativsatze/)
+
+### 2) تصريف الأسماء الضعيفة (N-Deklination)
+
+مجموعة من الأسماء المذكرة — معظمها للأشخاص وتنتهي بـ ‑e، ومنها **der Mieter** في درسنا — تضيف **(n)** في كل الحالات ما عدا Nominativ المفرد:
+
+| الحالة | المفرد | الجمع |
+|--------|--------|-------|
+| Nominativ | der Mieter | die Mieter(n) |
+| Akkusativ | den Mieter(n) | die Mieter(n) |
+| Dativ | dem Mieter(n) | den Mietern |
+| Genitiv | des Mieters(n) | der Mieter(n) |
+
+من أشهر أعضاء هذه المجموعة: der Mieter(n), der Vermieter(n), der Nachbar(n), der Kollege(n), der Kunde(n), der Junge(n), der Herr(n), der Student(en), der Name(n).
+
+**أمثلة في سياق السكن:**
+
+| Deutsch | المعنى |
+|---------|--------|
+| Der **Vermieter** zeigt dem **Mieter** die Küche. | يُري المالك المستأجر المطبخ. |
+| Ich komme gut mit unseren **Nachbarn** aus. | أتعامل بشكل جيد مع جيراننا. |
+| Kennst du den **Herrn** vom Wohnungsamt? | هل تعرف السيدَ من دائرة السكن؟ |
+
+> ⚠️ **مهم:** ❌ ~~Ich sehe den Nachbar~~ — ✅ Ich sehe den **Nachbarn**. القوس (n) يعني أن الـ n اختيارية الكتابة عند بعض هذه الأسماء؛ والأهم حفظ الأمثلة المتواترة: *den Nachbarn*, *dem Herrn*, *den Studenten*.
+
+🔗 **للمزيد:** [/grammatik/n-deklination/](/grammatik/n-deklination/)
+
+### 3) جمل الشرط mit falls (في حال)
+
+تفتح **falls** جملة ثانوية شرطية بمعنى «في حال / إذا صحّ ذلك» — وهي أدق من **wenn**: تتحدث عن احتمال غير مؤكد الحدوث:
+
+| Deutsch | المعنى |
+|---------|--------|
+| **Falls** die Wohnung schon vergeben ist, suchen wir weiter. | في حال كانت الشقة مؤجَّرة بالفعل سنواصل البحث. |
+| Ruf mich an, **falls** du Fragen zum Mietvertrag hast. | اتصل بي في حال كان لديك أي سؤال عن عقد الإيجار. |
+| **Falls** die Kaution zu hoch ist, bitten wir die Eltern um Hilfe. | في حال كان التأمين مرتفعاً جداً نطلب المساعدة من الأهل. |
+
+> 💡 **نصيحة:** الفعل يقف في آخر الجملة الثانوية تماماً كما في wenn — والفرق فقط أن falls تُعبّر عن احتمال بعيد أو غير متوقع.
+
+🔗 **للمزيد:** [/grammatik/konditionalsaetze/](/grammatik/konditionalsaetze/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">
@@ -162,7 +224,7 @@ Wir haben den Mietvertrag unterschrieben und ziehen nächsten Monat ein. Ich fre
 
 <a href="/grammatik/nebensatze/" class="grammar-btn">🇩🇪 🔤 الجمل الثانوية (Nebensätze)</a>
 
-<a href="/grammatik/konjunktionen/" class="grammar-btn">🇩🇪 🔤 أدوات الربط (Konjunktionen)</a>
+<a href="/grammatik/hauptsaetze-verbinden/" class="grammar-btn">🇩🇪 🔤 أدوات الربط (Konjunktionen)</a>
 
 <a href="../" class="back-btn">🔙 العودة إلى B1</a>
 

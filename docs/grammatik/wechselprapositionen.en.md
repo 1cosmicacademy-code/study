@@ -101,8 +101,6 @@ When a preposition comes with **der / das**, they often merge:
 
 ✏️ **Choose the correct option:**
 
-✏️ **Choose the correct option:**
-
 <div class="exercise" markdown="1" data-answers='["auf","auf","unter","in","an"]'>
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -112,8 +110,6 @@ When a preposition comes with **der / das**, they often merge:
 | 4 | Ich gehe ___ (in / auf) die Schule. | |
 | 5 | Das Bild hängt ___ (an / auf) der Wand. | |
 </div>
-✏️ **Complete the blank:** Write the full answer in the field.
-
 ✏️ **Complete the blank:** Write the full answer in the field.
 
 <div class="exercise" markdown="1" data-answers='["im","in den","unter dem","über das","neben der"]'>
@@ -127,8 +123,6 @@ When a preposition comes with **der / das**, they often merge:
 </div>
 ✏️ **Rearrange the words to form a correct sentence:**
 
-✏️ **Rearrange the words to form a correct sentence:**
-
 <div class="exercise" markdown="1" data-answers='["auf...den...Tisch","unter...das...Bett","hinter...die...Tür","neben...die...Mutter","unter...das...Sofa"]'>
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -140,8 +134,6 @@ When a preposition comes with **der / das**, they often merge:
 </div>
 ✏️ **Rearrange the words to form a correct sentence:**
 
-✏️ **Rearrange the words to form a correct sentence:**
-
 <div class="exercise" markdown="1" data-answers='["im","ans","ins","beim","am"]'>
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -151,8 +143,6 @@ When a preposition comes with **der / das**, they often merge:
 | 4 | bei + dem → ___ | |
 | 5 | an + dem → ___ | |
 </div>
-✏️ **Rearrange the words to form a correct sentence:**
-
 ✏️ **Rearrange the words to form a correct sentence:**
 
 <div class="exercise" markdown="1" data-answers='["Wo","Wohin","Wo","Wohin","Wo"]'>

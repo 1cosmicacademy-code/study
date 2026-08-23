@@ -232,16 +232,17 @@ TE — KA — MO — LO
 
 ## 6. 📝 تمارين
 
-✏️ **ترجم الجملة إلى الألمانية:**
+✏️ **أكمل الفعل الناقص:** اكتب كلمة واحدة فقط في كل خانة.
 
-<div class="exercise" markdown="1" data-answers='["Ich [muss] heute einkaufen [gehen].","Er [hat] gestern einen Film [gesehen].","Wir [rufen] dich morgen [an].","[Kannst] du mir bitte [helfen]?","Sie [ist] nach Berlin [gefahren]."]'>
+<!-- exercise-fixer: كانت التعليمة "ترجم الجملة" مع جمل ألمانية مكتملة، والإجابات بأقواس [muss] لا يقبلها المقارن النصي — حُوّلت الجمل إلى فراغات والإجابات إلى الكلمة المجردة المطابقة -->
+<div class="exercise" markdown="1" data-answers='["muss","hat","rufen","Kannst","ist"]'>
 | # | الجملة | الإجابة |
 |---|--------|---------|
-| 1 | Ich muss heute einkaufen gehen. | |
-| 2 | Er hat gestern einen Film gesehen. | |
-| 3 | Wir rufen dich morgen an. | |
-| 4 | Kannst du mir bitte helfen? | |
-| 5 | Sie ist nach Berlin gefahren. | |
+| 1 | Ich ______ heute einkaufen gehen. | |
+| 2 | Er ______ gestern einen Film gesehen. | |
+| 3 | Wir ______ dich morgen an. | |
+| 4 | ______ du mir bitte helfen? | |
+| 5 | Sie ______ nach Berlin gefahren. | |
 </div>
 ✏️ **اختر الإجابة الصحيحة من الخيارات:**
 

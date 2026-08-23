@@ -27,7 +27,11 @@
   function getLessonKey() {
     var match = window.location.pathname.match(/(lektion-\d{2})/);
     if (!match) return null;
+    // إصلاح تصادم المفاتيح: صفحات B1 كانت تولّد 'lektion-XX' نفسه مثل A1
+    // فتعرض فيديوهات A1 من videos.json — نضيف البادئة b1- لتفريقها نهائياً
     var isA2 = window.location.pathname.indexOf('/a2/') !== -1;
+    var isB1 = window.location.pathname.indexOf('/b1/') !== -1;
+    if (isB1) return 'b1-' + match[1];
     return isA2 ? 'a2-' + match[1] : match[1];
   }
 
@@ -153,6 +157,23 @@
     if (isGrammarPage) {
       initGrammarVideos();
       return;
+    }
+
+    // إصلاح: صفحات الدروس التي تحوي <div class="video-container" data-video-id>
+    // (موجة B1 الجديدة) تُضمَّن مباشرة من DOM — نفس آلية صفحات القواعد —
+    // قبل اللجوء إلى videos.json القديم. كل نسخة لغة تحمل ID الفيديو الصحيح لها.
+    var inlineContainers = document.querySelectorAll('.video-container[data-video-id]');
+    if (inlineContainers.length) {
+      inlineContainers.forEach(function (container) {
+        var inlineVideoId = container.getAttribute('data-video-id');
+        if (!inlineVideoId) return;
+        if (container.querySelector('iframe')) return; // مضمّن مسبقاً — منع حلقة MutationObserver
+        container.textContent = '';
+        container.style.margin = '1rem 0';
+        container.style.textAlign = 'center';
+        container.appendChild(createEmbedIframe(inlineVideoId));
+      });
+      return; // الفيديو جاء من الصفحة نفسها — لا داعي لvideos.json
     }
 
     // Original logic for lesson pages

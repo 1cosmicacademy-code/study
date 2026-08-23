@@ -122,6 +122,27 @@ Ich habe drei Versicherungen: eine Krankenversicherung, eine Haftpflichtversiche
 
 ---
 
+<div class="exercise" markdown="1" data-answers='["Versicherung","Hausratversicherung|Versicherung","Hausratversicherung","vergleichen","Prämie","Prämie","Schaden","Schaden"]'>
+
+## 🎯 Exercise 6: Complete the Dialogue Interactively
+
+**Read the dialogue in Exercise 4, then fill in the blanks with the appropriate words:**
+
+| Speaker | Text | Answer |
+|---------|------|--------|
+| Kunde | Guten Tag! Ich möchte eine neue ______ abschließen. | |
+| Mitarbeiter | Sehr gerne! Was für eine ______ suchen Sie? | |
+| Kunde | Ich brauche eine ______ für meine Wohnung. | |
+| Mitarbeiter | Verstehen Sie. Möchten Sie ______ mit anderen Anbietern? | |
+| Kunde | Ja, natürlich! Was kostet die ______ pro Monat? | |
+| Mitarbeiter | Die ______ beträgt 25 Euro im Monat. | |
+| Kunde | Was muss ich tun, wenn ein ______ in meiner Wohnung passiert? | |
+| Mitarbeiter | Dann müssen Sie den ______ sofort uns melden. | |
+
+</div>
+
+---
+
 ## 📝 Lesson Vocabulary
 
 | German | Pronunciation | English |

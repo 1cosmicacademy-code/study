@@ -333,6 +333,79 @@ Example:
 
 ---
 
+## ➕ Additional Grammar
+
+Official grammar points from this unit that were not covered in detail above — here is a quick summary.
+
+### 🔹 Compound nouns (Komposita)
+
+German loves gluing two words into one! New words often come from combining words you already know:
+
+| Combination | New word | Translation |
+|-------------|----------|-------------|
+| die Geburt + der Tag | **der Geburtstag** | birthday |
+| der Geburtstag + die Party | **die Geburtstagsparty** | birthday party |
+| die Luft + der Ballon | **der Luftballon** | balloon |
+| die Feier + der Tag | **der Feiertag** | public holiday |
+| das Fest + das Geschenk | **das Festgeschenk** | occasion gift |
+
+An important rule:
+
+> 💡 **Golden tip:** The gender of a compound noun comes from its **last part**: der Geburtstag is masculine because Tag is masculine (der), and die Geburtstagsparty is feminine because Party is feminine (die).
+
+Examples in sentences:
+
+| Deutsch | English |
+|---------|---------|
+| Mein Geburtstag ist im Mai. | My birthday is in May. |
+| Die Geburtstagsparty beginnt um 19 Uhr. | The birthday party starts at 7 pm. |
+
+> ⚠️ **Note:** A linking sound like **-s-** or **-es-** may appear between the two parts: Geburtstag**s**party, Fest**ges**chenk — it has no meaning of its own, it just connects the words.
+
+### 🔹 The modal verb können
+
+**können** = can / to be able to. The infinitive goes **to the end of the sentence**:
+
+| Pronoun | können | Example |
+|---------|--------|---------|
+| ich | **kann** | Ich kann tanzen. |
+| du | **kannst** | Kannst du singen? |
+| er/sie/es | **kann** | Er kann gut kochen. |
+| wir | **können** | Wir können helfen. |
+| ihr | **könnt** | Könnt ihr kommen? |
+| sie/Sie | **können** | Sie können gut feiern. |
+
+Watch how it works in a full sentence:
+
+> **Ich kann heute nicht kommen.** — I can't come today.
+
+Sentence order: subject ← können ← rest of the sentence ← **infinitive at the end**.
+
+> 💡 **Golden tip:** Only du changes (kannst) — ich and er/sie/es are all **kann**! The easiest conjugation you will learn.
+
+### 🔹 ein/eine in the Akkusativ
+
+You saw in this lesson: **Ich habe einen Kuchen gegessen.** Why einen and not ein? Because Kuchen here is a **direct object** (accusative case):
+
+| Case | Masculine | Feminine | Neuter |
+|------|-----------|----------|--------|
+| Subject (Nominativ) | ein Freund | eine Pizza | ein Geschenk |
+| Direct object (Akkusativ) | **einen** Freund | eine Pizza | ein Geschenk |
+
+Examples:
+
+| Deutsch | English |
+|---------|---------|
+| Ich lade **einen** Freund ein. | I'm inviting a friend. |
+| Ich bringe **eine** Pizza mit. | I'm bringing a pizza. |
+| Ich kaufe **ein** Geschenk. | I'm buying a gift. |
+
+> 💡 **Golden tip:** Feminine and neuter don't change in the accusative — only masculine ein becomes **einen**.
+
+🔗 **Related links:** [🧩 Compound Nouns](/grammatik/komposita/) • [🎯 Accusative](/grammatik/akkusativ/)
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

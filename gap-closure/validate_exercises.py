@@ -197,7 +197,11 @@ def validate_file(path):
     blocks = split_div_blocks(text)
 
     # W02 عنوان مبتلوع: ## يأتي بعد فتح الـdiv وقبل الجدول
+    # يُهمل إذا كانت الـdiv تحمل markdown="1" — عندها يعالج md_in_html العنوان
+    # الداخلي كـMarkdown سليم (غياب السمة نفسه يرفع E10 أصلاً) — إصلاح إنذار خاطئ 2026-08-22
     for b in blocks:
+        if get_attr(b["open_tag"], 'markdown') == '1':
+            continue
         after_open = b["body"].split("\n", 1)[-1] if "\n" in b["body"] else ""
         for ln in after_open.split("\n"):
             s = ln.strip()

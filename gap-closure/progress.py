@@ -172,14 +172,15 @@ def render_dashboard(data):
     wave_desc = meta.get("waves", {})
     lines.append("## التقدم حسب الموجة")
     lines.append("")
-    lines.append("| الموجة | العمل | المهام | منجزة | متحقق آلياً | التقدم |")
-    lines.append("|--------|-------|--------|-------|-------------|--------|")
+    lines.append("| الموجة | العمل | المهام | قيد التنفيذ | منجزة | متحقق آلياً | التقدم |")
+    lines.append("|--------|-------|--------|-------------|-------|-------------|--------|")
     for wname in sorted(waves):
         wt = waves[wname]
         a = aggregate(wt)
         w = pct(a["done"], a["total"])
         desc = wave_desc.get(wname, "")
-        lines.append(f"| **{wname}** | {desc} | {a['total']} | {a['done']} | {a['verified']} | "
+        prog_col = f"🔄 {a['in_progress']}" if a["in_progress"] else "—"
+        lines.append(f"| **{wname}** | {desc} | {a['total']} | {prog_col} | {a['done']} | {a['verified']} | "
                      f"`{bar(w, 14)}` {w}% |")
     lines.append("")
 

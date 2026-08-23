@@ -284,6 +284,27 @@
 
 ---
 
+## 7. 👤 جديد: الضمائر er / es / sie — بدل تكرار الاسم
+
+بدل ما تكرر الاسم كل مرة، استخدم ضميراً صغيراً. اختر الضمير حسب **أداة الاسم**:
+
+| الأداة | الضمير | مثال | المعنى |
+|--------|--------|------|--------|
+| **der** 🟦 | **er** | Der Park ist schön. → **Er** ist schön. | هو |
+| **die** 🟥 | **sie** | Die Schule ist groß. → **Sie** ist groß. | هي |
+| **das** 🟩 | **es** | Das Haus ist klein. → **Es** ist klein. | هو / هي (للشيء) |
+
+**أمثلة إضافية:**
+- **Wo ist der Computer? — Er ist hier.** — أين الكمبيوتر؟ — هو هنا.
+- **Ist die Tasche neu? — Ja, sie ist neu.** — هل الحقيبة جديدة؟ — نعم، هي جديدة.
+- **Das ist ein Buch. Es ist interessant.** — هذا كتاب. هو ممتع.
+
+> 💡 **قاعدة ذهبية:** der → **er** • die → **sie** • das → **es** — الضمير يأخذ جنس الاسم حتى لو كان الشيء جماداً! الكمبيوتر ليس «رجلاً»، لكنه **er** لأن أداته der.
+
+🔗 تفاصيل أكثر في صفحة [Personalpronomen](/grammatik/personalpronomen/).
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

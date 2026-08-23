@@ -7,7 +7,7 @@
 ## 📺 فيديو توضيحي
 فيديو تعليمي يشرح هذه القاعدة بشكل مبسط مع أمثلة تطبيقية.
 
-<div class="video-container" data-video-id=""></div>
+<div class="video-container" data-video-id="OE-qk_nBLU4"></div>
 
 ## 💡 البنية الأساسية
 
@@ -35,7 +35,7 @@ Wenn + جملة ثانوية (الفعل في النهاية), + فعل رئيس
 - **Wenn** ich Zeit habe, **lerne** ich Deutsch.
 - إذا توفر لدي وقت، أتعلّم الألمانية.
 
-📌 **انتبه:** الجملة الرئيسية تبدأ هنا بالفعل لأن جملة الشرط «احتلّت» المركز الأول. نفس الترتيب المألوف كـ «Gestern habe ich gelern» هو.
+📌 **انتبه:** الجملة الرئيسية تبدأ هنا بالفعل لأن جملة الشرط «احتلّت» المركز الأول. وهو الترتيب نفسه المألوف من: *Gestern habe ich gelernt*.
 
 ---
 
@@ -57,7 +57,7 @@ Wenn + جملة ثانوية (الفعل في النهاية), + فعل رئيس
 | Wenn ich Zeit **hätte**, **käme** ich. | لو توفر لي وقت، لَجئتُ. (لكن لا يوجد) |
 | Wenn ich mehr Geld **hätte**, **würde ich** eine Villa kaufen. | لو كان لي مال أكثر، لابتعتُ فيلا. |
 
-📌 **انتبه:** في الشرط غير الواقعي نستخدم غالباً **würde + Infinitiv** بدل تصريف Konjunktiv II للأفعال الضعيفة، بينما تُحفظ الأشهر المهمة (wäre, hätte, käme-würde).
+📌 **انتبه:** في الشرط غير الواقعي نستخدم غالباً **würde + Infinitiv** بدل تصريف Konjunktiv II للأفعال الضعيفة، بينما تُحفظ الأفعال الشاذة المهمة عن ظهر قلب (wäre, hätte, käme).
 
 ---
 
@@ -86,7 +86,7 @@ Wenn + جملة ثانوية (الفعل في النهاية), + فعل رئيس
 | Falls das Treffen ausfällt, sage ich dir Bescheid. | في حال أُلغي الاجتماع، أخبرك بذلك. |
 | Wenn ich du wäre, würde ich ihn fragen. | لو كنت مكانك، لسألته. |
 | Falls Sie Hilfe brauchen, rufen Sie uns an. | في حال احتجت مساعدة، اتصل بنا. |
-| Wenn es regnet, bleiben wir im Museum. | إذا مطرت، سيبقى في المتحف. |
+| Wenn es regnet, bleiben wir im Museum. | إذا مطرت، سنبقى في المتحف. |
 | Hätte ich mehr Zeit, würde ich mehr lesen. | لو كان لي مزيد من الوقت، لقرأت أكثر. |
 
 ---
@@ -95,7 +95,7 @@ Wenn + جملة ثانوية (الفعل في النهاية), + فعل رئيس
 
 ✏️ **اختر الإجابة الصحيحة (A أو B):**
 
-<div class="exercise" markdown="1" data-answers='["A","A","B","A","A"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","A","B","A","A"]'>
 | # | الجملة | A | B | |
 |---|--------|---|---|---|
 | 1 | Wenn ich morgen Zeit habe, ___ ich vorbei. | komme | kommen | |

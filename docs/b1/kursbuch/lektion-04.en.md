@@ -6,6 +6,8 @@
 
 ## 🎬 Video
 
+<div class="video-container" data-video-id="cOvSIYFASnQ"></div>
+
 ---
 
 ## 1. 🎯 New Vocabulary — Housing and Neighbors
@@ -137,11 +139,42 @@ In everyday German, we need connectives to express causality, contrast, and cons
 
 ---
 
+## 5. 📐 Adjectives before Nouns in the Dative
+
+After the prepositions **mit, bei, nach, von, seit** and similar, the noun stands in the **Dative**, and the adjective before it takes fixed endings — with both definite and indefinite articles:
+
+| Case | With definite article | With indefinite article |
+|------|------------------------|--------------------------|
+| masculine | mit **dem neuen** Nachbarn | mit **einem neuen** Nachbarn |
+| feminine | bei **der freundlichen** Nachbarin | bei **einer freundlichen** Nachbarin |
+| neuter | mit **dem kleinen** Kind | mit **einem kleinen** Kind |
+| plural | mit **den hilfsbereiten** Nachbarn | mit **netten** Nachbarn |
+
+**💡 Golden note:** The key is the article type: after **dem / einem** (masculine and neuter) the adjective takes **-en**: einem neu**en** Nachbarn; after **der / einer** (feminine) it takes **-e**: einer freundlichen Nachbarin. In the plural without an article, the adjective itself carries the ending: mit netten Nachbarn.
+
+Full declension reference page: [/grammatik/adjektivdeklination/](/grammatik/adjektivdeklination/).
+
+## 6. 🪞 Reflexive Pronouns in Accusative and Dative
+
+Reflexive verbs take a pronoun that refers back to the subject. In the first and second person singular it matches the subject (**mich, dich**); in the third person it is always **sich**:
+
+| Person | Accusative example | Dative example |
+|--------|--------------------|-----------------|
+| ich | Ich ärgere **mich** über den Lärm. | Ich wasche **mir** die Hände. |
+| du | Du entschuldigst **dich**. | Du kaufst **dir** eine Zeitung. |
+| er/sie/es | Er freut **sich** über die Ruhe. | Er stellt **sich** den neuen Nachbarn vor. |
+
+**💡 Golden note:** The default case is the **Accusative** (sich freuen, sich ärgern, sich entschuldigen). But if the verb has another direct object, the reflexive pronoun moves to the **Dative**: ich wasche **mir** die Hände — "die Hände" is the accusative object, so the reflexive pronoun takes the dative slot.
+
+Reference page: [/grammatik/reflexive-verben/](/grammatik/reflexive-verben/).
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">
 
-<a href="/grammatik/konnektoren/" class="grammar-btn">🔤 Konnektoren — Connectives</a>
-<a href="/grammatik/nebensatz/" class="grammar-btn">🔤 Nebensatz — Subordinate Clause</a>
+<a href="/grammatik/hauptsaetze-verbinden/" class="grammar-btn">🔤 Konnektoren — Connectives</a>
+<a href="/grammatik/nebensatze/" class="grammar-btn">🔤 Nebensatz — Subordinate Clause</a>
 <a href="../" class="back-btn">🔙 Back to B1</a>
 </div>

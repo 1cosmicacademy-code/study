@@ -6,6 +6,8 @@
 
 ## 🎬 فيديو الدرس
 
+<div class="video-container" data-video-id="HaFiYczo4z8"></div>
+
 ---
 
 ## 1. 🎯 المفردات الجديدة — التأمين والعقود
@@ -141,6 +143,52 @@ Wichtig ist auch: Im **Versicherungsfall** muss man den **Schaden** sofort **mel
 2. **أ** — der Vertrag = العقد
 3. **ج** — die Prämie = القسط
 4. **د** — der Schaden = الضرر
+
+---
+
+## 📝 قواعد إضافية — داخل/خارج المدة (innerhalb/außerhalb) و sondern
+
+### 1) innerhalb / außerhalb — خلال / خارج (للزمن)
+
+حرفا جر يأخذان حالة **Genitiv** التي تعلمتها أعلاه، ويستخدمان كثيراً في عقود التأمين والمواعيد الرسمية للتعبير عن حدود زمنية:
+
+| التركيب | المعنى | مثال |
+|---------|--------|------|
+| **innerhalb** + Genitiv | خلال (فترة زمنية محددة) | **innerhalb** einer Woche |
+| **innerhalb** von + Dativ | خلال (مع الأعداد) | **innerhalb von** drei Tagen |
+| **außerhalb** + Genitiv | خارج (الوقت المحدد) | **außerhalb** der Öffnungszeiten |
+
+**أمثلة من عالم التأمين:**
+
+| Deutsch | المعنى |
+|---------|--------|
+| Sie müssen den Schaden **innerhalb einer Woche** melden. | عليك الإبلاغ عن الضرر خلال أسبوع. |
+| **Innerhalb von** drei Tagen erhalten Sie eine Antwort von der Versicherung. | خلال ثلاثة أيام تتلقى رداً من شركة التأمين. |
+| **Außerhalb der Geschäftszeiten** ist der Telefonservice nicht erreichbar. | خارج ساعات العمل لا يمكن الوصول إلى خدمة الهاتف. |
+| **Außerhalb der Vertragslaufzeit** zahlen Sie keine Prämie. | خارج مدة العقد لا تدفع أي قسط. |
+
+**💡 ملاحظة ذهبية:** مع الأعداد والجمع يصبح Genitiv ثقيلاً، لذلك تُستخدم صيغة **innerhalb von + Dativ**: innerhalb **von** drei Tagen. والحرفان يعملان للمكان أيضاً: innerhalb der Stadt (داخل المدينة) / außerhalb der Stadt (خارج المدينة).
+
+### 2) sondern — بل / وإنما
+
+تربط **sondern** عنصرين أو جملتين **بعد نفي**، وتصحّح النفي بمعلومة موجبة — فهي تعارض تصحيحي، وليست مجرد إضافة مثل und:
+
+| القاعدة | المعنى |
+|---------|--------|
+| nicht nur …, **sondern auch** … | ليس فقط … بل أيضاً … |
+| nicht A, **sondern** B | ليس A، بل B |
+
+**أمثلة:**
+
+| Deutsch | المعنى |
+|---------|--------|
+| Ich habe nicht nur eine Krankenversicherung, **sondern auch** eine Haftpflichtversicherung. | ليس لديّ تأمين صحي فقط، بل أيضاً تأمين مسؤولية مدنية. |
+| Die Versicherung zahlt nicht sofort, **sondern** erst nach der Prüfung des Schadens. | التأمين لا يدفع فوراً، بل فقط بعد فحص الضرر. |
+| Nicht der Kunde kündigt den Vertrag, **sondern** die Versicherung beendet ihn. | ليس العميل من يلغي العقد، بل شركة التأمين هي التي تنهيه. |
+
+**💡 ملاحظة ذهبية:** إذا ربطت **sondern** جملتين كاملتين، تعود الجملة الثانية إلى ترتيب الجملة الرئيسية العادي (الفعل في المركز الثاني) — تماماً مثل aber: …, **sondern** die Versicherung **beendet** ihn.
+
+🔗 **للمزيد:** راجع صفحة [ربط الجمل الرئيسية — Hauptsätze verbinden](/grammatik/hauptsaetze-verbinden/).
 
 ---
 

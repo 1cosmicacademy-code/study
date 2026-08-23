@@ -186,6 +186,38 @@
 
 **Kellner:** Vielen Dank! Das ist sehr freundlich.
 
+## 6. 🧩 Verben mit Dativ und Akkusativ — الفعل بمفعولين: شخص وشيء
+
+بعض الأفعال الألمانية تأخذ مفعولين معاً: **الشخص** الذي يتلقى شيئاً يوضع بالـ **Dativ**، و**الشيء** نفسه بالـ **Akkusativ**. هذه الأفعال متكررة جداً في سياق البنك والمال.
+
+| السؤال عن الشخص | السؤال عن الشيء |
+|-----------------|-----------------|
+| **Wem?** — لمن؟ ← **Dativ** | **Was?** — ماذا؟ ← **Akkusativ** |
+
+### Typische Verben im Geldkontext — أفعال نموذجية في سياق المال
+
+| Verb | Beispiel | العربية |
+|------|----------|---------|
+| erklären | Die Bankangestellte erklärt **dem Kunden** die Gebühren. | تشرح الموظفة للزبون الرسوم. |
+| geben | Der Mitarbeiter gibt **Ihnen** Ihre neue EC-Karte. | يعطيك الموظف بطاقة الخصم الجديدة. |
+| schicken | Ich schicke **dir** morgen das Geld. | سأرسل لك المال غداً. |
+| empfehlen | Meine Schwester empfiehlt **mir** diese Sparkasse. | توصي أختي لي بهذا بنك التوفير. |
+| leihen | Kannst du **mir** 50 Euro leihen? | هل يمكنك أن تقرضني 50 يورو؟ |
+| zeigen | Er zeigt **seiner Frau** den Kontoauszug. | يُري زوجته كشف الحساب. |
+
+### Mit Pronomen — مع الضمائر
+
+إذا كان **الشيء** ضميراً قصيراً (es / ihn / sie ...) فإنه يوضع قبل **الشخص**:
+
+| Deutsch | العربية |
+|---------|---------|
+| Ich gebe **es dir** morgen. | سأعطيك إياه غداً. |
+| Kannst du **sie mir** erklären? | هل يمكنك أن تشرحها لي؟ |
+
+> ⚠️ **Achtung:** عند التردد اسأل نفسك: **لمن؟ (Wem?)** ← Dativ للشخص، و**ماذا؟ (Was?)** ← Akkusativ للشيء.
+
+🔗 شرح موسّع في صفحة القاعدة: [الأفعال التي تنصب Akkusativ و Dativ معاً](/grammatik/verben-mit-akkusativ-dativ/)
+
 ---
 
 ---

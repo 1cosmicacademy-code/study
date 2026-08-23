@@ -1,6 +1,10 @@
 # 📕 Lektion 16: Arbeit und Mobilität — العمل والتنقل
 
 ## 🎬 فيديو الدرس
+
+<div class="video-container" data-video-id="hLJVZHCRx7c"></div>
+
+<!-- video-curator-rationale: الأعلى Score بين المرشحين العربيين المطابقين (Temporalsätze B1، 12:55، 29 ألف مشاهدة) -->
 ---
 
 ## 1. 🎯 المفردات الجديدة
@@ -100,20 +104,61 @@ Thomas ist überzeugt, dass der Umzug sein Leben verbessern wird. Sobald er näh
 
 | # | الكلمة | المعنى |
 |---|--------|--------|
-| 1 | der Lebenslauf | البحث عن سكن |
-| 2 | die Wohnungssuche | الخبرة المهنية |
-| 3 | die Berufserfahrung | السيرة الذاتية |
-| 4 | der Aufenthaltstitel | تصريح الإقامة |
-| 5 | der Arbeitsvertrag | عقد العمل |
+| 1 | der Lebenslauf | أ. البحث عن سكن |
+| 2 | die Wohnungssuche | ب. الخبرة المهنية |
+| 3 | die Berufserfahrung | ج. السيرة الذاتية |
+| 4 | der Aufenthaltstitel | د. تصريح الإقامة |
+| 5 | der Arbeitsvertrag | هـ. عقد العمل |
 
 </div>
 
 ✅ **الحل:**
-1. ب — البحث عن سكن
-2. أ — الخبرة المهنية
-3. ج — السيرة الذاتية
-4. د — تصريح الإقامة
-5. هـ — عقد العمل
+1. ج — der Lebenslauf = السيرة الذاتية
+2. أ — die Wohnungssuche = البحث عن سكن
+3. ب — die Berufserfahrung = الخبرة المهنية
+4. د — der Aufenthaltstitel = تصريح الإقامة
+5. هـ — der Arbeitsvertrag = عقد العمل
+
+---
+
+## 📝 قواعد إضافية: wegen و innerhalb/außerhalb، والماضي الأسبق mit nachdem
+
+### 1) wegen و داخل/خارج المكان: innerhalb / außerhalb (+ Genitiv)
+
+هذه الحروف تأخذ حالة الجر **Genitiv** وتؤدي وظيفتين مهمتين في سياق العمل والتنقل: **wegen** تبيّن السبب، و**innerhalb / außerhalb** تحدّدان الموقع:
+
+| Deutsch | المعنى |
+|---------|--------|
+| **Wegen des Streiks** fuhren heute keine Züge. | بسبب الإضراب لم تسِر القطارات اليوم. |
+| **Wegen des Umzugs** hat Thomas diese Woche wenig Zeit. | بسبب الانتقال لدى توماس وقت قليل هذا الأسبوع. |
+| Er arbeitet **innerhalb der Stadt**, wohnt aber **außerhalb**. | يعمل داخل المدينة لكنه يسكن خارجها. |
+| **Außerhalb des Zentrums** sind die Mieten deutlich niedriger. | خارج وسط المدينة تكون الإيجارات أقل بكثير. |
+
+> 💡 **نصيحة:** في المحادثة اليومية يُسمع كثيراً wegen + Dativ (*wegen dem Streik*) — لكن في الكتابة الرسمية يبقى **Genitiv** هو الأصح.
+
+الاستخدام **الزمني** لـ innerhalb/außerhalb (*innerhalb von drei Tagen*) رأيته في [الدرس 6](/b1/kursbuch/lektion-06/) — وهنا الموضع **المكاني**.
+
+🔗 **للمزيد:** [/grammatik/praepositionen-genitiv/](/grammatik/praepositionen-genitiv/)
+
+### 2) nachdem مع الماضي الأسبق (Plusquamperfekt)
+
+عند السرد في الماضي، الحدث الذي وقع **أولاً** يدخل الجملة الثانوية مع **nachdem** بصيغة Plusquamperfekt: **hatte / war + Partizip II**:
+
+| الفعل المساعد | المثال | المعنى |
+|---------------|--------|--------|
+| **hatte** | Nachdem er die Wohnung **gefunden hatte**, unterschrieb er den Mietvertrag. | بعد أن وجد الشقة، وقّع عقد الإيجار. |
+| **war** | Nachdem ich **eingezogen war**, richtete ich die Zimmer ein. | بعد أن انتقلت، أثّثت الغرف. |
+
+قارن بين الحديث عن الخطط والسرد عن الماضي:
+
+| السياق | الجملة الثانوية | الجملة الرئيسية |
+|--------|------------------|------------------|
+| خطط / حاضر | Nachdem ich eingezogen **bin**, | richte ich die Wohnung **ein**. |
+| سرد / ماضٍ | Nachdem ich eingezogen **war**, | richtete ich die Wohnung **ein**. |
+
+> ⚠️ **مهم:** بعد **nachdem** لا تأخذ الجملتان الزمن نفسه أبداً — الجملة الثانوية أسبق دائماً بخطوة: **Plusquamperfekt** في السرد، و**Perfekt** في الحديث عن الخطط.
+
+🔗 **للمزيد:** [/grammatik/plusquamperfekt/](/grammatik/plusquamperfekt/)
 
 ---
 

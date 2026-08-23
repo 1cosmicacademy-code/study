@@ -58,9 +58,7 @@ An instructional video explaining this grammar topic with practical examples.
 
 ## 📝 Interactive Exercises
 
-✏️ **Rearrange the words to form a correct sentence:**
-
-✏️ **Rearrange the words to form a correct sentence:**
+✏️ **Complete the sentences:** Write only one word in fields 1–2, and write the full rewritten sentence in field 3.
 
 <div class="exercise" markdown="1" data-answers='["um","damit","Sie übt jeden Tag, um die Prüfung zu bestehen."]'>
 | # | Task | Answer |

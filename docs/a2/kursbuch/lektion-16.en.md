@@ -145,6 +145,57 @@
 
 ---
 
+## 6. 📝 Grammar: trotzdem and damit — Despite That & So That
+
+### trotzdem — despite that / nevertheless
+
+**trotzdem** expresses **contrast**: there is an obstacle, but the result is the **opposite of what you would expect**. It takes **position 1** in its sentence, and the verb follows directly in position 2.
+
+- Ich esse gesund. **Trotzdem** fühle ich mich müde. — I eat healthily, **but still** I feel tired.
+- Es regnet. **Trotzdem** joggt Anna im Park. — It's raining, **but still** Anna jogs in the park.
+- Das Training ist schwer. **Trotzdem** macht es Spaß. — The training is hard, **but still** it's fun.
+
+| | deshalb | trotzdem |
+|--|---------|----------|
+| Meaning | therefore | despite that |
+| Logic | cause → **expected** result | obstacle → **opposite** result |
+| Example | Es regnet, **deshalb** bleibe ich zu Hause. | Es regnet, **trotzdem** gehe ich joggen. |
+
+### damit — so that (quick reminder)
+
+You learned **damit** in Lesson 14 as part of purpose clauses (alongside um…zu). Here is an example from the world of sports:
+
+- Ich trinke viel Wasser, **damit** ich fit bleibe. — I drink a lot of water **so that** I stay fit.
+
+> 💡 **Tip:** After both deshalb and trotzdem the verb comes immediately in position 2 — because they occupy position 1.
+
+## 7. 📝 Grammar: The Verb "lassen" — Leaving & Having Something Done
+
+**lassen** means "to leave" or "to have (someone else) do something".
+
+### Present Tense Conjugation
+
+ich las**se** — du lä**sst** — er/sie/es lä**sst** — wir las**sen** — ihr las**st** — sie/Sie las**sen**
+
+### The Two Uses
+
+**1) Leaving something somewhere:**
+
+- Ich lasse die Sporttasche zu Hause. — I leave my sports bag at home.
+
+**2) Having something done: (sich) etwas machen lassen — you ask a professional to do it for you:**
+
+- Ich lasse mir die Haare schneiden. — I **have my hair cut** at the hairdresser's.
+- Wir lassen das Auto in der Werkstatt reparieren. — We **have our car repaired** at the workshop.
+
+**Structure:** Subject + lassen + Object + **Infinitive at the end**
+
+> 💡 **Tip:** Compare: "Ich schneide mir die Haare." (I cut them **myself**!) — "Ich lasse mir die Haare schneiden." (I have the hairdresser do it).
+
+📖 **Full reference:** [The Verb "lassen"](/grammatik/das-verb-lassen/)
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

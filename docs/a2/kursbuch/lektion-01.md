@@ -119,6 +119,30 @@
 
 > 💡 **تذكير:** الفعل `arbeiten` يأخذ `-e-` إضافية قبل `-st` و `-t` في التصريف لتسهيل النطق — arbeitest, arbeitet.
 
+### Quantoren: alle، viele، einige، kein، niemand — أدوات الكمية
+
+في الدورة الجديدة ستلتقي بأصدقاء كثر! هكذا نتحدث عن الكميات بالألماني:
+
+| الكلمة | المعنى | Beispiel |
+|:-------|:-------|:---------|
+| **alle** | جميع / كلّ | **Alle** Studenten kommen heute. |
+| **viele** | كثيرون (عدد) | **Viele** Leute lernen Deutsch. |
+| **einige** | بعض / عدد قليل | **Einige** Fragen sind leicht. |
+| **kein / keine** | لا يوجد أي | Ich habe **keine** Zeit. |
+| **niemand** | لا أحد | **Niemand** ist zu Hause. |
+
+ملاحظات مهمة على الاستخدام والتصريف:
+
+| الكلمة | التصريف |
+|:-------|:--------|
+| **alle / viele / einige** | تأتي مع اسم جمع؛ وفي الداتيف تأخذ **-n** إضافية: mit **allen** Fragen, mit **vielen** Freunden, mit **einigen** Leuten |
+| **kein / keine** | تتصرف مثل أداة النكرة ein/eine: **kein** Termin, **keine** Zeit, **keinen** Kurs |
+| **niemand** | تبقى كما هي غالباً: **Niemand** hilft mir. |
+
+> 💡 **ملاحظة ذهبية:** فرِّق بين **viel** (كمية غير معدودة) و **viele** (عدد معدود): نقول **viel Zeit** (وقت كثير) لكن **viele Freunde** (أصدقاء كثر)!
+
+> 🔗 لكلمات النفي مثل niemand/nichts بالمزيد: [صفحة Negationswörter](/grammatik/negationswoerter/)
+
 ---
 
 ## 4. 💬 Dialog: "Unser neuer Weg" — حوار: طريقنا الجديد

@@ -1,6 +1,10 @@
 # 📕 Lektion 20: Veränderungen — التغييرات
 
 ## 🎬 فيديو الدرس
+
+<div class="video-container" data-video-id="F_cjyH7TiE8"></div>
+
+<!-- video-curator-rationale: شرح عربي لـ indem/sodass بنفس منهج B1 (9:31، 13.1 ألف مشاهدة، مطابقة موضوعية كاملة) -->
 ---
 
 ## 1. 🎯 المفردات الجديدة
@@ -52,6 +56,43 @@ Der Wandel in der Gesellschaft bietet viele Chancen. Wer sich verändert und neu
 
 **ملاحظة:** `indem` يحل محل `durch` + Akkusativ:
 - durch das Lernen = indem man lernt
+
+### Die irgend-Wörter (كلمات "شيء ما" الغامضة)
+
+البادئة `irgend-` تحوّل كلمات التحديد إلى معنى غامض غير محدد — نلجأ إليها حين لا نتذكر التفاصيل بدقة:
+
+| الكلمة | المعنى | مثال |
+|--------|--------|------|
+| irgendwo | في مكان ما | Meine Unterlagen sind **irgendwo** im Büro. |
+| irgendwann | في وقت ما / يوماً ما | **Irgendwann** passt sich jeder neuen Technologien an. |
+| irgendwie | بطريقة ما / على نحو ما | Das Leben ist **irgendwie** anders geworden. |
+| irgendjemand | شخص ما (فاعل) | Kann mir **irgendjemand** helfen? |
+| irgendein- | أيّ / شيء من | Am Ende bleibt **irgendeine** Gewohnheit übrig. |
+
+**أمثلة إضافية:**
+- Viele alte Gewohnheiten verschwinden **irgendwann** einfach. (كثير من العادات القديمة تختفي يوماً ما ببساطة)
+- Das neue System ist **irgendwie** besser als das alte. (النظام الجديد أفضل بطريقةٍ ما من القديم)
+
+**💡 ملاحظة ذهبية:** عكس عائلة `irgend-` هي كلمات التحديد الشامل: überall (في كل مكان)، immer (دائماً)، alles (كل شيء). لاحظ الفرق: **Irgendwo** regnet es (تمطر في مكان ما) ≠ Es regnet **überall** (تمطر في كل مكان).
+
+### Wiederholung: Verbposition (مراجعة موقع الفعل)
+
+قبل ختام المستوى B1، مراجعة سريعة لأهم قاعدة في بناء الجملة: أين يقف الفعل المصروف؟
+
+| نوع الجملة | موقع الفعل المصروف | مثال |
+|------------|--------------------|------|
+| Aussagesatz (جملة خبرية) | المركز الثاني | Die Digitalisierung **verändert** unser Leben. |
+| Ja/Nein-Frage (سؤال بنعم/لا) | المركز الأول | **Verändert** die Digitalisierung unser Leben? |
+| W-Frage (سؤال بأداة استفهام) | المركز الثاني بعد أداة الاستفهام | Wie **verändert** die Digitalisierung unser Leben? |
+| Nebensatz (جملة فرعية) | آخر الجملة الفرعية | Viele Menschen bleiben optimistisch, weil sich vieles verändert. |
+
+**أمثلة:**
+- Der Wandel **bietet** neue Chancen. → **Bietet** der Wandel neue Chancen? (خبرية ← سؤال)
+- Viele Chancen entstehen, weil der Wandel neue Wege **bietet**. (في الجملة الفرعية ينتقل الفعل إلى النهاية)
+
+**💡 ملاحظة ذهبية:** مع الأزمنة المركبة في الجملة الفرعية يقف الفعل المساعد (haben/sein/Modalverb) في النهاية تماماً، ويأتي Partizip II أو Infinitiv قبله: ..., weil sich vieles verändert **hat**.
+
+📖 راجع الصفحة الكاملة: [Wortstellung erweitert](/grammatik/wortstellung-erweitert/)
 
 ## 4. 🏋️ تمارين تفاعلية
 

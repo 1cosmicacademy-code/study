@@ -2,6 +2,10 @@
 
 ## 🎬 Video
 
+<div class="video-container" data-video-id="T3gxG9oAT04"></div>
+
+<!-- video-curator-rationale: Highest Score among gate-passing English candidates (Score = 599,455 = 462,613 × (1+0.3×0.99)) — als/wenn/ob/wann explained in English by lingoni GERMAN, named A2 level, 5:59, embeddable -->
+
 ---
 
 ## 1. 🎯 New Vocabulary
@@ -148,6 +152,39 @@ We use "als" (when / back when) to express events in the past. A subordinate cla
 
 ---
 
+## 📝 Additional Grammar: Purpose Clauses with um … zu and the Double Connectors sowohl … als auch / weder … noch
+
+### 1) Purpose clauses with um … zu (Infinitivsätze)
+
+When the subject is the same in both clauses and you want to express the **purpose**, use **um + zu + infinitive**. The verb after zu stays an infinitive and is never conjugated:
+
+| German | English |
+|--------|---------|
+| Ich nutze die App, **um** Nachrichten **zu prüfen**. | I use the app to check messages. |
+| **Um** fit **zu bleiben**, mache ich jeden Morgen Online-Yoga. | In order to stay fit, I do online yoga every morning. |
+| Ich lade die Datei herunter, **um** sie offline **zu lesen**. | I download the file to read it offline. |
+
+> ⚠️ **Important:** If the subject differs between the two clauses, um … zu does not work — you then need **damit**: *Ich erkläre es langsam, **damit** die Kinder alles verstehen.*
+
+🔗 **For more:** [/grammatik/finalsaetze/](/grammatik/finalsaetze/)
+
+### 2) Double connectors: sowohl … als auch / weder … noch (Doppelkonjunktionen)
+
+These two patterns link two equivalent elements inside the same sentence — and the verb stays in its normal position (position 2), because they do not open a subordinate clause:
+
+| German | English |
+|--------|---------|
+| Ich nutze **sowohl** mein Smartphone **als auch** meinen Laptop für die Arbeit. | For work I use both my smartphone and my laptop. |
+| Die neue App ist **sowohl** praktisch **als auch** kostenlos. | The new app is both practical and free. |
+| **Weder** meine Großeltern **noch** meine Eltern benutzen Social Media. | Neither my grandparents nor my parents use social media. |
+| Ich habe **weder** Zeit **noch** Lust, den ganzen Tag online zu sein. | I have neither the time nor the desire to be online all day. |
+
+> 💡 **Tip:** **sowohl … als auch** affirms both elements together (a positive meaning), and **weder … noch** negates both together (a negative meaning) — mixing them is not allowed.
+
+🔗 **For more:** [/grammatik/doppelkonnektoren/](/grammatik/doppelkonnektoren/)
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">
@@ -156,7 +193,7 @@ We use "als" (when / back when) to express events in the past. A subordinate cla
 
 <a href="/grammatik/nebensatze/" class="grammar-btn">🔤 Subordinate Clauses (Nebensätze) in German</a>
 
-<a href="/grammatik/konjunktionen/" class="grammar-btn">🔤 Conjunctions (Konjunktionen) in German</a>
+<a href="/grammatik/hauptsaetze-verbinden/" class="grammar-btn">🔤 Conjunctions (Konjunktionen) in German</a>
 
 <a href="../" class="back-btn">🔙 Back to B1</a>
 

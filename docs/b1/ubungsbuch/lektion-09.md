@@ -33,7 +33,7 @@
 
 ## التمرين 2: Infinitiv mit "zu" 🔗
 
-**أكمل الجمل بالتصريف المبسوط مع "zu":**
+**أكمل الجمل بالتصريف المبسَّط مع "zu":**
 
 <div class="exercise" markdown="1" data-type="text" data-answers='["zu engagieren","zu helfen","kennenzulernen","zu organisieren","anzufangen"]'>
 
@@ -95,7 +95,7 @@
 1. **freiwillig** — أعمل طوعياً في إحدى الطاولات
 2. **Ehrenamt** — هذا عمل تطوعي!
 3. **Erfahrung** — جمعت خبرة كثيرة
-4. **dankbar** — الضيوف دائماً ممtniون
+4. **dankbar** — الضيوف دائماً ممتنون
 5. **Hilfe** — ترى كيف مهم المساعدة
 6. **Gemeinschaft** — في المجتمع
 7. **mich engagieren** — ربما أود أن أتطوع أيضاً
@@ -118,6 +118,24 @@ Letztes Jahr habe ich mich freiwillig in einer Tafel engagiert. Jeden Samstag ha
 
 ---
 
+<div class="exercise" markdown="1" data-answers='["freiwillig","Ehrenamt","Erfahrung","dankbar","mich engagieren"]'>
+
+## 🎯 التمرين 6: أكمل الحوار تفاعلياً
+
+**اقرأ الحوار في التمرين 4 ثم املأ الفراغات بالكلمات المناسبة:**
+
+| المتحدث | النص | الإجابة |
+|---------|------|---------|
+| Tom | Ich arbeite ______ in einer Tafel. | |
+| Anna | Wirklich? Das ist ein ______! | |
+| Tom | Ich habe viel ______ gesammelt. | |
+| Tom | Die Gäste sind immer sehr ______. | |
+| Anna | Vielleicht möchte ich auch ______. | |
+
+</div>
+
+---
+
 ## 📝 مفردات الدرس
 
 | Deutsch | Aussprache (النطق) | المعنى |
@@ -132,4 +150,4 @@ Letztes Jahr habe ich mich freiwillig in einer Tafel engagiert. Jeden Samstag ha
 | die Gemeinschaft | [ɡəˈmaɪ̯nʃaft] | المجتمع |
 | die Verantwortung | [fɛɐ̯ˈantvɔʁtʊŋ] | المسؤولية |
 | die Erfahrung | [ɛɐ̯ˈfɑːʁʊŋ] | الخبرة |
-| dankbar | [ˈdaŋkbaʁت] | ممتن |
+| dankbar | [ˈdaŋkbaʁ] | ممتن |

@@ -355,6 +355,73 @@
 
 ---
 
+## ➕ قواعد إضافية
+
+قواعد رسمية من هذه الوحدة لم تُشرح بالتفصيل أعلاه — إليك ملخصاً سريعاً لها.
+
+### 🔹 الأسماء بدون أداة (Nullartikel)
+
+في بعض الحالات نستخدم الاسم **بدون أي أداة** — لا der/die/das ولا ein/kein:
+
+| متى نحذف الأداة؟ | مثال | الترجمة |
+|------------------|------|---------|
+| أطعمة ومشروبات غير معدودة | **Ich esse Fisch und Reis.** | آكل سمكاً وأرزاً. |
+| جمع بلا تحديد | **Ich kaufe Bananen und Äpfel.** | أشتري موزاً وتفاحاً. |
+| الحديث العام عن شيء | **Wir trinken Tee.** | نشرب شاياً. |
+| سؤال عن الذوق | **Magst du Käse?** | هل تحب الجبن؟ |
+
+أمثلة إضافية:
+
+| Deutsch | العربية |
+|---------|---------|
+| Ich brauche Zucker und Salz. | أحتاج سكراً وملحاً. |
+| Das Brot ist frisch. | الخبز طازج. |
+
+> 💡 **ذهبي:** المواد غير المعدودة (خبز، جبن، ماء) تأتي غالباً بدون أداة عند الحديث عنها بشكل عام — والنفي معها يكون بـ kein كما رأيت أعلاه.
+
+### 🔹 الفعل mögen مقابل möchte
+
+**mögen** = يحب (ذوق دائم) • **möchte** = يريد الآن / يرغب (طلب مؤدب — رأيتها في الدرس).
+
+تصريف mögen:
+
+| الضمير | mögen | مثال |
+|--------|-------|-------|
+| ich | **mag** | Er **mag** keinen Fisch. |
+| du | **magst** | Magst du Kaffee? |
+| er/sie/es | **mag** | Sie mag Tee. |
+| wir | **mögen** | Wir mögen Pizza. |
+| ihr | **mögt** | Ihr mögt Schokolade. |
+| sie/Sie | **mögen** | Sie mögen Suppe. |
+
+سؤال شائع بين الاثنين:
+
+| السؤال | الجواب |
+|--------|--------|
+| Was möchtet ihr essen? | Wir möchten Pizza. |
+| Was esst ihr gern? | Wir mögen Pizza. |
+
+> ⚠️ **تنبيه:** صيغة mögen تصريفها غير منتظم — الـ e تتحول إلى a (mögen → mag). احفظها كما هي!
+
+### 🔹 حرفا الجر mit و ohne
+
+| حرف الجر | المعنى | مثال | الترجمة |
+|----------|--------|------|---------|
+| **mit** | مع / بـ | Kaffee **mit** Milch | قهوة بالحليب |
+| **mit** | | Wasser **mit** Kohlensäure | ماء فوار |
+| **ohne** | بدون | Tee **ohne** Zucker | شاي بدون سكر |
+| **ohne** | | Salat **ohne** Tomaten | سلطة بدون طماطم |
+
+جملة كاملة:
+
+> **Ich trinke meinen Kaffee mit Milch, aber ohne Zucker.** — أشرب قهوتي بالحليب ولكن بدون سكر.
+
+> 💡 **ذهبي:** mit تُتبع بـ Dativ و ohne تُتبع بـ Akkusativ — تفصيل لاحق في مستويات قادمة؛ الآن احفظ التركيبات الشائعة كما هي.
+
+🔗 **روابط ذات صلة:** [⚡ Modalverben](/grammatik/modalverben/) • [📦 حروف الجر](/grammatik/prapositionen/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

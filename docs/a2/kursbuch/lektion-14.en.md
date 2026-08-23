@@ -175,6 +175,60 @@ Connect:
 
 ---
 
+## 6. 📝 Grammar: The Verb "werden" — Becoming, Future, and Passive (Intro)
+
+### Present Tense Conjugation
+
+| Person | werden |
+|--------|--------|
+| ich | werd**e** |
+| du | wir**st** |
+| er/sie/es | wir**d** |
+| wir | werd**en** |
+| ihr | werd**et** |
+| sie/Sie | werd**en** |
+
+### The Three Uses
+
+**1) Becoming / change:**
+
+- Mein Bruder wird Lehrer. — My brother is becoming a teacher.
+- Es wird spät. — It is getting late.
+
+**2) The future (Futur I) — werden + infinitive at the end:**
+
+- Wir werden morgen die Wohnung putzen. — We will clean the apartment tomorrow.
+- Ich werde dir beim Einkaufen helfen. — I will help you with the shopping.
+
+**3) Introduction to the passive (Passiv):**
+
+- Die Mülltonne wird geleert. — The trash bin **is emptied**.
+- Der Müll wird getrennt. — The trash **is sorted**.
+
+> 💡 **Golden tip:** In the future and the passive, the infinitive (or the rest of the sentence) goes to the **end**: Wir **werden** morgen früh **aufräumen**.
+
+📖 **Full reference:** [Functions of "werden"](/grammatik/funktionen-von-werden/)
+
+## 7. 📝 Grammar: Prepositions with Dativ — Mini Review
+
+These prepositions always take the **Dativ**: **aus, bei, mit, nach, seit, von, zu**.
+
+| Preposition | Example from shared living | English |
+|-------------|---------------------------|---------|
+| **mit** | Ich wohne **mit** einem Mitbewohner. | I live **with** a flatmate. |
+| **nach** | **Nach** dem Essen spüle ich das Geschirr. | **After** eating, I wash the dishes. |
+| **bei** | **Bei** uns gibt es einen Putzplan. | **At** our place there is a cleaning schedule. |
+| **aus** | Er kommt **aus** der Küche. | He comes **from** the kitchen. |
+| **seit** | **Seit** Montag wohne ich in der WG. | I have been living in the flat share **since** Monday. |
+| **von** | Die Idee kommt **von** unserer Mitbewohnerin. | The idea comes **from** our flatmate. |
+| **zu** | Ich gehe **zum** Supermarkt. | I am going **to** the supermarket. |
+
+> 💡 **Remember:** In the Dativ the article changes: der/das → **dem** (mit **dem** Mitbewohner), die → **der** (mit **der** Nachbarin), plural → **den** + n (mit **den** Kindern).
+
+📖 **Full reference:** [The Dative Case (Dativ)](/grammatik/dativ/)
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

@@ -6,6 +6,8 @@
 
 ## 🎬 Video
 
+<div class="video-container" data-video-id="9eiw7yDTBI8"></div>
+
 ---
 
 ## 1. 🎯 New Vocabulary — Insurance and Contracts
@@ -140,6 +142,52 @@ In German, we use the Genitive case to express ownership or relationships betwee
 2. **d** — der Vertrag = the contract
 3. **a** — die Prämie = the premium
 4. **c** — der Schaden = the damage
+
+---
+
+## 📝 Additional Grammar — innerhalb/außerhalb (Time) and sondern
+
+### 1) innerhalb / außerhalb — within / outside (time)
+
+These two prepositions take the **Genitive** you learned above and appear frequently in insurance contracts and formal deadlines to express time limits:
+
+| Structure | Meaning | Example |
+|-----------|---------|---------|
+| **innerhalb** + Genitiv | within (a period of time) | **innerhalb** einer Woche |
+| **innerhalb** von + Dativ | within (with numbers) | **innerhalb von** drei Tagen |
+| **außerhalb** + Genitiv | outside (the stated time) | **außerhalb** der Öffnungszeiten |
+
+**Examples from the insurance world:**
+
+| German | English |
+|--------|---------|
+| Sie müssen den Schaden **innerhalb einer Woche** melden. | You must report the damage within one week. |
+| **Innerhalb von** drei Tagen erhalten Sie eine Antwort von der Versicherung. | Within three days you will receive a reply from the insurance company. |
+| **Außerhalb der Geschäftszeiten** ist der Telefonservice nicht erreichbar. | Outside business hours, the phone service is unavailable. |
+| **Außerhalb der Vertragslaufzeit** zahlen Sie keine Prämie. | Outside the contract period, you pay no premium. |
+
+**💡 Golden tip:** With numbers and plurals the Genitive becomes heavy, so German uses **innerhalb von + Dative**: innerhalb **von** drei Tagen. The same pair works for place too: innerhalb der Stadt (inside the city) / außerhalb der Stadt (outside the city).
+
+### 2) sondern — but rather
+
+**sondern** connects two elements or two clauses **after a negation** and corrects it with a positive statement — it is a corrective contrast, not a simple addition like und:
+
+| Rule | Meaning |
+|------|---------|
+| nicht nur …, **sondern auch** … | not only … but also … |
+| nicht A, **sondern** B | not A, but B |
+
+**Examples:**
+
+| German | English |
+|--------|---------|
+| Ich habe nicht nur eine Krankenversicherung, **sondern auch** eine Haftpflichtversicherung. | I have not only health insurance, but also liability insurance. |
+| Die Versicherung zahlt nicht sofort, **sondern** erst nach der Prüfung des Schadens. | The insurance does not pay immediately, but only after examining the damage. |
+| Nicht der Kunde kündigt den Vertrag, **sondern** die Versicherung beendet ihn. | It is not the customer who cancels the contract, but the insurance company that ends it. |
+
+**💡 Golden tip:** When **sondern** joins two full clauses, the second clause returns to normal main-clause word order (verb in position 2) — exactly like aber: …, **sondern** die Versicherung **beendet** ihn.
+
+🔗 **For more practice:** see the page [Hauptsätze verbinden — Connecting Main Clauses](/grammatik/hauptsaetze-verbinden/).
 
 ---
 

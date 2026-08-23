@@ -169,6 +169,66 @@
 | How was your first day of school? | _____ |
 | What did you do on your last birthday? | _____ |
 
+## 6. 🔄 Review: Präteritum (Simple Past)
+
+When telling memories, the simple past (Präteritum) appears constantly — it is already used in this lesson's "als" clauses: *als ich klein war ...* It is the preferred tense for sein, haben, and modal verbs.
+
+### sein and haben in the Präteritum
+
+| Pronoun | sein | haben |
+|---------|------|-------|
+| ich | **war** | **hatte** |
+| du | **warst** | **hattest** |
+| er/sie/es | **war** | **hatte** |
+| wir | **waren** | **hatten** |
+| ihr | **wart** | **hattet** |
+| sie/Sie | **waren** | **hatten** |
+
+### Modal Verbs in the Präteritum
+
+In the singular (ich / er / sie / es) a modal verb has one single form with no ending:
+
+| Modalverb | Präteritum | Example | English |
+|-----------|------------|---------|---------|
+| können | **konnte** | Als Kind **konnte** ich stundenlang spielen. | As a child, I could play for hours. |
+| wollen | **wollte** | Früher **wollte** ich Pilot werden. | I used to want to become a pilot. |
+| müssen | **musste** | Damals **mussten** wir früh ins Bett gehen. | Back then we had to go to bed early. |
+
+🔗 The full review of modal verbs in the simple past is in Lesson 10: [Lesson 10: Durch die Stadt](/a2/kursbuch/lektion-10/) — and on the grammar pages: [Präteritum](/grammatik/prateritum/) and [The Simple Past of Modal Verbs](/grammatik/prateritum-modalverben/)
+
+---
+
+## 7. 🔗 Review: Relative Clauses (Relativsätze)
+
+A relative clause adds information about a noun in the main clause. The relative pronoun matches the **gender and number** of that noun, while its case (Nominativ or Akkusativ) depends on its role inside the relative clause itself — and the verb always stays at the **end**.
+
+### One Compound Example Step by Step
+
+**Die Erinnerungen, die uns glücklich machen, kosten kein Geld.**
+(Memories that make us happy cost no money.)
+
+| Part | Role |
+|------|------|
+| **Die Erinnerungen** | The described noun — plural |
+| **die** | Relative pronoun — plural, subject of the relative clause (Nominativ) |
+| **uns glücklich machen** | Rest of the relative clause — verb at the end |
+
+### The Relative Pronoun in the Akkusativ
+
+**Das Lied, das meine Mutter immer sang, kenne ich noch heute.**
+(I still know the song my mother always sang.) — here **das** is the object inside the relative clause (sang das Lied).
+
+| Reference noun | Nominativ | Akkusativ |
+|----------------|-----------|-----------|
+| der Opa | **der** | **den** |
+| die Oma | **die** | **die** |
+| das Kind | **das** | **das** |
+| die Freunde | **die** | **die** |
+
+> 💡 **Tip:** Don't forget the comma before the relative pronoun — and remember that the verb goes to the end of the relative clause, just like in "als" clauses.
+
+🔗 All details on the grammar page: [Relative Clauses — Relativsätze](/grammatik/relativsatze/)
+
 ---
 
 ---

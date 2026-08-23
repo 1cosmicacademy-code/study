@@ -6,6 +6,8 @@
 
 ## 🎬 Video
 
+<div class="video-container" data-video-id="tSgfnvDhPqs"></div>
+
 ---
 
 ## 1. 🎯 New Vocabulary — Relationships and Emotions
@@ -131,6 +133,34 @@ In German, we use Konjunktiv II to express things we wish had happened or to giv
 2. **a** — sich versöhnen = to reconcile
 3. **c** — das Vertrauen = trust
 4. **d** — der Streit = argument
+
+---
+
+## 5. 📐 Verbs as Nouns — Verb als Nomen (das + Verb)
+
+In German, any verb can be turned into a noun by capitalizing it and adding the article **das**, after which it behaves like a full noun. This construction is very common when talking about activities and feelings — exactly the topic of relationships:
+
+| Form | Example | Meaning |
+|------|---------|---------|
+| das + Infinitiv | **Das Zuhören** ist die Basis jeder guten Beziehung. | Listening is the foundation of every good relationship |
+| das + Infinitiv | **Das Verzeihen** stärkt jede Freundschaft. | Forgiving strengthens every friendship |
+| das + Infinitiv | **Das Lesen** erweitert den Horizont. | Reading broadens your horizons |
+| das + Infinitiv | **Das Schwimmen** macht mir Spaß. | I enjoy swimming |
+| beim + verb as noun | **Beim Telefonieren** bleibt man in Kontakt. | While phoning, people stay in touch |
+| zum + verb as noun | Ich habe heute keine Zeit **zum Schreiben**. | I have no time for writing today |
+
+**💡 Golden note:** A noun derived from a verb is always capitalized and always neuter (**das**): das Schwimmen, das Lesen, das Treffen. With prepositions the implicit das remains: beim (= bei dem) Schwimmen, zum (= zu dem) Lesen.
+
+## 6. ⏱️ Temporal Clauses with als and wenn — A Quick Look
+
+**als** and **wenn** connect two clauses in time; the conjugated verb goes to the end of the subordinate clause:
+
+| Connector | When to use it? | Example |
+|-----------|-----------------|---------|
+| **als** | a single event in the past | **Als** wir Kinder waren, spielten wir täglich zusammen. |
+| **wenn** | repetition or present/future events | **Wenn** ich dich vermisse, rufe ich dich an. |
+
+The full treatment lives at its official place: [Lektion 14](/b1/kursbuch/lektion-14/) — reference page: [/grammatik/temporale-nebensaatze/](/grammatik/temporale-nebensaatze/).
 
 ---
 

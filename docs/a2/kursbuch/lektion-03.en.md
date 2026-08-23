@@ -157,17 +157,31 @@ In subordinate clauses starting with `dass, weil, wenn`, the prefix does NOT sep
 
 Choose the correct sentence:
 
-1. a) Ich lese gern Bücher. / b) Ich gern lese Bücher.
-2. a) Sie fern sieht gern. / b) Sie sieht gern fern.
-3. a) Wir kaufen am Samstag ein. / b) Wir einkaufen am Samstag.
-4. a) Er spielt gern Fußball. / b) Er gern Fußball spielt.
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","A","A"]'>
+
+| # | Focus | a) | b) |
+|---|-------|----|----|
+| 1 | Word order | Ich lese gern Bücher. | Ich gern lese Bücher. |
+| 2 | Separable verb | Sie fern sieht gern. | Sie sieht gern fern. |
+| 3 | Separable verb | Wir kaufen am Samstag ein. | Wir einkaufen am Samstag. |
+| 4 | Word order | Er spielt gern Fußball. | Er gern Fußball spielt. |
+
+</div>
 
 ### Exercise 2: Separable Verbs — Complete the sentences
 
-1. Ich _____ (aufstehen) um 6 Uhr.
-2. Wann _____ der Film _____ (anfangen)?
-3. Wir _____ (einkaufen) morgen.
-4. _____ du mich _____ (anrufen)?
+Complete the sentences with the separable verbs. For sentences with two blanks: type the conjugated verb, then three dots (...), then the prefix — like this: `stehe...auf`
+
+<div class="exercise" markdown="1" data-answers='["stehe...auf","fängt...an","kaufe...ein","rufst...an"]'>
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Ich _____ um 6 Uhr _____ (aufstehen). | ______________ |
+| 2 | Wann _____ der Film _____ (anfangen)? | ______________ |
+| 3 | Wir _____ morgen _____ (einkaufen). | ______________ |
+| 4 | _____ du mich _____ (anrufen)? | ______________ |
+
+</div>
 
 ### Exercise 3: Questions — Answer in detail
 
@@ -180,10 +194,16 @@ Choose the correct sentence:
 
 ### Exercise 4: Translation — Translate to German
 
-1. I like traveling. → _____
-2. Do you like reading? → _____
-3. He gets up late. → _____
-4. We meet friends on Friday. → _____
+<div class="exercise" markdown="1" data-answers='["ich reise gern","liest du gern","er steht spät auf","wir treffen uns mit freunden am freitag|am freitag treffen wir uns mit freunden|wir treffen uns am freitag mit freunden"]'>
+
+| # | English | German |
+|---|---------|--------|
+| 1 | I like traveling. | ______________ |
+| 2 | Do you like reading? | ______________ |
+| 3 | He gets up late. | ______________ |
+| 4 | We meet friends on Friday. | ______________ |
+
+</div>
 
 ### Exercise 5: Dialog — Complete the conversation
 
@@ -192,6 +212,44 @@ Choose the correct sentence:
 **A:** Ja, gern! _____ Uhr?
 
 ---
+
+---
+
+## 6. 🧩 Nebensätze mit „weil" — Because-Clauses
+
+In the dialogue Lisa says „Ich möchte schwimmen gehen" — and each of us has reasons of our own. Since Germans like to explain their reasons (especially when talking about hobbies!), you need the conjunction **weil** = "because".
+
+### The rule
+
+`weil` is a subordinating conjunction (Subjunktion): after it, the conjugated verb goes to the **end of the subordinate clause** — exactly as you saw above in the section "In subordinate clauses", where the separable prefix does not separate:
+
+| Hauptsatz | weil + Nebensatz |
+|-----------|------------------|
+| Ich lerne Deutsch, | **weil** ich in Deutschland arbeite. |
+| Er bleibt heute zu Hause, | **weil** er müde ist. |
+
+Examples from the world of hobbies — and note two new important verbs: **basteln** (to do handicrafts) and **sammeln** (to collect):
+
+| Deutsch | English meaning |
+|---------|-----------------|
+| Ich bastle gern, **weil** ich kreativ bin. | I like doing handicrafts because I'm creative. |
+| Er sammelt Briefmarken, **weil** es ihm Spaß macht. | He collects stamps because he enjoys it. |
+| Wir schwimmen nicht gern, **weil** das Wasser zu kalt ist. | We don't like swimming because the water is too cold. |
+| Sie geht joggen, **weil** sie fit bleiben will. | She goes jogging because she wants to stay fit. |
+| Warum lernst du Deutsch? – **Weil** ich hier studiere. | Why are you learning German? – Because I study here. |
+
+### If the sentence starts with weil
+
+The main clause follows and starts directly with the verb:
+
+| weil-Satz am Anfang | Hauptsatz |
+|---------------------|-----------|
+| **Weil** das Wetter schön ist, | **gehen** wir in den Park. |
+| **Weil** er gern fotografiert, | **kauft** er sich eine neue Kamera. |
+
+> 💡 **Golden rule:** The question «Warum?» (why?) is answered with `weil`. And after weil never forget: the verb goes to the end of the clause — Weil ich Zeit **habe**, ... not: ❌ «Weil ich habe Zeit».
+
+📖 See the full page: [Nebensätze](/grammatik/nebensatze/) — more subordinating conjunctions await you: wenn in [Lesson 4](/a2/kursbuch/lektion-04/) and dass in [Lesson 11](/a2/kursbuch/lektion-11/).
 
 ---
 

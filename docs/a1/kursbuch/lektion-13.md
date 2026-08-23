@@ -200,6 +200,59 @@
 
 ---
 
+## 7. ⏳ الحديث عن الأمس: war / hatte (Präteritum)
+
+في الدرس كله تكلمتَ بالحاضر: **Ich habe Fieber.** (عندي حرارة). لكن لو أردت أن تخبر الدكتور ماذا حدث **أمس**؟ هنا نحتاج الماضي البسيط — وفي هذا المستوى نستخدمه مع فعلين فقط: **sein → war** (كان) و **haben → hatte** (كان عندـه).
+
+### التصريف (Konjugation)
+
+| الضمير | sein → **war** | haben → **hatte** |
+|--------|----------------|-------------------|
+| **ich** | **war** (**فار** — vahr) | **hatte** (**هاته** — HAH-tuh) |
+| **du** | **warst** (**فارست** — vahrst) | **hattest** (**هاتيست** — HAH-test) |
+| **er / sie / es** | **war** (**فار** — vahr) | **hatte** (**هاته** — HAH-tuh) |
+| **wir** | **waren** (**فارن** — VAH-ren) | **hatten** (**هاتن** — HAH-ten) |
+| **ihr** | **wart** (**فارت** — vahrt) | **hattet** (**هاتيت** — HAH-tet) |
+| **sie** (هم) / **Sie** (رسمي) | **waren** (**فارن** — VAH-ren) | **hatten** (**هاتن** — HAH-ten) |
+
+### أمثلة من عيادة الطبيب
+
+| الألمانية | النطق | المعنى |
+|-----------|-------|--------|
+| **Gestern hatte ich Fieber.** | **غيسترن هاته إيخ فيبر** — GES-tern HAH-tuh ikh FEE-ber | أمس كان عندي حرارة. |
+| **Ich war gestern beim Arzt.** | **إيخ فار غيسترن باين آرتست** — ikh vahr GES-tern bine arst | كنتُ أمس عند الطبيب. |
+| **Er hatte Halsschmerzen.** | **إير هاته هالسشمرتسن** — air HAH-tuh HAHLS-shmair-tsen | كان عنده حلق مؤلم. |
+| **Warst du gestern krank?** | **فارست دو غيسترن كرانك؟** — vahrst doo GES-tern krahnk | هل كنت مريضاً أمس؟ |
+| **Heute bin ich gesund.** | **هويته بين إيخ غيزونت** — HOY-teh bin ikh guh-ZOONT | اليوم أنا بصحة جيدة. |
+
+> 💡 **نقطة ذهبية:** في مستوى A1 نستخدم **Präteritum** فقط مع **war** و **hatte** — وهما كافيان لأكثر مواقف الحياة: كنت هناك، كان عندي... باقي الأفعال لها صيغة ماضٍ أخرى سنتعلمها لاحقاً.
+>
+> 📘 **شرح مفصّل:** [Präteritum](/grammatik/prateritum/)
+
+---
+
+## 8. 📢 الأمر بصيغة الاحترام: Sie (Imperativ mit Sie)
+
+الدكتور في الحوار قال: **Machen Sie bitte den Mund auf.** هذه صيغة الأمر المهذبة التي تُوجَّه لشخص واحد باحترام (بالـ **Sie**) — وهي نفسها التي ستسمعها في العيادة والدائرة والصيدلية.
+
+### القاعدة
+
+الفعل بصيغته الكاملة + **Sie**:
+
+| الفعل | الأمر المهذب | النطق | المعنى |
+|-------|--------------|-------|--------|
+| **bleiben** | **Bleiben Sie bitte zu Hause!** | **بلايبن زي بيتة تسو هاوزه** — BLY-ben zee BIT-tuh tsoo HOW-zuh | ابقَ في البيت من فضلك! |
+| **nehmen** | **Nehmen Sie die Tabletten dreimal am Tag!** | **نيمن زي دي تابلتن درايمال آم تاك** — NAY-men zee dee TAH-blet-en DRY-mal ahm tahk | خذ الحبوب ثلاث مرات يومياً! |
+| **kommen** | **Kommen Sie bitte mit!** | **كومن زي بيتة ميت** — KOM-men zee BIT-tuh meet | تعالَ معنا من فضلك! |
+| **trinken** | **Trinken Sie viel Wasser!** | **ترينكن زي فيل فاسر** — TRIN-ken zee feel VAH-ser | اشرب ماءً كثيراً! |
+| **machen** | **Machen Sie den Mund auf!** | **ماخن زي دين مونت آوف** — MAH-khen zee deen moont owf | افتح فمك! |
+
+> ⚠️ **قاعدة:** مع **Sie** لا يختصر الفعل أبداً — يبقى بصيغته الكاملة ويأتي **Sie** بعده دائماً: **Bleiben Sie!** (وليس Bleib!). كلمة **bitte** تجعل الطلب أرقى، والتعليمة تبقى مهذبة حتى وهي أمراً.
+>
+> 📘 **شرح مفصّل:** [Imperativ](/grammatik/imperativ/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

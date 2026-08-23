@@ -382,6 +382,61 @@
 
 ---
 
+## 10. ❓ جديد: الأسئلة التي جوابها نعم أو لا (Ja-/Nein-Fragen)
+
+تعرف الآن كيف تسأل بـ **Was? Woher? Wie? Wann?** — لكن هناك نوع آخر من الأسئلة جوابه **ja** أو **nein** فقط!
+
+### القاعدة: قدِّم الفعل على الفاعل
+
+في الجملة العادية: الفاعل أولاً ثم الفعل. في سؤال نعم/لا **نقلب الترتيب**: الفعل أولاً!
+
+| جملة عادية | سؤال بنعم/لا | المعنى |
+|------------|--------------|--------|
+| **Du hast Zeit.** | **Hast du Zeit?** | هل عندك وقت؟ |
+| **Du spielst Fußball.** | **Spielst du Fußball?** | هل تلعب كرة القدم؟ |
+| **Du kommst mit.** | **Kommst du mit?** | هل تأتي معنا؟ |
+| **Du hörst Musik.** | **Hörst du Musik?** | هل تستمع إلى موسيقى؟ |
+
+### كيف تجاوب؟
+
+| السؤال | الإجابة بنعم | الإجابة بلا |
+|--------|--------------|-------------|
+| **Hast du heute Zeit?** | **Ja, ich habe Zeit.** | **Nein, ich habe keine Zeit.** |
+| **Spielst du gern Fußball?** | **Ja, ich spiele gern Fußball.** | **Nein, ich spiele nicht gern.** |
+| **Kommst du mit?** | **Ja, ich komme mit.** | **Nein, ich komme nicht mit.** |
+
+> 💡 **ملاحظة ذهبية:** لاحظ الجواب: السؤال **Hast du...?** والجواب **Ja, ich habe...** — الفعل يعود إلى وضعه العادي بجانب الفاعل!
+
+🔗 تفاصيل أكثر في صفحة [Fragen bilden](/grammatik/fragen-bilden/).
+
+---
+
+## 11. 🔄 أفعال مشهورة يتغير حرفها العِليّ مع du و er/sie (Vokalwechsel)
+
+أفعال كثيرة ظهرت في هذا الدرس تتغير فيها **حركة العلة** (a → ä ، e → i/ie) — لكن فقط مع **du** ومع **er/sie/es**:
+
+| المصدر | ich | du | er/sie/es | المعنى |
+|--------|-----|----|-----------|--------|
+| **lesen** | lese | **liest** | **liest** | يقرأ |
+| **sehen** | sehe | **siehst** | **sieht** | يرى / يشاهد |
+| **fahren** | fahre | **fährt** | **fährt** | يسوق / يركب |
+| **schlafen** | schlafe | **schläfst** | **schläft** | ينام |
+| **sprechen** | spreche | **sprichst** | **spricht** | يتحدث |
+| **essen** | esse | **isst** | **isst** | يأكل |
+| **nehmen** | nehme | **nimmst** | **nimmt** | يأخذ |
+
+**أمثلة من يومك:**
+- **Ich lese ein Buch. Er liest eine Zeitung.** — أنا أقرأ كتاباً وهو يقرأ جريدة.
+- **Du sprichst sehr gut Deutsch!** — أنت تتحدث الألمانية بشكل جيد جداً!
+- **Sie schläft um 22 Uhr.** — هي تنام الساعة 10 مساءً.
+- **Isst du um 12 Uhr? — Ja, ich esse um 12 Uhr.** — هل تأكل الساعة 12؟ — نعم، آكل الساعة 12.
+
+> 🎯 **قاعدة تقريبية:** e تصير **i/ie** (lesen → liest)، و a تصير **ä** (fahren → fährt). أما مع **ich** ومع **wir / ihr / Sie** يبقى الفعل عادياً تماماً!
+
+🔗 جدول كامل في صفحة [Verben mit Vokalwechsel](/grammatik/verben-mit-vokalwechsel/).
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

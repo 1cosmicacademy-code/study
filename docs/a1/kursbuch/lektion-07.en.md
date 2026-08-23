@@ -350,6 +350,73 @@ Here is a conversation between **Anna** (customer) and **Kellner** (waiter) at a
 
 ---
 
+## ➕ Additional Grammar
+
+Official grammar points from this unit that were not covered in detail above — here is a quick summary.
+
+### 🔹 Nouns without an article (Nullartikel)
+
+Sometimes we use a noun **without any article** — no der/die/das and no ein/kein:
+
+| When do we drop the article? | Example | Translation |
+|------------------------------|---------|-------------|
+| Non-count food & drinks | **Ich esse Fisch und Reis.** | I eat fish and rice. |
+| Unspecified plural | **Ich kaufe Bananen und Äpfel.** | I buy bananas and apples. |
+| Talking about something in general | **Wir trinken Tee.** | We drink tea. |
+| Asking about taste | **Magst du Käse?** | Do you like cheese? |
+
+More examples:
+
+| Deutsch | English |
+|---------|---------|
+| Ich brauche Zucker und Salz. | I need sugar and salt. |
+| Das Brot ist frisch. | The bread is fresh. |
+
+> 💡 **Golden tip:** Non-count foods (bread, cheese, water) usually take no article when spoken about in general — to negate them, use kein as you saw above.
+
+### 🔹 The verb mögen vs. möchte
+
+**mögen** = to like (a lasting preference) • **möchte** = would like (a polite request — you saw it in the lesson).
+
+Conjugation of mögen:
+
+| Pronoun | mögen | Example |
+|---------|-------|---------|
+| ich | **mag** | Er **mag** keinen Fisch. |
+| du | **magst** | Magst du Kaffee? |
+| er/sie/es | **mag** | Sie mag Tee. |
+| wir | **mögen** | Wir mögen Pizza. |
+| ihr | **mögt** | Ihr mögt Schokolade. |
+| sie/Sie | **mögen** | Sie mögen Suppe. |
+
+A common question pair:
+
+| Question | Answer |
+|----------|--------|
+| Was möchtet ihr essen? | Wir möchten Pizza. |
+| Was esst ihr gern? | Wir mögen Pizza. |
+
+> ⚠️ **Note:** mögen is irregularly conjugated — the e changes to a (mögen → mag). Memorize it as is!
+
+### 🔹 The prepositions mit and ohne
+
+| Preposition | Meaning | Example | Translation |
+|-------------|---------|---------|-------------|
+| **mit** | with | Kaffee **mit** Milch | coffee with milk |
+| **mit** | | Wasser **mit** Kohlensäure | sparkling water |
+| **ohne** | without | Tee **ohne** Zucker | tea without sugar |
+| **ohne** | | Salat **ohne** Tomaten | salad without tomatoes |
+
+A full sentence:
+
+> **Ich trinke meinen Kaffee mit Milch, aber ohne Zucker.** — I drink my coffee with milk but without sugar.
+
+> 💡 **Golden tip:** mit is followed by Dativ and ohne by Akkusativ — details for later levels; for now memorize the common phrases as they are.
+
+🔗 **Related links:** [⚡ Modal Verbs](/grammatik/modalverben/) • [📦 Prepositions](/grammatik/prapositionen/)
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

@@ -70,8 +70,8 @@ The verb **lassen** expresses permission, causation, or a request for something 
 | # | Question | Answer |
 |---|----------|--------|
 | 1 | Choose the correct form: "Ich ___ das Fenster schließen." (permission) | |
-| 2 | Complete with **zu**: "Er lässt das Buch ___ lesen." | |
-| 3 | Which construction is used here? "Sie lässt sich das Haar schneiden." (reflexive) | |
-| 4 | Identify the construction: "Der Trainer lässt die Spieler trainieren." (Objekt + Infinitiv) | |
+| 2 | Complete the sentence: "Er lässt das Buch ___ lesen." (think of the particle that links the first verb to the infinitive) | |
+| 3 | Which construction is used here? "Sie lässt sich das Haar schneiden." (notice the role of the pronoun *sich* and who really receives the action) | |
+| 4 | Identify the construction: "Der Trainer lässt die Spieler trainieren." (watch who performs the action and the role of the noun after the verb) | |
 </div>
 

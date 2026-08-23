@@ -2,6 +2,10 @@
 
 ## 🎬 Video
 
+<div class="video-container" data-video-id="vhL6C2ubVCo"></div>
+
+<!-- video-curator-rationale: Highest Score among gate-passing English candidates covering the lesson's temporal connectors (Score = 368,270 = 284,070 × (1+0.3×0.99)) — während/bevor explained in English, named A2 series Lesson 17, 10:05, embeddable -->
+
 ---
 
 ## 1. 🎯 New Vocabulary
@@ -154,6 +158,64 @@ In subordinate clauses with temporal connectors, **the verb goes to the end of t
 
 ---
 
+## 📝 Additional Grammar: Relative Clauses with wo and was, N-Declension, and falls
+
+### 1) Relative clauses with wo and was (Relativsätze mit wo und was)
+
+After place names, **wo** can be used as a relative pronoun instead of preposition + pronoun, and after the indefinite pronouns (**alles**, **etwas**, **nichts**, **vieles**) we always use **was**:
+
+| German | English |
+|--------|---------|
+| Berlin ist die Stadt, **wo** ich aufgewachsen bin. | Berlin is the city where I grew up. |
+| Wir suchen eine Wohnung, **wo** es einen Balkon gibt. | We are looking for an apartment where there is a balcony. |
+| Alles, **was** im Mietvertrag steht, sollten wir genau lesen. | We should read everything that is written in the rental contract carefully. |
+| Es gibt nichts, **was** mich an dieser Wohnung stört. | There is nothing about this apartment that bothers me. |
+
+> 💡 **Tip:** The formal alternative to wo is preposition + relative pronoun: *die Stadt, **in der** ich wohne* — both are correct.
+
+🔗 **For more:** [/grammatik/relativsatze/](/grammatik/relativsatze/)
+
+### 2) N-declension (N-Deklination)
+
+A group of masculine nouns — mostly referring to people and ending in ‑e, including our lesson's **der Mieter** — add **(n)** in every case except the Nominative singular:
+
+| Case | Singular | Plural |
+|------|----------|--------|
+| Nominativ | der Mieter | die Mieter(n) |
+| Akkusativ | den Mieter(n) | die Mieter(n) |
+| Dativ | dem Mieter(n) | den Mietern |
+| Genitiv | des Mieters(n) | der Mieter(n) |
+
+The best-known members of this group: der Mieter(n), der Vermieter(n), der Nachbar(n), der Kollege(n), der Kunde(n), der Junge(n), der Herr(n), der Student(en), der Name(n).
+
+**Examples in a housing context:**
+
+| German | English |
+|--------|---------|
+| Der **Vermieter** zeigt dem **Mieter** die Küche. | The landlord shows the tenant the kitchen. |
+| Ich komme gut mit unseren **Nachbarn** aus. | I get along well with our neighbors. |
+| Kennst du den **Herrn** vom Wohnungsamt? | Do you know the gentleman from the housing office? |
+
+> ⚠️ **Important:** ❌ ~~Ich sehe den Nachbar~~ — ✅ Ich sehe den **Nachbarn**. The (n) in parentheses means the n is optional in writing for some of these nouns; what matters most is memorizing the frequent forms: *den Nachbarn*, *dem Herrn*, *den Studenten*.
+
+🔗 **For more:** [/grammatik/n-deklination/](/grammatik/n-deklination/)
+
+### 3) Conditional clauses with falls (in case)
+
+**falls** opens a conditional subordinate clause meaning "in case" — it is more precise than **wenn**: it talks about a possibility that is not certain to happen:
+
+| German | English |
+|--------|---------|
+| **Falls** die Wohnung schon vergeben ist, suchen wir weiter. | In case the apartment has already been taken, we will keep searching. |
+| Ruf mich an, **falls** du Fragen zum Mietvertrag hast. | Call me in case you have any questions about the rental contract. |
+| **Falls** die Kaution zu hoch ist, bitten wir die Eltern um Hilfe. | In case the deposit is too high, we will ask our parents for help. |
+
+> 💡 **Tip:** The verb stands at the end of the subordinate clause exactly as with wenn — the only difference is that falls expresses a distant or unexpected possibility.
+
+🔗 **For more:** [/grammatik/konditionalsaetze/](/grammatik/konditionalsaetze/)
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">
@@ -162,7 +224,7 @@ In subordinate clauses with temporal connectors, **the verb goes to the end of t
 
 <a href="/grammatik/nebensatze/" class="grammar-btn">🔤 Subordinate Clauses (Nebensätze) in German</a>
 
-<a href="/grammatik/konjunktionen/" class="grammar-btn">🔤 Conjunctions (Konjunktionen) in German</a>
+<a href="/grammatik/hauptsaetze-verbinden/" class="grammar-btn">🔤 Conjunctions (Konjunktionen) in German</a>
 
 <a href="../" class="back-btn">🔙 Back to B1</a>
 

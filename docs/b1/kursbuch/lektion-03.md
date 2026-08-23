@@ -6,6 +6,8 @@
 
 ## 🎬 فيديو الدرس
 
+<div class="video-container" data-video-id="sRTPVZovYNY"></div>
+
 ---
 
 ## 1. 🎯 المفردات الجديدة — وسائل الإعلام
@@ -138,11 +140,55 @@ Die Quelle der Nachricht war ein Pressebericht, **den** die Initiative am Morgen
 
 ---
 
+## 5. 📐 ضمائر الجر da(r)+ — Präpositionaladverbien
+
+حين نريد الإشارة إلى شيء غير عاقل بعد حرف جر داخل الجملة، تستخدم الألمانية تركيب **da(r) + حرف الجر**. إذا بدأ حرف الجر بمتحرك نضيف **r** ليصبح النطق أسهل:
+
+| الضمير الجرّي | = da(r) + | المثال | المعنى |
+|----------------|-----------|--------|--------|
+| darüber | über | Der Artikel berichtet **darüber**, dass die Wahl überraschend war. | المقال يبلّغ عن أن الانتخابات كانت مفاجئة |
+| darauf | auf | Ich freue mich **darauf**, die Schlagzeilen zu lesen. | أنتظر بفارغ الصبر قراءة العناوين |
+| daran | an | Die Leser zweifeln **daran**, dass die Quelle stimmt. | يشك القراء في صحة المصدر |
+| darunter | unter | Viele Journalisten kamen zur Pressekonferenz. **Darunter** war auch Thomas Weber. | حضر المؤتمر الصحفيون كثيرون، ومنهم توماس فيبر |
+
+**💡 ملاحظة ذهبية:** هذا التركيب للأشياء والأفكار فقط. أما الأشخاص فنستخدم معهم حرف الجر + الضمير الشخصي مباشرة: „Ich freue mich auf **dich**." — وليس darauf!
+
+## 6. ❓ أسئلة بحروف الجر — Fragewörter mit Präpositionen
+
+المنطق نفسه يُستخدم في السؤال: عن الأشياء نسأل بـ **wo(r) + حرف الجر**، وعن الأشخاص بحرف الجر + **wen/wem**:
+
+| السؤال | يسأل عن | الجواب المحتمل |
+|--------|----------|-----------------|
+| **Worüber** berichtet die Zeitung? | موضوع (غير عاقل) | Sie berichtet **über die Wahl**. |
+| **Worauf** freust du dich? | شيء قادم | Ich freue mich **auf das Wochenende**. |
+| **Woran** zweifelst du? | قضية أو مصدر | Ich zweifle **an der Quelle**. |
+| **An wen** denkst du? | شخص | Ich denke **an meinen Freund**. |
+| **Mit wem** hast du gesprochen? | شخص | Mit **dem Journalisten**. |
+
+**💡 ملاحظة:** الحرف **r** يظهر فقط عندما يبدأ حرف الجر بمتحرك ليُسهّل النطق: wor-über, wor-auf, wor-an. ومع الأشخاص لا نستخدم wo إطلاقاً: an wen?, mit wem?
+
+## 7. 🔤 etwas/nichts + صفة كاسم
+
+مع الكلمات **etwas**, **nichts**, **alles**, **viel** تتحول الصفة إلى اسم وتُكتب بحرف كبير، وتبقى نهايتها محايدة:
+
+| الكلمة | المثال | المعنى |
+|--------|--------|--------|
+| nichts + صفة | Der Artikel enthält **nichts Neues**. | المقال لا يحوي شيئاً جديداً |
+| etwas + صفة | Ich habe **etwas Interessantes** gelesen. | قرأت شيئاً مثيراً للاهتمام |
+| alles + صفة | **Alles Wichtige** steht in der Überschrift. | كل المهم موجود في العنوان |
+| viel + صفة | Der Bericht enthält **viel Spannendes**. | التقرير يحوي الكثير من المثير |
+
+**💡 ملاحظة ذهبية:** النهايات ثابتة: بعد **etwas / nichts / viel / wenig** تأخذ الصفة **‑es** (nichts Neu**es**)، وبعد **alles** تأخذ **‑e** (alles Wichtig**e**) — لأنها تصرف كاسم محايد مفرد.
+
+صفحة مرجعية مفيدة: [/grammatik/adjektive-als-nomen/](/grammatik/adjektive-als-nomen/) — ولضمائر الجر: [/grammatik/praepositionaladverbien/](/grammatik/praepositionaladverbien/).
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">
 
-<a href="/grammatik/relativsaetze/" class="grammar-btn">🇩🇪 🔤 Relativsätze — جمل الوصل</a>
-<a href="/grammatik/akusativ/" class="grammar-btn">🇩🇪 🔤 Akkusativ — المفعول به</a>
+<a href="/grammatik/relativsatze/" class="grammar-btn">🇩🇪 🔤 Relativsätze — جمل الوصل</a>
+<a href="/grammatik/akkusativ/" class="grammar-btn">🇩🇪 🔤 Akkusativ — المفعول به</a>
 <a href="../" class="back-btn">🔙 العودة إلى B1</a>
 </div>

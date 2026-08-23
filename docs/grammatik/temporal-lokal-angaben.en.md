@@ -171,8 +171,6 @@ TE — KA — MO — LO
 
 ✏️ **Choose the correct option:**
 
-✏️ **Choose the correct option:**
-
 <div class="exercise" markdown="1" data-answers='["morgen mit dem Zug nach Berlin","heute Abend mit Freunden ins Kino","morgen mit dem Auto zu mir","im Juli mit dem Flugzeug in den Urlaub","am Abend gern Deutsch zu Hause"]'>
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -182,8 +180,6 @@ TE — KA — MO — LO
 | 4 | Sie fliegt ______________ (in den Urlaub / im Juli / mit dem Flugzeug). | |
 | 5 | Ich lerne ______________ (am Abend / zu Hause / gern Deutsch). | |
 </div>
-
-✏️ **Choose the correct option:**
 
 ✏️ **Choose the correct option:**
 

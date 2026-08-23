@@ -156,6 +156,35 @@
 
 ---
 
+## 6. 📝 Grammar: Adjectives with the Prefix un-
+
+The prefix **un-** means "not / the opposite of" — it is attached to the beginning of an adjective to form its opposite, and it never changes during declension.
+
+| Adjective | with un- | Example | English |
+|-------|--------|------|---------|
+| freundlich (friendly) | **unfreundlich** (unfriendly) | Der Verkäufer war unfreundlich. | The salesperson was unfriendly. |
+| pünktlich (on time) | **unpünktlich** (not on time) | Der Lieferdienst ist oft unpünktlich. | The delivery service is often late. |
+| bequem (comfortable) | **unbequem** (uncomfortable) | Diese Schuhe sind unbequem. | These shoes are uncomfortable. |
+| praktisch (practical) | **unpraktisch** (impractical) | Der kleine Tisch ist unpraktisch. | The small table is impractical. |
+| fair (fair) | **unfair** (unfair) | Dieser Preis ist unfair. | This price is unfair. |
+
+> 💡 **Tip:** The prefix un- is fixed — all declension happens on the **ending of the adjective**: ein **unbequem**er Stuhl, eine **unfreundlich**e Verkäuferin.
+
+## 7. 📝 Grammar: Superlative Before the Noun (Mini Review)
+
+The superlative form before a noun takes a definite article and declines like any adjective:
+
+| Adjective | Superlative before the noun | Example | English |
+|-------|---------------------|------|---------|
+| billig (cheap) | **der/die/das billigste** | Das ist **der billigste** Copyshop in der Stadt. | This is the cheapest copy shop in town. |
+| groß (big) | **der/die/das größte** | Heute gibt es **das größte** Sonderangebot. | Today there is the biggest special offer. |
+| gut (good) | **der/die/das beste** | Das ist **der beste** Preis für diesen Pullover. | This is the best price for this sweater. |
+| teuer (expensive) | **der/die/das teuerste** | Das ist **die teuerste** Tasche im Laden. | This is the most expensive bag in the shop. |
+
+📖 **Full adjective comparison (Komparativ & Superlativ):** you learned it in [Lesson 9](lektion-09.en.md).
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

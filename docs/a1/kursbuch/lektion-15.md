@@ -373,6 +373,85 @@
 
 ---
 
+## 7. 🏙️ يوجد / توجد: es gibt (Es gibt)
+
+بدل ما تسأل **Wo ist die Post?**، تقدر تسأل: هل **يوجد** بريد هنا؟ الصيغة الرسمية لوجود الأشياء هي **es gibt**:
+
+| Deutsch | Aussprache | Arabisch |
+|---------|-----------|----------|
+| **Gibt es hier einen Supermarkt?** | گيبت إس هير آينن زوپرماركت؟ | هل يوجد سوبرماركت هنا؟ |
+| **Es gibt hier eine Apotheke.** | إس گيبت هير آينه اپوتيكه | يوجد هنا صيدلية. |
+| **Gibt es hier ein Café?** | گيبت إس هير آين كافه؟ | هل يوجد مقهى هنا؟ |
+| **Es gibt hier viele Cafés.** | إس گيبت هير فيله كافيهس | يوجد هنا مقاهٍ كثيرة. |
+
+> ⚠️ **لاحظ:** بعد **es gibt** يأتي الاسم بحالة **Akkusativ**: der → **einen**، die → **eine**، das → **ein**.
+
+### السؤال والجواب
+
+| السؤال | الجواب |
+|--------|--------|
+| Gibt es hier **eine Post**? | Ja, **es gibt** hier eine Post. / Nein, es gibt keine Post. |
+
+> 💡 **نقطة ذهبية:** **es gibt** فعل واحد ثابت لكل الحالات — لا يتغير مع المفرد ولا الجمع: Es gibt einen Park. / Es gibt zwei Parks.
+>
+> 📘 **شرح مفصّل:** [Akkusativ](/grammatik/akkusativ/)
+
+---
+
+## 8. 🔀 حروف الجر المتبدلة: an, auf, in (+ Dativ) (Wechselpräpositionen)
+
+في هذا الدرس استخدمتَ جمل فيها حروف جر دون أن تنتبه لاسمها الرسمي! اسمها بالألمانية: **Wechselpräpositionen** (حروف الجر المتبدلة) لأنها «تتبدل» بين حالتين حسب السؤال:
+
+| السؤال | المعنى | الحالة | النتيجة |
+|--------|--------|--------|---------|
+| **Wo?** (أين؟) | مكان ثابت | **Dativ** | dem / der |
+| **Wohin?** (إلى أين؟) | حركة واتجاه | **Akkusativ** | den / die / das |
+
+في هذا الدرس نحتاج حالة المكان (**Wo? → Dativ**) أكثر:
+
+| Deutsch | Aussprache | Arabisch |
+|---------|-----------|----------|
+| Das Café ist **an der Ampel**. | داس كافه إست آن دير آمپل | المقهى **عند الإشارة**. |
+| Die Post ist **in der Bahnhofstraße**. | دي پوست إست اين دير بانهوف‌شتراسه | البريد **في شارع المحطة**. |
+| Auf **dem Markt** gibt es Obst. | آوف ديم ماركت گيبت إس أوپست | **في السوق** توجد فواكه. |
+| Wir sind **im Kino**. (in + dem = im) | فير زنت إم كينو | نحن **في السينما**. |
+
+وأما الاتجاه (**Wohin?**) فقد رأيته أيضاً في الدرس:
+
+| Deutsch | Arabisch |
+|---------|----------|
+| Ich gehe **in die Stadt**. | أذهب **إلى المدينة**. (حركة → Akkusativ) |
+| Wir gehen **ins Kino**. (in + das = ins) | نذهب **إلى السينما**. (حركة → Akkusativ) |
+
+> 💡 **نقطة ذهبية:** نفس الحرف، حالتان! اسأل نفسك: ثابت أم متحرك؟ **Wo ist die Post?** → in **der** Straße (Dativ). **Wohin gehst du?** → in **die** Stadt (Akkusativ).
+>
+> 📘 **شرح مفصّل:** [Wechselpräpositionen](/grammatik/wechselprapositionen/)
+
+---
+
+## 9. 🔗 روابط الجمل: und, aber, oder (Konjunktionen)
+
+لتعطي اتجاهات أطول وأجمل، تحتاج روابط تصل بين الجمل. أهم ثلاثة روابط في A1:
+
+| الرابط | المعنى | الاستخدام |
+|--------|--------|-----------|
+| **und** | و / ثم | جمع معلومات |
+| **aber** | لكن | تضاد |
+| **oder** | أم / أو | خيار |
+
+| Deutsch | Aussprache | Arabisch |
+|---------|-----------|----------|
+| Gehen Sie geradeaus, **und** dann links. | گيهن زي گيراده‌آوس، أونت دان لينكس | امش مباشرة، **ثم** يساراً. |
+| Der Park ist schön, **aber** klein. | دير پارك إست شون، آبر كلاين | الحديقة جميلة، **لكن** صغيرة. |
+| Ist die Post links **oder** rechts? | إست دي پوست لينكس أودر رختس؟ | هل البريد يسار **أم** يمين؟ |
+| Gehen wir zu Fuß **oder** fahren wir? | گيهن فير تسو فوس أودر فارن فير؟ | نمشي **أم** نركب؟ |
+
+> 💡 **نقطة ذهبية:** هذه الروابط لا تغيّر ترتيب الكلمات أبداً — بعد الفاصلة يعود الفعل لمكانه الطبيعي في الموضع الثاني: ..., **aber** der Bahnhof **ist** weit.
+>
+> 📘 **شرح مفصّل:** [Hauptsätze verbinden](/grammatik/hauptsaetze-verbinden/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

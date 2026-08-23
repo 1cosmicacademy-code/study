@@ -150,34 +150,47 @@
 
 ### Übung 1: Wortschatz — ضع الكلمة المناسبة في الفراغ
 
-(Wohnung, Nachbar, Miete, Küche, Balkon)
+ضع الكلمة المناسبة من الصندوق: (Wohnung, Nachbar, Miete, Küche, Balkon)
 
-1. Ich koche in der _____.
-2. Die _____ ist 800 Euro pro Monat.
-3. Unser _____ ist sehr freundlich.
-4. Die _____ hat drei Zimmer.
-5. Im Sommer sitze ich auf dem _____.
+<div class="exercise" markdown="1" data-answers='["küche","miete","nachbar","wohnung","balkon"]'>
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich koche in der _____. | ______________ |
+| 2 | Die _____ ist 800 Euro pro Monat. | ______________ |
+| 3 | Unser _____ ist sehr freundlich. | ______________ |
+| 4 | Die _____ hat drei Zimmer. | ______________ |
+| 5 | Im Sommer sitze ich auf dem _____. | ______________ |
+
+</div>
 
 ### Übung 2: wenn-Sätze — اربط الجمل بـ "wenn"
 
-1. Ich habe Zeit. Ich lese ein Buch.
-   → _____
+اربط الجملتين في جملة واحدة باستخدام wenn (تذكّر: الفعل يذهب إلى نهاية جملة wenn):
 
-2. Es regnet. Wir bleiben zu Hause.
-   → _____
+<div class="exercise" markdown="1" data-answers='["wenn ich zeit habe, lese ich ein buch|wenn ich zeit habe lese ich ein buch|ich lese ein buch, wenn ich zeit habe|ich lese ein buch wenn ich zeit habe","wenn es regnet, bleiben wir zu hause|wenn es regnet bleiben wir zu hause|wir bleiben zu hause, wenn es regnet|wir bleiben zu hause wenn es regnet","wenn du hilfe brauchst, ruf mich an|wenn du hilfe brauchst ruf mich an|ruf mich an, wenn du hilfe brauchst|ruf mich an wenn du hilfe brauchst","wenn der nachbar laut ist, bin ich ärgerlich|wenn der nachbar laut ist bin ich ärgerlich|ich bin ärgerlich, wenn der nachbar laut ist|ich bin ärgerlich wenn der nachbar laut ist"]'>
 
-3. Du brauchst Hilfe. Ruf mich an.
-   → _____
+| # | الجملتان | الجملة الكاملة مع wenn |
+|---|----------|------------------------|
+| 1 | Ich habe Zeit. Ich lese ein Buch. | ______________ |
+| 2 | Es regnet. Wir bleiben zu Hause. | ______________ |
+| 3 | Du brauchst Hilfe. Ruf mich an. | ______________ |
+| 4 | Der Nachbar ist laut. Ich bin ärgerlich. | ______________ |
 
-4. Der Nachbar ist laut. Ich bin ärgerlich.
-   → _____
+</div>
 
 ### Übung 3: Übersetzung — ترجم إلى الألمانية
 
-1. إذا كان الطقس جميلاً، نذهب في نزهة. → _____
-2. الشقة صغيرة ولكنها مريحة. → _____
-3. هل تعرف جيرانك؟ → _____
-4. الجار ودود عندما تحييه. → _____
+<div class="exercise" markdown="1" data-answers='["wenn das wetter schön ist, gehen wir spazieren|wenn das wetter schön ist gehen wir spazieren","die wohnung ist klein, aber gemütlich|die wohnung ist klein aber gemütlich","kennst du deine nachbarn","der nachbar ist freundlich, wenn man ihn grüßt|der nachbar ist freundlich wenn man ihn grüßt|die nachbarn sind freundlich, wenn man sie grüßt|die nachbarn sind freundlich wenn man sie grüßt"]'>
+
+| # | العربية | الألمانية |
+|---|---------|-----------|
+| 1 | إذا كان الطقس جميلاً، نذهب في نزهة. | ______________ |
+| 2 | الشقة صغيرة ولكنها مريحة. | ______________ |
+| 3 | هل تعرف جيرانك؟ | ______________ |
+| 4 | الجار ودود عندما تحييه. | ______________ |
+
+</div>
 
 ### Übung 4: Beschreiben Sie Ihre Wohnung — صف شقتك
 
@@ -197,6 +210,38 @@
    → _____
 
 ---
+
+---
+
+## 6. 🧩 أفعال الموضع والاتجاه: stellen · stehen · legen · liegen · hängen · stecken
+
+عند ترتيب شقتك الجديدة ستستخدم باستمرار ستة أفعال تعمل في أزواج متقابلة: فعل للحركة (تغيّر المكان) وفعل للثبات (وضع ثابت).
+
+### الفكرة: wohin? أم wo?
+
+| الحركة (wohin? + Akkusativ) | الثبات (wo? + Dativ) |
+|------------------------------|----------------------|
+| **stellen** — يضع شيئاً واقفاً | **stehen** — يكون واقفاً |
+| **legen** — يضع شيئاً مستلقياً | **liegen** — يكون مستلقياً |
+| **hängen** — يعلّق شيئاً | **hängen** — يكون معلّقاً |
+| **stecken** — يدسّ شيئاً في مكان | **stecken** — يكون مدسوساً |
+
+الأزواج جملةً بجملة من عالم السكن:
+
+| الحركة (wohin?) | الثبات (wo?) |
+|------------------|---------------|
+| Ich **stelle** den Stuhl in die Ecke. (أضع الكرسي في الزاوية) | Der Stuhl **steht** in der Ecke. (الكرسي في الزاوية) |
+| Ich **lege** das Buch auf den Tisch. (أضع الكتاب على الطاولة) | Das Buch **liegt** auf dem Tisch. (الكتاب على الطاولة) |
+| Ich **hänge** das Bild an die Wand. (أعلّق الصورة على الحائط) | Das Bild **hängt** an der Wand. (الصورة معلّقة على الحائط) |
+| Ich **stecke** den Schlüssel in die Tasche. (أدسّ المفتاح في الجيب) | Der Schlüssel **steckt** in der Tasche. (المفتاح مدسوس في الجيب) |
+
+ملاحظتان:
+- **hängen** و **stecken** يظهران مرتين بنفس الشكل — مرة متعديَين (يأخذان مفعولاً به: Akkusativ) ومرة غير متعديَين (وضع ثابت). التمييز يتم من السياق ومن السؤال: wohin? أم wo?
+- مع أفعال الحركة يأتي حرف الجر المتغير بحالة **Akkusativ** (in die Ecke)، ومع الثبات بحالة **Dativ** (in der Ecke) — نفس القاعدة التي ستتعلمها بالتفصيل في درس حروف الجر المتغيرة.
+
+> 💡 **قاعدة ذهبية:** قبل اختيار حالة حرف الجر اسأل نفسك: هل يصف الفعل **حركة** (wohin?) أم **وضعاً ثابتاً** (wo?)؟ حركة ← Akkusativ، ثبات ← Dativ. وبهذا تتجنب أشهر خطأ في هذا الباب.
+
+📖 راجع الصفحة الكاملة: [Positions- und Direktionsverben](/grammatik/positions-direktionsverben/) — وحروف الجر المتغيرة التي تعمل معها لها درس كامل في [Lektion 6: Auf dem Weg zur Arbeit](/a2/kursbuch/lektion-06/) وعلى صفحة [Wechselpräpositionen](/grammatik/wechselprapositionen/).
 
 ---
 

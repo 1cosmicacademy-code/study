@@ -97,6 +97,8 @@
 
 **Put the words in order to make a correct sentence:**
 
+<!-- exercise-fixer: was a printed static table (no interactive div unlike the Arabic version) — converted to an interactive text exercise -->
+<div class="exercise" markdown="1" data-answers='["Der Apfel kostet 50 Cent.","Ich möchte ein Kilo Äpfel.","Haben Sie Milch?","Was macht das zusammen?","Kann ich mit Karte zahlen?","Ich brauche eine Tüte.","Der Supermarkt ist geschlossen."]'>
 | # | Words | Correct Sentence |
 |---|-------|------------------|
 | 1 | kostet / der Apfel / 50 Cent | ______________ |
@@ -106,18 +108,7 @@
 | 5 | Karte / ich / mit / kann / zahlen | ______________ |
 | 6 | Tüte / brauche / eine / ich | ______________ |
 | 7 | geschlossen / ist / Supermarkt / der | ______________ |
-
-✅ **Answers:**
-
-| # | Correct Sentence | Translation |
-|---|------------------|-------------|
-| 1 | **Der Apfel kostet 50 Cent.** | The apple costs 50 cents. |
-| 2 | **Ich möchte ein Kilo Äpfel.** | I would like one kilo of apples. |
-| 3 | **Haben Sie Milch?** | Do you have milk? |
-| 4 | **Was macht das zusammen?** | What's the total? |
-| 5 | **Kann ich mit Karte zahlen?** | Can I pay by card? |
-| 6 | **Ich brauche eine Tüte.** | I need a bag. |
-| 7 | **Der Supermarkt ist geschlossen.** | The supermarket is closed. |
+</div>
 
 ---
 

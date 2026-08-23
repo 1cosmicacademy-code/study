@@ -271,6 +271,56 @@ Let's learn to ask about people and answer:
 
 ---
 
+## 7. 🔗 Two Useful Additions: Possession with **von** + a First Look at the Akkusativ
+
+### First: Another Way to Show Possession — the Preposition **von**
+
+Possessive articles (mein, dein, sein...) are great, but what if you want to say "Lena's bike" or "Max's brother"? The preposition **von** helps here:
+
+| Sentence | Meaning |
+|----------|---------|
+| **Das ist das Fahrrad von Lena.** | This is Lena's bike. |
+| **Der Bruder von Max heißt Tom.** | Max's brother is called Tom. |
+| **Die Mutter von Anna ist Lehrerin.** | Anna's mother is a teacher. |
+
+After **von**, the noun takes the Dativ form — a grammatical case you will meet in a later level. With the articles it works like this:
+
+| Before von | Becomes | Example |
+|------------|---------|---------|
+| der Vater | von **dem** Vater | Das Auto von dem Vater. |
+| die Mutter | von **der** Mutter | Das Auto von der Mutter. |
+| das Kind | von **dem** Kind | Das Buch von dem Kind. |
+
+> 💡 **Very common shortcut:** von dem usually becomes **vom**: Das Auto **vom** Chef. — the boss's car.
+
+### Second: Why do we say **einen** Bruder and not ein Bruder?
+
+In this lesson you saw sentences like: **Ich habe einen Bruder.** The reason: **Bruder** here is not the subject but the **object** — the thing that is "had". With masculine nouns the indefinite article changes:
+
+| Case | Masculine | Feminine | Neuter |
+|------|-----------|----------|--------|
+| Subject (Nominativ) | **ein** Bruder | eine Schwester | ein Kind |
+| Object (Akkusativ) | **einen** Bruder | eine Schwester | ein Kind |
+
+**Examples:**
+- **Ich habe einen Bruder.** — I have a brother.
+- **Er hat einen Hund.** — He has a dog.
+- **Sie hat eine Schwester.** — She has a sister. *(feminine: no change!)*
+- **Wir haben ein Kind.** — We have a child. *(neuter: no change!)*
+
+The same idea applies to possessive articles — and only the masculine changes: mein → **meinen**:
+- **Ich liebe meinen Vater.** — I love my father.
+
+> 🎯 **Summary for now:** Memorize just one change: **ein / mein → einen / meinen** with masculine nouns. Feminine and neuter stay exactly as they are!
+
+### Third: Where to Continue?
+
+- Full conjugation of **haben** in [📝 Lesson 5](lektion-05.en.md)
+- Plural forms of nouns (Kinder, Bücher...) in [📝 Lesson 7](lektion-07.en.md)
+- Grammar pages: [Akkusativ](/grammatik/akkusativ/) • [Plural](/grammatik/plural/) • [Prepositions](/grammatik/prapositionen/)
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

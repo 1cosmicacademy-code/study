@@ -2,6 +2,10 @@
 
 ## 🎬 Video
 
+<div class="video-container" data-video-id="6CtW6EvAV4A"></div>
+
+<!-- video-curator-rationale: Highest Score among gate-passing English candidates (550,932 = 425,241 × (1+0.3×8243/8367)) — relative pronouns in German explained in English, matches the lesson's pronoun table, named A2 series, 11:02, embeddable -->
+
 ---
 
 ## 1. 🎯 New Vocabulary
@@ -143,13 +147,37 @@ Relative clauses (Relativsätze) are used to describe or clarify a noun or idea 
 
 ---
 
+## 📝 Additional Grammar: Temporal Subordinate Clauses with seitdem, während and bevor
+
+When talking about your career path — in a cover letter or a job interview — you need temporal connectors that link the stages of your life in a logical order. These three connectors open a subordinate clause, **and the verb goes to its end**:
+
+| Connector | Meaning | Usage |
+|-----------|---------|-------|
+| **seitdem** | since | an event that started in the past and still continues |
+| **während** | while / during | two events happening at the same time |
+| **bevor** | before | orders two events in time; the earlier one goes inside the subordinate clause |
+
+**Examples in a job-application context:**
+
+| German | English |
+|--------|---------|
+| **Seitdem** ich in Deutschland bin, habe ich meine Deutschkenntnisse stark verbessert. | Since I've been in Germany, I have greatly improved my German skills. |
+| **Während** ich an der Universität war, habe ich zwei Praktika gemacht. | While I was at university, I did two internships. |
+| **Bevor** ich mich beworben habe, habe ich meinen Lebenslauf mehrmals geprüft. | Before applying for this job, I checked my CV several times. |
+
+> ⚠️ **Important:** Don't mix up **seit** (preposition + noun: *seit einem Jahr*) and **seitdem** (connector + full clause: *seitdem ich hier wohne*).
+
+> 💡 **Tip:** In all these examples the conjugated verb stands at the end of the subordinate clause — *habe verbessert, habe gemacht, habe geprüft* — this is the key to all temporal subordinate clauses.
+
+🔗 **For more:** other temporal connectors such as nachdem and sobald live at their official place in [Lektion 16](/b1/kursbuch/lektion-16/) — reference page: [/grammatik/temporale-nebensaatze/](/grammatik/temporale-nebensaatze/)
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">
 
-<a href="/grammatik/relativsaetze/" class="grammar-btn">🔤 Relative Clauses (Relativsätze) in German</a>
-
-<a href="/grammatik/relativpronomen/" class="grammar-btn">🔤 Relative Pronouns (Relativpronomen) in German</a>
+<a href="/grammatik/relativsatze/" class="grammar-btn">🔤 Relative Clauses (Relativsätze) in German</a>
 
 <a href="/grammatik/verben-mit-praepositionen/" class="grammar-btn">🔤 Verbs with Prepositions (Verben mit Präpositionen)</a>
 

@@ -107,6 +107,42 @@ For present tense: **würde** + infinitive
 
 > 💡 **Tip:** Use Konjunktiv II in formal and polite situations — especially with strangers, doctors, and at work. It's the equivalent of using "Could" or "Would" instead of "Can" or "Will" in English.
 
+### Indirect Questions (Indirekte W-Fragen)
+
+Instead of asking directly, you can ask more politely inside another sentence — very useful at the clinic and the pharmacy:
+
+| Direct question | Polite indirect question |
+|:----------------|:-------------------------|
+| Wo ist die Apotheke? | Können Sie mir sagen, wo die Apotheke **ist**? |
+| Wie lange dauert die Erkältung? | Ich möchte wissen, wie lange die Erkältung **dauert**. |
+| Was kostet das Medikament? | Weißt du, was das Medikament **kostet**? |
+
+> ⚠️ **Note:** In an indirect question there is **no verb inversion**! The verb goes to the **end of the subordinate clause**: we say **wo die Apotheke ist**, not ~~wo ist die Apotheke~~.
+
+> 🔗 More on indirect questions: [Indirekte Fragen page](/grammatik/indirekte-fragen/)
+
+### The verb "wissen" — to know
+
+A very important verb for introducing indirect questions. Watch out: its conjugation is irregular!
+
+| Personalpronomen | wissen | Beispiel |
+|:-----------------|:-------|:---------|
+| ich | **weiß** | Ich **weiß** es nicht. |
+| du | **weißt** | **Weißt** du, wo die Apotheke ist? |
+| er / sie / es | **weiß** | Er **weiß** die Antwort. |
+| wir | **wissen** | Wir **wissen** alles. |
+| ihr | **wisst** | Ihr **wisst** den Termin. |
+| sie / Sie | **wissen** | Sie **wissen**, dass er krank ist. |
+
+An important difference between two verbs meaning "to know": **wissen** (to know a fact or an answer) vs. **kennen** (to know a person or a place):
+
+| Deutsch | English |
+|:--------|:--------|
+| Ich **weiß**, wo die Apotheke ist. | I know where the pharmacy is. (a fact) |
+| Ich **kenne** diese Apotheke. | I know this pharmacy. (a place) |
+
+> 💡 **Tip:** After **wissen** there is usually a subordinate clause starting with a question word or with **ob**: **Weißt du, ob Herr Müller kommt?** (Do you know whether Mr. Müller is coming?)
+
 ---
 
 ## 4. 💬 Dialogue: At the Doctor

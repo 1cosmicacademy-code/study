@@ -169,6 +169,57 @@
 
 ---
 
+## 6. 📝 Grammatik: trotzdem und damit — رغم ذلك و لكي
+
+### trotzdem — رغم ذلك / مع ذلك
+
+**trotzdem** تُظهر **التناقض**: يوجد عائق، لكن النتيجة تأتي **عكس المتوقع**. تحتل **المركز الأول** في جملتها، والفعل يأتي بعدها مباشرة في المركز الثاني.
+
+- Ich esse gesund. **Trotzdem** fühle ich mich müde. — آكل بشكل صحي، **ومع ذلك** أشعر بالتعب.
+- Es regnet. **Trotzdem** joggt Anna im Park. — إنها تمطر، **ومع ذلك** تركض آنا في الحديقة.
+- Das Training ist schwer. **Trotzdem** macht es Spaß. — التدريب شاق، **ومع ذلك** ممتع.
+
+| | deshalb | trotzdem |
+|--|---------|----------|
+| المعنى | لذلك | رغم ذلك |
+| المنطق | سبب ← نتيجة **طبيعية** | عائق ← نتيجة **معاكسة** |
+| مثال | Es regnet, **deshalb** bleibe ich zu Hause. | Es regnet, **trotzdem** gehe ich joggen. |
+
+### damit — لكي (تذكير سريع)
+
+تعلمنا **damit** في الدرس 14 ضمن جمل الغرض (بجانب um…zu). إليك مثالًا من عالم الرياضة:
+
+- Ich trinke viel Wasser, **damit** ich fit bleibe. — أشرب ماءً كثيرًا **لكي** أبقى لائقًا.
+
+> 💡 **Tipp:** بعد deshalb و trotzdem يأتي الفعل مباشرة في المركز الثاني — لأنهما يحتلان المركز الأول.
+
+## 7. 📝 Grammatik: das Verb "lassen" — الترك والتكليف
+
+**lassen** تعني "يترك" أو "يكلّف شخصًا آخر بفعل شيء".
+
+### التصريف في المضارع
+
+ich las**se** — du lä**sst** — er/sie/es lä**sst** — wir las**sen** — ihr las**st** — sie/Sie las**sen**
+
+### الاستخدامان
+
+**1) ترك شيء في مكانه:**
+
+- Ich lasse die Sporttasche zu Hause. — أترك حقيبة الرياضة في البيت.
+
+**2) التكليف: (sich) etwas machen lassen — تطلب من مختص أن يقوم بها عنك:**
+
+- Ich lasse mir die Haare schneiden. — أُقصّ شعري **عند الحلاق** (أكلّفه بذلك).
+- Wir lassen das Auto in der Werkstatt reparieren. — نُصلح سيارتنا **في الورشة** (نكلّف الورشة بذلك).
+
+**البنية:** الفاعل + lassen + المفعول + **المصدر في النهاية**
+
+> 💡 **Tipp:** قارن: "Ich schneide mir die Haare." (أقصّها **بنفسي**!) — "Ich lasse mir die Haare schneiden." (أترك الحلاق يقوم بها).
+
+📖 **قاعدة موسّعة:** [فعل lassen](/grammatik/das-verb-lassen/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

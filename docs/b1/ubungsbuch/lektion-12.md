@@ -120,9 +120,7 @@
 
 <div class="grammar-links">
 
-<a href="/grammatik/relativsaetze/" class="grammar-btn">🇩🇪 🔤 الجمل النسبية (Relativsätze)</a>
-
-<a href="/grammatik/relativpronomen/" class="grammar-btn">🇩🇪 🔤 أسماء الإشارة النسبية (Relativpronomen)</a>
+<a href="/grammatik/relativsatze/" class="grammar-btn">🇩🇪 🔤 الجمل النسبية (Relativsätze)</a>
 
 <a href="../" class="back-btn">🔙 العودة إلى B1</a>
 

@@ -128,6 +128,56 @@ We use **nach** to say "to" with cities and countries:
 | **Wann** fährt der Zug? | **When** does the train leave? |
 | **Wohin** fährst du? | **Where** are you going (to)? |
 
+### 🅵 Direction Prepositions: nach / in / zu — "to"
+
+Above we saw **nach** with cities. Now the full system! We have three prepositions that mean "to", and each one has its own use:
+
+| Preposition | When do we use it? |
+|:------------|:-------------------|
+| **nach** | for cities and countries without an article, and for home (nach Hause) |
+| **in** | for feminine and neuter countries that take an article, and for going into enclosed places |
+| **zu** | for places and people — with the article merged into one word (zum / zur) |
+
+And now the examples:
+
+| Deutsch | English |
+|:--------|:--------|
+| Ich fahre **nach** Berlin. | I'm going to Berlin. |
+| Wir fliegen **nach** Deutschland. | We're flying to Germany. |
+| Ich fahre **nach Hause**. | I'm going home. |
+| Ich reise **in die** Schweiz. | I'm traveling to Switzerland. |
+| Sie geht **in die** Türkei. | She is traveling to Turkey. |
+| Ich gehe **in die** Stadt. | I'm going into the city. |
+| Er fährt **zum** Bahnhof. | He is going to the train station. |
+| Wir gehen **zur** Schule. | We go to school. |
+| Ich fahre **zu** Anna. | I'm going to Anna's (place). |
+
+> 🧒 **Golden note:** With **zu**, the article merges into one word: **zu + dem = zum** (masculine and neuter), and **zu + der = zur** (feminine)! We also use **zu** with people: **Ich fahre zu Anna.** (I'm going to Anna's place.)
+
+> 🔗 More on local prepositions: [Lokale Präpositionen page](/grammatik/lokale-praepositionen/)
+
+### 🅶 The Pronoun "es" — it
+
+"es" is a pronoun for neuter nouns (das) and for objects — so we don't repeat the name:
+
+| Deutsch | English |
+|:--------|:--------|
+| Wo ist das Hotel? — **Es** ist dort. | Where is the hotel? — It is over there. |
+| Das Taxi? — **Es** kommt gleich. | The taxi? — It's coming right away. |
+
+"es" also has other important uses at the beginning of a sentence, without a noun before it:
+
+| Deutsch | English |
+|:--------|:--------|
+| **Es** regnet. | It's raining. |
+| **Es** ist kalt. | It's cold. |
+| **Es** ist 10 Uhr. | It's 10 o'clock now. |
+| Wie geht **es** dir? | How are you? |
+
+> 🧒 **Golden note:** For weather and time you always start with **es** and never drop it: we say **Es regnet.** not ~~Regnet.~~
+
+> 🔗 More on personal pronouns: [Personalpronomen page](/grammatik/personalpronomen/)
+
 ---
 
 ## 3. 💬 Conversation — Gespräch

@@ -274,6 +274,58 @@
 
 ---
 
+## ➕ قواعد إضافية
+
+قواعد رسمية من هذه الوحدة لم تُشرح بالتفصيل أعلاه — إليك ملخصاً سريعاً لها.
+
+### 🔹 الموضع الأول في الجملة (Position 1)
+
+الفعل يبقى دائماً في **الموضع الثاني** — أي عنصر تبدأ به الجملة يحتل الموضع الأول، ويتبادل معه الفاعل:
+
+| يبدأ بـ | الجملة | من هو الفاعل؟ |
+|---------|--------|----------------|
+| الفاعل | Ich fahre mit dem Bus. | ich |
+| الوقت | Heute fahre ich mit dem Bus. | ich |
+| الوقت | Um 14 Uhr fährt der Zug von Gleis 3. | der Zug |
+| الوسيلة | Mit dem Fahrrad komme ich zur Arbeit. | ich |
+| المكان | Am Bahnhof kaufen wir eine Fahrkarte. | wir |
+
+قارن:
+
+> **Ich fahre morgen mit dem Zug nach Berlin.** ← **Morgen fahre ich mit dem Zug nach Berlin.** — المعنى واحد؛ تغيّر فقط ما يبدأ الجملة.
+
+> 💡 **ذهبي:** مهما بدأتَ الجملة به، الفعل لا يتحرك من موضعته الثانية أبداً. هذا أساس بناء الجملة الألمانية.
+
+### 🔹 in و bei مع وسائل النقل والأماكن
+
+| حرف الجر | الاستخدام | مثال | الترجمة |
+|----------|-----------|------|---------|
+| **in + dem = im** | داخل مكان مغلق/محدد | Ich warte **im** Bahnhof. | أنتظر في المحطة. |
+| **in + dem = im** | | **Im** Zug lese ich den Fahrplan. | في القطار أقرأ الجدول. |
+| **bei + dem = beim** | عند / لدى | Ich arbeite **bei** der Bahn. | أعمل في شركة السكك. |
+| **bei + dem = beim** | | Er ist **beim** Arzt. | هو عند الطبيب. |
+
+مع مؤنث:
+
+> **Ich frage bei der Information.** — أسأل عند مكتب المعلومات.
+
+> 💡 **ذهبي:** im اختصار in + dem، وbeim اختصار bei + dem. ومع المؤنث: **in der Bahn**، **bei der Information**.
+
+### 🔹 لمحة عن dürfen
+
+**dürfen** = يُسمح له / يجوز له. ستراه كاملاً في الدرس 18، وهذه جملتان تحصلانهما كثيراً في المواصلات:
+
+| Deutsch | العربية |
+|---------|---------|
+| Darf ich hier parken? | هل يمكنني ركن السيارة هنا؟ |
+| Hier darf man nicht rauchen. | لا يجوز التدخين هنا. |
+
+👉 الشرح الكامل في [Lektion 18](lektion-18.md).
+
+🔗 **روابط ذات صلة:** [🏗️ Satzbau](/grammatik/satzbau/) • [📍 Präpositionen](/grammatik/prapositionen/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

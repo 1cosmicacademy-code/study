@@ -63,8 +63,8 @@
 <div class="exercise" markdown="1" data-answers='["geworden","wird","werden","wird"]'>
 | # | السؤال | الإجابة |
 |---|--------|---------|
-| 1 | الموسمة: "Er ___ müde ___." (Zustand) | |
-| 2 | الجملة بالمبين: "Das Haus ___ gebaut ___." (Passiv) | |
+| 1 | الحالة: "Er ___ müde ___." (Zustand) | |
+| 2 | المبني للمجهول: "Das Haus ___ gebaut ___." (Passiv) | |
 | 3 | الفعل المستقبل: "Wir ___ morgen fahren ___." (Vorgang) | |
 | 4 | التطور: "Der Baum ___ groß ___." (Entwicklung) | |
 </div>

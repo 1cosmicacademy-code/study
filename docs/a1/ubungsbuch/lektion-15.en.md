@@ -64,7 +64,13 @@
 | 10 | Vielen Dank! | J | Excuse me! | |
 
 </div>
+
 ---
+
+## 🧩 Exercise 4: Arrange the Words to Form a Sentence
+
+**Arrange the words to form a correct sentence:**
+
 <div class="exercise" markdown="1" data-answers='["Wie komme ich zum Bahnhof?","Gehen Sie geradeaus.","Wo ist die Post?","An der Ampel links.","Das Café ist um die Ecke.","Wie komme ich zur Schule?","Das ist nicht weit.","Gehen Sie dann links."]'>
 
 | # | Words | Correct Sentence |

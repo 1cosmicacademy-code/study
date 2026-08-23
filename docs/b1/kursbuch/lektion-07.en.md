@@ -6,6 +6,8 @@
 
 ## 🎬 Video
 
+<div class="video-container" data-video-id="u_zBt2Ve7gg"></div>
+
 ---
 
 ## 1. 🎯 New Vocabulary — Shopping and Purchasing
@@ -159,6 +161,35 @@ In German, we use Komparison to compare two or more things. There are three degr
 2. **a** — die Qualität = the quality
 3. **d** — der Einkauf = the shopping
 4. **b** — das Produkt = the product
+
+---
+
+## 📝 Additional Grammar — Superlative Before Nouns and obwohl
+
+### 1) Superlative before the noun (Superlativ vor dem Nomen)
+
+In the lesson table you learned the adverbial form **am + …sten**. When a superlative adjective stands **before the noun**, however, it needs a definite article and a declension ending like any other adjective:
+
+| Adverbial form | Before the noun (declined) | Example |
+|----------------|---------------------------|---------|
+| am günstig | der günstigst**e** Preis | Das ist **der günstigste Preis** im Internet. |
+| am billigsten | die billigst**en** Produkte | Wir kaufen immer **die billigsten Produkte**. |
+| am besten | das best**e** Angebot | Hier finden Sie **das beste Angebot**. |
+| am schnellsten | der schnellst**e** Versand | Wir bieten **den schnellsten Versand** an. |
+
+**💡 Golden tip:** Some superlatives are irregular and must be memorized: gut → der **beste**, hoch → der **höchste**, viel → der **meiste**, nah → der **nächste**.
+
+### 2) obwohl — although
+
+**obwohl** introduces a concessive subordinate clause (a contrast to what you would expect), and the verb goes to the **end** of that clause. You studied it in detail in [Lektion 4](/b1/kursbuch/lektion-04/) — here is a quick reminder in a shopping context:
+
+| German | English |
+|--------|---------|
+| **Obwohl** der Online-Preis niedriger ist, kaufen viele Menschen im Laden ein. | Although the online price is lower, many people shop in stores. |
+| Viele Kunden bestellen online, **obwohl** die Lieferung länger dauert. | Many customers order online although delivery takes longer. |
+| Er kauft lieber im Geschäft, **obwohl** es teurer ist. | He prefers shopping in the store although it is more expensive. |
+
+**💡 Tip:** The difference from **trotzdem**: obwohl connects two clauses with the verb at the end of its own clause, while **trotzdem** is an adverb in position 1 that pulls the verb directly after it: Der Preis ist hoch, **trotzdem** kaufen wir.
 
 ---
 

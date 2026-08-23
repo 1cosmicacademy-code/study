@@ -141,6 +141,53 @@ To invite a friend to a party, use these sentences:
 
 > 🎯 **Rule:** **feiern** is a regular verb — add **-e, -st, -t, -en, -t, -en** like most verbs!
 
+### ❓ Asking About People and Things: wen? / was?
+
+When inviting and celebrating, we ask about people with **wen** and about things with **was**:
+
+| Question | Answer |
+|:---------|:-------|
+| **Wen** lädst du ein? | Ich lade **Tom** ein. |
+| **Wen** grüßt du? | Ich grüße **Anna**. |
+| **Was** wünschst du dir? | Ich wünsche mir **Blumen**. |
+| **Was** bringst du mit? | Ich bringe **einen Kuchen** mit. |
+
+> 🧒 **Golden note:** **wer** asks about the subject: **Wer kommt zur Party?** (Who is coming to the party?). But **wen** asks about the person the action falls on: **Wen lädst du ein?** (Whom are you inviting?). The difference is only one letter — watch out!
+
+> 🔗 More on this: [Frage nach Personen und Sachen page](/grammatik/frage-nach-personen-sachen/)
+
+### 🗣️ The Imperative with du and ihr (Imperativ)
+
+To give an order or request to one friend, take the **du** form from the table and throw away the pronoun! For a group, take the **ihr** form without the pronoun too:
+
+| Form | Deutsch | English |
+|:-----|:--------|:--------|
+| **du** (one friend) | **Komm** zur Party! | Come to the party! |
+| **du** | **Bring** bitte einen Kuchen mit! | Please bring a cake! |
+| **du** | **Kauf** bitte ein! | Please go shopping! |
+| **ihr** (group) | **Kommt** vorbei! | Come over! |
+| **ihr** | **Feiert** gut! | Celebrate well! |
+| **ihr** | **Singt** und **tanzt**! | Sing and dance! |
+
+> 💡 **Note:** In the imperative we never say the pronoun! We say **Komm!** not ~~Du kommst!~~
+> With separable verbs, the prefix goes to the end of the sentence: **Bring ... mit!** / **Kauf ... ein!**
+
+> 🔗 More on the imperative: [Imperativ page](/grammatik/imperativ/)
+
+### ✅ Answering Questions: ja / nein / doch
+
+We know **ja** (yes) and **nein** (no)... but German has a very important third answer: **doch**!
+
+| Question | Answer | Meaning |
+|:---------|:-------|:--------|
+| Kommst du zur Party? | **Ja**, ich komme. | Yes, I'm coming. (normal question, positive answer) |
+| Kommst du zur Party? | **Nein**, ich komme nicht. | No, I'm not coming. (negative answer) |
+| Kommst du **nicht** zur Party? | **Doch**, ich komme! | Yes (contrary to what you think), I am coming! (negative question answered positively → doch) |
+
+> 🧒 **Golden note:** When someone asks you in the negative form ("Aren't you coming?") and you want to say "Yes, I AM coming!" — use **doch**: **Kommst du nicht? — Doch, ich komme!** This answer doesn't exist in English and is very important in everyday German!
+
+> 🔗 More on small words like doch: [Partikeln page](/grammatik/partikeln/)
+
 ---
 
 ## 4. 💬 Conversation (Gespräch)

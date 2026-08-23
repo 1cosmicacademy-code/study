@@ -5,19 +5,24 @@
 
 ---
 
+<div class="exercise" markdown="1" data-answers='["spiele Fußball|spiele", "höre", "spielt Fußball|spielt", "reisen", "lese", "Kochst"]'>
+
 ## Exercise 1: Hobby Vocabulary 🖊️
 
 **Complete the sentences with the correct hobby from the box:**
 
-| Fußball spielen | Musik hören | ein Buch lesen | fotografieren | kochen | reisen |
-|-----------------|-------------|----------------|---------------|--------|--------|
+> Fußball spielen — Musik hören — ein Buch lesen — fotografieren — kochen — reisen
 
-1. On weekends I like to \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ in the park.
-2. I like \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ rock music the most.
-3. My sister \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ with friends.
-4. We \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ abroad every summer.
-5. In my free time I \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ a novel.
-6. Do you like to \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Italian food?
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Am Wochenende ______ gern im Park. | ______________ |
+| 2 | Ich ______ am liebsten Rockmusik. | ______________ |
+| 3 | Meine Schwester ______ mit Freunden. | ______________ |
+| 4 | Wir ______ jeden Sommer ins Ausland. | ______________ |
+| 5 | In meiner Freizeit ______ ich einen Roman. | ______________ |
+| 6 | ______ du gern italienisch? | ______________ |
+
+</div>
 
 ✅ **Solution:**
 
@@ -32,16 +37,24 @@
 
 ---
 
+<div class="exercise" markdown="1" data-answers='["stehe auf|stehe,auf|stehe, auf", "kauft ein|kauft,ein|kauft, ein", "siehst fern|siehst,fern|siehst, fern", "laden ein|laden,ein|laden, ein", "kommt mit|kommt,mit|kommt, mit"]'>
+
 ## Exercise 2: Separable Verbs (Trennbare Verben) 🔗
 
 **Complete the sentences with the correct separable verb form. Verbs:**
 **aufstehen** (to get up), **einkaufen** (to shop), **fernsehen** (to watch TV), **einladen** (to invite), **mitkommen** (to come along)
 
-1. I \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ early tomorrow \_\_\_\_\_\_\_\_\_\_\_\_\_\_. (aufstehen)
-2. My mother \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ on Saturday \_\_\_\_\_\_\_\_\_\_\_\_\_\_. (einkaufen)
-3. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ you \_\_\_\_\_\_\_\_\_\_\_\_\_\_ tonight? (fernsehen)
-4. We \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ our friends to dinner \_\_\_\_\_\_\_\_\_\_\_\_\_\_. (einladen)
-5. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ you (pl.) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ to the concert? (mitkommen)
+> ✍️ Each sentence has two blanks: type the verb and its prefix together separated by a space (example: `stehe auf`).
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Ich ______ morgen früh ______. (aufstehen) | ______________ |
+| 2 | Meine Mutter ______ am Samstag ______. (einkaufen) | ______________ |
+| 3 | ______ du heute Abend ______? (fernsehen) | ______________ |
+| 4 | Wir ______ unsere Freunde zum Essen ______. (einladen) | ______________ |
+| 5 | ______ ihr zum Konzert ______? (mitkommen) | ______________ |
+
+</div>
 
 ✅ **Solution:**
 
@@ -55,15 +68,21 @@
 
 ---
 
+<div class="exercise" markdown="1" data-answers='["Am Abend sehe ich gern fern.", "Wann stehst du morgen auf?", "Sie kauft jeden Samstag im Supermarkt ein.", "Kommt ihr zum Fußball mit?", "Wir laden unsere Freunde zum Geburtstag ein."]'>
+
 ## Exercise 3: Sentence Building ✍️
 
-**Arrange the words to form a correct sentence:**
+**Arrange the words to form a correct sentence (type the full sentence including the punctuation mark):**
 
-1. ich / Am Abend / sehe / fern / gern / .
-2. du / Wann / auf / morgen / stehst / ?
-3. kauft / Sie / im Supermarkt / ein / jeden Samstag / .
-4. zum Fußball / kommen / ihr / mit / ?
-5. laden / zum Geburtstag / wir / unsere Freunde / ein / .
+| # | Words | Correct Sentence |
+|---|-------|------------------|
+| 1 | ich / Am Abend / sehe / fern / gern / . | ______________ |
+| 2 | du / Wann / auf / morgen / stehst / ? | ______________ |
+| 3 | kauft / Sie / im Supermarkt / ein / jeden Samstag / . | ______________ |
+| 4 | zum Fußball / kommen / ihr / mit / ? | ______________ |
+| 5 | laden / zum Geburtstag / wir / unsere Freunde / ein / . | ______________ |
+
+</div>
 
 ✅ **Solution:**
 

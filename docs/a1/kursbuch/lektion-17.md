@@ -304,6 +304,32 @@
 
 ---
 
+## 5. 🔗 التعليل بـ denn (Sätze mit denn)
+
+في مقابلة العمل أو بين الأصدقاء تحتاج تشرح **لماذا** تفعل شيئاً: أتعلم الألمانية **لأنني** أحتاج وظيفة. للربط بين السبب والنتيجة نستخدم الرابط **denn** (لأنّ):
+
+| Deutsch | النطق | العربية |
+|---------|-------|---------|
+| **Ich lerne Deutsch, denn ich brauche einen Job.** | **إيخ ليرنه دويتش، دن إيخ براوخه آينن جوب** — ikh LER-ne doych, den ikh BROW-khuh EYE-nen job | أتعلم الألمانية، **لأنني** أحتاج وظيفة. |
+| **Karim arbeitet viel, denn er verdient gut.** | **كريم أربايت فيل، دن إير فردينن گوت** — kah-REEM AR-bite feel, den air fer-DEE-nen goot | كريم يعمل كثيراً، **لأنه** يكسب جيداً. |
+| **Ich bleibe heute zu Hause, denn ich bin müde.** | **إيخ بلايبه هويتة تسو هاوزه، دن إيخ بن موده** — ikh BLY-buh HOY-tuh tsoo HOW-zuh, den ikh bin MÜ-duh | أبقى اليوم في البيت، **لأنني** متعب. |
+| **Leila hilft Menschen, denn sie ist Ärztin.** | **لايلا هلفن مينشن، دن زي إست آرتسين** — LY-lah HELPT men-shen, den zee ist ER-tsin | ليلا تساعد الناس، **لأنها** طبيبة. |
+| **Wir lernen zusammen, denn die Prüfung kommt.** | **فير ليرنن تسو-زامن، دن دي پروفونگ كومت** — veer LER-nen tsoo-ZAH-men, den dee PRÜ-fong komt | نتعلم معاً، **لأن** الاختبار قادم. |
+
+### كيف يُبنى الجملة؟
+
+| الجزء | المثال |
+|-------|--------|
+| جملة أولى (النتيجة) | **Ich lerne Deutsch** |
+| فاصلة + **denn** | **, denn** |
+| جملة ثانية كاملة (السبب) | **ich brauche einen Job** |
+
+> 💡 **نقطة ذهبية:** بعد **denn** تأتي جملة كاملة بترتيبها الطبيعي — الفعل يبقى في موضعه الثاني: ..., denn **ich brauche** einen Job (وليس denn ich einen Job brauche). الفاصلة قبل **denn** مقترحة دائماً.
+>
+> 📘 **شرح مفصّل:** [Hauptsätze verbinden](/grammatik/hauptsaetze-verbinden/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

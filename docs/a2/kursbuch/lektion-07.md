@@ -107,6 +107,42 @@ Konjunktiv II تستخدم في الألمانية للتعبير عن **الط�
 
 > 💡 **نصيحة:** استخدم Konjunktiv II في المواقف الرسمية والمهذبة — خاصة مع الغرباء والأطباء وفي العمل. إنه يعادل استخدام "Could" أو "Would" بدلاً من "Can" أو "Will" في الإنجليزية.
 
+### الأسئلة غير المباشرة (Indirekte W-Fragen)
+
+بدل أن تسأل مباشرة، يمكنك أن تسأل بأدب أكبر داخل جملة أخرى — وهذا مفيد جداً في العيادة والصيدلية:
+
+| السؤال المباشر | السؤال غير المباشر المهذب |
+|:---------------|:--------------------------|
+| Wo ist die Apotheke? | Können Sie mir sagen, wo die Apotheke **ist**? |
+| Wie lange dauert die Erkältung? | Ich möchte wissen, wie lange die Erkältung **dauert**. |
+| Was kostet das Medikament? | Weißt du, was das Medikament **kostet**? |
+
+> ⚠️ **انتبه:** في السؤال غير المباشر لا يوجد قلب للفعل! الفعل يذهب إلى **آخر الجملة الفرعية**: نقول **wo die Apotheke ist** وليس ~~wo ist die Apotheke~~.
+
+> 🔗 للمزيد عن الأسئلة غير المباشرة: [صفحة Indirekte Fragen](/grammatik/indirekte-fragen/)
+
+### فعل wissen — يعرف
+
+فعل مهم جداً لتقديم الأسئلة غير المباشرة. انتبه: تصريفه شاذ!
+
+| Personalpronomen | wissen | Beispiel |
+|:-----------------|:-------|:---------|
+| ich | **weiß** | Ich **weiß** es nicht. |
+| du | **weißt** | **Weißt** du, wo die Apotheke ist? |
+| er / sie / es | **weiß** | Er **weiß** die Antwort. |
+| wir | **wissen** | Wir **wissen** alles. |
+| ihr | **wisst** | Ihr **wisst** den Termin. |
+| sie / Sie | **wissen** | Sie **wissen**, dass er krank ist. |
+
+فرق مهم بين فعلين معناهما "يعرف": **wissen** (يعرف معلومة أو جواباً) مقابل **kennen** (يعرف شخصاً أو مكاناً):
+
+| Deutsch | Bedeutung |
+|:--------|:----------|
+| Ich **weiß**, wo die Apotheke ist. | أعرف أين الصيدلية. (معلومة) |
+| Ich **kenne** diese Apotheke. | أعرف هذه الصيدلية. (مكان) |
+
+> 💡 **نصيحة:** بعد **wissen** تأتي غالباً جملة فرعية تبدأ بكلمة استفهام أو بـ **ob**: **Weißt du, ob Herr Müller kommt?** (هل تعرف إن كان السيد مولر سيأتي؟)
+
 ---
 
 ## 4. 💬 Dialog: Beim Arzt — حوار: عند الطبيب

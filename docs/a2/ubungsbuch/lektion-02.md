@@ -5,19 +5,24 @@
 
 ---
 
+<div class="exercise" markdown="1" data-answers='["die Krankenschwester", "der Ingenieur|die Ingenieurin", "der Verkäufer", "die Programmiererin|der Programmierer", "der Arzt", "die Lehrerin"]'>
+
 ## التمرين 1: مفردات المهن 🖊️
 
 **املأ الفراغات بكلمة المهنة المناسبة من الصندوق:**
 
-| der Arzt | die Ingenieurin | der Verkäufer | die Lehrerin | der Programmierer | die Krankenschwester |
-|----------|----------------|---------------|--------------|-------------------|----------------------|
+> der Arzt — die Ingenieurin — der Verkäufer — die Lehrerin — der Programmierer — die Krankenschwester
 
-1. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ تعمل في مستشفى وتعتني بالمرضى.
-2. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ يصمم المباني والجسور.
-3. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ يبيع المنتجات في المتجر.
-4. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ تكتب برامج الكمبيوتر.
-5. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ يعالج المرضى في العيادة.
-6. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ تدرّس اللغة الألمانية في المدرسة.
+| # | الوصف | الإجابة |
+|---|-------|---------|
+| 1 | تعمل في مستشفى وتعتني بالمرضى. | ______________ |
+| 2 | يصمم المباني والجسور. | ______________ |
+| 3 | يبيع المنتجات في المتجر. | ______________ |
+| 4 | تكتب برامج الكمبيوتر. | ______________ |
+| 5 | يعالج المرضى في العيادة. | ______________ |
+| 6 | تدرّس اللغة الألمانية في المدرسة. | ______________ |
+
+</div>
 
 ✅ **الحل:**
 
@@ -32,17 +37,21 @@
 
 ---
 
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "C", "A", "E", "D"]'>
+
 ## التمرين 2: طابق الصفات مع المهن 🔗
 
 **صل كل صفة بالمهنة المناسبة:**
 
-| الصفة | المهنة |
-|-------|--------|
-| 1. kreativ | a. der Polizist / die Polizistin |
-| 2. hilfsbereit | b. der Künstler / die Künstlerin |
-| 3. mutig | c. die Krankenschwester / der Pfleger |
-| 4. geduldig | d. der Manager / die Managerin |
-| 5. organisiert | e. der Lehrer / die Lehrerin |
+| الصفة | المهنة | ربط |
+|-------|--------|:---:|
+| 1. kreativ | a. der Polizist / die Polizistin | |
+| 2. hilfsbereit | b. der Künstler / die Künstlerin | |
+| 3. mutig | c. die Krankenschwester / der Pfleger | |
+| 4. geduldig | d. der Manager / die Managerin | |
+| 5. organisiert | e. der Lehrer / die Lehrerin | |
+
+</div>
 
 ✅ **الحل:**
 
@@ -56,16 +65,22 @@
 
 ---
 
+<div class="exercise" markdown="1" data-answers='["neuer", "freundliche", "geduldiger", "interessanten", "kleine", "motivierten"]'>
+
 ## التمرين 3: نهايات الصفات (Adjektivdeklination) ✍️
 
-**أكمل الجمل بنهاية الصفة الصحيحة:**
+**أكمل الجمل بنهاية الصفة الصحيحة (اكتب الصفة كاملة بنهايتها):**
 
-1. Das ist ein \_\_\_\_\_\_\_ (neu) Weg für mich.
-2. Die \_\_\_\_\_\_\_ (freundlich) Kollegin hilft mir immer.
-3. Er ist ein \_\_\_\_\_\_\_ (geduldig) Lehrer.
-4. Ich suche einen \_\_\_\_\_\_\_ (interessant) Job.
-5. Das \_\_\_\_\_\_\_ (klein) Unternehmen sucht neue Mitarbeiter.
-6. Sie arbeitet mit \_\_\_\_\_\_\_ (motiviert) Menschen zusammen.
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Das ist ein ______ (neu) Weg für mich. | ______________ |
+| 2 | Die ______ (freundlich) Kollegin hilft mir immer. | ______________ |
+| 3 | Er ist ein ______ (geduldig) Lehrer. | ______________ |
+| 4 | Ich suche einen ______ (interessant) Job. | ______________ |
+| 5 | Das ______ (klein) Unternehmen sucht neue Mitarbeiter. | ______________ |
+| 6 | Sie arbeitet mit ______ (motiviert) Menschen zusammen. | ______________ |
+
+</div>
 
 ✅ **الحل:**
 

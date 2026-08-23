@@ -160,6 +160,31 @@
 | What did you eat? | Ich _____ |
 | What did you visit? | Ich _____ |
 
+## 6. ✨ Adjectives Before Nouns Without an Article (Nom/Akk)
+
+When no article precedes the noun — as with general plurals and uncountable quantities — the adjective takes **strong endings** similar to the endings of **der**, according to the noun's gender, number, and case.
+
+### Endings Without an Article (Nominativ/Akkusativ)
+
+| Gender | Nominativ | Akkusativ |
+|--------|-----------|-----------|
+| Masculine (der Wein) | gut**er** Wein | gut**en** Wein |
+| Feminine (die Luft) | gut**e** Luft | gut**e** Luft |
+| Neuter (das Wetter) | gut**es** Wetter | gut**es** Wetter |
+| Plural (die Hotels) | gut**e** Hotels | gut**e** Hotels |
+
+### Examples from a Travel Context
+
+| Deutsch | English |
+|---------|---------|
+| **Gutes** Wetter macht **gute** Laune. | Good weather puts you in a good mood. |
+| Ich mag **deutsches** Brot. | I like German bread. |
+| Wir suchen **günstige** Hotels. | We are looking for affordable hotels. |
+| Die Stadt hat **alte** Häuser und **enge** Gassen. | The city has old houses and narrow alleys. |
+| Auf Reisen brauchen wir **warmes** Wetter und **bequeme** Schuhe. | When travelling we need warm weather and comfortable shoes. |
+
+> 💡 **Tip:** Adjectives without an article often appear with uncountable words typical of travel talk such as: Geld, Gepäck, Wetter, Glück.
+
 ---
 
 ---

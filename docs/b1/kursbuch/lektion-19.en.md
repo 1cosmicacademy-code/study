@@ -1,6 +1,10 @@
 # 📕 Lektion 19: Ämter und Behörden — Government Offices and Authorities
 
 ## 🎬 Video
+
+<div class="video-container" data-video-id="l7dMGaUwadw"></div>
+
+<!-- video-curator-rationale: B1-labelled English lesson on entweder...oder — the lesson's core paired connector (11:22, 13K views) -->
 ---
 
 ## 1. 🎯 New Vocabulary
@@ -53,6 +57,42 @@ In this lesson we learn how to express wishes and suggestions politely:
 - Ich hätte gerne eine Auskunft über... (I would like information about...)
 - Wäre es möglich, dass...? (Would it be possible that...?)
 - Darf ich Sie bitten, ...? (May I ask you to...?)
+
+### Doppelkonnektoren: "entweder ... oder" und "nicht nur ... sondern auch" (Paired Connectors)
+
+In offices and official authorities, options and requirements are often presented with paired connectors:
+
+| Connector | Meaning | Example |
+|-----------|---------|---------|
+| **entweder ... oder** | either... or... | **Entweder** Sie kommen persönlich, **oder** Sie schicken die Unterlagen per Post. |
+| **nicht nur ... sondern auch** | not only... but also | Man braucht **nicht nur** einen Termin, **sondern auch** alle Dokumente. |
+
+**Examples:**
+- Man kann den Antrag **entweder** online **oder** bei der Behörde stellen. (You can submit the application either online or at the authority)
+- Sie bekommen die Auskunft **entweder** telefonisch **oder** per E-Mail. (You get the information either by phone or by email)
+- Der Sachbearbeiter spricht **nicht nur** Deutsch, **sondern auch** Englisch. (The case officer speaks not only German but also English)
+
+**💡 Golden note:** If the first sentence starts with `entweder` (position 1), the conjugated verb follows immediately; the second sentence starts with `oder` and its verb also stands in position 2: **Entweder** Sie kommen, **oder** Sie rufen an.
+
+📖 See the full page: [Doppelkonnektoren](/grammatik/doppelkonnektoren/)
+
+### derselbe / dieselbe / dasselbe (the very same)
+
+We use these forms when a person or thing is literally identical — not merely similar:
+
+| Case | der (masculine) | die (feminine) | das (neuter) | Plural |
+|------|------------------|----------------|--------------|--------|
+| Nominativ | derselbe | dieselbe | dasselbe | dieselben |
+| Akkusativ | denselben | dieselbe | dasselbe | dieselben |
+| Dativ | demselben | derselben | demselben | denselben |
+
+**Examples:**
+- Ich habe **denselben** Termin wie du. (I have the very same appointment as you)
+- Wir brauchen **dasselbe** Formular. (We need the same form)
+- Beide haben **dieselbe** Auskunft bekommen. (Both got the same information)
+- Wir wohnen in **derselben** Stadt. (We live in the same city)
+
+**💡 Golden note:** `derselbe` is written as one word and declined with two endings together (article + sel-) because it always follows a definite article. By contrast, `der gleiche` means "looking identical" without being the very same item: Wir haben **denselben** Sachbearbeiter (literally the same officer) ≠ Wir haben **den gleichen** Mantel (a similar-looking coat).
 
 ## 4. 🏋️ Interactive Exercises
 

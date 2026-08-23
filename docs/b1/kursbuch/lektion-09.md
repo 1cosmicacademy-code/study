@@ -6,6 +6,8 @@
 
 ## 🎬 فيديو الدرس
 
+<div class="video-container" data-video-id="itQtatRn4Hk"></div>
+
 ---
 
 ## 1. 🎯 المفردات الجديدة — التطوع والمشاركة المجتمعية
@@ -25,17 +27,17 @@
 | die Verantwortung | [fɛɐ̯ˈantvɔʁtʊŋ] | المسؤولية |
 | die Erfahrung, -en | [ɛɐ̯ˈfɑːʁʊŋ] | الخبرة |
 | der Einsatz, ..-e | [ˈaɪ̯ntsans] | المشاركة / الجهد |
-| die Sozialarbeit | [zoˈtsi̯alearbaɪ̯ت] | العمل الاجتماعي |
+| die Sozialarbeit | [zoˈtsi̯alearbaɪ̯t] | العمل الاجتماعي |
 | das Sozialprojekt, -e | [zoˈtsi̯aleepʁoˌʒɛkt] | المشروع الاجتماعي |
 | die Nachbarschaftshilfe | — | مساعدة الجيران |
-| das Pflegeheim, -e | [ˈpfleːɡəhaɪ̯م] | دار الرعاية / دار المسنين |
-| die Tafel, -n | [ˈtaːflə] | طاولة (organisation that distributes surplus food) |
+| das Pflegeheim, -e | [ˈpfleːɡəhaɪ̯m] | دار الرعاية / دار المسنين |
+| die Tafel, -n | [ˈtaːflə] | بنك الطعام (منظمة توزّع فائض الطعام) |
 | der Workshop, -s | [ˈvɔːkʃɔp] | ورشة العمل |
 | die Kampagne, -n | [kamˈpaːɲə] | الحملة |
 | organisieren | [ɔʁɡaniˈziːʁən] | ينظّم |
 | beteiligen | [bəˈtaɪ̯lɪɡən] | يشارك |
 | motivieren | [motiˈviːʁən] | يحفّز |
-| dankbar | [ˈdaŋkbaʁت] | ممتن |
+| dankbar | [ˈdaŋkbaʁt] | ممتن |
 
 ---
 
@@ -53,7 +55,7 @@ Ich empfehle jedem, sich zu **engagieren**. Es macht nicht nur anderen Freude, s
 - **sich freiwillig engagieren** — المشاركة بشكل طوعي
 - **Lebensmittel sortieren** — فرز المواد الغذائية
 - **Erfahrung sammeln** — اكتساب الخبرة
-- **dankbar sein** — يكون ممtnاً
+- **dankbar sein** — يكون ممتنًا
 - **Hilfe in der Gemeinschaft** — المساعدة في المجتمع
 - **Verantwortung übernehmen** — تحمل المسؤولية
 
@@ -77,8 +79,8 @@ Ich empfehle jedem, sich zu **engagieren**. Es macht nicht nur anderen Freude, s
 
 | Deutsch | المعنى |
 |--------|--------|
-| Ich möchte mich **freiwillig engagieren**. | أود Participation بشكل طوعي. |
-| Er plant, **in einer Tafel zu helfen**. | يخطط للمساعدة في إحدى الطاولات. |
+| Ich möchte mich **freiwillig engagieren**. | أودّ المشاركة بشكل طوعي. |
+| Er plant, **in einer Tafel zu helfen**. | يخطط للمساعدة في بنك الطعام. |
 | Sie versucht, **neue Menschen kennenzulernen**. | تحاول تعرف أشخاصاً جدد. |
 | Wir haben beschlossen, **ein Sozialprojekt zu starten**. | قررنا بدء مشروع اجتماعي. |
 | Es ist wichtig, **sich in der Gemeinschaft zu beteiligen**. | من المهم المشاركة في المجتمع. |
@@ -127,7 +129,7 @@ Ich empfehle jedem, sich zu **engagieren**. Es macht nicht nur anderen Freude, s
 
 ✅ **الحل:**
 1. **zu engagieren** — أود أن أشارك بشكل طوعي (Engagement + zu)
-2. **zu helfen** — يخطط للمساعدة في إحدى الطاولات (helfen + zu)
+2. **zu helfen** — يخطط للمساعدة في بنك الطعام (helfen + zu)
 3. **kennenzulernen** — تحاول تعرف أشخاصاً جدد (kennenlernen — فعل منفصل)
 4. **zu organisieren** — قررنا تنظيم مشروع (organisieren + zu)
 5. **zu beteiligen** — من المهم المشاركة (beteiligen — reflexive + zu)
@@ -153,11 +155,61 @@ Ich empfehle jedem, sich zu **engagieren**. Es macht nicht nur anderen Freude, s
 
 ---
 
+## 📝 قواعد إضافية — الكلمات المنتهية بـ ‑los وضمائر الوصول في حالة Dativ
+
+### 1) الكلمات المنتهية بـ ‑los (بلا …)
+
+بإضافة **‑los** إلى اسم تُنشأ صفة بمعنى «خالٍ من»:
+
+| الاسم | الصفة بـ ‑los | المعنى |
+|-------|---------------|--------|
+| die Arbeit | **arbeitslos** | عاطل عن العمل |
+| die Hilfe | **hilflos** | عاجز / بلا مساعدة |
+| der Sinn | **sinnlos** | عبثي / بلا معنى |
+| die Chance | **chancenlos** | بلا فرصة |
+| der Mut | **mutlos** | فاقد للشجاعة |
+
+**أمثلة في سياق العمل التطوعي:**
+
+| Deutsch | المعنى |
+|---------|--------|
+| Nach dem Umzug fühlte er sich allein und **hilflos** — dann half ihm ein Verein. | بعد الانتقال شعر بالوحدة والعجز — ثم ساعده أحد الجمعيات. |
+| Viele Menschen wurden **arbeitslos** und brauchten Unterstützung. | فقد كثير من الناس عملَهم واحتاجوا دعماً. |
+| Ehrenamt ist unbezahlt, aber keineswegs **sinnlos**. | العمل التطوعي غير مأجور، لكنه ليس عبثياً إطلاقاً. |
+
+**💡 ملاحظة ذهبية:** عكس كثير من صفات ‑los هو صفة منتهية بـ **‑voll**: sinnlos ↔ **sinnvoll**، wertlos ↔ **wertvoll**.
+
+### 2) ضمائر الوصول في حالة Dativ (dem / der / denen)
+
+إذا كان الاسم المرجعي مفعولاً غير مباشر داخل الجملة التبعية (أو يأتي بعد حرف جر يطلب Dativ)، أخذ ضمير الوصول حالة **Dativ**:
+
+| الاسم المرجعي | Nominativ | **Dativ** |
+|---------------|-----------|-----------|
+| der Verein (مذكر مفرد) | der | **dem** |
+| die Frau (مؤنث مفرد) | die | **der** |
+| das Kind (متوسط مفرد) | das | **dem** |
+| die Leute (جمع) | die | **denen** |
+
+**أمثلة:**
+
+| Deutsch | المعنى |
+|---------|--------|
+| Die Leute, **denen** wir helfen, sind sehr dankbar. | الناس الذين نساعدهم ممتنون جداً. |
+| Die Frau, **der** die Tafel hilft, wohnt allein. | المرأة التي تساعدها «بنك الطعام» تسكن وحدها. |
+| Der Verein, **dem** Mitglieder fehlen, sucht Freiwillige. | الجمعية التي تنقصها أعضاء تبحث عن متطوعين. |
+| Das Pflegeheim, **in dem** wir arbeiten, braucht mehr Helfer. | دار الرعاية التي نعمل فيها تحتاج مساعدين أكثر. |
+
+**💡 ملاحظة:** حالة الضمير تحددها وظيفته داخل جملته: فعل يطلب Dativ (helfen, danken, fehlen) أو حرف جر مثل in / mit / nach.
+
+🔗 **للمزيد:** [Wortbildung — تكوين الكلمات](/grammatik/wortbildung/) • [Relativsätze — جمل الوصول](/grammatik/relativsatze/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">
 
 <a href="/grammatik/infinitiv-mit-zu/" class="grammar-btn">🇩🇪 🔤 Infinitiv mit "zu" — التصريف المبسوط مع zu</a>
-<a href="/grammatik/modalverben/" class="grammar-btn">🇩🇪 🔤 Modalverben — أفعال ال obligation</a>
+<a href="/grammatik/modalverben/" class="grammar-btn">🇩🇪 🔤 Modalverben — أفعال الوجوب</a>
 <a href="../" class="back-btn">🔙 العودة إلى B1</a>
 </div>

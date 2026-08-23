@@ -28,9 +28,9 @@
 ### أمثلة
 
 - **Ich kann gut schwimmen.** – أنا أستطيع السباحة.
-- **Wir gehen essen.** – نانقل إلى موقع الطعام.
-- **Er darf nicht laut hören.** – لا يمكنه السماع بصوة عالي.
-- **Sie will schneller lernen.** – هي تريد تعلم الميل بشكل أسرع.
+- **Wir gehen essen.** – نذهب لنتناول الطعام.
+- **Er darf nicht laut hören.** – لا يمكنه السماع بصوت عالٍ.
+- **Sie will schneller lernen.** – هي تريد أن تتعلم بسرعة أكبر.
 
 
 ---

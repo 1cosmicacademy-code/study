@@ -1,6 +1,10 @@
 # 📕 Lektion 19: Ämter und Behörden — المكاتب والجهات الحكومية
 
 ## 🎬 فيديو الدرس
+
+<div class="video-container" data-video-id="w4fRLxiZT1k"></div>
+
+<!-- video-curator-rationale: الأعلى Score بين الشروح العربية للروابط المزدوجة Doppelkonjunktionen (13:17، 37.7 ألف مشاهدة) -->
 ---
 
 ## 1. 🎯 المفردات الجديدة
@@ -53,6 +57,42 @@ Fatima ist erleichtert, dass alles so gut geklappt hat. Sie hatte Angst, dass et
 - Ich hätte gerne eine Auskunft über... (أودّ استشارة عن...)
 - Wäre es möglich, dass...? (هل من الممكن أن...?)
 - Darf ich Sie bitten, ...? (هل يمكنني أن أطلب منك...?)
+
+### Doppelkonnektoren: "entweder ... oder" und "nicht nur ... sondern auch" (الروابط المزدوجة)
+
+في المكاتب والجهات الرسمية كثيراً ما تُعرض الخيارات والمتطلبات بروابط مزدوجة:
+
+| الرابط | المعنى | مثال |
+|--------|--------|------|
+| **entweder ... oder** | إما… أو… | **Entweder** Sie kommen persönlich, **oder** Sie schicken die Unterlagen per Post. |
+| **nicht nur ... sondern auch** | ليس فقط… بل أيضاً | Man braucht **nicht nur** einen Termin, **sondern auch** alle Dokumente. |
+
+**أمثلة:**
+- Man kann den Antrag **entweder** online **oder** bei der Behörde stellen. (يمكن تقديم الطلب إما عبر الإنترنت أو في الجهة الحكومية)
+- Sie bekommen die Auskunft **entweder** telefonisch **oder** per E-Mail. (تحصلون على المعلومة إما هاتفياً أو بالبريد الإلكتروني)
+- Der Sachbearbeiter spricht **nicht nur** Deutsch, **sondern auch** Englisch. (الموظف المسؤول يتحدث ليس الألمانية فقط بل الإنجليزية أيضاً)
+
+**💡 ملاحظة ذهبية:** إذا بدأت الجملة الأولى بكلمة `entweder` (المركز الأول) جاء الفعل المصروف بعدها مباشرة، وتبدأ الجملة الثانية بـ `oder` ويقف فعلها في المركز الثاني أيضاً: **Entweder** Sie kommen, **oder** Sie rufen an.
+
+📖 راجع الصفحة الكاملة: [Doppelkonnektoren](/grammatik/doppelkonnektoren/)
+
+### derselbe / dieselbe / dasselbe (نفس الشيء تماماً)
+
+نستخدم هذه الصيغ حين يكون الشخص أو الشيء مطابقاً حرفياً — وليس مجرد مشابه:
+
+| الحالة | der (مذكر) | die (مؤنث) | das (محايد) | Plural (جمع) |
+|--------|------------|------------|-------------|---------------|
+| Nominativ | derselbe | dieselbe | dasselbe | dieselben |
+| Akkusativ | denselben | dieselbe | dasselbe | dieselben |
+| Dativ | demselben | derselben | demselben | denselben |
+
+**أمثلة:**
+- Ich habe **denselben** Termin wie du. (لي موعدك نفسه)
+- Wir brauchen **dasselbe** Formular. (نحتاج النموذج نفسه)
+- Beide haben **dieselbe** Auskunft bekommen. (حصل كلاهما على المعلومة نفسها)
+- Wir wohnen in **derselben** Stadt. (نسكن في المدينة نفسها)
+
+**💡 ملاحظة ذهبية:** `derselbe` تُكتب ككلمة واحدة وتُصرَّف بنهايتين معاً (الأداة + sel-) لأنها تقف دائماً بعد أداة معرفة. أما `der gleiche` فتعني "مطابق الشكل" دون أن يكون الشيء ذاته: Wir haben **denselben** Sachbearbeiter (الموظف نفسه شخصياً) ≠ Wir haben **den gleichen** Mantel (معطف مشابه).
 
 ## 4. 🏋️ تمارين تفاعلية
 

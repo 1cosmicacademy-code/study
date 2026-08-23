@@ -6,6 +6,8 @@
 
 ## 🎬 فيديو الدرس
 
+<div class="video-container" data-video-id="VNH6kO3AbQQ"></div>
+
 ---
 
 ## 1. 🎯 المفردات الجديدة — العلاقات والمشاعر
@@ -131,6 +133,34 @@ Thomas ist dankbar: „Ohne Sarah hätte ich viele schwierige Zeiten nicht über
 2. **أ** — sich versöhnen = التصالح
 3. **د** — das Vertrauen = الثقة
 4. **ج** — der Streit = الشجار
+
+---
+
+## 5. 📐 الفعل كاسم — Verb als Nomen (das + Verb)
+
+في الألمانية يمكن تحويل أي فعل إلى اسم بكتابته بحرف كبير مع الأداة **das**، فيتصرف كاسم كامل. هذا التركيب شائع جداً عند الحديث عن أنشطة ومشاعر — تماماً كما في موضوع العلاقات:
+
+| الصيغة | المثال | المعنى |
+|--------|--------|--------|
+| das + Infinitiv | **Das Zuhören** ist die Basis jeder guten Beziehung. | الاستماع هو أساس كل علاقة جيدة |
+| das + Infinitiv | **Das Verzeihen** stärkt jede Freundschaft. | الغفران يقوّي كل صداقة |
+| das + Infinitiv | **Das Lesen** erweitert den Horizont. | القراءة توسّع الآفاق |
+| das + Infinitiv | **Das Schwimmen** macht mir Spaß. | السباحة تُسعدني |
+| beim + Verb als Nomen | **Beim Telefonieren** bleibt man in Kontakt. | أثناء الاتصال الهاتفي يبقى الناس على تواصل |
+| zum + Verb als Nomen | Ich habe heute keine Zeit **zum Schreiben**. | ليس لدي اليوم وقت للكتابة |
+
+**💡 ملاحظة ذهبية:** الاسم المشتق من فعل يُكتب دائماً بحرف كبير وجنسه دائماً محايد (**das**): das Schwimmen, das Lesen, das Treffen. ومع حروف الجر يبقى das الضمنياً حاضراً: beim (= bei dem) Schwimmen, zum (= zu dem) Lesen.
+
+## 6. ⏱️ جمل الزمن mit als und wenn — نظرة سريعة
+
+تربط **als** و **wenn** جملتين زمنيتين، ويأتي الفعل المصرف في نهاية الجملة الفرعية:
+
+| الأداة | متى نستخدمها؟ | المثال |
+|--------|----------------|--------|
+| **als** | حدث واحد في الماضي | **Als** wir Kinder waren, spielten wir täglich zusammen. |
+| **wenn** | تكرار أو حدث في الحاضر والمستقبل | **Wenn** ich dich vermisse, rufe ich dich an. |
+
+التفصيل الكامل لهذه الجملة في موضعه الرسمي: [الدرس 14](/b1/kursbuch/lektion-14/) — والصفحة المرجعية: [/grammatik/temporale-nebensaatze/](/grammatik/temporale-nebensaatze/).
 
 ---
 

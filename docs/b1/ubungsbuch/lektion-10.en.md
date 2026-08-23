@@ -120,6 +120,23 @@ Mein größter Traum ist es, später als Lehrerin zu arbeiten. Ich möchte Kinde
 
 ---
 
+<div class="exercise" markdown="1" data-answers='["Traum","Traum","Wünsche","Ziele"]'>
+
+## 🎯 Exercise 6: Complete the Dialogue Interactively
+
+**Read the dialogue in Exercise 4, then fill in the blanks with the appropriate words:**
+
+| Speaker | Text | Answer |
+|---------|------|--------|
+| Lena | Hallo Max! Was ist dein größter ______? | |
+| Max | Mein ______ ist es, Arzt zu werden. | |
+| Lena | Hast du auch andere ______? | |
+| Max | Nach Japan und Südamerika. Aber zuerst muss ich meine ______ erreichen. | |
+
+</div>
+
+---
+
 ## 📝 Lesson Vocabulary
 
 | German | Pronunciation | English |

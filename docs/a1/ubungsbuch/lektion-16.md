@@ -141,8 +141,8 @@
 
 | المتحدث | النص | الإجابة |
 |---------|------|---------|
-| Kunde | Guten Tag! *(مساء الخير!)* | |
-| Verkäuferin | Guten Tag! Kann ich ______________ helfen? *(مساء الخير! هل أستطيع مساعدتك؟)* | |
+| Kunde | Guten Tag! *(نهارك سعيد!)* | |
+| Verkäuferin | Guten Tag! Kann ich ______________ helfen? *(نهارك سعيد! هل أستطيع مساعدتك؟)* | |
 | Kunde | Ja, ich ______________ die Bananen. Wo sind die Bananen? *(نعم، أنا أبحث عن الموز. أين الموز؟)* | |
 | Verkäuferin | Die Bananen sind dort. Sie ______________ 1,99 Euro pro Kilo. *(الموز هناك. سعره 1.99 يورو للكيلو.)* | |
 | Kunde | Danke! ______________ möchte ein Kilo Bananen, ______________. *(شكراً! أريد كيلو موز من فضلك.)* | |

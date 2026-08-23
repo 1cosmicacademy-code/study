@@ -175,6 +175,60 @@ Verbinde:
 
 ---
 
+## 6. 📝 Grammatik: das Verb "werden" — التصيّر والمستقبل والمبني للمجهول (تمهيد)
+
+### التصريف في المضارع
+
+| Person | werden |
+|--------|--------|
+| ich | werd**e** |
+| du | wir**st** |
+| er/sie/es | wir**d** |
+| wir | werd**en** |
+| ihr | werd**et** |
+| sie/Sie | werd**en** |
+
+### الاستخدامات الثلاثة
+
+**1) التصيّر والتحوّل — يصير / يصبح:**
+
+- Mein Bruder wird Lehrer. — أخي يصير معلمًا.
+- Es wird spät. — الوقت يصير متأخرًا.
+
+**2) المستقبل (Futur I) — werden + مصدر في النهاية:**
+
+- Wir werden morgen die Wohnung putzen. — سننظف الشقة غدًا.
+- Ich werde dir beim Einkaufen helfen. — سأساعدك في التسوق.
+
+**3) تمهيد للمبني للمجهول (Passiv):**
+
+- Die Mülltonne wird geleert. — حاوية القمامة **تُفرَّغ**.
+- Der Müll wird getrennt. — القمامة **تُفرز**.
+
+> 💡 **نصيحة ذهبية:** في المستقبل والمبني للمجهول يذهب المصدر (أو بقية الجملة) إلى **نهاية** الجملة: Wir **werden** morgen früh **aufräumen**.
+
+📖 **قاعدة موسّعة:** [وظائف فعل werden](/grammatik/funktionen-von-werden/)
+
+## 7. 📝 Grammatik: Präpositionen mit Dativ — مراجعة مصغرة: حروف الجر مع Dativ
+
+هذه الحروف تأخذ دائمًا **Dativ**: **aus, bei, mit, nach, seit, von, zu**.
+
+| Präposition | مثال من الحياة المشتركة | الترجمة |
+|-------------|------------------------|---------|
+| **mit** | Ich wohne **mit** einem Mitbewohner. | أسكن **مع** زميل. |
+| **nach** | **Nach** dem Essen spüle ich das Geschirr. | **بعد** الأكل أغسل الأطباق. |
+| **bei** | **Bei** uns gibt es einen Putzplan. | **عند**نا في البيت جدول تنظيف. |
+| **aus** | Er kommt **aus** der Küche. | إنه يأتي **من** المطبخ. |
+| **seit** | **Seit** Montag wohne ich in der WG. | **منذ** الاثنين وأنا أسكن في السكن المشترك. |
+| **von** | Die Idee kommt **von** unserer Mitbewohnerin. | الفكرة جاءت **من** زميلتنا. |
+| **zu** | Ich gehe **zum** Supermarkt. | أذهب **إلى** السوبرماركت. |
+
+> 💡 **تذكّر:** مع Dativ تتغير الأداة: der/das → **dem** (mit **dem** Mitbewohner)، die → **der** (mit **der** Nachbarin)، والجمع → **den** + n (mit **den** Kindern).
+
+📖 **قاعدة موسّعة:** [حالة الجر Dativ](/grammatik/dativ/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

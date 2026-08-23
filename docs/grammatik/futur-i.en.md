@@ -137,7 +137,7 @@ In German, we often use **Präsens** with a time adverb for the future instead o
 | 5 | Ihr ______________ (werden) das nicht glauben. | |
 | 6 | Die Kinder ______________ (werden) sich freuen. | |
 </div>
-✏️ **Fill in the blank with the correct word:** Write only one word in each field.
+✏️ **Fill in the blank:** Write the complete sentence in each field.
 
 <div class="exercise" markdown="1" data-answers='["Ich werde ein Haus kaufen.","Sie wird nach Italien reisen.","Wir werden Deutsch lernen.","Der Zug wird um 10 Uhr kommen.","Wirst du das Fenster zumachen?"]'>
 | # | Sentence | Answer |
@@ -148,7 +148,7 @@ In German, we often use **Präsens** with a time adverb for the future instead o
 | 4 | Der Zug kommt um 10 Uhr. | |
 | 5 | Machst du das Fenster zu? | |
 </div>
-✏️ **Fill in the blank with the correct word:** Write only one word in each field.
+✏️ **Arrange the words to form a correct sentence:** Write the full sentence in each field.
 
 <div class="exercise" markdown="1" data-answers='["Ich werde morgen mein Zimmer aufräumen.","Wir werden nächstes Jahr ein Haus bauen.","Wirst du mich am Wochenende besuchen?","Es wird heute nicht schneien.","Wir werden die Prüfung bestimmt bestehen."]'>
 | # | Sentence | Answer |

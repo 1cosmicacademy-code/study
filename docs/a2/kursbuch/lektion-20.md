@@ -185,6 +185,66 @@
 | Wie war dein erster Schultag? | _____ |
 | Was hast du an deinem letzten Geburtstag gemacht? | _____ |
 
+## 6. 🔄 Wiederholung: Präteritum — مراجعة: الماضي البسيط
+
+في حكي الذكريات يظهر الماضي البسيط (Präteritum) باستمرار — وهو مستخدم أصلاً في جمل "als" في هذا الدرس: *als ich klein war ...* وهو الزمن المفضل مع sein و haben والأفعال الناقصة.
+
+### sein und haben im Präteritum
+
+| Pronomen | sein | haben |
+|----------|------|-------|
+| ich | **war** | **hatte** |
+| du | **warst** | **hattest** |
+| er/sie/es | **war** | **hatte** |
+| wir | **waren** | **hatten** |
+| ihr | **wart** | **hattet** |
+| sie/Sie | **waren** | **hatten** |
+
+### Modalverben im Präteritum
+
+في المفرد (ich / er / sie / es) تأخذ الفعل الناقص صيغة واحدة بلا نهاية:
+
+| Modalverb | Präteritum | Beispiel | العربية |
+|-----------|------------|----------|---------|
+| können | **konnte** | Als Kind **konnte** ich stundenlang spielen. | عندما كنت طفلاً، كنت أستطيع اللعب ساعات طويلة. |
+| wollen | **wollte** | Früher **wollte** ich Pilot werden. | سابقاً كنت أريد أن أصبح طياراً. |
+| müssen | **musste** | Damals **mussten** wir früh ins Bett gehen. | في ذلك الوقت كنا مضطرين للنوم مبكراً. |
+
+🔗 المراجعة الكاملة للأفعال الناقصة في الماضي البسيط موجودة في درس 10: [Lektion 10: Durch die Stadt](/a2/kursbuch/lektion-10/) — وعلى صفحتي القاعدة: [الماضي البسيط Präteritum](/grammatik/prateritum/) و[الماضي البسيط للأفعال الناقصة](/grammatik/prateritum-modalverben/)
+
+---
+
+## 7. 🔗 Wiederholung: Relativsätze — مراجعة: جمل الوصل
+
+جملة الوصل تضيف معلومة عن اسم في الجملة الرئيسية. ضمير الوصل يطابق **جنس الاسم وعدده**، أما حالته (Nominativ أو Akkusativ) فيحددها دوره داخل جملة الوصل نفسها — والفعل يبقى في **آخرها** دائماً.
+
+### Ein zusammengesetztes Beispiel — مثال مركّب خطوة بخطوة
+
+**Die Erinnerungen, die uns glücklich machen, kosten kein Geld.**
+(الذكريات التي تجعلنا سعداء لا تكلّف مالاً.)
+
+| الجزء | الدور |
+|-------|------|
+| **Die Erinnerungen** | الاسم الموصوف — جمع |
+| **die** | ضمير الوصل — جمع، وهو فاعل جملة الوصل (Nominativ) |
+| **uns glücklich machen** | بقية جملة الوصل — الفعل في النهاية |
+
+### Relativpronomen im Akkusativ — ضمير الوصل بالأكوزاتيف
+
+**Das Lied, das meine Mutter immer sang, kenne ich noch heute.**
+(الأغنية التي كانت أمي تغنيها دائماً، أعرفها حتى اليوم.) — هنا **das** مفعول به داخل جملة الوصل (sang das Lied).
+
+| Bezugswort | Nominativ | Akkusativ |
+|------------|-----------|-----------|
+| der Opa | **der** | **den** |
+| die Oma | **die** | **die** |
+| das Kind | **das** | **das** |
+| die Freunde | **die** | **die** |
+
+> 💡 **Tipp:** لا تنسَ الفاصلة قبل ضمير الوصل، وتذكر أن الفعل يقع في آخر جملة الوصل تماماً كما في جمل "als".
+
+🔗 كل التفاصيل في صفحة القاعدة: [جمل الوصل — Relativsätze](/grammatik/relativsatze/)
+
 ---
 
 ---

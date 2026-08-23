@@ -296,6 +296,74 @@
 
 ---
 
+## 5. 🎁 أفعال «الإعجاب» بالـDativ: gefallen, passen, stehen (Verben mit Dativ)
+
+في المتجر البايع يسألك: **Wie gefällt Ihnen der Mantel?** (هل يعجبك المعطف؟). هذه الأفعال الثلاثة تأخذ حالة **Dativ** — الشخص الذي يُعجَب له يكون في Dativ وليس الفاعل:
+
+| الفعل | النطق | المعنى | مثال |
+|-------|-------|--------|------|
+| **gefallen** | **گيفالن** — ge-FEL-len | يُعجب | Der Mantel **gefällt** mir. |
+| **passen** | **پاسن** — PAS-sen | يناسب (المقاس) | Die Schuhe **passen** gut. |
+| **stehen** | **شتين** — SHTEH-en | يليق على | Der Hut **steht** dir! |
+
+> ⚠️ **لاحظ:** مع **ich** يتغير الفعل إلى **gefällt** (a → ä): Das Kleid **gefällt** mir.
+
+### الضمائر في حالة Dativ
+
+| Nominativ | Dativ | مثال |
+|-----------|-------|------|
+| **ich** | **mir** | Der Mantel gefällt **mir**. |
+| **du** | **dir** | Passt **dir** die Jacke? |
+| **er / sie / es** | **ihm / ihr / ihm** | Das Hemd steht **ihm** gut. |
+| **wir** | **uns** | Die Schuhe passen **uns**. |
+| **ihr** | **euch** | Gefällt **euch** das Geschäft? |
+| **sie** (هم) / **Sie** (رسمي) | **ihnen / Ihnen** | Wie gefällt **Ihnen** der Laden? |
+
+### أمثلة من المتجر
+
+| الألمانية | النطق | العربية |
+|-----------|-------|---------|
+| **Der Mantel gefällt mir.** | **دير مانتل گيفيلت مير** — deer MAHN-tel ge-FELT meer | المعطف يعجبني. |
+| **Passt dir die Größe?** | **پاست دير دي گروسه؟** — past deer dee GRÖ-suh | هل المقاس مناسب لك؟ |
+| **Die Schuhe passen mir nicht.** | **دي شووه پاسن مير نيشت** — dee SHOO-uh PAS-en meer nikht | الحذاء لا يناسبني. |
+| **Der Hut steht Ihnen!** | **دير هوت شتيت إينن** — deer hoot SHTEET EE-nen | القبعة تليق بك! |
+| **Kann ich Ihnen helfen?** | **كان إيش إينن هلبن؟** — kan ikh EE-nen HEL-fen | هل أستطيع مساعدتك؟ (جملة البائعة نفسها في الحوار أعلاه) |
+
+> ⚠️ **قاعدة ذهبية:** بالعربية نقول "أنا معجب" (أنا هو الفاعل)، لكن بالألمانية الأمر معكوس: **mir gefällt...** = "لي يعجب..." — أنا في Dativ والشيء هو الفاعل.
+>
+> 📘 **شرح مفصّل:** [Dativ](/grammatik/dativ/) • [Personalpronomen im Dativ](/grammatik/personalpronomen-akk-dat/)
+
+---
+
+## 6. ❓ أيّ واحد؟ welch- والإشارة بـ der/die/das (welche- und der, das, die)
+
+عند اختيار من بين عدة أشياء تسأل "أي؟" — في الألمانية: **welch-**. نهايته تتغير حسب الجنس والحالة تماماً مثل أدوات التعريف:
+
+### welch- يتغير مثل der/die/das
+
+| الجنس | سؤال (Nominativ) | سؤال عن الشيء المطلوب (Akkusativ) |
+|-------|------------------|-----------------------------------|
+| **der** (مذكر) | Welcher Pullover ist billig? | **Welchen** Mantel nehmen Sie? |
+| **die** (مؤنث) | Welche Farbe gefällt Ihnen? | Welche Farbe möchten Sie? |
+| **das** (محايد) | Welches Hemd passt? | Welches Hemd möchten Sie? |
+| **die** (جمع) | Welche Schuhe sind schön? | Welche Schuhe passen mir? |
+
+### الإشارة داخل المتجر: der / die / das
+
+في المتجر تشير بإصبعك وتستخدم الأداة نفسها للإشارة ("هذا!" / "ذاك!"):
+
+| الألمانية | العربية |
+|-----------|---------|
+| **Der da, bitte.** | هذا (المذكَّر)، من فضلك. |
+| **Ich nehme die da.** | سآخذ تلك. |
+| **Das dort ist auch schön.** | ذاك هناك جميل أيضاً. |
+
+> 💡 **نصيحة:** **Welcher/Welche/Welches** = أيٌّ من مجموعة (سؤال اختيار)، أما **der/die/das** مع كلمة مثل **da / dort** فهي إشارة مباشرة لشيء محدد.
+>
+> 📘 **شرح مفصّل:** [Artikel: Frage- und Hinweiswörter](/grammatik/artikel-interrogativ-demonstrativ/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

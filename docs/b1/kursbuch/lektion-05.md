@@ -6,6 +6,8 @@
 
 ## 🎬 فيديو الدرس
 
+<div class="video-container" data-video-id="FnaKCfocroI"></div>
+
 ---
 
 ## 1. 🎯 المفردات الجديدة — البيئة والمناخ
@@ -146,11 +148,51 @@ Aber nicht nur die Industrie ist verantwortlich. Jeder Einzelne kann etwas tun: 
 
 ---
 
+## 5. 🧩 تكوين الأسماء باللواحق -heit / -keit / -ion
+
+كثير من الأسماء المجردة — وخاصة في موضوع البيئة والمجتمع — تتكوّن من صفة أو فعل مع لاحقة. والأسماء الناتجة عن هذه اللواحق الثلاث **مؤنثة دائماً (die)**:
+
+| اللاحقة | الأصل | الاسم الناتج | المعنى |
+|---------|-------|---------------|--------|
+| -heit | gesund | **die Gesundheit** | الصحة |
+| -heit | wahr | **die Wahrheit** | الحقيقة |
+| -keit | möglich | **die Möglichkeit** | الإمكانية |
+| -keit | sauber | **die Sauberkeit** | النظافة |
+| -ion | diskutieren | **die Diskussion** | المناقشة |
+| -ion | informieren | **die Information** | المعلومة / الإخبار |
+
+أمثلة في سياق الدرس:
+- Es gibt viele **Möglichkeiten**, die Umwelt zu schützen.
+- Die **Diskussion** über den Klimawandel dauert an.
+- Die **Gesundheit** der Wälder hängt von der **Sauberkeit** der Luft ab.
+
+**💡 ملاحظة ذهبية:** أسماء ‑heit و ‑keit تأتي غالباً من صفات (möglich → die Möglichkeit)، بينما تأتي أسماء ‑ion من أفعال تنتهي غالباً بـ ‑ieren (informieren → die Information). ونطق ‑ion يكون على المقطع الأخير: Diskussi**on**, Informati**on**.
+
+صفحة مرجعية: [/grammatik/wortbildung/](/grammatik/wortbildung/).
+
+## 6. 🔮 المستقبل — Futur I (werden + Infinitiv)
+
+للتعبير عن حدث مستقبلي أو تخمين، نصرّف **werden** في الموضع الثاني ونضع المصدر في آخر الجملة:
+
+| الضمير | werden | المثال | المعنى |
+|---------|--------|--------|--------|
+| ich | werde | Ich **werde** mehr öffentliche Verkehrsmittel **nutzen**. | سأستخدم المواصلات العامة أكثر |
+| du | wirst | Du **wirst** den Unterschied **sehen**. | سترى الفرق بنفسك |
+| er/sie/es | wird | Der Treibhauseffekt **wird sich verstärken**. | سيشتد تأثير الدفيئة |
+| wir | werden | Wir **werden** erneuerbare Energien **ausbauen**. | سنوسّع الطاقات المتجددة |
+| sie/Sie | werden | Die Wissenschaftler **werden** neue Daten **veröffentlichen**. | سينشر العلماء بيانات جديدة |
+
+**💡 ملاحظة ذهبية:** في اللغة اليومية يُستخدم المضارع كثيراً للمستقبل (Morgen fahren wir mit dem Rad.). يبقى Futur I مفيداً للتخمين والوعود الرسمية: „Er **wird wohl recht haben**." — «غالباً ما يكون على حق».
+
+صفحة مرجعية: [/grammatik/futur-i/](/grammatik/futur-i/).
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">
 
-<a href="/grammatik/partizipien/" class="grammar-btn">🇩🇪 🔤 Partizipien — صيغ الفعل كصفات</a>
-<a href="/grammatik/adjektive/" class="grammar-btn">🇩🇪 🔤 Adjektive — الصفات</a>
+<a href="/grammatik/partizip-1-als-adjektiv/" class="grammar-btn">🇩🇪 🔤 Partizipien — صيغ الفعل كصفات</a>
+<a href="/grammatik/adjektivdeklination/" class="grammar-btn">🇩🇪 🔤 Adjektive — الصفات</a>
 <a href="../" class="back-btn">🔙 العودة إلى B1</a>
 </div>

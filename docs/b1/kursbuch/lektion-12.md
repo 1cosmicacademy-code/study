@@ -2,6 +2,10 @@
 
 ## 🎬 فيديو الدرس
 
+<div class="video-container" data-video-id="sRTPVZovYNY"></div>
+
+<!-- video-curator-rationale: Score = 128,833 = 99,343 × (1+0.3×2363/2387) — شرح عربي للجمل الموصولة في Nominativ وAkkusativ مطابق لتمارين الدرس، من سلسلة A2 مسماة، 6:00 دقائق، قابل للتضمين. بديلا Mira الأعلى Score استُبعدا لتجاوز 15 دقيقة (18:12 و15:01) -->
+
 ---
 
 ## 1. 🎯 المفردات جديدة
@@ -144,13 +148,37 @@ Am Ende bekam ich die Stelle! Mein Tipp: Bereiten Sie sich gut vor und seien Sie
 
 ---
 
+## 📝 قواعد إضافية: الجمل الزمنية mit seitdem و während و bevor
+
+عند الحديث عن مسارك المهني — في خطاب التقديم أو مقابلة العمل — تحتاج إلى روابط زمنية تربط محطات حياتك بترتيب منطقي. هذه الروابط الثلاثة تفتح جملة ثانوية، **والفعل يذهب إلى نهايتها**:
+
+| الرابط | المعنى | الاستخدام |
+|--------|--------|-----------|
+| **seitdem** | منذ أن | حدث بدأ في الماضي وما زال مستمراً حتى الآن |
+| **während** | أثناء | حدثان يتزامنان في الوقت نفسه |
+| **bevor** | قبل أن | يرتّب حدثين زمنياً، والأسبق داخل الجملة الثانوية |
+
+**أمثلة في سياق التوظيف:**
+
+| Deutsch | المعنى |
+|---------|--------|
+| **Seitdem** ich in Deutschland bin, habe ich meine Deutschkenntnisse stark verbessert. | منذ أن أنا في ألمانيا حسّنت مهاراتي اللغوية كثيراً. |
+| **Während** ich an der Universität war, habe ich zwei Praktika gemacht. | أثناء دراستي الجامعية تدربت عملياً في مكانين. |
+| **Bevor** ich mich beworben habe, habe ich meinen Lebenslauf mehrmals geprüft. | قبل أن أتقدم لهذه الوظيفة راجعتُ سيرتي الذاتية عدة مرات. |
+
+> ⚠️ **مهم:** لا تخلط بين **seit** (حرف جر + اسم: *seit einem Jahr*) و **seitdem** (رابط + جملة كاملة: *seitdem ich hier wohne*).
+
+> 💡 **نصيحة:** في كل الأمثلة الفعل التصريفي يقف في آخر الجملة الثانوية — *habe verbessert, habe gemacht, habe geprüft* — وهذا مفتاح الجمل الثانوية الزمنية كلها.
+
+🔗 **للمزيد:** روابط زمنية أخرى مثل nachdem و sobald تجدها في موضعه الرسمي [الدرس 16](/b1/kursbuch/lektion-16/) — والصفحة المرجعية: [/grammatik/temporale-nebensaatze/](/grammatik/temporale-nebensaatze/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">
 
-<a href="/grammatik/relativsaetze/" class="grammar-btn">🇩🇪 🔤 الجمل النسبية (Relativsätze)</a>
-
-<a href="/grammatik/relativpronomen/" class="grammar-btn">🇩🇪 🔤 أسماء الإشارة النسبية (Relativpronomen)</a>
+<a href="/grammatik/relativsatze/" class="grammar-btn">🇩🇪 🔤 الجمل النسبية (Relativsätze)</a>
 
 <a href="/grammatik/verben-mit-praepositionen/" class="grammar-btn">🇩🇪 🔤 الأفعال مع حروف الجر (Verben mit Präpositionen)</a>
 

@@ -300,6 +300,41 @@
 
 ---
 
+## ➕ قواعد إضافية
+
+قواعد رسمية من هذه الوحدة لم تُشرح بالتفصيل أعلاه — إليك ملخصاً سريعاً لها.
+
+### 🔹 ضمائر الملكية unser و euer (Possessivartikel)
+
+عرفت قبل كذا **mein** (خاصتي) و **dein** (خاصتك). واليوم ضميران جديدان مثاليان للبيت المشترك:
+- **unser** = خاصّتنا / بتاعنا
+- **euer** = خاصّتكم (جمع)
+
+نفس قاعدة mein/dein: النهاية تتغير حسب الكلمة اللي بعدها:
+
+| المالك | der-اسم (مذكر) | die-اسم (مؤنث) | das-اسم (محايد) | الجمع |
+|--------|----------------|-----------------|------------------|-------|
+| نحن — **unser** | **unser** Garten | **unsere** Wohnung | **unser** Bad | **unsere** Kinder |
+| أنتم — **euer** | **euer** Garten | **eure** Küche | **euer** Zimmer | **eure** Kinder |
+
+أمثلة:
+
+| Deutsch | العربية |
+|---------|---------|
+| **Unsere** Wohnung ist groß. | شقتنا كبيرة. |
+| **Unser** Garten ist klein. | حديقتنا صغيرة. |
+| **Euer** Schlafzimmer ist neben dem Wohnzimmer. | غرفة نومكم بجانب غرفة المعيشة. |
+| **Unsere** Kinder sind im Garten. | أطفالنا في الحديقة. |
+| Ist das **euer** Bad? | هل هذا حمامكم؟ |
+
+> ⚠️ **خطأ شائع:** مع النهايات، يسقط الحرف e الثاني من euer: نقول **eure** Küche (مش ~~euere~~!). وبدون نهاية تبقى كما هي: **euer** Bad.
+
+> 💡 **ذهبي:** نفس هذه النهايات تعمل مع كل ضمائر الملكية: mein, dein, sein, ihr, unser, euer — النهاية تأتي من الكلمة اللي بعدها، مش من المالك.
+
+🔗 **روابط ذات صلة:** [🧑‍🤝‍🧑 Possessivartikel](/grammatik/possessivartikel/)
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

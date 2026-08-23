@@ -68,8 +68,8 @@
 | # | السؤال | الإجابة |
 |---|--------|---------|
 | 1 | اختر الصيغة الصحيحة: "Ich ___ das Fenster schließen." (السماح) | |
-| 2 | أكمل الجملة: "Er lässt das Buch ___ lesen." (zu + Infinitiv) | |
-| 3 | أي صيغة تُستعمل في: "Sie lässt sich das Haar schneiden." (reflexive) | |
-| 4 | حدد الصيغة في: "Der Trainer lässt die Spieler trainieren." (Objekt + Infinitiv) | |
+| 2 | أكمل الجملة: "Er lässt das Buch ___ lesen." (فكّر في الجزء الذي يربط الفعل الأول بالمصدر) | |
+| 3 | أي صيغة تُستعمل في: "Sie lässt sich das Haar schneiden." (لاحظ دور الضمير sich ومن يتلقّى الفعل فعلياً) | |
+| 4 | حدد الصيغة في: "Der Trainer lässt die Spieler trainieren." (انتبه لمن يؤدي الفعل فعلياً ودور الاسم بعده) | |
 </div>
 

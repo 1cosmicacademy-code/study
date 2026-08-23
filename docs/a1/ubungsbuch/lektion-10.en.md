@@ -201,7 +201,7 @@
 | 6 | Das kostet 35 Euro. | |
 | 7 | Und wie lange dauert die Fahrt? | |
 
-</div> |
+</div>
 
 ---
 

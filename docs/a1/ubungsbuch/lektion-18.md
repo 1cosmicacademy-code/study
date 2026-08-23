@@ -85,6 +85,10 @@
 
 </div>
 
+## 💬 التمرين 5: حوار في الدائرة الحكومية
+
+**أكمل الحوار بالكلمة المناسبة:**
+
 <div class="exercise" markdown="1" data-answers='["Termin","Pass","Ausweis","müssen","unterschreiben","Gebühr","bezahlen","vier"]'>
 
 | المتحدث | النص | الإجابة |
@@ -201,7 +205,7 @@
 | 8 | املأ استمارة طلب جواز سفر | ⬜ |
 
 > 🎉 **أحسنت!** إذا حلّيت كل التمارين، فأنت جاهز تزور أي Amt في ألمانيا وتتعامل مع الموظفين الحكوميين بالألمانية!
-> 👉 روح للدرس الجاي: [Lektion 19: Reisen in Deutschland](index.md)
+> 👉 روح للدرس الجاي: [Lektion 19: Reisen in Deutschland](lektion-19.md)
 
 ---
 
