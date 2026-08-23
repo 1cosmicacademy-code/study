@@ -45,7 +45,10 @@
     iframe.style.border = 'none';
     iframe.style.borderRadius = '8px';
     iframe.setAttribute('allowfullscreen', '');
-    iframe.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-presentation allow-popups');
+    // allow-forms: تدفقات موافقة يوتيوب (EU consent / فحص البوت) داخل الـiframe تستخدم
+    // إرسال نماذج؛ بدون هذا الإذن تُمنع بصمت وتظهر شاشة خطأ عالقة عند بعض المستخدمين.
+    // لا تراجع أمني فعلي لأن allow-scripts + allow-same-origin موجودان أصلاً.
+    iframe.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-presentation allow-popups allow-forms');
     iframe.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture');
     return iframe;
   }
