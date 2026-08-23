@@ -21,15 +21,16 @@
 | 5. die Buchhandlung (bookstore) | e. Clothing, furniture, electronics |
 | 6. der Supermarkt (supermarket) | f. Food and drinks |
 
-✅ **Solution:**
-| Shop | Product |
-|------|---------|
-| 1. die Bäckerei → **b** | Rolls and cakes |
-| 2. die Metzgerei → **d** | Meat and sausages |
-| 3. die Apotheke → **a** | Medications and creams |
-| 4. das Kaufhaus → **e** | Clothing, furniture, electronics |
-| 5. die Buchhandlung → **c** | Books and stationery |
-| 6. der Supermarkt → **f** | Food and drinks |
+??? success "✅ Solution"
+
+    | Shop | Product |
+    |------|---------|
+    | 1. die Bäckerei → **b** | Rolls and cakes |
+    | 2. die Metzgerei → **d** | Meat and sausages |
+    | 3. die Apotheke → **a** | Medications and creams |
+    | 4. das Kaufhaus → **e** | Clothing, furniture, electronics |
+    | 5. die Buchhandlung → **c** | Books and stationery |
+    | 6. der Supermarkt → **f** | Food and drinks |
 
 ---
 
@@ -46,25 +47,25 @@
 7. Das ist ein _____ (interessant) Buch. (Nominativ)
 8. Ich schenke meiner _____ (gut) Freundin einen Schal. (Dativ)
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-1. Ich kaufe ein **neues** Auto. (Akkusativ, neuter → -es)
-2. Das ist der **alte** Tisch von meiner Oma. (Nominativ, masculine + definite article → -e)
-3. Ich wohne in einem **großen** Haus. (Dativ, neuter + indefinite article → -en)
-4. Die **rote** Bluse gefällt mir sehr gut. (Nominativ, feminine + definite article → -e)
-5. Er sucht eine **billige** Wohnung. (Akkusativ, feminine + indefinite article → -e)
-6. Wir fahren mit dem **schnellen** Zug. (Dativ, masculine + definite article → -en)
-7. Das ist ein **interessantes** Buch. (Nominativ, neuter + indefinite article → -es)
-8. Ich schenke meiner **guten** Freundin einen Schal. (Dativ, feminine + definite article → -en)
+    1. Ich kaufe ein **neues** Auto. (Akkusativ, neuter → -es)
+    2. Das ist der **alte** Tisch von meiner Oma. (Nominativ, masculine + definite article → -e)
+    3. Ich wohne in einem **großen** Haus. (Dativ, neuter + indefinite article → -en)
+    4. Die **rote** Bluse gefällt mir sehr gut. (Nominativ, feminine + definite article → -e)
+    5. Er sucht eine **billige** Wohnung. (Akkusativ, feminine + indefinite article → -e)
+    6. Wir fahren mit dem **schnellen** Zug. (Dativ, masculine + definite article → -en)
+    7. Das ist ein **interessantes** Buch. (Nominativ, neuter + indefinite article → -es)
+    8. Ich schenke meiner **guten** Freundin einen Schal. (Dativ, feminine + definite article → -en)
 
-**Summary table of adjective endings:**
+    **Summary table of adjective endings:**
 
-| | Nominativ | Akkusativ | Dativ |
-|---|-----------|-----------|-------|
-| masculine (der/ein) | -e / -er | -en / -en | -en / -en |
-| feminine (die/eine) | -e / -e | -e / -e | -en / -en |
-| neuter (das/ein) | -e / -es | -e / -es | -en / -en |
-| Plural (die/keine) | -en / -en | -en / -en | -en / -en |
+    | | Nominativ | Akkusativ | Dativ |
+    |---|-----------|-----------|-------|
+    | masculine (der/ein) | -e / -er | -en / -en | -en / -en |
+    | feminine (die/eine) | -e / -e | -e / -e | -en / -en |
+    | neuter (das/ein) | -e / -es | -e / -es | -en / -en |
+    | Plural (die/keine) | -en / -en | -en / -en | -en / -en |
 
 ---
 
@@ -80,24 +81,24 @@
 **Kunde:** Die gefällt mir gut. Kann ich sie __________________?
 **Verkäufer:** Ja, natürlich. Die Umkleidekabinen sind __________________.
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-**Verkäufer:** Guten Tag! Kann ich Ihnen **helfen**?
-**Kunde:** Ja, ich **suche** eine blaue Jacke.
-**Verkäufer:** Welche **Größe** haben Sie denn?
-**Kunde:** Ich trage Größe M.
-**Verkäufer:** Hier ist eine schöne Jacke. Sie **kostet** 89 Euro.
-**Kunde:** Die gefällt mir gut. Kann ich sie **anprobieren**?
-**Verkäufer:** Ja, natürlich. Die Umkleidekabinen sind **dort hinten links**.
+    **Verkäufer:** Guten Tag! Kann ich Ihnen **helfen**?
+    **Kunde:** Ja, ich **suche** eine blaue Jacke.
+    **Verkäufer:** Welche **Größe** haben Sie denn?
+    **Kunde:** Ich trage Größe M.
+    **Verkäufer:** Hier ist eine schöne Jacke. Sie **kostet** 89 Euro.
+    **Kunde:** Die gefällt mir gut. Kann ich sie **anprobieren**?
+    **Verkäufer:** Ja, natürlich. Die Umkleidekabinen sind **dort hinten links**.
 
-**Complete Dialogue:**
-**Seller:** Good day! Can I help you?
-**Customer:** Yes, I'm looking for a blue jacket.
-**Seller:** What size do you wear?
-**Customer:** I wear size M.
-**Seller:** Here is a nice jacket. It costs 89 euros.
-**Customer:** I like it. Can I try it on?
-**Seller:** Yes, of course. The fitting rooms are back there to the left.
+    **Complete Dialogue:**
+    **Seller:** Good day! Can I help you?
+    **Customer:** Yes, I'm looking for a blue jacket.
+    **Seller:** What size do you wear?
+    **Customer:** I wear size M.
+    **Seller:** Here is a nice jacket. It costs 89 euros.
+    **Customer:** I like it. Can I try it on?
+    **Seller:** Yes, of course. The fitting rooms are back there to the left.
 
 ---
 
@@ -115,12 +116,12 @@
 3. What are the opening hours on Sunday?
 4. On which days is the shop open the longest?
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-1. On Monday the shop is open from 09:00 to 19:00. That's 10 hours.
-2. No, on Saturday the shop is only open until 16:00. At 18:00 it is closed.
-3. On Sunday the shop is closed. It is not open at all.
-4. From Monday to Friday the shop is open until 19:00 — that's the longest.
+    1. On Monday the shop is open from 09:00 to 19:00. That's 10 hours.
+    2. No, on Saturday the shop is only open until 16:00. At 18:00 it is closed.
+    3. On Sunday the shop is closed. It is not open at all.
+    4. From Monday to Friday the shop is open until 19:00 — that's the longest.
 
 ---
 
@@ -174,15 +175,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Correct Answer |
-|----------|----------------|
-| 1 | c) Ich kaufe ein **neues** Auto. (neuter with ein → -es) |
-| 2 | d) Das ist der **alte** Tisch von meiner Oma. (masculine with der in Nominativ → -e) |
-| 3 | c) Ich wohne in einem **großen** Haus. (Dativ → -en) |
-| 4 | d) Die **rote** Bluse gefällt mir sehr gut. (feminine with die in Nominativ → -e) |
-| 5 | b) Wir fahren mit dem **schnellen** Zug. (Dativ → -en) |
+    | Sentence | Correct Answer |
+    |----------|----------------|
+    | 1 | c) Ich kaufe ein **neues** Auto. (neuter with ein → -es) |
+    | 2 | d) Das ist der **alte** Tisch von meiner Oma. (masculine with der in Nominativ → -e) |
+    | 3 | c) Ich wohne in einem **großen** Haus. (Dativ → -en) |
+    | 4 | d) Die **rote** Bluse gefällt mir sehr gut. (feminine with die in Nominativ → -e) |
+    | 5 | b) Wir fahren mit dem **schnellen** Zug. (Dativ → -en) |
 
 ---
 
@@ -202,15 +203,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Answer |
-|----------|--------|
-| 1 | die Kasse (checkout) |
-| 2 | der Preis (price) |
-| 3 | die Tüte (bag) |
-| 4 | der Einkaufswagen (shopping cart) |
-| 5 | die Quittung (receipt) |
+    | Sentence | Answer |
+    |----------|--------|
+    | 1 | die Kasse (checkout) |
+    | 2 | der Preis (price) |
+    | 3 | die Tüte (bag) |
+    | 4 | der Einkaufswagen (shopping cart) |
+    | 5 | die Quittung (receipt) |
 
 ---
 
@@ -230,15 +231,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Word | Meaning |
-|------|---------|
-| 1 | c (bakery) |
-| 2 | e (butcher shop) |
-| 3 | a (pharmacy) |
-| 4 | b (bookshop) |
-| 5 | d (supermarket) |
+    | Word | Meaning |
+    |------|---------|
+    | 1 | c (bakery) |
+    | 2 | e (butcher shop) |
+    | 3 | a (pharmacy) |
+    | 4 | b (bookshop) |
+    | 5 | d (supermarket) |
 
 ---
 

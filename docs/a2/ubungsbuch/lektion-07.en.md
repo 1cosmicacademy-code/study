@@ -33,9 +33,9 @@
 | 19 | die Lunge | die Lungen | |
 | 20 | der Magen | die Mägen | |
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-1. head, 2. eye, 3. ear, 4. nose, 5. mouth, 6. tooth, 7. neck / throat, 8. shoulder, 9. arm, 10. hand, 11. finger, 12. back, 13. stomach / belly, 14. leg, 15. knee, 16. foot, 17. toe, 18. heart, 19. lung, 20. stomach
+    1. head, 2. eye, 3. ear, 4. nose, 5. mouth, 6. tooth, 7. neck / throat, 8. shoulder, 9. arm, 10. hand, 11. finger, 12. back, 13. stomach / belly, 14. leg, 15. knee, 16. foot, 17. toe, 18. heart, 19. lung, 20. stomach
 
 ---
 
@@ -65,23 +65,23 @@
 14. "Drink a lot of tea!" →
 15. "Stay in bed!" →
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-1. **Could you please tell me the truth?** (Könnten Sie mir bitte die Wahrheit sagen?)
-2. **Could you please open the window?** (Könnten Sie bitte das Fenster öffnen?)
-3. **Could you please come earlier tomorrow?** (Könntest du morgen bitte früher kommen?)
-4. **Could you please give me the water?** (Könntest du mir bitte das Wasser geben?)
-5. **Could you please call the doctor?** (Könnten Sie bitte den Arzt rufen?)
-6. **Would you please sit down here?** (Würden Sie sich bitte hier setzen?)
-7. **Could you please bring me the medicine?** (Könntest du mir bitte die Medizin bringen?)
-8. **Would you please lift your arm?** (Würden Sie bitte den Arm heben?)
-9. **Would you please breathe deeply?** (Würden Sie bitte tief einatmen?)
-10. **Would you please wait in the waiting room?** (Würden Sie bitte im Wartezimmer warten?)
-11. **Could you please close the door?** (Könnten Sie bitte die Tür schließen?)
-12. **Would you please show me your tongue?** (Würden Sie mir bitte Ihre Zunge zeigen?)
-13. **Would you please stand up?** (Würden Sie bitte aufstehen?)
-14. **Would you please drink a lot of tea?** (Würden Sie bitte viel Tee trinken?)
-15. **Would you please stay in bed?** (Würden Sie bitte im Bett bleiben?)
+    1. **Could you please tell me the truth?** (Könnten Sie mir bitte die Wahrheit sagen?)
+    2. **Could you please open the window?** (Könnten Sie bitte das Fenster öffnen?)
+    3. **Could you please come earlier tomorrow?** (Könntest du morgen bitte früher kommen?)
+    4. **Could you please give me the water?** (Könntest du mir bitte das Wasser geben?)
+    5. **Could you please call the doctor?** (Könnten Sie bitte den Arzt rufen?)
+    6. **Would you please sit down here?** (Würden Sie sich bitte hier setzen?)
+    7. **Could you please bring me the medicine?** (Könntest du mir bitte die Medizin bringen?)
+    8. **Would you please lift your arm?** (Würden Sie bitte den Arm heben?)
+    9. **Would you please breathe deeply?** (Würden Sie bitte tief einatmen?)
+    10. **Would you please wait in the waiting room?** (Würden Sie bitte im Wartezimmer warten?)
+    11. **Could you please close the door?** (Könnten Sie bitte die Tür schließen?)
+    12. **Would you please show me your tongue?** (Würden Sie mir bitte Ihre Zunge zeigen?)
+    13. **Would you please stand up?** (Würden Sie bitte aufstehen?)
+    14. **Would you please drink a lot of tea?** (Würden Sie bitte viel Tee trinken?)
+    15. **Would you please stay in bed?** (Würden Sie bitte im Bett bleiben?)
 
 ---
 
@@ -115,23 +115,23 @@
 **Doctor:** Yes, it's best you take (15) ___________ for three days. And drink a lot of tea!
 **Patient:** Thank you. Goodbye!
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-1. an appointment
-2. an appointment
-3. insurance card
-4. waiting room
-5. hurts
-6. throat
-7. hurts
-8. cough
-9. fever
-10. examine
-11. take / examine
-12. temperature / tongue
-13. a prescription
-14. pills / tablets
-15. sick leave
+    1. an appointment
+    2. an appointment
+    3. insurance card
+    4. waiting room
+    5. hurts
+    6. throat
+    7. hurts
+    8. cough
+    9. fever
+    10. examine
+    11. take / examine
+    12. temperature / tongue
+    13. a prescription
+    14. pills / tablets
+    15. sick leave
 
 ---
 
@@ -151,17 +151,17 @@
 
 **Use the following words:** cough, runny nose, sneezing, fever, headache, body aches, nausea, diarrhea, vomiting, itchy eyes, rash, sore throat, difficulty swallowing, light sensitivity, dizziness
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Illness | Symptoms |
-|---------|----------|
-| 1. Cold | Cough, runny nose, sore throat, mild fever |
-| 2. Flu | High fever, cough, body aches, headache, fatigue |
-| 3. Migraine | Severe headache, light sensitivity, nausea, dizziness |
-| 4. Stomach ache | Nausea, diarrhea, vomiting, abdominal pain |
-| 5. Allergy | Sneezing, itchy eyes, rash, runny nose |
-| 6. Back pain | Pain in the lower back, restricted movement, muscle tension |
-| 7. Sore throat | Throat pain, fever, difficulty swallowing, red throat |
+    | Illness | Symptoms |
+    |---------|----------|
+    | 1. Cold | Cough, runny nose, sore throat, mild fever |
+    | 2. Flu | High fever, cough, body aches, headache, fatigue |
+    | 3. Migraine | Severe headache, light sensitivity, nausea, dizziness |
+    | 4. Stomach ache | Nausea, diarrhea, vomiting, abdominal pain |
+    | 5. Allergy | Sneezing, itchy eyes, rash, runny nose |
+    | 6. Back pain | Pain in the lower back, restricted movement, muscle tension |
+    | 7. Sore throat | Throat pain, fever, difficulty swallowing, red throat |
 
 ---
 
@@ -188,12 +188,13 @@
 | 9 | Man sollte regelmäßig zum Arzt gehen und Vorsorgeuntersuchungen machen. | One should see the doctor regularly for check-ups. |
 | 10 | Man sollte frische Luft und Sonnenlicht genießen — aber mit Sonnenschutz! | One should enjoy fresh air and sunlight — but with sun protection! |
 
-✅ **Solution:**
-*(The model above serves as a sample — students should write their own tips using "sollte" + infinitive)*
+??? success "✅ Solution"
 
-**Grammar Rule:** Konjunktiv II of "sollen" → **sollte**. The main verb goes to the end of the sentence in infinitive form.
-- Correct: "Man sollte viel **trinken**."
-- Incorrect: "Man sollte viel **trinkt**."
+    *(The model above serves as a sample — students should write their own tips using "sollte" + infinitive)*
+
+    **Grammar Rule:** Konjunktiv II of "sollen" → **sollte**. The main verb goes to the end of the sentence in infinitive form.
+    - Correct: "Man sollte viel **trinken**."
+    - Incorrect: "Man sollte viel **trinkt**."
 
 ---
 
@@ -215,15 +216,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Correct Answer |
-|----------|----------------|
-| 1 | b) **Könnten** Sie bitte das Fenster öffnen? (Sie form) |
-| 2 | a) **Würdest** du mir bitte helfen? (du form) |
-| 3 | c) Man **sollte** gesünder essen. (man form) |
-| 4 | b) **Könntet** ihr bitte leiser sein? (ihr form) |
-| 5 | c) Ich **würde** gern einen Termin machen. (ich form) |
+    | Sentence | Correct Answer |
+    |----------|----------------|
+    | 1 | b) **Könnten** Sie bitte das Fenster öffnen? (Sie form) |
+    | 2 | a) **Würdest** du mir bitte helfen? (du form) |
+    | 3 | c) Man **sollte** gesünder essen. (man form) |
+    | 4 | b) **Könntet** ihr bitte leiser sein? (ihr form) |
+    | 5 | c) Ich **würde** gern einen Termin machen. (ich form) |
 
 ---
 
@@ -243,15 +244,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Answer |
-|----------|--------|
-| 1 | die Tablette / Tabletten (tablet) |
-| 2 | das Rezept (prescription) |
-| 3 | die Zähne (teeth) |
-| 4 | das Fieber (fever) |
-| 5 | krankgeschrieben (on sick leave) |
+    | Sentence | Answer |
+    |----------|--------|
+    | 1 | die Tablette / Tabletten (tablet) |
+    | 2 | das Rezept (prescription) |
+    | 3 | die Zähne (teeth) |
+    | 4 | das Fieber (fever) |
+    | 5 | krankgeschrieben (on sick leave) |
 
 ---
 
@@ -271,15 +272,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Word | Meaning |
-|------|---------|
-| 1 | c (shoulder) |
-| 2 | d (back) |
-| 3 | b (knee) |
-| 4 | e (tooth) |
-| 5 | a (stomach) |
+    | Word | Meaning |
+    |------|---------|
+    | 1 | c (shoulder) |
+    | 2 | d (back) |
+    | 3 | b (knee) |
+    | 4 | e (tooth) |
+    | 5 | a (stomach) |
 
 ---
 

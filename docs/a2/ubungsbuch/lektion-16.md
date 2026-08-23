@@ -19,15 +19,16 @@
 | 5. Joggen | e. Man hebt Gewichte im Fitnessstudio. |
 | 6. Krafttraining | f. Man läuft im Park oder im Wald. |
 
-✅ **الحل:**
-| الرياضة | الجملة |
-|----------|--------|
-| 1. Fußball → **c** | Man trifft sich in einem Verein und schießt Tore. |
-| 2. Schwimmen → **d** | Man bewegt sich im Wasser mit Armen und Beinen. |
-| 3. Skifahren → **b** | Man läuft auf Schnee mit zwei Brettern. |
-| 4. Surfen → **a** | Man fährt auf einem Brett im Wasser. |
-| 5. Joggen → **f** | Man läuft im Park oder im Wald. |
-| 6. Krafttraining → **e** | Man hebt Gewichte im Fitnessstudio. |
+??? success "✅ الحل"
+
+    | الرياضة | الجملة |
+    |----------|--------|
+    | 1. Fußball → **c** | Man trifft sich in einem Verein und schießt Tore. |
+    | 2. Schwimmen → **d** | Man bewegt sich im Wasser mit Armen und Beinen. |
+    | 3. Skifahren → **b** | Man läuft auf Schnee mit zwei Brettern. |
+    | 4. Surfen → **a** | Man fährt auf einem Brett im Wasser. |
+    | 5. Joggen → **f** | Man läuft im Park oder im Wald. |
+    | 6. Krafttraining → **e** | Man hebt Gewichte im Fitnessstudio. |
 
 ---
 
@@ -37,13 +38,13 @@
 
 *der Apfel, die Banane, die Tomate, der Käse, der Joghurt, das Hähnchen, der Lachs, das Brot, die Nudeln, der Reis, die Karotte, der Spinat, die Milch, das Ei, die Orange*
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| Obst | Gemüse | Milchprodukte | Fleisch/Fisch | Getreideprodukte |
-|------|--------|---------------|----------------|-------------------|
-| der Apfel | die Tomate | der Käse | das Hähnchen | das Brot |
-| die Banane | die Karotte | der Joghurt | der Lachs | die Nudeln |
-| die Orange | der Spinat | die Milch | das Ei | der Reis |
+    | Obst | Gemüse | Milchprodukte | Fleisch/Fisch | Getreideprodukte |
+    |------|--------|---------------|----------------|-------------------|
+    | der Apfel | die Tomate | der Käse | das Hähnchen | das Brot |
+    | die Banane | die Karotte | der Joghurt | der Lachs | die Nudeln |
+    | die Orange | der Spinat | die Milch | das Ei | der Reis |
 
 ---
 
@@ -62,16 +63,16 @@
 | 5. Mit Salz und Pfeffer würzen | | |
 | 6. Käse darüberstreuen | | |
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| Schritt | du-Form | Sie-Form |
-|---------|---------|----------|
-| 1. Wasser kochen | **Koche** das Wasser! | **Kochen** Sie das Wasser! |
-| 2. Nudeln hinzufügen | **Füge** die Nudeln hinzu! | **Fügen** Sie die Nudeln hinzu! |
-| 3. 10 Minuten kochen | **Koche** 10 Minuten! | **Kochen** Sie 10 Minuten! |
-| 4. Eier in die Pfanne geben | **Gib** die Eier in die Pfanne! | **Geben** Sie die Eier in die Pfanne! |
-| 5. Mit Salz und Pfeffer würzen | **Würze** mit Salz und Pfeffer! | **Würzen** Sie mit Salz und Pfeffer! |
-| 6. Käse darüberstreuen | **Streue** den Käse darüber! | **Streuen** Sie den Käse darüber! |
+    | Schritt | du-Form | Sie-Form |
+    |---------|---------|----------|
+    | 1. Wasser kochen | **Koche** das Wasser! | **Kochen** Sie das Wasser! |
+    | 2. Nudeln hinzufügen | **Füge** die Nudeln hinzu! | **Fügen** Sie die Nudeln hinzu! |
+    | 3. 10 Minuten kochen | **Koche** 10 Minuten! | **Kochen** Sie 10 Minuten! |
+    | 4. Eier in die Pfanne geben | **Gib** die Eier in die Pfanne! | **Geben** Sie die Eier in die Pfanne! |
+    | 5. Mit Salz und Pfeffer würzen | **Würze** mit Salz und Pfeffer! | **Würzen** Sie mit Salz und Pfeffer! |
+    | 6. Käse darüberstreuen | **Streue** den Käse darüber! | **Streuen** Sie den Käse darüber! |
 
 ---
 
@@ -85,19 +86,19 @@
 **Patient:** Ich __________________ nicht so viel. Ich habe wenig Zeit.
 **Arzt:** __________________ Sie mehr Obst und Gemüse! Und __________________ Sie regelmäßig Sport!
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-**Arzt:** Guten Tag, Herr Müller. Was **fehlt** Ihnen?
-**Patient:** Guten Tag, Herr Doktor. Ich habe oft **Kopfschmerzen** und fühle mich müde.
-**Arzt:** **Schlafen** Sie genug?
-**Patient:** Ich **schlafe** nicht so viel. Ich habe wenig Zeit.
-**Arzt:** **Essen** Sie mehr Obst und Gemüse! Und **machen** Sie regelmäßig Sport!
+    **Arzt:** Guten Tag, Herr Müller. Was **fehlt** Ihnen?
+    **Patient:** Guten Tag, Herr Doktor. Ich habe oft **Kopfschmerzen** und fühle mich müde.
+    **Arzt:** **Schlafen** Sie genug?
+    **Patient:** Ich **schlafe** nicht so viel. Ich habe wenig Zeit.
+    **Arzt:** **Essen** Sie mehr Obst und Gemüse! Und **machen** Sie regelmäßig Sport!
 
-**Arzt:** Guten Tag, Herr Müller. Was fehlt Ihnen?
-**Patient:** Guten Tag, Herr Doktor. Ich habe oft Kopfschmerzen und fühle mich müde.
-**Arzt:** Schlafen Sie genug?
-**Patient:** Ich schlafe nicht so viel. Ich habe wenig Zeit.
-**Arzt:** Essen Sie mehr Obst und Gemüse! Und machen Sie regelmäßig Sport!
+    **Arzt:** Guten Tag, Herr Müller. Was fehlt Ihnen?
+    **Patient:** Guten Tag, Herr Doktor. Ich habe oft Kopfschmerzen und fühle mich müde.
+    **Arzt:** Schlafen Sie genug?
+    **Patient:** Ich schlafe nicht so viel. Ich habe wenig Zeit.
+    **Arzt:** Essen Sie mehr Obst und Gemüse! Und machen Sie regelmäßig Sport!
 
 ---
 
@@ -151,15 +152,15 @@
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة الصحيحة |
-|--------|----------------|
-| 1 | a) **Koche** das Wasser! (فعل منتظم مع du + e) |
-| 2 | b) **Essen** Sie mehr Obst und Gemüse! (مع Sie نستخدم صيغة المصدر) |
-| 3 | c) **Gib** die Eier in die Pfanne! (فعل شاذ e → i بدون -e) |
-| 4 | d) **Machen** Sie regelmäßig Sport! (مع Sie نستخدم صيغة المصدر) |
-| 5 | b) **Trink** mehr Wasser! (فعل شاذ e → i بدون -e) |
+    | الجملة | الإجابة الصحيحة |
+    |--------|----------------|
+    | 1 | a) **Koche** das Wasser! (فعل منتظم مع du + e) |
+    | 2 | b) **Essen** Sie mehr Obst und Gemüse! (مع Sie نستخدم صيغة المصدر) |
+    | 3 | c) **Gib** die Eier in die Pfanne! (فعل شاذ e → i بدون -e) |
+    | 4 | d) **Machen** Sie regelmäßig Sport! (مع Sie نستخدم صيغة المصدر) |
+    | 5 | b) **Trink** mehr Wasser! (فعل شاذ e → i بدون -e) |
 
 ---
 
@@ -179,15 +180,15 @@
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة |
-|--------|---------|
-| 1 | die Banane |
-| 2 | der Käse |
-| 3 | die Milch |
-| 4 | die Nudeln |
-| 5 | die Tomate |
+    | الجملة | الإجابة |
+    |--------|---------|
+    | 1 | die Banane |
+    | 2 | der Käse |
+    | 3 | die Milch |
+    | 4 | die Nudeln |
+    | 5 | die Tomate |
 
 ---
 
@@ -207,15 +208,15 @@
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الكلمة | المعنى |
-|--------|--------|
-| 1 | c (التغذية) |
-| 2 | d (العضو) |
-| 3 | a (الوصفة) |
-| 4 | b (الحركة) |
-| 5 | e (المكوّن) |
+    | الكلمة | المعنى |
+    |--------|--------|
+    | 1 | c (التغذية) |
+    | 2 | d (العضو) |
+    | 3 | a (الوصفة) |
+    | 4 | b (الحركة) |
+    | 5 | e (المكوّن) |
 
 ---
 

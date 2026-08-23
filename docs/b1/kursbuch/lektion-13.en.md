@@ -16,8 +16,8 @@
 |--------|---------------|---------|
 | die Erinnerung | [ɛɐ̯ˈɪnɛʁʊŋ] | memory / recollection |
 | das Erlebnis | [ɛɐ̯ˈleːbnɪs] | experience / adventure |
-| die Kindheit | [ˈkɪnthaɪت] | childhood |
-| die Jugend | [ˈjuːɡn̩ت] | youth / adolescence |
+| die Kindheit | [ˈkɪnthaɪt] | childhood |
+| die Jugend | [ˈjuːɡn̩t] | youth / adolescence |
 | das Abenteuer | [ˈapəntøːɐ̯] | adventure |
 | die Erfahrung | [ɛɐ̯ˈfaːʁʊŋ] | experience / knowledge |
 | der Glückmoment | [ˈɡlʏkmomɛnt] | moment of happiness |

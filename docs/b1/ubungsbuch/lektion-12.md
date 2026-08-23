@@ -18,12 +18,13 @@
 
 </div>
 
-✅ **الحل:**
-1. B — "der" = أسماء إشارة للمذكر (nominative). "der dort steht" = الذي يقف هناك
-2. A — "die" = أسماء إشارة للمؤنث (nominative). "die ich kenne" = التي أعرفها
-3. C — "an dem" = أسماء إشارة للمحايد مع حرف الجر. "an dem ich arbeite" = الذي أعمل عليه
-4. B — "die" = أسماء إشارة للجمع (nominative). "die dort arbeiten" = الذين يعملون هناك
-5. C — "der" = أسماء إشارة للمذكر (nominative). "der ich suche" = الذي أبحث عنه
+??? success "✅ الحل"
+
+    1. B — "der" = أسماء إشارة للمذكر (nominative). "der dort steht" = الذي يقف هناك
+    2. A — "die" = أسماء إشارة للمؤنث (nominative). "die ich kenne" = التي أعرفها
+    3. C — "an dem" = أسماء إشارة للمحايد مع حرف الجر. "an dem ich arbeite" = الذي أعمل عليه
+    4. B — "die" = أسماء إشارة للجمع (nominative). "die dort arbeiten" = الذين يعملون هناك
+    5. C — "der" = أسماء إشارة للمذكر (nominative). "der ich suche" = الذي أبحث عنه
 
 ---
 
@@ -41,12 +42,13 @@
 
 </div>
 
-✅ **الحل:**
-1. Lebenslauf — السيرة الذاتية (Ich muss meinen Lebenslauf aktualisieren = يجب أن أحدّث سيرتي الذاتية)
-2. Anschreiben — خطاب التقديم (Im Anschreiben habe ich geschrieben = كتبت في خطاب التقديم)
-3. Vorstellungsgespräch — مقابلة العمل (Das Vorstellungsgespräch war aufregend = كانت مقابلة العمل مثيرة)
-4. Referenzen — الإشارات / التوصيات (Die Firma hat mich nach Referenzen gefragt = الشركة سألتني عن الإشارات)
-5. Erfahrung — الخبرة (Ich habe Erfahrung gesammelt = جمعت خبرة)
+??? success "✅ الحل"
+
+    1. Lebenslauf — السيرة الذاتية (Ich muss meinen Lebenslauf aktualisieren = يجب أن أحدّث سيرتي الذاتية)
+    2. Anschreiben — خطاب التقديم (Im Anschreiben habe ich geschrieben = كتبت في خطاب التقديم)
+    3. Vorstellungsgespräch — مقابلة العمل (Das Vorstellungsgespräch war aufregend = كانت مقابلة العمل مثيرة)
+    4. Referenzen — الإشارات / التوصيات (Die Firma hat mich nach Referenzen gefragt = الشركة سألتني عن الإشارات)
+    5. Erfahrung — الخبرة (Ich habe Erfahrung gesammelt = جمعت خبرة)
 
 ---
 
@@ -64,12 +66,13 @@
 
 </div>
 
-✅ **الحل:**
-1. ج — der Lebenslauf = السيرة الذاتية
-2. أ — das Anschreiben = خطاب التقديم
-3. ب — die Qualifikation = المؤهلات
-4. د — die Firma = الشركة
-5. ه — die Stelle = الوظيفة
+??? success "✅ الحل"
+
+    1. ج — der Lebenslauf = السيرة الذاتية
+    2. أ — das Anschreiben = خطاب التقديم
+    3. ب — die Qualifikation = المؤهلات
+    4. د — die Firma = الشركة
+    5. ه — die Stelle = الوظيفة
 
 ---
 
@@ -87,12 +90,13 @@
 
 </div>
 
-✅ **الحل:**
-1. A — "bewerben" = يتقدم لوظيفة (Ich möchte mich bewerben = أريد أن أتقدم)
-2. C — "kündigen" = يُنهي العقد (Musste ich kündigen = كان عليّ أن أُنهي عقدي)
-3. A — "eingestellt" = وظّف (Die Firma hat ihn eingestellt = الشركة وظّفته)
-4. A — "unterschreiben" = يوقّع (Ich muss den Vertrag unterschreiben = يجب أن أوقّع العقد)
-5. C — "beworben" = تقدم (Sie hat sich beworben = هي تقدمت)
+??? success "✅ الحل"
+
+    1. A — "bewerben" = يتقدم لوظيفة (Ich möchte mich bewerben = أريد أن أتقدم)
+    2. C — "kündigen" = يُنهي العقد (Musste ich kündigen = كان عليّ أن أُنهي عقدي)
+    3. A — "eingestellt" = وظّف (Die Firma hat ihn eingestellt = الشركة وظّفته)
+    4. A — "unterschreiben" = يوقّع (Ich muss den Vertrag unterschreiben = يجب أن أوقّع العقد)
+    5. C — "beworben" = تقدم (Sie hat sich beworben = هي تقدمت)
 
 ---
 

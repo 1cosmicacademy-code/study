@@ -21,15 +21,16 @@
 | 5. die Buchhandlung | e. Kleidung, Möbel, Elektrogeräte |
 | 6. der Supermarkt | f. Lebensmittel und Getränke |
 
-✅ **الحل:**
-| المحل | المنتج |
-|-------|--------|
-| 1. die Bäckerei → **b** | Brötchen und Kuchen |
-| 2. die Metzgerei → **d** | Fleisch und Wurst |
-| 3. die Apotheke → **a** | Medikamente und Cremes |
-| 4. das Kaufhaus → **e** | Kleidung, Möbel, Elektrogeräte |
-| 5. die Buchhandlung → **c** | Bücher und Schreibwaren |
-| 6. der Supermarkt → **f** | Lebensmittel und Getränke |
+??? success "✅ الحل"
+
+    | المحل | المنتج |
+    |-------|--------|
+    | 1. die Bäckerei → **b** | Brötchen und Kuchen |
+    | 2. die Metzgerei → **d** | Fleisch und Wurst |
+    | 3. die Apotheke → **a** | Medikamente und Cremes |
+    | 4. das Kaufhaus → **e** | Kleidung, Möbel, Elektrogeräte |
+    | 5. die Buchhandlung → **c** | Bücher und Schreibwaren |
+    | 6. der Supermarkt → **f** | Lebensmittel und Getränke |
 
 ---
 
@@ -46,25 +47,25 @@
 7. Das ist ein _____ (interessant) Buch. (Nominativ)
 8. Ich schenke meiner _____ (gut) Freundin einen Schal. (Dativ)
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-1. Ich kaufe ein **neues** Auto. (Akkusativ, sächlich → -es)
-2. Das ist der **alte** Tisch von meiner Oma. (Nominativ, maskulin + bestimmter Artikel → -e)
-3. Ich wohne in einem **großen** Haus. (Dativ, sächlich + unbestimmter Artikel → -en)
-4. Die **rote** Bluse gefällt mir sehr gut. (Nominativ, feminin + bestimmter Artikel → -e)
-5. Er sucht eine **billige** Wohnung. (Akkusativ, feminin + unbestimmter Artikel → -e)
-6. Wir fahren mit dem **schnellen** Zug. (Dativ, maskulin + bestimmter Artikel → -en)
-7. Das ist ein **interessantes** Buch. (Nominativ, sächlich + unbestimmter Artikel → -es)
-8. Ich schenke meiner **guten** Freundin einen Schal. (Dativ, feminin + bestimmter Artikel → -en)
+    1. Ich kaufe ein **neues** Auto. (Akkusativ, sächlich → -es)
+    2. Das ist der **alte** Tisch von meiner Oma. (Nominativ, maskulin + bestimmter Artikel → -e)
+    3. Ich wohne in einem **großen** Haus. (Dativ, sächlich + unbestimmter Artikel → -en)
+    4. Die **rote** Bluse gefällt mir sehr gut. (Nominativ, feminin + bestimmter Artikel → -e)
+    5. Er sucht eine **billige** Wohnung. (Akkusativ, feminin + unbestimmter Artikel → -e)
+    6. Wir fahren mit dem **schnellen** Zug. (Dativ, maskulin + bestimmter Artikel → -en)
+    7. Das ist ein **interessantes** Buch. (Nominativ, sächlich + unbestimmter Artikel → -es)
+    8. Ich schenke meiner **guten** Freundin einen Schal. (Dativ, feminin + bestimmter Artikel → -en)
 
-**جدول مختصر لنهايات الصفات:**
+    **جدول مختصر لنهايات الصفات:**
 
-| | Nominativ | Akkusativ | Dativ |
-|---|-----------|-----------|-------|
-| maskulin (der/ein) | -e / -er | -en / -en | -en / -en |
-| feminin (die/eine) | -e / -e | -e / -e | -en / -en |
-| sächlich (das/ein) | -e / -es | -e / -es | -en / -en |
-| Plural (die/keine) | -en / -en | -en / -en | -en / -en |
+    | | Nominativ | Akkusativ | Dativ |
+    |---|-----------|-----------|-------|
+    | maskulin (der/ein) | -e / -er | -en / -en | -en / -en |
+    | feminin (die/eine) | -e / -e | -e / -e | -en / -en |
+    | sächlich (das/ein) | -e / -es | -e / -es | -en / -en |
+    | Plural (die/keine) | -en / -en | -en / -en | -en / -en |
 
 ---
 
@@ -80,24 +81,24 @@
 **Kunde:** Die gefällt mir gut. Kann ich sie __________________?
 **Verkäufer:** Ja, natürlich. Die Umkleidekabinen sind __________________.
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-**Verkäufer:** Guten Tag! Kann ich Ihnen **helfen**?
-**Kunde:** Ja, ich **suche** eine blaue Jacke.
-**Verkäufer:** Welche **Größe** haben Sie denn?
-**Kunde:** Ich trage Größe M.
-**Verkäufer:** Hier ist eine schöne Jacke. Sie **kostet** 89 Euro.
-**Kunde:** Die gefällt mir gut. Kann ich sie **anprobieren**?
-**Verkäufer:** Ja, natürlich. Die Umkleidekabinen sind **dort/hinten links**.
+    **Verkäufer:** Guten Tag! Kann ich Ihnen **helfen**?
+    **Kunde:** Ja, ich **suche** eine blaue Jacke.
+    **Verkäufer:** Welche **Größe** haben Sie denn?
+    **Kunde:** Ich trage Größe M.
+    **Verkäufer:** Hier ist eine schöne Jacke. Sie **kostet** 89 Euro.
+    **Kunde:** Die gefällt mir gut. Kann ich sie **anprobieren**?
+    **Verkäufer:** Ja, natürlich. Die Umkleidekabinen sind **dort/hinten links**.
 
-**حوار كامل:**
-**Verkäufer:** Guten Tag! Kann ich Ihnen helfen?
-**Kunde:** Ja, ich suche eine blaue Jacke.
-**Verkäufer:** Welche Größe haben Sie denn?
-**Kunde:** Ich trage Größe M.
-**Verkäufer:** Hier ist eine schöne Jacke. Sie kostet 89 Euro.
-**Kunde:** Die gefällt mir gut. Kann ich sie anprobieren?
-**Verkäufer:** Ja, natürlich. Die Umkleidekabinen sind dort hinten links.
+    **حوار كامل:**
+    **Verkäufer:** Guten Tag! Kann ich Ihnen helfen?
+    **Kunde:** Ja, ich suche eine blaue Jacke.
+    **Verkäufer:** Welche Größe haben Sie denn?
+    **Kunde:** Ich trage Größe M.
+    **Verkäufer:** Hier ist eine schöne Jacke. Sie kostet 89 Euro.
+    **Kunde:** Die gefällt mir gut. Kann ich sie anprobieren?
+    **Verkäufer:** Ja, natürlich. Die Umkleidekabinen sind dort hinten links.
 
 ---
 
@@ -115,12 +116,12 @@
 3. Wann hat das Geschäft am Sonntag geöffnet?
 4. An welchen Tagen hat das Geschäft am längsten geöffnet?
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-1. Am Montag hat das Geschäft von 09:00 bis 19:00 geöffnet. Das sind 10 Stunden.
-2. Nein, am Samstag ist das Geschäft nur bis 16:00 geöffnet. Um 18:00 ist es geschlossen.
-3. Am Sonntag ist das Geschäft geschlossen. Es hat gar nicht geöffnet.
-4. Von Montag bis Freitag hat das Geschäft bis 19:00 geöffnet — das ist am längsten.
+    1. Am Montag hat das Geschäft von 09:00 bis 19:00 geöffnet. Das sind 10 Stunden.
+    2. Nein, am Samstag ist das Geschäft nur bis 16:00 geöffnet. Um 18:00 ist es geschlossen.
+    3. Am Sonntag ist das Geschäft geschlossen. Es hat gar nicht geöffnet.
+    4. Von Montag bis Freitag hat das Geschäft bis 19:00 geöffnet — das ist am längsten.
 
 ---
 
@@ -174,15 +175,15 @@
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة الصحيحة |
-|--------|----------------|
-| 1 | c) Ich kaufe ein **neues** Auto. (محايد مع ein → -es) |
-| 2 | d) Das ist der **alte** Tisch von meiner Oma. (مذكر مع der في Nominativ → -e) |
-| 3 | c) Ich wohne in einem **großen** Haus. (Dativ → -en) |
-| 4 | d) Die **rote** Bluse gefällt mir sehr gut. (مؤنث مع die في Nominativ → -e) |
-| 5 | b) Wir fahren mit dem **schnellen** Zug. (Dativ → -en) |
+    | الجملة | الإجابة الصحيحة |
+    |--------|----------------|
+    | 1 | c) Ich kaufe ein **neues** Auto. (محايد مع ein → -es) |
+    | 2 | d) Das ist der **alte** Tisch von meiner Oma. (مذكر مع der في Nominativ → -e) |
+    | 3 | c) Ich wohne in einem **großen** Haus. (Dativ → -en) |
+    | 4 | d) Die **rote** Bluse gefällt mir sehr gut. (مؤنث مع die في Nominativ → -e) |
+    | 5 | b) Wir fahren mit dem **schnellen** Zug. (Dativ → -en) |
 
 ---
 
@@ -202,15 +203,15 @@
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة |
-|--------|---------|
-| 1 | die Kasse |
-| 2 | der Preis |
-| 3 | die Tüte |
-| 4 | der Einkaufswagen |
-| 5 | die Quittung |
+    | الجملة | الإجابة |
+    |--------|---------|
+    | 1 | die Kasse |
+    | 2 | der Preis |
+    | 3 | die Tüte |
+    | 4 | der Einkaufswagen |
+    | 5 | die Quittung |
 
 ---
 
@@ -230,15 +231,15 @@
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الكلمة | المعنى |
-|--------|--------|
-| 1 | c (المخبز) |
-| 2 | e (المحل الجزري) |
-| 3 | a (الصيدلية) |
-| 4 | b (مكتبة / محل كتب) |
-| 5 | d (السوبر ماركت) |
+    | الكلمة | المعنى |
+    |--------|--------|
+    | 1 | c (المخبز) |
+    | 2 | e (المحل الجزري) |
+    | 3 | a (الصيدلية) |
+    | 4 | b (مكتبة / محل كتب) |
+    | 5 | d (السوبر ماركت) |
 
 ---
 

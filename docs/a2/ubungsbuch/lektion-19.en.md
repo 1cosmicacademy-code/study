@@ -23,18 +23,18 @@
 | 7. die Fahrkarte (train/bus ticket) | g. A card for bus, train, or flight. |
 | 8. das Taxi (taxi) | h. Shows departure times for trains and buses. |
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Word | Definition |
-|------|-----------|
-| 1. die Reise → **c** | A journey to another country or city. |
-| 2. der Flughafen → **a** | The airplane starts and lands here. |
-| 3. der Koffer → **f** | A container for clothes when traveling. |
-| 4. das Ticket → **g** | A card for bus, train, or flight. |
-| 5. die Bushaltestelle → **e** | You get on or off the bus here. |
-| 6. der Fahrplan → **h** | Shows departure times for trains and buses. |
-| 7. die Fahrkarte → **b** | You use this to pay for a bus or train ride. |
-| 8. das Taxi → **d** | You ride through the city in this. |
+    | Word | Definition |
+    |------|-----------|
+    | 1. die Reise → **c** | A journey to another country or city. |
+    | 2. der Flughafen → **a** | The airplane starts and lands here. |
+    | 3. der Koffer → **f** | A container for clothes when traveling. |
+    | 4. das Ticket → **g** | A card for bus, train, or flight. |
+    | 5. die Bushaltestelle → **e** | You get on or off the bus here. |
+    | 6. der Fahrplan → **h** | Shows departure times for trains and buses. |
+    | 7. die Fahrkarte → **b** | You use this to pay for a bus or train ride. |
+    | 8. das Taxi → **d** | You ride through the city in this. |
 
 ---
 
@@ -51,24 +51,24 @@
 7. Ich **liege** am Strand. → I __________________ on the beach __________________.
 8. Wir **sehen** viele Sehenswürdigkeiten. → We __________________ many sights __________________.
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-1. Ich **reise** nach Italien. → Ich **bin** nach Italien **gereist**.
-   *(sein — movement verb)*
-2. Wir **fahren** mit dem Zug. → Wir **sind** mit dem Zug **gefahren**.
-   *(sein — movement verb)*
-3. Sie **bucht** ein Hotelzimmer. → Sie **hat** ein Hotelzimmer **gebucht**.
-   *(haben — regular verb)*
-4. Er **packt** seinen Koffer. → Er **hat** seinen Koffer **gepackt**.
-   *(haben — regular verb)*
-5. Meine Eltern **besuchen** uns in Berlin. → Meine Eltern **haben** uns in Berlin **besucht**.
-   *(haben — verb with object)*
-6. Du **kaufst** ein Souvenir. → Du **hast** ein Souvenir **gekauft**.
-   *(haben — regular verb)*
-7. Ich **liege** am Strand. → Ich **habe** am Strand **gelegen**.
-   *(haben — state/position verb)*
-8. Wir **sehen** viele Sehenswürdigkeiten. → Wir **haben** viele Sehenswürdigkeiten **gesehen**.
-   *(haben — verb with object)*
+    1. Ich **reise** nach Italien. → Ich **bin** nach Italien **gereist**.
+       *(sein — movement verb)*
+    2. Wir **fahren** mit dem Zug. → Wir **sind** mit dem Zug **gefahren**.
+       *(sein — movement verb)*
+    3. Sie **bucht** ein Hotelzimmer. → Sie **hat** ein Hotelzimmer **gebucht**.
+       *(haben — regular verb)*
+    4. Er **packt** seinen Koffer. → Er **hat** seinen Koffer **gepackt**.
+       *(haben — regular verb)*
+    5. Meine Eltern **besuchen** uns in Berlin. → Meine Eltern **haben** uns in Berlin **besucht**.
+       *(haben — verb with object)*
+    6. Du **kaufst** ein Souvenir. → Du **hast** ein Souvenir **gekauft**.
+       *(haben — regular verb)*
+    7. Ich **liege** am Strand. → Ich **habe** am Strand **gelegen**.
+       *(haben — state/position verb)*
+    8. Wir **sehen** viele Sehenswürdigkeiten. → Wir **haben** viele Sehenswürdigkeiten **gesehen**.
+       *(haben — verb with object)*
 
 ---
 
@@ -85,26 +85,26 @@
 **Lisa:** __________________ du typisch spanisches Essen? (essen)
 **Anna:** Ja, ich __________________ viel Paella und Tapas __________________. (essen)
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-**Lisa:** Hallo Anna! Wie **war** deine Reise?
-**Anna:** Super! Ich **bin** nach Spanien **geflogen**.
-**Lisa:** **Hat** dir das Wetter **gefallen**?
-**Anna:** Ja, es **war** jeden Tag schön.
-**Lisa:** Was **hast** du dort alles **gemacht**?
-**Anna:** Ich **habe** am Strand **gelegen** und **habe** die Stadt **besichtigt**.
-**Lisa:** **Hast** du typisch spanisches Essen **gegessen**?
-**Anna:** Ja, ich **habe** viel Paella und Tapas **gegessen**.
+    **Lisa:** Hallo Anna! Wie **war** deine Reise?
+    **Anna:** Super! Ich **bin** nach Spanien **geflogen**.
+    **Lisa:** **Hat** dir das Wetter **gefallen**?
+    **Anna:** Ja, es **war** jeden Tag schön.
+    **Lisa:** Was **hast** du dort alles **gemacht**?
+    **Anna:** Ich **habe** am Strand **gelegen** und **habe** die Stadt **besichtigt**.
+    **Lisa:** **Hast** du typisch spanisches Essen **gegessen**?
+    **Anna:** Ja, ich **habe** viel Paella und Tapas **gegessen**.
 
-**Complete Dialogue:**
-**Lisa:** Hi Anna! How was your trip?
-**Anna:** Great! I flew to Spain.
-**Lisa:** Did you like the weather?
-**Anna:** Yes, it was nice every day.
-**Lisa:** What did you do there?
-**Anna:** I lay on the beach and visited the city.
-**Lisa:** Did you eat typical Spanish food?
-**Anna:** Yes, I ate a lot of paella and tapas.
+    **Complete Dialogue:**
+    **Lisa:** Hi Anna! How was your trip?
+    **Anna:** Great! I flew to Spain.
+    **Lisa:** Did you like the weather?
+    **Anna:** Yes, it was nice every day.
+    **Lisa:** What did you do there?
+    **Anna:** I lay on the beach and visited the city.
+    **Lisa:** Did you eat typical Spanish food?
+    **Anna:** Yes, I ate a lot of paella and tapas.
 
 ---
 
@@ -119,17 +119,17 @@
 5. __________________ you have to turn left.
 6. The restaurant is located __________________ the cinema and the pharmacy.
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-1. Go **geradeaus** (straight ahead) here, then you'll see the train station.
-2. Turn **rechts** (right) at the traffic light.
-3. The hotel is **gegenüber** (opposite) from the bank.
-4. The church is **um** the corner.
-5. **An der Kreuzung** (At the intersection) you have to turn left.
-6. The restaurant is located **zwischen** (between) the cinema and the pharmacy.
+    1. Go **geradeaus** (straight ahead) here, then you'll see the train station.
+    2. Turn **rechts** (right) at the traffic light.
+    3. The hotel is **gegenüber** (opposite) from the bank.
+    4. The church is **um** the corner.
+    5. **An der Kreuzung** (At the intersection) you have to turn left.
+    6. The restaurant is located **zwischen** (between) the cinema and the pharmacy.
 
-**Example of a full direction:**
-> "Go straight ahead, then turn left at the intersection and then around the corner. The museum is opposite the train station, between the bookstore and the café."
+    **Example of a full direction:**
+    > "Go straight ahead, then turn left at the intersection and then around the corner. The museum is opposite the train station, between the bookstore and the café."
 
 ---
 
@@ -188,15 +188,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Correct Answer |
-|----------|----------------|
-| 1 | b) Ich **bin** nach Spanien geflogen. (verb of movement → sein) |
-| 2 | a) Wir **sind** mit dem Zug gefahren. (verb of movement → sein) |
-| 3 | c) Sie **hat** ein Hotelzimmer gebucht. (regular verb → haben) |
-| 4 | b) Er **hat** seinen Koffer gepackt. (regular verb → haben) |
-| 5 | d) Meine Eltern **haben** uns in Berlin besucht. (verb with object → haben) |
+    | Sentence | Correct Answer |
+    |----------|----------------|
+    | 1 | b) Ich **bin** nach Spanien geflogen. (verb of movement → sein) |
+    | 2 | a) Wir **sind** mit dem Zug gefahren. (verb of movement → sein) |
+    | 3 | c) Sie **hat** ein Hotelzimmer gebucht. (regular verb → haben) |
+    | 4 | b) Er **hat** seinen Koffer gepackt. (regular verb → haben) |
+    | 5 | d) Meine Eltern **haben** uns in Berlin besucht. (verb with object → haben) |
 
 ---
 
@@ -216,15 +216,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Answer |
-|----------|--------|
-| 1 | der Flughafen (airport) |
-| 2 | der Koffer (suitcase) |
-| 3 | die Bushaltestelle (bus stop) |
-| 4 | der Fahrplan (timetable) |
-| 5 | die Reise (journey / trip) |
+    | Sentence | Answer |
+    |----------|--------|
+    | 1 | der Flughafen (airport) |
+    | 2 | der Koffer (suitcase) |
+    | 3 | die Bushaltestelle (bus stop) |
+    | 4 | der Fahrplan (timetable) |
+    | 5 | die Reise (journey / trip) |
 
 ---
 
@@ -244,15 +244,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Word | Meaning |
-|------|---------|
-| 1 | c (vacation / holiday) |
-| 2 | e (accommodation) |
-| 3 | a (sight / attraction) |
-| 4 | b (departure) |
-| 5 | d (excursion / day trip) |
+    | Word | Meaning |
+    |------|---------|
+    | 1 | c (vacation / holiday) |
+    | 2 | e (accommodation) |
+    | 3 | a (sight / attraction) |
+    | 4 | b (departure) |
+    | 5 | d (excursion / day trip) |
 
 ---
 

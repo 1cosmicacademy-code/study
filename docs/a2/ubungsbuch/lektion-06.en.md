@@ -28,9 +28,9 @@
 | 14. die Fahrkarte | n. the ticket |
 | 15. der Fahrschein | o. the ticket (general) |
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-1-c, 2-e, 3-d, 4-a, 5-f, 6-b, 7-g, 8-h, 9-i, 10-j, 11-k, 12-l, 13-m, 14-n, 15-o
+    1-c, 2-e, 3-d, 4-a, 5-f, 6-b, 7-g, 8-h, 9-i, 10-j, 11-k, 12-l, 13-m, 14-n, 15-o
 
 ---
 
@@ -60,23 +60,23 @@
 14. Die Katze läuft ___ (der Tisch). (movement, under the table) →
 15. Wir gehen ___ (der Park). (movement) →
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-1. Das Buch liegt **auf dem Tisch**. (Dative)
-2. Ich lege das Buch **auf den Tisch**. (Accusative)
-3. Sie geht **in die Schule**. (Accusative)
-4. Er ist **in der Schule**. (Dative)
-5. Wir warten **am Bahnhof** / **auf dem Bahnhof**. (Dative)
-6. Die Kinder springen **ins Wasser** (in das Wasser). (Accusative)
-7. Der Hund sitzt **unter dem Stuhl**. (Dative)
-8. Der Hund kriecht **unter den Stuhl**. (Accusative)
-9. Das Bild hängt **an der Wand**. (Dative)
-10. Ich hänge das Bild **an die Wand**. (Accusative)
-11. Der Schlüssel ist **auf dem Regal** / **in dem Regal**. (Dative)
-12. Ich lege den Schlüssel **auf das Regal** / **in das Regal**. (Accusative)
-13. Die Katze sitzt **unter dem Tisch**. (Dative)
-14. Die Katze läuft **unter den Tisch**. (Accusative)
-15. Wir gehen **in den Park**. (Accusative)
+    1. Das Buch liegt **auf dem Tisch**. (Dative)
+    2. Ich lege das Buch **auf den Tisch**. (Accusative)
+    3. Sie geht **in die Schule**. (Accusative)
+    4. Er ist **in der Schule**. (Dative)
+    5. Wir warten **am Bahnhof** / **auf dem Bahnhof**. (Dative)
+    6. Die Kinder springen **ins Wasser** (in das Wasser). (Accusative)
+    7. Der Hund sitzt **unter dem Stuhl**. (Dative)
+    8. Der Hund kriecht **unter den Stuhl**. (Accusative)
+    9. Das Bild hängt **an der Wand**. (Dative)
+    10. Ich hänge das Bild **an die Wand**. (Accusative)
+    11. Der Schlüssel ist **auf dem Regal** / **in dem Regal**. (Dative)
+    12. Ich lege den Schlüssel **auf das Regal** / **in das Regal**. (Accusative)
+    13. Die Katze sitzt **unter dem Tisch**. (Dative)
+    14. Die Katze läuft **unter den Tisch**. (Accusative)
+    15. Wir gehen **in den Park**. (Accusative)
 
 ---
 
@@ -100,24 +100,24 @@ I (1) ___________ the house at 7:00 AM. Then I (2) ___________ to the bus stop. 
 12. Do you have to change / transfer?
 13. When do you have to leave?
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-1. leave
-2. walk / go
-3. get on
-4. transfer / change
-5. get in / board
-6. get off / alight
-7. takes / lasts
-8. takes
+    1. leave
+    2. walk / go
+    3. get on
+    4. transfer / change
+    5. get in / board
+    6. get off / alight
+    7. takes / lasts
+    8. takes
 
-**Model Answer (9-13):**
+    **Model Answer (9-13):**
 
-9. I go to work by bus and subway.
-10. The trip takes about 35 minutes.
-11. I use the bus and the U-Bahn (subway).
-12. Yes, I have to transfer once.
-13. I have to leave at 7:00 AM so that I arrive at the office at 8:00 AM on time.
+    9. I go to work by bus and subway.
+    10. The trip takes about 35 minutes.
+    11. I use the bus and the U-Bahn (subway).
+    12. Yes, I have to transfer once.
+    13. I have to leave at 7:00 AM so that I arrive at the office at 8:00 AM on time.
 
 ---
 
@@ -144,32 +144,32 @@ I (1) ___________ the house at 7:00 AM. Then I (2) ___________ to the bus stop. 
 **Anna:** That's really long! Hopefully you'll have better luck tomorrow.
 **Tom:** Thanks! See you tomorrow, Anna!
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-1. alarm clock (Wecker)
-2. left (losgefahren)
-3. missed (verpasst)
-4. canceled (fällt aus)
-5. canceled (aus)
-6. traffic jam (Stau)
-7. leave (fahre … los)
-8. take (braucht)
-9. wait (warte)
+    1. alarm clock (Wecker)
+    2. left (losgefahren)
+    3. missed (verpasst)
+    4. canceled (fällt aus)
+    5. canceled (aus)
+    6. traffic jam (Stau)
+    7. leave (fahre … los)
+    8. take (braucht)
+    9. wait (warte)
 
-**Corrected Dialogue:**
+    **Corrected Dialogue:**
 
-**Anna:** Good morning, Tom! You look tired. What's wrong?
-**Tom:** Morning, Anna! Everything went wrong today. First, my (1) **alarm clock** didn't ring.
-**Anna:** Oh no! And then?
-**Tom:** I (2) **left** way too late. Then I (3) **missed** the bus.
-**Anna:** And the subway?
-**Tom:** The U7 is (4) **canceled** today because of construction work — it's (5) **out of service**.
-**Anna:** That's why I was also stuck in (6) **traffic** today! Next time I'll (7) **leave** ten minutes earlier.
-**Tom:** Good idea. But my commute is just too long.
-**Anna:** How long does it (8) **take** you?
-**Tom:** I (9) **wait** 10 minutes for the bus, then ride 25 minutes and still have to walk 15 minutes.
-**Anna:** That's really long! Hopefully you'll have better luck tomorrow.
-**Tom:** Thanks! See you tomorrow, Anna!
+    **Anna:** Good morning, Tom! You look tired. What's wrong?
+    **Tom:** Morning, Anna! Everything went wrong today. First, my (1) **alarm clock** didn't ring.
+    **Anna:** Oh no! And then?
+    **Tom:** I (2) **left** way too late. Then I (3) **missed** the bus.
+    **Anna:** And the subway?
+    **Tom:** The U7 is (4) **canceled** today because of construction work — it's (5) **out of service**.
+    **Anna:** That's why I was also stuck in (6) **traffic** today! Next time I'll (7) **leave** ten minutes earlier.
+    **Tom:** Good idea. But my commute is just too long.
+    **Anna:** How long does it (8) **take** you?
+    **Tom:** I (9) **wait** 10 minutes for the bus, then ride 25 minutes and still have to walk 15 minutes.
+    **Anna:** That's really long! Hopefully you'll have better luck tomorrow.
+    **Tom:** Thanks! See you tomorrow, Anna!
 
 ---
 
@@ -189,8 +189,9 @@ I (1) ___________ the house at 7:00 AM. Then I (2) ___________ to the bus stop. 
 
 I get up at 6:30 AM. I leave the house at 7:15 AM. First I walk to the bus stop, which is five minutes away. Then I get on bus number 34. After 15 minutes I get off at the main train station. There I have to transfer. I take the S-Bahn line 5. The S-Bahn runs for 20 minutes to the "Stadtmitte" station. From there I walk another ten minutes. In total my commute takes about 50 minutes. During the ride I listen to music or read a book. I am usually on time, but in bad weather there are often delays. I would prefer to ride my bike, but the way is too far.
 
-✅ **Solution:**
-*(The sample answer above serves as the model — students should write their own version based on their personal experience.)*
+??? success "✅ Solution"
+
+    *(The sample answer above serves as the model — students should write their own version based on their personal experience.)*
 
 ---
 
@@ -212,15 +213,15 @@ I get up at 6:30 AM. I leave the house at 7:15 AM. First I walk to the bus stop,
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Correct Answer |
-|----------|----------------|
-| 1 | b) Ich steige **in den** Bus ein. (Accusative — movement) |
-| 2 | a) Ich bin **im** Bus. (Dative — location) |
-| 3 | c) Das Bild hängt **an der** Wand. (Dative — location) |
-| 4 | b) Der Hund kriecht **unter den** Stuhl. (Accusative — movement) |
-| 5 | a) Wir gehen **in den** Park. (Accusative — movement) |
+    | Sentence | Correct Answer |
+    |----------|----------------|
+    | 1 | b) Ich steige **in den** Bus ein. (Accusative — movement) |
+    | 2 | a) Ich bin **im** Bus. (Dative — location) |
+    | 3 | c) Das Bild hängt **an der** Wand. (Dative — location) |
+    | 4 | b) Der Hund kriecht **unter den** Stuhl. (Accusative — movement) |
+    | 5 | a) Wir gehen **in den** Park. (Accusative — movement) |
 
 ---
 
@@ -240,15 +241,15 @@ I get up at 6:30 AM. I leave the house at 7:15 AM. First I walk to the bus stop,
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Answer |
-|----------|--------|
-| 1 | U-Bahn (subway — I take it to the office every day.) |
-| 2 | Fahrkarte / Fahrschein (ticket — costs 3 euros per ride.) |
-| 3 | Bahnhof / Hauptbahnhof (train station — where I buy a new timetable.) |
-| 4 | zu Fuß (on foot — takes only five minutes.) |
-| 5 | Fahrrad (bicycle — my car is broken.) |
+    | Sentence | Answer |
+    |----------|--------|
+    | 1 | U-Bahn (subway — I take it to the office every day.) |
+    | 2 | Fahrkarte / Fahrschein (ticket — costs 3 euros per ride.) |
+    | 3 | Bahnhof / Hauptbahnhof (train station — where I buy a new timetable.) |
+    | 4 | zu Fuß (on foot — takes only five minutes.) |
+    | 5 | Fahrrad (bicycle — my car is broken.) |
 
 ---
 
@@ -268,15 +269,15 @@ I get up at 6:30 AM. I leave the house at 7:15 AM. First I walk to the bus stop,
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Word | Meaning |
-|------|---------|
-| 1 | b (tram / light rail) |
-| 2 | e (bicycle) |
-| 3 | d (scooter) |
-| 4 | a (motorcycle) |
-| 5 | c (train) |
+    | Word | Meaning |
+    |------|---------|
+    | 1 | b (tram / light rail) |
+    | 2 | e (bicycle) |
+    | 3 | d (scooter) |
+    | 4 | a (motorcycle) |
+    | 5 | c (train) |
 
 ---
 

@@ -23,7 +23,7 @@
 | der Mietvertrag | [ˈmiːt.fɛɐ̯tʁaːk] | rental agreement / lease |
 | die Küchenzeile | [ˈkyːçn̩t͡saɪlə] | kitchenette |
 | die Waschmaschine | [ˈvaʃmaʃiːnə] | washing machine |
-| der Balkon | [balˈkoːن] | balcony |
+| der Balkon | [balˈkoːn] | balcony |
 | der Keller | [ˈkɛlɐ] | basement |
 | der Dachboden | [ˈdaːxˌboːdn̩] | attic |
 

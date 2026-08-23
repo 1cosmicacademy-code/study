@@ -22,38 +22,40 @@
 | 9. die Nachrichtensprecherin | ي. المذيعة |
 | 10. der Zuschauer | ك. المشاهد |
 
-✅ **الحل:**
-1. ج (die Nachrichten — الأخبار)
-2. أ (das Fernsehen — التلفاز)
-3. د (die Zeitung — الصحيفة)
-4. ه (das Internet — الإنترنت)
-5. ب (die Sendung — البرنامج)
-6. ح (der Radiosender — محطة الراديو)
-7. ف (der Bericht — التقرير)
-8. ط (die Zeitschrift — المجلة)
-9. ي (die Nachrichtensprecherin — المذيعة)
-10. ك (der Zuschauer — المشاهد)
+??? success "✅ الحل"
 
-**ب. املأ الفراغ بالكلمة المناسبة:**
+    1. ج (die Nachrichten — الأخبار)
+    2. أ (das Fernsehen — التلفاز)
+    3. د (die Zeitung — الصحيفة)
+    4. ه (das Internet — الإنترنت)
+    5. ب (die Sendung — البرنامج)
+    6. ح (der Radiosender — محطة الراديو)
+    7. ف (der Bericht — التقرير)
+    8. ط (die Zeitschrift — المجلة)
+    9. ي (die Nachrichtensprecherin — المذيعة)
+    10. ك (der Zuschauer — المشاهد)
 
-1. Ich sehe gern _________ (الأخبار) im Fernsehen.
-2. Meine Schwester liest eine _________ (المجلة).
-3. Der _________ (التقرير) ist sehr interessant.
-4. Im _________ (الإنترنت) finde ich viele Informationen.
-5. Die _________ (المذيعة) spricht klar und langsam.
-6. Meine Eltern lesen jeden Tag die _________ (الصحيفة).
-7. Die _________ (البرنامج) beginnt um 20 Uhr.
-8. Viele _________ (المشاهدون) sehen die Show.
+    **ب. املأ الفراغ بالكلمة المناسبة:**
 
-✅ **الحل:**
-1. Ich sehe gern **die Nachrichten** im Fernsehen.
-2. Meine Schwester liest eine **Zeitschrift**.
-3. Der **Bericht** ist sehr interessant.
-4. Im **Internet** finde ich viele Informationen.
-5. Die **Nachrichtensprecherin** spricht klar und langsam.
-6. Meine Eltern lesen jeden Tag die **Zeitung**.
-7. Die **Sendung** beginnt um 20 Uhr.
-8. Viele **Zuschauer** sehen die Show.
+    1. Ich sehe gern _________ (الأخبار) im Fernsehen.
+    2. Meine Schwester liest eine _________ (المجلة).
+    3. Der _________ (التقرير) ist sehr interessant.
+    4. Im _________ (الإنترنت) finde ich viele Informationen.
+    5. Die _________ (المذيعة) spricht klar und langsam.
+    6. Meine Eltern lesen jeden Tag die _________ (الصحيفة).
+    7. Die _________ (البرنامج) beginnt um 20 Uhr.
+    8. Viele _________ (المشاهدون) sehen die Show.
+
+??? success "✅ الحل"
+
+    1. Ich sehe gern **die Nachrichten** im Fernsehen.
+    2. Meine Schwester liest eine **Zeitschrift**.
+    3. Der **Bericht** ist sehr interessant.
+    4. Im **Internet** finde ich viele Informationen.
+    5. Die **Nachrichtensprecherin** spricht klar und langsam.
+    6. Meine Eltern lesen jeden Tag die **Zeitung**.
+    7. Die **Sendung** beginnt um 20 Uhr.
+    8. Viele **Zuschauer** sehen die Show.
 
 ---
 
@@ -72,28 +74,30 @@
 5. Ich finde. + Das Buch ist langweilig.
 6. Sie hofft. + Der Zug kommt pünktlich.
 
-✅ **الحل:**
-1. Ich denke, **dass der Film spannend ist.**
-2. Sie sagt, **dass das Wetter morgen besser wird.**
-3. Wir glauben, **dass die Prüfung nicht schwer ist.**
-4. Er meint, **dass die Nachrichten heute interessant sind.**
-5. Ich finde, **dass das Buch langweilig ist.**
-6. Sie hofft, **dass der Zug pünktlich kommt.**
+??? success "✅ الحل"
 
-**ب. صحح الجمل التالية (الفعل في مكان خاطئ):**
+    1. Ich denke, **dass der Film spannend ist.**
+    2. Sie sagt, **dass das Wetter morgen besser wird.**
+    3. Wir glauben, **dass die Prüfung nicht schwer ist.**
+    4. Er meint, **dass die Nachrichten heute interessant sind.**
+    5. Ich finde, **dass das Buch langweilig ist.**
+    6. Sie hofft, **dass der Zug pünktlich kommt.**
 
-1. Er sagt, dass der Film ist langweilig.
-2. Ich glaube, dass sie kommt morgen.
-3. Wir denken, dass das Wetter wird gut.
-4. Sie meint, dass die Sendung ist interessant.
-5. Ich hoffe, dass du hast Zeit.
+    **ب. صحح الجمل التالية (الفعل في مكان خاطئ):**
 
-✅ **الحل:**
-1. Er sagt, dass der Film **langweilig ist.**
-2. Ich glaube, dass sie **morgen kommt.**
-3. Wir denken, dass das Wetter **gut wird.**
-4. Sie meint, dass die Sendung **interessant ist.**
-5. Ich hoffe, dass du **Zeit hast.**
+    1. Er sagt, dass der Film ist langweilig.
+    2. Ich glaube, dass sie kommt morgen.
+    3. Wir denken, dass das Wetter wird gut.
+    4. Sie meint, dass die Sendung ist interessant.
+    5. Ich hoffe, dass du hast Zeit.
+
+??? success "✅ الحل"
+
+    1. Er sagt, dass der Film **langweilig ist.**
+    2. Ich glaube, dass sie **morgen kommt.**
+    3. Wir denken, dass das Wetter **gut wird.**
+    4. Sie meint, dass die Sendung **interessant ist.**
+    5. Ich hoffe, dass du **Zeit hast.**
 
 ---
 
@@ -112,30 +116,32 @@
 5. Er fragt. + Hat der Zug Verspätung?
 6. Ich verstehe nicht. + Ist das ernst gemeint?
 
-✅ **الحل:**
-1. Ich frage mich, **ob der Film gut ist.**
-2. Wir wissen nicht, **ob sie heute kommt.**
-3. Ich bin unsicher, **ob das richtig ist.**
-4. Sie möchte wissen, **ob es Tickets gibt.**
-5. Er fragt, **ob der Zug Verspätung hat.**
-6. Ich verstehe nicht, **ob das ernst gemeint ist.**
+??? success "✅ الحل"
 
-**ب. املأ الفراغ بـ "dass" أو "ob":**
+    1. Ich frage mich, **ob der Film gut ist.**
+    2. Wir wissen nicht, **ob sie heute kommt.**
+    3. Ich bin unsicher, **ob das richtig ist.**
+    4. Sie möchte wissen, **ob es Tickets gibt.**
+    5. Er fragt, **ob der Zug Verspätung hat.**
+    6. Ich verstehe nicht, **ob das ernst gemeint ist.**
 
-1. Ich glaube, _________ er recht hat.
-2. Sie fragt, _________ wir morgen Zeit haben.
-3. Wir wissen nicht, _________ das Wetter gut wird.
-4. Er sagt, _________ er müde ist.
-5. Ich bin mir nicht sicher, _________ sie kommt.
-6. Die Nachrichten sagen, _________ es morgen regnet.
+    **ب. املأ الفراغ بـ "dass" أو "ob":**
 
-✅ **الحل:**
-1. Ich glaube, **dass** er recht hat.
-2. Sie fragt, **ob** wir morgen Zeit haben.
-3. Wir wissen nicht, **ob** das Wetter gut wird.
-4. Er sagt, **dass** er müde ist.
-5. Ich bin mir nicht sicher, **ob** sie kommt.
-6. Die Nachrichten sagen, **dass** es morgen regnet.
+    1. Ich glaube, _________ er recht hat.
+    2. Sie fragt, _________ wir morgen Zeit haben.
+    3. Wir wissen nicht, _________ das Wetter gut wird.
+    4. Er sagt, _________ er müde ist.
+    5. Ich bin mir nicht sicher, _________ sie kommt.
+    6. Die Nachrichten sagen, _________ es morgen regnet.
+
+??? success "✅ الحل"
+
+    1. Ich glaube, **dass** er recht hat.
+    2. Sie fragt, **ob** wir morgen Zeit haben.
+    3. Wir wissen nicht, **ob** das Wetter gut wird.
+    4. Er sagt, **dass** er müde ist.
+    5. Ich bin mir nicht sicher, **ob** sie kommt.
+    6. Die Nachrichten sagen, **dass** es morgen regnet.
 
 ---
 
@@ -151,18 +157,20 @@
 3. Welche Temperatur haben wir am Samstag?
 4. Wann regnet es am Sonntag?
 
-✅ **الحل:**
-1. Am Samstag ist es **sonnig und warm.**
-2. Am Sonntag ist es **bewölkt und am Nachmittag regnet es.**
-3. Am Samstag haben wir **25 Grad.**
-4. Am Sonntag regnet es **am Nachmittag.**
+??? success "✅ الحل"
 
-**ب. اكتب توقعات الطقس ليومين باللغة الألمانية. استخدم الكلمات: sonnig, bewölkt, regnerisch, windig, kalt, warm, der Grad:**
+    1. Am Samstag ist es **sonnig und warm.**
+    2. Am Sonntag ist es **bewölkt und am Nachmittag regnet es.**
+    3. Am Samstag haben wir **25 Grad.**
+    4. Am Sonntag regnet es **am Nachmittag.**
 
-✅ **الحل:**
-Am Montag ist es sonnig und warm. Die Temperatur liegt bei 28 Grad. Es ist windig, aber es regnet nicht.
+    **ب. اكتب توقعات الطقس ليومين باللغة الألمانية. استخدم الكلمات: sonnig, bewölkt, regnerisch, windig, kalt, warm, der Grad:**
 
-Am Dienstag wird es bewölkt und regnerisch. Die Temperatur fällt auf 20 Grad. Es ist kühler als am Montag.
+??? success "✅ الحل"
+
+    Am Montag ist es sonnig und warm. Die Temperatur liegt bei 28 Grad. Es ist windig, aber es regnet nicht.
+
+    Am Dienstag wird es bewölkt und regnerisch. Die Temperatur fällt auf 20 Grad. Es ist kühler als am Montag.
 
 ---
 
@@ -204,15 +212,15 @@ Ich habe gestern im Radio eine interessante Nachricht gehört. Die Nachricht sag
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة الصحيحة |
-|--------|----------------|
-| 1 | a) Ich denke, **dass** der Film spannend ist. |
-| 2 | b) Ich weiß nicht, **ob** er heute kommt. |
-| 3 | c) Sie sagt, **dass** sie morgen Zeit hat. |
-| 4 | b) Er fragt, **ob** die Sendung interessant ist. |
-| 5 | a) Wir hoffen, **dass** das Wetter morgen schön wird. |
+    | الجملة | الإجابة الصحيحة |
+    |--------|----------------|
+    | 1 | a) Ich denke, **dass** der Film spannend ist. |
+    | 2 | b) Ich weiß nicht, **ob** er heute kommt. |
+    | 3 | c) Sie sagt, **dass** sie morgen Zeit hat. |
+    | 4 | b) Er fragt, **ob** die Sendung interessant ist. |
+    | 5 | a) Wir hoffen, **dass** das Wetter morgen schön wird. |
 
 ---
 
@@ -232,15 +240,15 @@ Ich habe gestern im Radio eine interessante Nachricht gehört. Die Nachricht sag
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة |
-|--------|---------|
-| 1 | Zeitung (الصحيفة) |
-| 2 | Sendung (البرنامج) |
-| 3 | Bericht (التقرير) |
-| 4 | Internet (الإنترنت) |
-| 5 | Zuschauer (المشاهدون) |
+    | الجملة | الإجابة |
+    |--------|---------|
+    | 1 | Zeitung (الصحيفة) |
+    | 2 | Sendung (البرنامج) |
+    | 3 | Bericht (التقرير) |
+    | 4 | Internet (الإنترنت) |
+    | 5 | Zuschauer (المشاهدون) |
 
 ---
 
@@ -260,15 +268,15 @@ Ich habe gestern im Radio eine interessante Nachricht gehört. Die Nachricht sag
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الكلمة | المعنى |
-|--------|--------|
-| 1 | b (الصحيفة) |
-| 2 | d (محطة الراديو) |
-| 3 | a (المشاهد) |
-| 4 | c (المجلة) |
-| 5 | e (الإنترنت) |
+    | الكلمة | المعنى |
+    |--------|--------|
+    | 1 | b (الصحيفة) |
+    | 2 | d (محطة الراديو) |
+    | 3 | a (المشاهد) |
+    | 4 | c (المجلة) |
+    | 5 | e (الإنترنت) |
 
 ---
 

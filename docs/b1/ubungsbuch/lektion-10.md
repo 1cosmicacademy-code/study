@@ -22,12 +22,13 @@
 
 </div>
 
-✅ **الحل:**
-1. B — **Wunsch أمنية، Traum حلم أعمق** — Wunsch أبسط وأكثر واقعية، Traum أعمق وأطول أمداً
-2. A — **المستقبل** — "die Zukunft" تعني المستقبل
-3. B — **النظر إلى الأمام** — "nach vorne schauen" تعني النظر إلى الأمام والمستقبل
-4. A — **hoffen أمل، wünschen تمني** — hoffen الأمل بالتحقق، wünschen التمني بالشيء
-5. B — **الوظيفة الأحلام** — "der Traumjob" هي الوظيفة التي يحلم بها الشخص
+??? success "✅ الحل"
+
+    1. B — **Wunsch أمنية، Traum حلم أعمق** — Wunsch أبسط وأكثر واقعية، Traum أعمق وأطول أمداً
+    2. A — **المستقبل** — "die Zukunft" تعني المستقبل
+    3. B — **النظر إلى الأمام** — "nach vorne schauen" تعني النظر إلى الأمام والمستقبل
+    4. A — **hoffen أمل، wünschen تمني** — hoffen الأمل بالتحقق، wünschen التمني بالشيء
+    5. B — **الوظيفة الأحلام** — "der Traumjob" هي الوظيفة التي يحلم بها الشخص
 
 ---
 
@@ -47,12 +48,13 @@
 
 </div>
 
-✅ **الحل:**
-1. **wäre** — لو كنت غنياً، كنت سأسافر كثيراً (Konjunktiv II من sein)
-2. **hätte** — لو كان لدي وقت أكثر، كنت سأقرأ (Konjunktiv II من haben)
-3. **könnte** — لو أستطيع الطيران، كنت سأسافر حول العالم (Konjunktiv II من können)
-4. **hätte** — لو كانت لدي الفرصة، كنت سأستخدمها (Konjunktiv II من haben)
-5. **sollte** — يجب أن أبدأ بالدراسة الآن (Konjunktiv II من sollen — نصيحة)
+??? success "✅ الحل"
+
+    1. **wäre** — لو كنت غنياً، كنت سأسافر كثيراً (Konjunktiv II من sein)
+    2. **hätte** — لو كان لدي وقت أكثر، كنت سأقرأ (Konjunktiv II من haben)
+    3. **könnte** — لو أستطيع الطيران، كنت سأسافر حول العالم (Konjunktiv II من können)
+    4. **hätte** — لو كانت لدي الفرصة، كنت سأستخدمها (Konjunktiv II من haben)
+    5. **sollte** — يجب أن أبدأ بالدراسة الآن (Konjunktiv II من sollen — نصيحة)
 
 ---
 
@@ -69,11 +71,12 @@
 
 </div>
 
-✅ **الحل:**
-1. **ج** — Ich möchte eine neue Sprache lernen = أريد تعلم لغة جديدة → jeden Tag üben
-2. **أ** — Ich möchte gesund bleiben = أريد أن أبقى صحياً → gesund essen
-3. **ب** — Ich möchte eine neue Wohnung finden = أريد إيجاد شقة جديدة → viel Geld sparen
-4. **d** — Ich möchte mehr Geld verdienen = أريد كسب مزيد من المال → gern reisen
+??? success "✅ الحل"
+
+    1. **ج** — Ich möchte eine neue Sprache lernen = أريد تعلم لغة جديدة → jeden Tag üben
+    2. **أ** — Ich möchte gesund bleiben = أريد أن أبقى صحياً → gesund essen
+    3. **ب** — Ich möchte eine neue Wohnung finden = أريد إيجاد شقة جديدة → viel Geld sparen
+    4. **d** — Ich möchte mehr Geld verdienen = أريد كسب مزيد من المال → gern reisen
 
 ---
 
@@ -91,16 +94,17 @@
 **Max:** Nach Japan und Südamerika. Aber zuerst muss ich meine _______ erreichen.
 **Lena:** Das stimmt. Ich _______ auch für meine Zukunft.
 
-✅ **الحل:**
-1. **Traum** — ما هو حلمك الأكبر؟
-2. **Traum** — حلمي أن أصبح طبيباً
-3. **plane** — أخطط بعناية لمستقبلي
-4. **Zukunft** — لمستقبلي
-5. **Wünsche** — هل لديك أمنيات أخرى؟
-6. **hätte** — لو كان لدي مزيد من المال
-7. **reisen** — كنت أسافر بسعادة
-8. **Ziele** — أهدافي
-9. **plane** — أخطط أيضاً لمستقبلي
+??? success "✅ الحل"
+
+    1. **Traum** — ما هو حلمك الأكبر؟
+    2. **Traum** — حلمي أن أصبح طبيباً
+    3. **plane** — أخطط بعناية لمستقبلي
+    4. **Zukunft** — لمستقبلي
+    5. **Wünsche** — هل لديك أمنيات أخرى؟
+    6. **hätte** — لو كان لدي مزيد من المال
+    7. **reisen** — كنت أسافر بسعادة
+    8. **Ziele** — أهدافي
+    9. **plane** — أخطط أيضاً لمستقبلي
 
 ---
 

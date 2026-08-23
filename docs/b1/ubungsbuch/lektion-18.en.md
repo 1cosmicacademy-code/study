@@ -18,13 +18,14 @@
 
 </div>
 
-✅ **Solution:**
-1. C — `entwickeltes`: das Projekt — neuter, Partizip II: entwickeltes
-2. A — `Aufgaben`: plural — they divided their tasks
-3. A — `Koordination`: noun — responsible for coordination
-4. C — `besprochen alle`: actually incorrect — the correct answer is A `von allen besprochene`
-5. A — `Zusammenarbeit`: noun — without cooperation
-6. A — `gemeinsam durchgeführten`: der Studie — conducted together
+??? success "✅ Solution"
+
+    1. C — `entwickeltes`: das Projekt — neuter, Partizip II: entwickeltes
+    2. A — `Aufgaben`: plural — they divided their tasks
+    3. A — `Koordination`: noun — responsible for coordination
+    4. C — `besprochen alle`: actually incorrect — the correct answer is A `von allen besprochene`
+    5. A — `Zusammenarbeit`: noun — without cooperation
+    6. A — `gemeinsam durchgeführten`: der Studie — conducted together
 
 ## Exercise 2: Fill in the Blanks
 
@@ -40,12 +41,13 @@
 
 </div>
 
-✅ **Solution:**
-1. zusammenarbeiten — work together
-2. Kompromiss — compromise
-3. Verantwortung — responsibility
-4. Ergebnis — result
-5. Erfolg — success
+??? success "✅ Solution"
+
+    1. zusammenarbeiten — work together
+    2. Kompromiss — compromise
+    3. Verantwortung — responsibility
+    4. Ergebnis — result
+    5. Erfolg — success
 
 ## Exercise 3: Convert Subordinate Clause to Partizipialattribut
 
@@ -59,10 +61,11 @@
 
 </div>
 
-✅ **Solution:**
-1. The lecture prepared by Anna was informative
-2. The points discussed in the meeting were written down
-3. The code written by Max was error-free
+??? success "✅ Solution"
+
+    1. The lecture prepared by Anna was informative
+    2. The points discussed in the meeting were written down
+    3. The code written by Max was error-free
 
 ## Exercise 4: Match
 
@@ -78,12 +81,13 @@
 
 </div>
 
-✅ **Solution:**
-1. c — team
-2. a — compromise
-3. e — success
-4. d — responsibility
-5. b — result
+??? success "✅ Solution"
+
+    1. c — team
+    2. a — compromise
+    3. e — success
+    4. d — responsibility
+    5. b — result
 
 ---
 

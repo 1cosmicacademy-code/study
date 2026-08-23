@@ -14,14 +14,14 @@
 
 | Deutsch | Aussprache (النطق) | المعنى |
 |---------|---------------------|--------|
-| das Internet | [ˈɪntɐnɛت] | الإنترنت |
+| das Internet | [ˈɪntɐnɛt] | الإنترنت |
 | das Smartphone | [ˈsmaːʁtfoːn] | الهاتف الذكي |
 | die App | [ap] | التطبيق |
 | der Laptop | [ˈlæptɔp] | الحاسوب المحمول |
 | die Website | [ˈwɛbsaɪt] | الموقع الإلكتروني |
 | die App | [ap] | التطبيق |
 | der Download | [ˈdaʊnloːd] | التنزيل / التحميل |
-| das Passwort | [ˈpasvɔʁت] | كلمة المرور |
+| das Passwort | [ˈpasvɔʁt] | كلمة المرور |
 | der Account | [əˈkaʊnt] | الحساب |
 | der Bildschirm | [ˈbɪltʃɪʁm] | الشاشة |
 | die Tastatur | [tastaˈtuːɐ̯] | لوحة المفاتيح |

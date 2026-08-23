@@ -18,12 +18,13 @@
 
 </div>
 
-✅ **Answer:**
-1. B — "der" = masculine relative pronoun (nominative). "der dort steht" = who stands there
-2. A — "die" = feminine relative pronoun (nominative). "die ich kenne" = whom I know
-3. C — "an dem" = neuter relative pronoun with preposition (an + Dativ). "an dem ich arbeite" = which I work on
-4. B — "die" = plural relative pronoun (nominative). "die dort arbeiten" = who work there
-5. C — "der" = masculine relative pronoun (nominative). "der ich suche" = which I'm looking for
+??? success "✅ Answer"
+
+    1. B — "der" = masculine relative pronoun (nominative). "der dort steht" = who stands there
+    2. A — "die" = feminine relative pronoun (nominative). "die ich kenne" = whom I know
+    3. C — "an dem" = neuter relative pronoun with preposition (an + Dativ). "an dem ich arbeite" = which I work on
+    4. B — "die" = plural relative pronoun (nominative). "die dort arbeiten" = who work there
+    5. C — "der" = masculine relative pronoun (nominative). "der ich suche" = which I'm looking for
 
 ---
 
@@ -41,12 +42,13 @@
 
 </div>
 
-✅ **Answer:**
-1. Lebenslauf — CV / résumé
-2. Anschreiben — cover letter
-3. Vorstellungsgespräch — job interview
-4. Referenzen — references
-5. Erfahrung — experience
+??? success "✅ Answer"
+
+    1. Lebenslauf — CV / résumé
+    2. Anschreiben — cover letter
+    3. Vorstellungsgespräch — job interview
+    4. Referenzen — references
+    5. Erfahrung — experience
 
 ---
 
@@ -64,12 +66,13 @@
 
 </div>
 
-✅ **Answer:**
-1. c — der Lebenslauf = CV / résumé
-2. a — das Anschreiben = cover letter
-3. b — die Qualifikation = qualifications
-4. d — die Firma = company
-5. e — die Stelle = position / job
+??? success "✅ Answer"
+
+    1. c — der Lebenslauf = CV / résumé
+    2. a — das Anschreiben = cover letter
+    3. b — die Qualifikation = qualifications
+    4. d — die Firma = company
+    5. e — die Stelle = position / job
 
 ---
 
@@ -87,12 +90,13 @@
 
 </div>
 
-✅ **Answer:**
-1. A — "bewerben" = to apply (Ich möchte mich beworben = I want to apply)
-2. C — "kündigen" = to give notice (Musste ich kündigen = I had to give notice)
-3. A — "eingestellt" = hired (Die Firma hat ihn eingestellt = The company hired him)
-4. A — "unterschreiben" = to sign (Ich muss den Vertrag unterschreiben = I have to sign the contract)
-5. C — "beworben" = applied (Sie hat sich beworben = She applied)
+??? success "✅ Answer"
+
+    1. A — "bewerben" = to apply (Ich möchte mich beworben = I want to apply)
+    2. C — "kündigen" = to give notice (Musste ich kündigen = I had to give notice)
+    3. A — "eingestellt" = hired (Die Firma hat ihn eingestellt = The company hired him)
+    4. A — "unterschreiben" = to sign (Ich muss den Vertrag unterschreiben = I have to sign the contract)
+    5. C — "beworben" = applied (Sie hat sich beworben = She applied)
 
 ---
 

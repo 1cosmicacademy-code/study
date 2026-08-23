@@ -23,20 +23,20 @@
 5. Die __________________, dass alles gut wird, gibt mir Kraft.
 6. Sein __________________ ist es, eines Tages ein eigenes Haus zu haben.
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-1. Früher, in meiner **Kindheit**, habe ich viel mit meinen Freunden gespielt.
-   *(في الماضي، في طفولتي، لعبت كثيراً مع أصدقائي)*
-2. Mein größter **Traum** ist eine Weltreise.
-   *(أعظم أحلامي هو رحلة حول العالم)*
-3. Ich habe eine schöne **Erinnerung** an meinen ersten Schultag.
-   *(لدي ذكرى جميلة عن أول يوم دراسي لي)*
-4. Mein **Ziel** für nächstes Jahr ist, Deutsch zu lernen.
-   *(هدفي للعام القادم هو تعلم الألمانية)*
-5. Die **Hoffnung**, dass alles gut wird, gibt mir Kraft.
-   *(الأمل بأن كل شيء سيكون جيداً يمنحني القوة)*
-6. Sein **Wunsch** ist es, eines Tages ein eigenes Haus zu haben.
-   *(رغبته هي أن يكون لديه منزل خاص به يوماً ما)*
+    1. Früher, in meiner **Kindheit**, habe ich viel mit meinen Freunden gespielt.
+       *(في الماضي، في طفولتي، لعبت كثيراً مع أصدقائي)*
+    2. Mein größter **Traum** ist eine Weltreise.
+       *(أعظم أحلامي هو رحلة حول العالم)*
+    3. Ich habe eine schöne **Erinnerung** an meinen ersten Schultag.
+       *(لدي ذكرى جميلة عن أول يوم دراسي لي)*
+    4. Mein **Ziel** für nächstes Jahr ist, Deutsch zu lernen.
+       *(هدفي للعام القادم هو تعلم الألمانية)*
+    5. Die **Hoffnung**, dass alles gut wird, gibt mir Kraft.
+       *(الأمل بأن كل شيء سيكون جيداً يمنحني القوة)*
+    6. Sein **Wunsch** ist es, eines Tages ein eigenes Haus zu haben.
+       *(رغبته هي أن يكون لديه منزل خاص به يوماً ما)*
 
 ---
 
@@ -59,27 +59,27 @@
 5. Wir trafen uns zum ersten Mal. Wir waren beide sehr nervös.
    → Als wir uns zum ersten Mal ____________, ____________ wir beide sehr nervös.
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-1. Als ich klein **war**, **habe** ich viel mit meinem Opa **gespielt**.
-   *(عندما كنت صغيراً، لعبت كثيراً مع جدي)*
+    1. Als ich klein **war**, **habe** ich viel mit meinem Opa **gespielt**.
+       *(عندما كنت صغيراً، لعبت كثيراً مع جدي)*
 
-2. Als wir im Urlaub **waren**, **hat** es jeden Tag **geregnet**.
-   *(عندما كنا في الإجازة، أمطرت كل يوم)*
+    2. Als wir im Urlaub **waren**, **hat** es jeden Tag **geregnet**.
+       *(عندما كنا في الإجازة، أمطرت كل يوم)*
 
-3. Als ich nach Hause **kam**, **kochte** meine Mutter Abendessen.
-   *(عندما عدت إلى المنزل، كانت أمي تطبخ العشاء)*
+    3. Als ich nach Hause **kam**, **kochte** meine Mutter Abendessen.
+       *(عندما عدت إلى المنزل، كانت أمي تطبخ العشاء)*
 
-4. Als sie die Nachricht **hörte**, **freute** sie sich sehr.
-   *(عندما سمعت الخبر، فرحت كثيراً)*
+    4. Als sie die Nachricht **hörte**, **freute** sie sich sehr.
+       *(عندما سمعت الخبر، فرحت كثيراً)*
 
-5. Als wir uns zum ersten Mal **trafen**, **waren** wir beide sehr nervös.
-   *(عندما التقينا لأول مرة، كنا كلانا متوترين جداً)*
+    5. Als wir uns zum ersten Mal **trafen**, **waren** wir beide sehr nervös.
+       *(عندما التقينا لأول مرة، كنا كلانا متوترين جداً)*
 
-**القاعدة:**
-> **als + Subjekt + Verb (في نهاية الجملة الثانوية) + Komma + Hauptsatz**
-> الفعل في الجملة الثانوية يذهب إلى **آخر الجملة**!
-> "als" تستخدم لحدث **ماضي** حدث **مرة واحدة**.
+    **القاعدة:**
+    > **als + Subjekt + Verb (في نهاية الجملة الثانوية) + Komma + Hauptsatz**
+    > الفعل في الجملة الثانوية يذهب إلى **آخر الجملة**!
+    > "als" تستخدم لحدث **ماضي** حدث **مرة واحدة**.
 
 ---
 
@@ -96,26 +96,26 @@
 | 5. Ihr habt mehr Zeit. | Ihr __________________ gern mehr Zeit __________________. |
 | 6. Ich kann fliegen. | Ich __________________ gern __________________ __________________. |
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة الأصلية | الأمنية (würde + Infinitiv) |
-|----------------|-----------------------------|
-| 1. Ich habe ein Auto. | Ich **würde** gern ein Auto **haben**. |
-| 2. Sie wohnt in Berlin. | Sie **würde** gern in Berlin **wohnen**. |
-| 3. Wir machen eine Weltreise. | Wir **würden** gern eine Weltreise **machen**. |
-| 4. Er spricht perfekt Deutsch. | Er **würde** gern perfekt Deutsch **sprechen**. |
-| 5. Ihr habt mehr Zeit. | Ihr **würdet** gern mehr Zeit **haben**. |
-| 6. Ich kann fliegen. | Ich **würde** gern **fliegen** **können**. |
+    | الجملة الأصلية | الأمنية (würde + Infinitiv) |
+    |----------------|-----------------------------|
+    | 1. Ich habe ein Auto. | Ich **würde** gern ein Auto **haben**. |
+    | 2. Sie wohnt in Berlin. | Sie **würde** gern in Berlin **wohnen**. |
+    | 3. Wir machen eine Weltreise. | Wir **würden** gern eine Weltreise **machen**. |
+    | 4. Er spricht perfekt Deutsch. | Er **würde** gern perfekt Deutsch **sprechen**. |
+    | 5. Ihr habt mehr Zeit. | Ihr **würdet** gern mehr Zeit **haben**. |
+    | 6. Ich kann fliegen. | Ich **würde** gern **fliegen** **können**. |
 
-**تصريف würde:**
-| الضمير | würden |
-|--------|--------|
-| ich | würde |
-| du | würdest |
-| er/sie/es | würde |
-| wir | würden |
-| ihr | würdet |
-| sie/Sie | würden |
+    **تصريف würde:**
+    | الضمير | würden |
+    |--------|--------|
+    | ich | würde |
+    | du | würdest |
+    | er/sie/es | würde |
+    | wir | würden |
+    | ihr | würdet |
+    | sie/Sie | würden |
 
 ---
 
@@ -130,29 +130,29 @@
 **Tobias:** Was __________________ (machen) du heute gern, wenn du frei __________________ (haben)?
 **Mia:** Ich __________________ (würde) gern ans Meer __________________ (fahren).
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-**Tobias:** Weißt du noch, als wir **Kinder waren**?
-**Mia:** Ja, wir **spielten** jeden Tag zusammen im Park. *(أو: haben jeden Tag gespielt)*
-**Tobias:** **Erinnerst** du dich an unseren Lehrer Herrn Schmidt?
-**Mia:** Ja, er **war** sehr nett, aber auch streng.
-**Tobias:** Was **würdest** du heute gern machen, wenn du frei **hättest**?
-**Mia:** Ich **würde** gern ans Meer **fahren**.
+    **Tobias:** Weißt du noch, als wir **Kinder waren**?
+    **Mia:** Ja, wir **spielten** jeden Tag zusammen im Park. *(أو: haben jeden Tag gespielt)*
+    **Tobias:** **Erinnerst** du dich an unseren Lehrer Herrn Schmidt?
+    **Mia:** Ja, er **war** sehr nett, aber auch streng.
+    **Tobias:** Was **würdest** du heute gern machen, wenn du frei **hättest**?
+    **Mia:** Ich **würde** gern ans Meer **fahren**.
 
-**حوار كامل:**
-**Tobias:** Weißt du noch, als wir Kinder waren?
-**Mia:** Ja, wir spielten jeden Tag zusammen im Park.
-**Tobias:** Erinnerst du dich an unseren Lehrer Herrn Schmidt?
-**Mia:** Ja, er war sehr nett, aber auch streng.
-**Tobias:** Was würdest du heute gern machen, wenn du frei hättest?
-**Mia:** Ich würde gern ans Meer fahren.
+    **حوار كامل:**
+    **Tobias:** Weißt du noch, als wir Kinder waren?
+    **Mia:** Ja, wir spielten jeden Tag zusammen im Park.
+    **Tobias:** Erinnerst du dich an unseren Lehrer Herrn Schmidt?
+    **Mia:** Ja, er war sehr nett, aber auch streng.
+    **Tobias:** Was würdest du heute gern machen, wenn du frei hättest?
+    **Mia:** Ich würde gern ans Meer fahren.
 
-**Tobias:** Do you remember when we were children?
-**Mia:** Yes, we played together in the park every day.
-**Tobias:** Do you remember our teacher Mr. Schmidt?
-**Mia:** Yes, he was very nice, but also strict.
-**Tobias:** What would you like to do today if you had free time?
-**Mia:** I would like to go to the sea.
+    **Tobias:** Do you remember when we were children?
+    **Mia:** Yes, we played together in the park every day.
+    **Tobias:** Do you remember our teacher Mr. Schmidt?
+    **Mia:** Yes, he was very nice, but also strict.
+    **Tobias:** What would you like to do today if you had free time?
+    **Mia:** I would like to go to the sea.
 
 ---
 
@@ -206,15 +206,15 @@
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة الصحيحة |
-|--------|----------------|
-| 1 | b) **Als** ich klein war, ... (حدث ماضٍ حدث مرة واحدة) |
-| 2 | c) **Wenn** ich Zeit habe, ... (حاضر أو مستقبل) |
-| 3 | c) **Wann** fängt der Deutschkurs an? (سؤال عن الوقت) |
-| 4 | a) Immer **wenn** wir uns trafen, ... (ماضٍ متكرر) |
-| 5 | d) **Als** wir uns zum ersten Mal trafen, ... (حدث ماضٍ مرة واحدة) |
+    | الجملة | الإجابة الصحيحة |
+    |--------|----------------|
+    | 1 | b) **Als** ich klein war, ... (حدث ماضٍ حدث مرة واحدة) |
+    | 2 | c) **Wenn** ich Zeit habe, ... (حاضر أو مستقبل) |
+    | 3 | c) **Wann** fängt der Deutschkurs an? (سؤال عن الوقت) |
+    | 4 | a) Immer **wenn** wir uns trafen, ... (ماضٍ متكرر) |
+    | 5 | d) **Als** wir uns zum ersten Mal trafen, ... (حدث ماضٍ مرة واحدة) |
 
 ---
 
@@ -234,15 +234,15 @@
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة |
-|--------|---------|
-| 1 | die Erinnerung |
-| 2 | der Traum |
-| 3 | die Kindheit |
-| 4 | die Vergangenheit |
-| 5 | die Zukunft |
+    | الجملة | الإجابة |
+    |--------|---------|
+    | 1 | die Erinnerung |
+    | 2 | der Traum |
+    | 3 | die Kindheit |
+    | 4 | die Vergangenheit |
+    | 5 | die Zukunft |
 
 ---
 
@@ -262,15 +262,15 @@
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الكلمة | المعنى |
-|--------|--------|
-| 1 | c (الرغبة) |
-| 2 | e (الأمل) |
-| 3 | d (الشوق) |
-| 4 | a (المستقبل) |
-| 5 | b (اللحظة) |
+    | الكلمة | المعنى |
+    |--------|--------|
+    | 1 | c (الرغبة) |
+    | 2 | e (الأمل) |
+    | 3 | d (الشوق) |
+    | 4 | a (المستقبل) |
+    | 5 | b (اللحظة) |
 
 ---
 

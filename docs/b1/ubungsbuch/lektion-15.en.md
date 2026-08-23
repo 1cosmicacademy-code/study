@@ -18,12 +18,13 @@
 
 </div>
 
-✅ **Answer:**
-1. C — "Bevor" = before (temporal). "Bevor ich einziehe" = Before I move in
-2. A — "Nachdem" = after (temporal). "Nachdem ich umgezogen bin" = After I moved
-3. B — "Seitdem" = since (temporal). "Seitdem ich hier wohne" = Since I've been living here
-4. B — "Während" = while (temporal). "Während ich koche" = While cooking
-5. B — "Seitdem" = since (temporal). "Seitdem wir hier wohnen" = Since we've been living here
+??? success "✅ Answer"
+
+    1. C — "Bevor" = before (temporal). "Bevor ich einziehe" = Before I move in
+    2. A — "Nachdem" = after (temporal). "Nachdem ich umgezogen bin" = After I moved
+    3. B — "Seitdem" = since (temporal). "Seitdem ich hier wohne" = Since I've been living here
+    4. B — "Während" = while (temporal). "Während ich koche" = While cooking
+    5. B — "Seitdem" = since (temporal). "Seitdem wir hier wohnen" = Since we've been living here
 
 ---
 
@@ -41,12 +42,13 @@
 
 </div>
 
-✅ **Answer:**
-1. Miete — rent
-2. Kaution — deposit
-3. umziehen — to move (in)
-4. unterschrieben — signed
-5. streichen — to paint
+??? success "✅ Answer"
+
+    1. Miete — rent
+    2. Kaution — deposit
+    3. umziehen — to move (in)
+    4. unterschrieben — signed
+    5. streichen — to paint
 
 ---
 
@@ -64,12 +66,13 @@
 
 </div>
 
-✅ **Answer:**
-1. a — die Wohnung = apartment
-2. c — der Vermieter = landlord
-3. b — der Mietvertrag = rental agreement
-4. d — die Kaution = deposit
-5. e — die Miete = rent
+??? success "✅ Answer"
+
+    1. a — die Wohnung = apartment
+    2. c — der Vermieter = landlord
+    3. b — der Mietvertrag = rental agreement
+    4. d — die Kaution = deposit
+    5. e — die Miete = rent
 
 ---
 
@@ -87,12 +90,13 @@
 
 </div>
 
-✅ **Answer:**
-1. A — "muss ich unterschreiben" — verb at end of subordinate clause after "Bevor"
-2. B — "kaufe ich Möbel" — verb at end of subordinate clause after "Nachdem"
-3. A — "bin ich glücklicher" — verb at end of subordinate clause after "Seitdem"
-4. C — "höre ich Radio" — verb at end of subordinate clause after "Während"
-5. A — "kündigen wir" — verb at end of subordinate clause after "Bevor"
+??? success "✅ Answer"
+
+    1. A — "muss ich unterschreiben" — verb at end of subordinate clause after "Bevor"
+    2. B — "kaufe ich Möbel" — verb at end of subordinate clause after "Nachdem"
+    3. A — "bin ich glücklicher" — verb at end of subordinate clause after "Seitdem"
+    4. C — "höre ich Radio" — verb at end of subordinate clause after "Während"
+    5. A — "kündigen wir" — verb at end of subordinate clause after "Bevor"
 
 ---
 
@@ -109,7 +113,7 @@
 | der Mietvertrag | [ˈmiːt.fɛɐ̯tʁaːk] | rental agreement |
 | die Küchenzeile | [ˈkyːçn̩t͡saɪlə] | kitchenette |
 | die Waschmaschine | [ˈvaʃmaʃiːnə] | washing machine |
-| der Balkon | [balˈkoːن] | balcony |
+| der Balkon | [balˈkoːn] | balcony |
 | der Keller | [ˈkɛlɐ] | basement |
 | mieten | [ˈmiːtn̩] | to rent |
 | vermieten | [fɛɐ̯ˈmiːtn̩] | to rent out |

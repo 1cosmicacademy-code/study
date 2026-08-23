@@ -17,12 +17,13 @@
 
 </div>
 
-✅ **الحل:**
-1. **C** — Der große Titel einer Nachricht: Schlagzeile هو العنوان الرئيسي
-2. **A** — Er schreibt und berichtet über Ereignisse: الصحفي يكتب ويبلّغ عن الأحداث
-3. **B** — Woher die Informationen stammen: المصدر هو المكان الذي تأتي منه المعلومات
-4. **C** — Etwas öffentlich zugänglich machen: veröffentlichen يعني النشر
-5. **B** — Ein einzelner Bericht oder Text: Artikel هو مقال أو تقرير فردي
+??? success "✅ الحل"
+
+    1. **C** — Der große Titel einer Nachricht: Schlagzeile هو العنوان الرئيسي
+    2. **A** — Er schreibt und berichtet über Ereignisse: الصحفي يكتب ويبلّغ عن الأحداث
+    3. **B** — Woher die Informationen stammen: المصدر هو المكان الذي تأتي منه المعلومات
+    4. **C** — Etwas öffentlich zugänglich machen: veröffentlichen يعني النشر
+    5. **B** — Ein einzelner Bericht oder Text: Artikel هو مقال أو تقرير فردي
 
 ## التمرين 2: أكمل الفراغ (Relativsätze)
 
@@ -38,12 +39,13 @@
 
 </div>
 
-✅ **الحل:**
-1. **der** — ضمير وصل مذكر في Nominativ: الصحفي الذي كتب التقرير
-2. **die** — ضمير وصل مؤنث في Nominativ: الجريدة التي أقرأها
-3. **das** — ضمير وصل محايد في Nominativ: الكتاب الذي أنصح به
-4. **den** — ضمير وصل مذكر في Akkusativ: المقال الذي كتبته
-5. **die** — ضمير وصل جمع في Nominativ: المصادر التي نستخدمها
+??? success "✅ الحل"
+
+    1. **der** — ضمير وصل مذكر في Nominativ: الصحفي الذي كتب التقرير
+    2. **die** — ضمير وصل مؤنث في Nominativ: الجريدة التي أقرأها
+    3. **das** — ضمير وصل محايد في Nominativ: الكتاب الذي أنصح به
+    4. **den** — ضمير وصل مذكر في Akkusativ: المقال الذي كتبته
+    5. **die** — ضمير وصل جمع في Nominativ: المصادر التي نستخدمها
 
 ## التمرين 3: وصّل المعاني
 
@@ -58,11 +60,12 @@
 
 </div>
 
-✅ **الحل:**
-1. **ب** — die Überschrift = العنوان / الرأس
-2. **د** — berichten = التبليغ / الإخبار
-3. **أ** — die Quelle = مصدر المعلومات
-4. **ج** — die Schlagzeile = العنوان الرئيسي
+??? success "✅ الحل"
+
+    1. **ب** — die Überschrift = العنوان / الرأس
+    2. **د** — berichten = التبليغ / الإخبار
+    3. **أ** — die Quelle = مصدر المعلومات
+    4. **ج** — die Schlagzeile = العنوان الرئيسي
 
 ## التمرين 4: أكمل بضمير الوصل الصحيح
 
@@ -78,12 +81,13 @@
 
 </div>
 
-✅ **الحل:**
-1. **der** — ضمير وصل مذكر Nominativ: الرجل الذي يقف هناك
-2. **die** — ضمير وصل مؤنث Nominativ: المرأة التي كتبت المقال
-3. **das** — ضمير وصل محايد Nominativ: المقابلة التي استمعنا إليها
-4. **die** — ضمير وصل جمع Nominativ: الأطفال الذين يلعبون في الحديقة
-5. **der** — ضمير وصل مذكر Nominativ: التقرير الذي صدر اليوم
+??? success "✅ الحل"
+
+    1. **der** — ضمير وصل مذكر Nominativ: الرجل الذي يقف هناك
+    2. **die** — ضمير وصل مؤنث Nominativ: المرأة التي كتبت المقال
+    3. **das** — ضمير وصل محايد Nominativ: المقابلة التي استمعنا إليها
+    4. **die** — ضمير وصل جمع Nominativ: الأطفال الذين يلعبون في الحديقة
+    5. **der** — ضمير وصل مذكر Nominativ: التقرير الذي صدر اليوم
 
 ---
 

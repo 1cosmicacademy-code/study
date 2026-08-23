@@ -18,13 +18,14 @@
 
 </div>
 
-✅ **Solution:**
-1. A — `indem`: you can improve your life by learning new things
-2. A — `Veränderung`: change in society
-3. A — `umgewöhnt`: got used to the new climate
-4. A — `Herausforderung`: the challenge offers many opportunities
-5. A — `Indem`: by reading more
-6. A — `Gewohnheiten`: change her habits (plural)
+??? success "✅ Solution"
+
+    1. A — `indem`: you can improve your life by learning new things
+    2. A — `Veränderung`: change in society
+    3. A — `umgewöhnt`: got used to the new climate
+    4. A — `Herausforderung`: the challenge offers many opportunities
+    5. A — `Indem`: by reading more
+    6. A — `Gewohnheiten`: change her habits (plural)
 
 ## Exercise 2: Fill in the Blanks
 
@@ -40,12 +41,13 @@
 
 </div>
 
-✅ **Solution:**
-1. verändert — the world changes constantly
-2. anpassen — adapt to new situations
-3. Erfahrung — experience
-4. Chance — opportunity
-5. Gewohnheit — habit
+??? success "✅ Solution"
+
+    1. verändert — the world changes constantly
+    2. anpassen — adapt to new situations
+    3. Erfahrung — experience
+    4. Chance — opportunity
+    5. Gewohnheit — habit
 
 ## Exercise 3: Complete the Sentence with "indem"
 
@@ -59,10 +61,11 @@
 
 </div>
 
-✅ **Solution:**
-1. You can live healthier by exercising (indem + activity)
-2. She solved the problem by helping (indem + helping)
-3. By listening, you understand others better (Indem at the start)
+??? success "✅ Solution"
+
+    1. You can live healthier by exercising (indem + activity)
+    2. She solved the problem by helping (indem + helping)
+    3. By listening, you understand others better (Indem at the start)
 
 ## Exercise 4: Match
 
@@ -78,12 +81,13 @@
 
 </div>
 
-✅ **Solution:**
-1. b — change
-2. e — experience
-3. c — challenge
-4. d — opportunity
-5. a — environment
+??? success "✅ Solution"
+
+    1. b — change
+    2. e — experience
+    3. c — challenge
+    4. d — opportunity
+    5. a — environment
 
 ---
 

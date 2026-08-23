@@ -23,14 +23,14 @@
 5. The __________________ that everything will be okay gives me strength.
 6. His __________________ is to have his own house one day.
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-1. Back in my **Kindheit** (childhood), I played a lot with my friends.
-2. My biggest **Traum** (dream) is a trip around the world.
-3. I have a nice **Erinnerung** (memory) of my first day of school.
-4. My **Ziel** (goal) for next year is to learn German.
-5. The **Hoffnung** (hope) that everything will be okay gives me strength.
-6. His **Wunsch** (wish) is to have his own house one day.
+    1. Back in my **Kindheit** (childhood), I played a lot with my friends.
+    2. My biggest **Traum** (dream) is a trip around the world.
+    3. I have a nice **Erinnerung** (memory) of my first day of school.
+    4. My **Ziel** (goal) for next year is to learn German.
+    5. The **Hoffnung** (hope) that everything will be okay gives me strength.
+    6. His **Wunsch** (wish) is to have his own house one day.
 
 ---
 
@@ -53,27 +53,27 @@
 5. We met for the first time. We were both very nervous.
    → Als wir ____________, ____________ wir beide sehr nervös.
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-1. Als ich **klein war**, **spielte** ich viel mit meinem Opa.
-   *(When I was little, I played a lot with my grandpa.)*
+    1. Als ich **klein war**, **spielte** ich viel mit meinem Opa.
+       *(When I was little, I played a lot with my grandpa.)*
 
-2. Als wir **im Urlaub waren**, **regnete** es jeden Tag.
-   *(When we were on vacation, it rained every day.)*
+    2. Als wir **im Urlaub waren**, **regnete** es jeden Tag.
+       *(When we were on vacation, it rained every day.)*
 
-3. Als ich **nach Hause kam**, **kochte** meine Mutter Abendessen.
-   *(When I came home, my mother was cooking dinner.)*
+    3. Als ich **nach Hause kam**, **kochte** meine Mutter Abendessen.
+       *(When I came home, my mother was cooking dinner.)*
 
-4. Als sie **die Nachricht hörte**, **freute** sie sich sehr.
-   *(When she heard the news, she was very happy.)*
+    4. Als sie **die Nachricht hörte**, **freute** sie sich sehr.
+       *(When she heard the news, she was very happy.)*
 
-5. Als wir **uns zum ersten Mal trafen**, **waren** wir beide sehr nervös.
-   *(When we met for the first time, we were both very nervous.)*
+    5. Als wir **uns zum ersten Mal trafen**, **waren** wir beide sehr nervös.
+       *(When we met for the first time, we were both very nervous.)*
 
-**The Rule:**
-> **als + Subject + Verb (at the end of the subordinate clause) + Comma + Main clause**
-> The verb in the subordinate clause goes to the **end of the clause**!
-> "als" is used for a **one-time event in the past**.
+    **The Rule:**
+    > **als + Subject + Verb (at the end of the subordinate clause) + Comma + Main clause**
+    > The verb in the subordinate clause goes to the **end of the clause**!
+    > "als" is used for a **one-time event in the past**.
 
 ---
 
@@ -90,26 +90,26 @@
 | 5. You (plural) have more time. | You __________________ more time __________________. |
 | 6. I can fly. | I __________________ __________________ __________________. |
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Original sentence | Wish (würde + Infinitiv) |
-|------------------|--------------------------|
-| 1. I have a car. | I **würde** gern ein Auto **haben**. |
-| 2. She lives in Berlin. | She **würde** gern in Berlin **wohnen**. |
-| 3. We take a world trip. | Wir **würden** gern eine Weltreise **machen**. |
-| 4. He speaks perfect German. | Er **würde** gern perfekt Deutsch **sprechen**. |
-| 5. You (plural) have more time. | Ihr **würdet** gern mehr Zeit **haben**. |
-| 6. I can fly. | Ich **würde** gern **fliegen können**. |
+    | Original sentence | Wish (würde + Infinitiv) |
+    |------------------|--------------------------|
+    | 1. I have a car. | I **würde** gern ein Auto **haben**. |
+    | 2. She lives in Berlin. | She **würde** gern in Berlin **wohnen**. |
+    | 3. We take a world trip. | Wir **würden** gern eine Weltreise **machen**. |
+    | 4. He speaks perfect German. | Er **würde** gern perfekt Deutsch **sprechen**. |
+    | 5. You (plural) have more time. | Ihr **würdet** gern mehr Zeit **haben**. |
+    | 6. I can fly. | Ich **würde** gern **fliegen können**. |
 
-**Conjugation of würde:**
-| Pronoun | würden |
-|---------|--------|
-| ich | würde |
-| du | würdest |
-| er/sie/es | würde |
-| wir | würden |
-| ihr | würdet |
-| sie/Sie | würden |
+    **Conjugation of würde:**
+    | Pronoun | würden |
+    |---------|--------|
+    | ich | würde |
+    | du | würdest |
+    | er/sie/es | würde |
+    | wir | würden |
+    | ihr | würdet |
+    | sie/Sie | würden |
 
 ---
 
@@ -124,22 +124,22 @@
 **Tobias:** Was __________________ (machen) du heute gern, wenn du frei __________________ (haben)?
 **Mia:** Ich __________________ (würde) gern ans Meer __________________ (fahren).
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-**Tobias:** Weißt du noch, als wir **Kinder waren**?
-**Mia:** Ja, wir **spielten** jeden Tag zusammen im Park.
-**Tobias:** **Erinnerst** du dich an unseren Lehrer Herrn Schmidt?
-**Mia:** Ja, er **war** sehr nett, aber auch streng.
-**Tobias:** Was **würdest** du heute gern machen, wenn du frei **hättest**?
-**Mia:** Ich **würde** gern ans Meer **fahren**.
+    **Tobias:** Weißt du noch, als wir **Kinder waren**?
+    **Mia:** Ja, wir **spielten** jeden Tag zusammen im Park.
+    **Tobias:** **Erinnerst** du dich an unseren Lehrer Herrn Schmidt?
+    **Mia:** Ja, er **war** sehr nett, aber auch streng.
+    **Tobias:** Was **würdest** du heute gern machen, wenn du frei **hättest**?
+    **Mia:** Ich **würde** gern ans Meer **fahren**.
 
-**Complete Dialogue:**
-**Tobias:** Do you remember when we were children?
-**Mia:** Yes, we played together in the park every day.
-**Tobias:** Do you remember our teacher Mr. Schmidt?
-**Mia:** Yes, he was very nice, but also strict.
-**Tobias:** What would you like to do today if you had free time?
-**Mia:** I would like to go to the sea.
+    **Complete Dialogue:**
+    **Tobias:** Do you remember when we were children?
+    **Mia:** Yes, we played together in the park every day.
+    **Tobias:** Do you remember our teacher Mr. Schmidt?
+    **Mia:** Yes, he was very nice, but also strict.
+    **Tobias:** What would you like to do today if you had free time?
+    **Mia:** I would like to go to the sea.
 
 ---
 
@@ -193,15 +193,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Correct Answer |
-|----------|----------------|
-| 1 | b) **Als** ich klein war, ... (past, one-time event) |
-| 2 | c) **Wenn** ich Zeit habe, ... (present or future) |
-| 3 | c) **Wann** fängt der Deutschkurs an? (question about time) |
-| 4 | a) Immer **wenn** wir uns trafen, ... (repeated past) |
-| 5 | d) **Als** wir uns zum ersten Mal trafen, ... (past, one-time event) |
+    | Sentence | Correct Answer |
+    |----------|----------------|
+    | 1 | b) **Als** ich klein war, ... (past, one-time event) |
+    | 2 | c) **Wenn** ich Zeit habe, ... (present or future) |
+    | 3 | c) **Wann** fängt der Deutschkurs an? (question about time) |
+    | 4 | a) Immer **wenn** wir uns trafen, ... (repeated past) |
+    | 5 | d) **Als** wir uns zum ersten Mal trafen, ... (past, one-time event) |
 
 ---
 
@@ -221,15 +221,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Answer |
-|----------|--------|
-| 1 | die Erinnerung (memory) |
-| 2 | der Traum (dream) |
-| 3 | die Kindheit (childhood) |
-| 4 | die Vergangenheit (past) |
-| 5 | die Zukunft (future) |
+    | Sentence | Answer |
+    |----------|--------|
+    | 1 | die Erinnerung (memory) |
+    | 2 | der Traum (dream) |
+    | 3 | die Kindheit (childhood) |
+    | 4 | die Vergangenheit (past) |
+    | 5 | die Zukunft (future) |
 
 ---
 
@@ -249,15 +249,15 @@
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Word | Meaning |
-|------|---------|
-| 1 | c (wish) |
-| 2 | e (hope) |
-| 3 | d (longing) |
-| 4 | a (future) |
-| 5 | b (moment) |
+    | Word | Meaning |
+    |------|---------|
+    | 1 | c (wish) |
+    | 2 | e (hope) |
+    | 3 | d (longing) |
+    | 4 | a (future) |
+    | 5 | b (moment) |
 
 ---
 

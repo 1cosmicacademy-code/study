@@ -18,13 +18,14 @@
 
 </div>
 
-✅ **Solution:**
-1. A — `pendele`: commute by bus (from pendeln)
-2. A — `Bevor`: before you move, you must find an apartment
-3. B — `gefunden habe`: nachdem requires Plusquamperfekt
-4. A — `Aufenthaltstitel`: needs a residence permit
-5. A — `unterschrieben hat`: after he has signed the contract
-6. A — `Wohnungssuche`: apartment search in Munich is expensive
+??? success "✅ Solution"
+
+    1. A — `pendele`: commute by bus (from pendeln)
+    2. A — `Bevor`: before you move, you must find an apartment
+    3. B — `gefunden habe`: nachdem requires Plusquamperfekt
+    4. A — `Aufenthaltstitel`: needs a residence permit
+    5. A — `unterschrieben hat`: after he has signed the contract
+    6. A — `Wohnungssuche`: apartment search in Munich is expensive
 
 ## Exercise 2: Fill in the Blanks
 
@@ -40,12 +41,13 @@
 
 </div>
 
-✅ **Solution:**
-1. Arbeitsvertrag — employment contract
-2. Fahrkarte — train ticket
-3. Bewerbungsgespräch — job interview
-4. Genehmigung — permit
-5. Lebenslauf — résumé
+??? success "✅ Solution"
+
+    1. Arbeitsvertrag — employment contract
+    2. Fahrkarte — train ticket
+    3. Bewerbungsgespräch — job interview
+    4. Genehmigung — permit
+    5. Lebenslauf — résumé
 
 ## Exercise 3: Match
 
@@ -61,12 +63,13 @@
 
 </div>
 
-✅ **Solution:**
-1. b — to commute
-2. a — to move
-3. c — permit
-4. d — employment contract
-5. e — residence permit
+??? success "✅ Solution"
+
+    1. b — to commute
+    2. a — to move
+    3. c — permit
+    4. d — employment contract
+    5. e — residence permit
 
 ## Exercise 4: Put the Words in Order
 
@@ -80,10 +83,11 @@
 
 </div>
 
-✅ **Solution:**
-1. Before I move, I must find an apartment.
-2. After he arrived, he re-registered his address.
-3. As soon as I have time, I will call you.
+??? success "✅ Solution"
+
+    1. Before I move, I must find an apartment.
+    2. After he arrived, he re-registered his address.
+    3. As soon as I have time, I will call you.
 
 ---
 

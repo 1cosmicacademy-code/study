@@ -22,12 +22,13 @@
 
 </div>
 
-✅ **الحل:**
-1. B — **am besten** — "gut" لها أشكال خاصة: gut → besser → am besten
-2. A — **Das ist der billigste Laden.** — Superlativ بدون "als" (يُستخدم فقط في Vergleichsstufe)
-3. B — **billiger** — العكس من أغلى هو أرخص
-4. A — **am schlechtesten** — الصيغة الصحيحة لـ Superlativ من "schlecht"
-5. C — **Das Auto ist schnell als das Fahrrad.** — خطأ! يجب استخدام "schneller" في المقارنة
+??? success "✅ الحل"
+
+    1. B — **am besten** — "gut" لها أشكال خاصة: gut → besser → am besten
+    2. A — **Das ist der billigste Laden.** — Superlativ بدون "als" (يُستخدم فقط في Vergleichsstufe)
+    3. B — **billiger** — العكس من أغلى هو أرخص
+    4. A — **am schlechtesten** — الصيغة الصحيحة لـ Superlativ من "schlecht"
+    5. C — **Das Auto ist schnell als das Fahrrad.** — خطأ! يجب استخدام "schneller" في المقارنة
 
 ---
 
@@ -47,12 +48,13 @@
 
 </div>
 
-✅ **الحل:**
-1. **billiger** — Vergleichsstufe: الإنترنت أرخص من المتجر
-2. **bessere** — Vergleichsstufe: الجودة هنا أفضل
-3. **teuerste** — Superlativ: المركز التجاري هو الأغلى في المدينة
-4. **schlechteste** — Superlativ: كانت أسوأ تجربة في حياتي
-5. **größere** — Vergleichsstufe: أحتاج سيارة أكبر للعائلة
+??? success "✅ الحل"
+
+    1. **billiger** — Vergleichsstufe: الإنترنت أرخص من المتجر
+    2. **bessere** — Vergleichsstufe: الجودة هنا أفضل
+    3. **teuerste** — Superlativ: المركز التجاري هو الأغلى في المدينة
+    4. **schlechteste** — Superlativ: كانت أسوأ تجربة في حياتي
+    5. **größere** — Vergleichsstufe: أحتاج سيارة أكبر للعائلة
 
 ---
 
@@ -69,11 +71,12 @@
 
 </div>
 
-✅ **الحل:**
-1. **د** — billiger als = أرخص من
-2. **ب** — teurer als = أغلى من
-3. **أ** — am größten = الأكبر
-4. **ج** — am schnellsten = الأسرع
+??? success "✅ الحل"
+
+    1. **د** — billiger als = أرخص من
+    2. **ب** — teurer als = أغلى من
+    3. **أ** — am größten = الأكبر
+    4. **ج** — am schnellsten = الأسرع
 
 ---
 
@@ -91,14 +94,15 @@
 **Verkäufer:** Das verstehe ich. Qualität ist wichtiger als _______!
 **Kunde:** Genau! Ich kaufe es hier, weil der _______ fair ist.
 
-✅ **الحل:**
-1. **Angebote** — لدينا عروض كثيرة!
-2. **vergleichen** — هل تريد مقارنته مع متاجر أخرى؟
-3. **billiger** — في الإنترنت غالباً أرخص
-4. **Qualität** — أرى الجودة قبل الشراء
-5. **kaufen** — أشتريه هنا
-6. **Preis** — الجودة أهم من السعر!
-7. **Preis** — أشتريه هنا لأن السعر عادل
+??? success "✅ الحل"
+
+    1. **Angebote** — لدينا عروض كثيرة!
+    2. **vergleichen** — هل تريد مقارنته مع متاجر أخرى؟
+    3. **billiger** — في الإنترنت غالباً أرخص
+    4. **Qualität** — أرى الجودة قبل الشراء
+    5. **kaufen** — أشتريه هنا
+    6. **Preis** — الجودة أهم من السعر!
+    7. **Preis** — أشتريه هنا لأن السعر عادل
 
 ---
 

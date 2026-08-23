@@ -23,7 +23,7 @@
 | der Mietvertrag | [ˈmiːt.fɛɐ̯tʁaːk] | عقد الإيجار |
 | die Küchenzeile | [ˈkyːçn̩t͡saɪlə] | صف المطبخ (وحدة مطبخ مجهّزة) |
 | dieWaschmaschine | [ˈvaʃmaʃiːnə] | غسالة الملابس |
-| der Balkon | [balˈkoːن] | الشرفة |
+| der Balkon | [balˈkoːn] | الشرفة |
 | der Keller | [ˈkɛlɐ] | القبو / الطابق السفلي |
 | der Dachboden | [ˈdaːxˌboːdn̩] | العلّية / الطابق العلوي |
 

@@ -18,12 +18,13 @@
 
 </div>
 
-✅ **Answer:**
-1. A — "war" = Präteritum of "sein." "Ich war zehn" = I was ten
-2. C — "mussten" = Präteritum of "müssen." "Wir mussten kommen" = We had to come
-3. B — "hatte" = Präteritum of "haben." "Er hatte keine Zeit" = He had no time
-4. A — "wollte" = Präteritum of "wollen." "Sie wollte gehen" = She wanted to go
-5. A — "war" = Präteritum of "sein." "Das Wetter war schlecht" = The weather was bad
+??? success "✅ Answer"
+
+    1. A — "war" = Präteritum of "sein." "Ich war zehn" = I was ten
+    2. C — "mussten" = Präteritum of "müssen." "Wir mussten kommen" = We had to come
+    3. B — "hatte" = Präteritum of "haben." "Er hatte keine Zeit" = He had no time
+    4. A — "wollte" = Präteritum of "wollen." "Sie wollte gehen" = She wanted to go
+    5. A — "war" = Präteritum of "sein." "Das Wetter war schlecht" = The weather was bad
 
 ---
 
@@ -41,12 +42,13 @@
 
 </div>
 
-✅ **Answer:**
-1. Kindheit — childhood
-2. Erlebnis — experience
-3. erinnere mich — remember
-4. vergessen — forgotten
-5. Erfahrung — experience / knowledge
+??? success "✅ Answer"
+
+    1. Kindheit — childhood
+    2. Erlebnis — experience
+    3. erinnere mich — remember
+    4. vergessen — forgotten
+    5. Erfahrung — experience / knowledge
 
 ---
 
@@ -64,12 +66,13 @@
 
 </div>
 
-✅ **Answer:**
-1. b — die Erinnerung = memory
-2. c — das Abenteuer = adventure
-3. a — die Kindheit = childhood
-4. d — die Herausforderung = challenge
-5. e — das Erlebnis = experience
+??? success "✅ Answer"
+
+    1. b — die Erinnerung = memory
+    2. c — das Abenteuer = adventure
+    3. a — die Kindheit = childhood
+    4. d — die Herausforderung = challenge
+    5. e — das Erlebnis = experience
 
 ---
 
@@ -87,12 +90,13 @@
 
 </div>
 
-✅ **Answer:**
-1. A — "war" — correct conjugation of "sein" with "ich"
-2. B — "hatte" — correct conjugation of "haben" with "er"
-3. A — "konnten" — correct conjugation of "können" with "wir"
-4. C — "wollte" — correct conjugation of "wollen" with "sie"
-5. B — "musste" — correct conjugation of "müssen" with "ich"
+??? success "✅ Answer"
+
+    1. A — "war" — correct conjugation of "sein" with "ich"
+    2. B — "hatte" — correct conjugation of "haben" with "er"
+    3. A — "konnten" — correct conjugation of "können" with "wir"
+    4. C — "wollte" — correct conjugation of "wollen" with "sie"
+    5. B — "musste" — correct conjugation of "müssen" with "ich"
 
 ---
 
@@ -102,8 +106,8 @@
 |--------|---------------|---------|
 | die Erinnerung | [ɛɐ̯ˈɪnɛʁʊŋ] | memory |
 | das Erlebnis | [ɛɐ̯ˈleːbnɪs] | experience |
-| die Kindheit | [ˈkɪnthaɪت] | childhood |
-| die Jugend | [ˈjuːɡn̩ت] | youth |
+| die Kindheit | [ˈkɪnthaɪt] | childhood |
+| die Jugend | [ˈjuːɡn̩t] | youth |
 | das Abenteuer | [ˈapəntøːɐ̯] | adventure |
 | die Erfahrung | [ɛɐ̯ˈfaːʁʊŋ] | experience / knowledge |
 | die Herausforderung | [heːˈʁaʊsfɔʁdəʁʊŋ] | challenge |

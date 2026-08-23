@@ -22,42 +22,44 @@
 | 9. das Benzin | i. petrol/gas |
 | 10. die Panne | j. breakdown |
 
-✅ **Solution:**
-1. c (das Auto — car)
-2. d (der Fahrer — driver)
-3. b (die Tankstelle — gas station)
-4. a (die Autobahn — highway)
-5. f (der Verkehr — traffic)
-6. g (die Straße — street)
-7. e (die Landkarte — roadmap)
-8. h (die Reise — journey/trip)
-9. i (das Benzin — petrol/gas)
-10. j (die Panne — breakdown)
+??? success "✅ Solution"
 
-**B. Fill in the blanks with the correct word:**
+    1. c (das Auto — car)
+    2. d (der Fahrer — driver)
+    3. b (die Tankstelle — gas station)
+    4. a (die Autobahn — highway)
+    5. f (der Verkehr — traffic)
+    6. g (die Straße — street)
+    7. e (die Landkarte — roadmap)
+    8. h (die Reise — journey/trip)
+    9. i (das Benzin — petrol/gas)
+    10. j (die Panne — breakdown)
 
-1. Wir fahren mit dem _________ (car) in den Urlaub.
-2. Der _________ (driver) muss vorsichtig sein.
-3. Wir müssen zur _________ (gas station), der Tank ist fast leer.
-4. Auf der _________ (highway) dürfen wir schnell fahren.
-5. Im _________ (traffic) gibt es oft einen Stau.
-6. Die _________ (street) ist sehr eng.
-7. Wir haben eine _________ (map) dabei, damit wir uns nicht verfahren.
-8. Die _________ (journey) nach Berlin dauert 6 Stunden.
-9. Das _________ (petrol) ist sehr teuer geworden.
-10. Leider hatten wir eine _________ (breakdown) auf der Autobahn.
+    **B. Fill in the blanks with the correct word:**
 
-✅ **Solution:**
-1. Wir fahren mit dem **Auto** in den Urlaub.
-2. Der **Fahrer** muss vorsichtig sein.
-3. Wir müssen zur **Tankstelle**, der Tank ist fast leer.
-4. Auf der **Autobahn** dürfen wir schnell fahren.
-5. Im **Verkehr** gibt es oft einen Stau.
-6. Die **Straße** ist sehr eng.
-7. Wir haben eine **Landkarte** dabei, damit wir uns nicht verfahren.
-8. Die **Reise** nach Berlin dauert 6 Stunden.
-9. Das **Benzin** ist sehr teuer geworden.
-10. Leider hatten wir eine **Panne** auf der Autobahn.
+    1. Wir fahren mit dem _________ (car) in den Urlaub.
+    2. Der _________ (driver) muss vorsichtig sein.
+    3. Wir müssen zur _________ (gas station), der Tank ist fast leer.
+    4. Auf der _________ (highway) dürfen wir schnell fahren.
+    5. Im _________ (traffic) gibt es oft einen Stau.
+    6. Die _________ (street) ist sehr eng.
+    7. Wir haben eine _________ (map) dabei, damit wir uns nicht verfahren.
+    8. Die _________ (journey) nach Berlin dauert 6 Stunden.
+    9. Das _________ (petrol) ist sehr teuer geworden.
+    10. Leider hatten wir eine _________ (breakdown) auf der Autobahn.
+
+??? success "✅ Solution"
+
+    1. Wir fahren mit dem **Auto** in den Urlaub.
+    2. Der **Fahrer** muss vorsichtig sein.
+    3. Wir müssen zur **Tankstelle**, der Tank ist fast leer.
+    4. Auf der **Autobahn** dürfen wir schnell fahren.
+    5. Im **Verkehr** gibt es oft einen Stau.
+    6. Die **Straße** ist sehr eng.
+    7. Wir haben eine **Landkarte** dabei, damit wir uns nicht verfahren.
+    8. Die **Reise** nach Berlin dauert 6 Stunden.
+    9. Das **Benzin** ist sehr teuer geworden.
+    10. Leider hatten wir eine **Panne** auf der Autobahn.
 
 ---
 
@@ -81,40 +83,42 @@
 7. _________ (Dieser / Diese / Dieses) Verkehr ist schrecklich!
 8. _________ (Dieser / Diese / Dieses) Benzin ist zu teuer.
 
-✅ **Solution:**
-1. **Dieses** Auto ist sehr schnell. (das Auto — neuter)
-2. **Diese** Straße führt nach München. (die Straße — feminine)
-3. **Diese** Tankstelle ist geöffnet. (die Tankstelle — feminine)
-4. **Dieser** Fahrer fährt sehr vorsichtig. (der Fahrer — masculine)
-5. **Diese** Reise war wunderbar. (die Reise — feminine)
-6. **Diese** Landkarte ist alt. (die Landkarte — feminine)
-7. **Dieser** Verkehr ist schrecklich! (der Verkehr — masculine)
-8. **Dieses** Benzin ist zu teuer. (das Benzin — neuter)
+??? success "✅ Solution"
 
-**B. Fill in the blank with "dieser/diese/dieses" in the correct case (Nominative / Accusative / Dative):**
+    1. **Dieses** Auto ist sehr schnell. (das Auto — neuter)
+    2. **Diese** Straße führt nach München. (die Straße — feminine)
+    3. **Diese** Tankstelle ist geöffnet. (die Tankstelle — feminine)
+    4. **Dieser** Fahrer fährt sehr vorsichtig. (der Fahrer — masculine)
+    5. **Diese** Reise war wunderbar. (die Reise — feminine)
+    6. **Diese** Landkarte ist alt. (die Landkarte — feminine)
+    7. **Dieser** Verkehr ist schrecklich! (der Verkehr — masculine)
+    8. **Dieses** Benzin ist zu teuer. (das Benzin — neuter)
 
-1. Ich kaufe _________ (dieser) Wagen. (Accusative, masculine)
-2. Mit _________ (dieser) Auto fahren wir nach Berlin. (Dative, neuter)
-3. _________ (dieser) Reise hat mir gut gefallen. (Nominative, feminine)
-4. Wir tanken an _________ (dieser) Tankstelle. (Dative, feminine)
-5. Ich kenne _________ (dieser) Fahrer nicht. (Accusative, masculine)
-6. In _________ (dieser) Straße gibt es einen Stau. (Dative, feminine)
+    **B. Fill in the blank with "dieser/diese/dieses" in the correct case (Nominative / Accusative / Dative):**
 
-✅ **Solution:**
-1. Ich kaufe **diesen** Wagen. (Accusative masculine)
-2. Mit **diesem** Auto fahren wir nach Berlin. (Dative neuter)
-3. **Diese** Reise hat mir gut gefallen. (Nominative feminine)
-4. Wir tanken an **dieser** Tankstelle. (Dative feminine)
-5. Ich kenne **diesen** Fahrer nicht. (Accusative masculine)
-6. In **dieser** Straße gibt es einen Stau. (Dative feminine)
+    1. Ich kaufe _________ (dieser) Wagen. (Accusative, masculine)
+    2. Mit _________ (dieser) Auto fahren wir nach Berlin. (Dative, neuter)
+    3. _________ (dieser) Reise hat mir gut gefallen. (Nominative, feminine)
+    4. Wir tanken an _________ (dieser) Tankstelle. (Dative, feminine)
+    5. Ich kenne _________ (dieser) Fahrer nicht. (Accusative, masculine)
+    6. In _________ (dieser) Straße gibt es einen Stau. (Dative, feminine)
 
-**C. Write 4 sentences of your own using "dieser/diese/dieses":**
+??? success "✅ Solution"
 
-✅ **Solution (Model):**
-1. **Dieser** Urlaub war der beste Urlaub meines Lebens.
-2. Ich möchte **dieses** Hotel buchen, weil es günstig ist.
-3. **Diese** Autobahn ist sehr lang und hat viele Ausfahrten.
-4. Mit **diesem** Zug fahren wir morgen nach Hamburg.
+    1. Ich kaufe **diesen** Wagen. (Accusative masculine)
+    2. Mit **diesem** Auto fahren wir nach Berlin. (Dative neuter)
+    3. **Diese** Reise hat mir gut gefallen. (Nominative feminine)
+    4. Wir tanken an **dieser** Tankstelle. (Dative feminine)
+    5. Ich kenne **diesen** Fahrer nicht. (Accusative masculine)
+    6. In **dieser** Straße gibt es einen Stau. (Dative feminine)
+
+    **C. Write 4 sentences of your own using "dieser/diese/dieses":**
+
+    ✅ **Solution (Model):**
+    1. **Dieser** Urlaub war der beste Urlaub meines Lebens.
+    2. Ich möchte **dieses** Hotel buchen, weil es günstig ist.
+    3. **Diese** Autobahn ist sehr lang und hat viele Ausfahrten.
+    4. Mit **diesem** Zug fahren wir morgen nach Hamburg.
 
 ---
 
@@ -138,25 +142,26 @@
 4. What must we pack?
 5. What must we book?
 
-✅ **Solution:**
-1. We must **wash** the car.
-2. We must **fill the tank** at the gas station.
-3. We must buy a **map.**
-4. We must **pack the suitcases.**
-5. We must **book a hotel.**
+??? success "✅ Solution"
 
-**B. Write your own travel preparation list for a car trip (at least 6 items):**
+    1. We must **wash** the car.
+    2. We must **fill the tank** at the gas station.
+    3. We must buy a **map.**
+    4. We must **pack the suitcases.**
+    5. We must **book a hotel.**
 
-✅ **Solution (Model):**
-**Meine Reisevorbereitung:**
-1. Auto zur Werkstatt bringen und überprüfen lassen
-2. Reifen kontrollieren (Luftdruck und Profil)
-3. Genug Benzin tanken
-4. Route mit dem Navi planen
-5. Snacks und Getränke für die Fahrt kaufen
-6. Musik für die Fahrt vorbereiten
-7. Warme Kleidung einpacken
-8. Hotel oder Pension reservieren
+    **B. Write your own travel preparation list for a car trip (at least 6 items):**
+
+    ✅ **Solution (Model):**
+    **Meine Reisevorbereitung:**
+    1. Auto zur Werkstatt bringen und überprüfen lassen
+    2. Reifen kontrollieren (Luftdruck und Profil)
+    3. Genug Benzin tanken
+    4. Route mit dem Navi planen
+    5. Snacks und Getränke für die Fahrt kaufen
+    6. Musik für die Fahrt vorbereiten
+    7. Warme Kleidung einpacken
+    8. Hotel oder Pension reservieren
 
 ---
 
@@ -175,35 +180,36 @@
 **Paul:** Ja, _________ (perfect)! Ich habe schon eine _________ (map) vorbereitet.
 **Lisa:** Perfekt! Ich bringe _________ (food) und Getränke mit.
 
-✅ **Solution:**
-**Paul:** Hallo Lisa! Hast du am Wochenende **Zeit**?
-**Lisa:** Ja, ich habe frei. Was hast du **vor**?
-**Paul:** Ich möchte eine **Reise** mit dem Auto machen.
-**Lisa:** Super! **Wohin** möchtest du fahren?
-**Paul:** Wie wäre es mit dem **See** am Stadtrand?
-**Lisa:** Gute Idee! **Wie weit** ist das von hier?
-**Paul:** Ungefähr 100 **Kilometer**. Das dauert etwa 1,5 Stunden.
-**Lisa:** Das ist nicht weit. Sollen wir am **Morgen** um 9 Uhr losfahren?
-**Paul:** Ja, **perfekt**! Ich habe schon eine **Landkarte** vorbereitet.
-**Lisa:** Perfekt! Ich bringe **Essen** und Getränke mit.
+??? success "✅ Solution"
 
-**B. Write a dialogue between a family planning a car trip to a tourist destination (10-12 sentences):**
+    **Paul:** Hallo Lisa! Hast du am Wochenende **Zeit**?
+    **Lisa:** Ja, ich habe frei. Was hast du **vor**?
+    **Paul:** Ich möchte eine **Reise** mit dem Auto machen.
+    **Lisa:** Super! **Wohin** möchtest du fahren?
+    **Paul:** Wie wäre es mit dem **See** am Stadtrand?
+    **Lisa:** Gute Idee! **Wie weit** ist das von hier?
+    **Paul:** Ungefähr 100 **Kilometer**. Das dauert etwa 1,5 Stunden.
+    **Lisa:** Das ist nicht weit. Sollen wir am **Morgen** um 9 Uhr losfahren?
+    **Paul:** Ja, **perfekt**! Ich habe schon eine **Landkarte** vorbereitet.
+    **Lisa:** Perfekt! Ich bringe **Essen** und Getränke mit.
 
-✅ **Solution (Model):**
-**Vater:** So, Kinder, wir planen unsere Reise nach Österreich.
-**Mutter:** Wann wollen wir losfahren?
-**Vater:** Am besten am Samstagmorgen um 6 Uhr.
-**Tochter:** Müssen wir so früh los?
-**Vater:** Ja, damit wir keinen Stau auf der Autobahn haben.
-**Sohn:** Wie lange fahren wir?
-**Vater:** Ungefähr 5 Stunden, mit Pausen etwa 6.
-**Mutter:** Ich habe schon Snacks und Getränke eingekauft.
-**Tochter:** Super! Kann ich Musik mitbringen?
-**Vater:** Ja, jeder darf seine Lieblingsmusik aussuchen.
-**Sohn:** Und wann kommen wir an?
-**Vater:** Wenn alles gut läuft, ungefähr um 12 Uhr.
-**Mutter:** Dann haben wir noch den ganzen Nachmittag Zeit!
-**Vater:** Genau. Jetzt müssen wir nur noch das Auto volltanken.
+    **B. Write a dialogue between a family planning a car trip to a tourist destination (10-12 sentences):**
+
+    ✅ **Solution (Model):**
+    **Vater:** So, Kinder, wir planen unsere Reise nach Österreich.
+    **Mutter:** Wann wollen wir losfahren?
+    **Vater:** Am besten am Samstagmorgen um 6 Uhr.
+    **Tochter:** Müssen wir so früh los?
+    **Vater:** Ja, damit wir keinen Stau auf der Autobahn haben.
+    **Sohn:** Wie lange fahren wir?
+    **Vater:** Ungefähr 5 Stunden, mit Pausen etwa 6.
+    **Mutter:** Ich habe schon Snacks und Getränke eingekauft.
+    **Tochter:** Super! Kann ich Musik mitbringen?
+    **Vater:** Ja, jeder darf seine Lieblingsmusik aussuchen.
+    **Sohn:** Und wann kommen wir an?
+    **Vater:** Wenn alles gut läuft, ungefähr um 12 Uhr.
+    **Mutter:** Dann haben wir noch den ganzen Nachmittag Zeit!
+    **Vater:** Genau. Jetzt müssen wir nur noch das Auto volltanken.
 
 ---
 
@@ -257,15 +263,15 @@ Meine Traumreise mit dem Auto geht durch Europa. Ich möchte mit meinen Freunden
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Correct Answer |
-|----------|----------------|
-| 1 | c) **Dieses** Auto ist sehr schnell. (das Auto — neuter, Nominativ) |
-| 2 | b) **Diese** Straße führt nach München. (die Straße — feminine, Nominativ) |
-| 3 | b) Ich kaufe **diesen** Wagen. (der Wagen — masculine, Akkusativ) |
-| 4 | d) Mit **diesem** Auto fahren wir nach Berlin. (das Auto — neuter, Dativ) |
-| 5 | b) Wir tanken an **dieser** Tankstelle. (die Tankstelle — feminine, Dativ) |
+    | Sentence | Correct Answer |
+    |----------|----------------|
+    | 1 | c) **Dieses** Auto ist sehr schnell. (das Auto — neuter, Nominativ) |
+    | 2 | b) **Diese** Straße führt nach München. (die Straße — feminine, Nominativ) |
+    | 3 | b) Ich kaufe **diesen** Wagen. (der Wagen — masculine, Akkusativ) |
+    | 4 | d) Mit **diesem** Auto fahren wir nach Berlin. (das Auto — neuter, Dativ) |
+    | 5 | b) Wir tanken an **dieser** Tankstelle. (die Tankstelle — feminine, Dativ) |
 
 ---
 
@@ -285,15 +291,15 @@ Meine Traumreise mit dem Auto geht durch Europa. Ich möchte mit meinen Freunden
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Answer |
-|----------|--------|
-| 1 | der Fahrer (driver) |
-| 2 | die Tankstelle (gas station) |
-| 3 | die Autobahn (highway) |
-| 4 | das Benzin (petrol) |
-| 5 | die Panne (breakdown) |
+    | Sentence | Answer |
+    |----------|--------|
+    | 1 | der Fahrer (driver) |
+    | 2 | die Tankstelle (gas station) |
+    | 3 | die Autobahn (highway) |
+    | 4 | das Benzin (petrol) |
+    | 5 | die Panne (breakdown) |
 
 ---
 
@@ -313,15 +319,15 @@ Meine Traumreise mit dem Auto geht durch Europa. Ich möchte mit meinen Freunden
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Word | Meaning |
-|------|---------|
-| 1 | c (traffic) |
-| 2 | d (road map) |
-| 3 | a (journey / trip) |
-| 4 | b (gas station) |
-| 5 | e (traffic jam) |
+    | Word | Meaning |
+    |------|---------|
+    | 1 | c (traffic) |
+    | 2 | d (road map) |
+    | 3 | a (journey / trip) |
+    | 4 | b (gas station) |
+    | 5 | e (traffic jam) |
 
 ---
 

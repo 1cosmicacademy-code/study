@@ -22,38 +22,40 @@
 | 9. das Ziel | ط. الهدف |
 | 10. der Erfolg | ي. النجاح |
 
-✅ **الحل:**
-1. ج (die Aufgabe — المهمة)
-2. أ (das Projekt — المشروع)
-3. ب (die Frist — الموعد النهائي)
-4. ه (die Besprechung — الاجتماع)
-5. د (die Teamarbeit — العمل الجماعي)
-6. ز (der Kollege — الزميل)
-7. و (die Erfahrung — الخبرة)
-8. ح (die Entscheidung — القرار)
-9. ط (das Ziel — الهدف)
-10. ي (der Erfolg — النجاح)
+??? success "✅ الحل"
 
-**ب. املأ الفراغ بالكلمة المناسبة:**
+    1. ج (die Aufgabe — المهمة)
+    2. أ (das Projekt — المشروع)
+    3. ب (die Frist — الموعد النهائي)
+    4. ه (die Besprechung — الاجتماع)
+    5. د (die Teamarbeit — العمل الجماعي)
+    6. ز (der Kollege — الزميل)
+    7. و (die Erfahrung — الخبرة)
+    8. ح (die Entscheidung — القرار)
+    9. ط (das Ziel — الهدف)
+    10. ي (der Erfolg — النجاح)
 
-1. Ich habe eine wichtige _________ (مهمة) für morgen.
-2. Wir arbeiten an einem großen _________ (مشروع).
-3. Die _________ (الموعد النهائي) ist am Freitag.
-4. Morgen habe ich eine _________ (اجتماع) mit meinem Chef.
-5. _________ (العمل الجماعي) ist sehr wichtig im Beruf.
-6. Mein _________ (زميل) hilft mir bei der Arbeit.
-7. Ich habe viel _________ (خبرة) in diesem Bereich.
-8. Das _________ (الهدف) ist, das Projekt pünktlich zu beenden.
+    **ب. املأ الفراغ بالكلمة المناسبة:**
 
-✅ **الحل:**
-1. Ich habe eine wichtige **Aufgabe** für morgen.
-2. Wir arbeiten an einem großen **Projekt**.
-3. Die **Frist** ist am Freitag.
-4. Morgen habe ich eine **Besprechung** mit meinem Chef.
-5. **Teamarbeit** ist sehr wichtig im Beruf.
-6. Mein **Kollege** hilft mir bei der Arbeit.
-7. Ich habe viel **Erfahrung** in diesem Bereich.
-8. Das **Ziel** ist, das Projekt pünktlich zu beenden.
+    1. Ich habe eine wichtige _________ (مهمة) für morgen.
+    2. Wir arbeiten an einem großen _________ (مشروع).
+    3. Die _________ (الموعد النهائي) ist am Freitag.
+    4. Morgen habe ich eine _________ (اجتماع) mit meinem Chef.
+    5. _________ (العمل الجماعي) ist sehr wichtig im Beruf.
+    6. Mein _________ (زميل) hilft mir bei der Arbeit.
+    7. Ich habe viel _________ (خبرة) in diesem Bereich.
+    8. Das _________ (الهدف) ist, das Projekt pünktlich zu beenden.
+
+??? success "✅ الحل"
+
+    1. Ich habe eine wichtige **Aufgabe** für morgen.
+    2. Wir arbeiten an einem großen **Projekt**.
+    3. Die **Frist** ist am Freitag.
+    4. Morgen habe ich eine **Besprechung** mit meinem Chef.
+    5. **Teamarbeit** ist sehr wichtig im Beruf.
+    6. Mein **Kollege** hilft mir bei der Arbeit.
+    7. Ich habe viel **Erfahrung** in diesem Bereich.
+    8. Das **Ziel** ist, das Projekt pünktlich zu beenden.
 
 ---
 
@@ -77,38 +79,40 @@
 7. schön → das _________
 8. praktisch → das _________
 
-✅ **الحل:**
-1. interessant → das **Interessante**
-2. schwer → das **Schwere**
-3. einfach → das **Einfache**
-4. richtig → das **Richtige**
-5. falsch → das **Falsche**
-6. möglich → das **Mögliche**
-7. schön → das **Schöne**
-8. praktisch → das **Praktische**
+??? success "✅ الحل"
 
-**ب. املأ الفراغ بالصفة كاسم (das + صفة):**
+    1. interessant → das **Interessante**
+    2. schwer → das **Schwere**
+    3. einfach → das **Einfache**
+    4. richtig → das **Richtige**
+    5. falsch → das **Falsche**
+    6. möglich → das **Mögliche**
+    7. schön → das **Schöne**
+    8. praktisch → das **Praktische**
 
-1. _________ (الجيد) an der Arbeit ist die Teamarbeit.
-2. _________ (الصعب) ist, die Frist einzuhalten.
-3. _________ (الجديد) am Projekt ist die Technologie.
-4. _________ (المهم) ist, pünktlich zu sein.
-5. _________ (السيء) ist, dass wir wenig Zeit haben.
+    **ب. املأ الفراغ بالصفة كاسم (das + صفة):**
 
-✅ **الحل:**
-1. **Das Gute** an der Arbeit ist die Teamarbeit.
-2. **Das Schwere** ist, die Frist einzuhalten.
-3. **Das Neue** am Projekt ist die Technologie.
-4. **Das Wichtige** ist, pünktlich zu sein.
-5. **Das Schlechte** ist, dass wir wenig Zeit haben.
+    1. _________ (الجيد) an der Arbeit ist die Teamarbeit.
+    2. _________ (الصعب) ist, die Frist einzuhalten.
+    3. _________ (الجديد) am Projekt ist die Technologie.
+    4. _________ (المهم) ist, pünktlich zu sein.
+    5. _________ (السيء) ist, dass wir wenig Zeit haben.
 
-**ج. اكتب 4 جمل من عندك تستخدم فيها الصفات كأسماء:**
+??? success "✅ الحل"
 
-✅ **الحل (نموذج):**
-1. **Das Beste** an meinem Job ist die flexible Arbeitszeit.
-2. **Das Schwierigste** ist, morgens früh aufzustehen.
-3. **Das Gute** an der Teamarbeit ist, dass man sich austauschen kann.
-4. **Das Wichtigste** im Beruf ist die Erfahrung.
+    1. **Das Gute** an der Arbeit ist die Teamarbeit.
+    2. **Das Schwere** ist, die Frist einzuhalten.
+    3. **Das Neue** am Projekt ist die Technologie.
+    4. **Das Wichtige** ist, pünktlich zu sein.
+    5. **Das Schlechte** ist, dass wir wenig Zeit haben.
+
+    **ج. اكتب 4 جمل من عندك تستخدم فيها الصفات كأسماء:**
+
+    ✅ **الحل (نموذج):**
+    1. **Das Beste** an meinem Job ist die flexible Arbeitszeit.
+    2. **Das Schwierigste** ist, morgens früh aufzustehen.
+    3. **Das Gute** an der Teamarbeit ist, dass man sich austauschen kann.
+    4. **Das Wichtigste** im Beruf ist die Erfahrung.
 
 ---
 
@@ -125,24 +129,26 @@
 7. arbeitet / sie / selbstständig / zu Hause
 8. Entscheidung / diese / ist / richtig
 
-✅ **الحل:**
-1. **Ich muss die Aufgabe heute machen.**
-2. **Das Projekt ist sehr interessant.**
-3. **Mein Kollege hilft mir immer.**
-4. **Die Besprechung beginnt um 10 Uhr.**
-5. **Die Frist ist am Montag.**
-6. **Wir haben einen wichtigen Termin.**
-7. **Sie arbeitet selbstständig zu Hause.**
-8. **Diese Entscheidung ist richtig.**
+??? success "✅ الحل"
 
-**ب. اكتب جملة كاملة لكل كلمة من الكلمات التالية: die Erfahrung, der Erfolg, die Aufgabe, das Ziel, die Entscheidung**
+    1. **Ich muss die Aufgabe heute machen.**
+    2. **Das Projekt ist sehr interessant.**
+    3. **Mein Kollege hilft mir immer.**
+    4. **Die Besprechung beginnt um 10 Uhr.**
+    5. **Die Frist ist am Montag.**
+    6. **Wir haben einen wichtigen Termin.**
+    7. **Sie arbeitet selbstständig zu Hause.**
+    8. **Diese Entscheidung ist richtig.**
 
-✅ **الحل:**
-1. **die Erfahrung:** Ich habe viel Erfahrung in der Projektarbeit.
-2. **der Erfolg:** Der Erfolg des Projekts hängt von der Teamarbeit ab.
-3. **die Aufgabe:** Meine Aufgabe ist es, den Bericht zu schreiben.
-4. **das Ziel:** Unser Ziel ist es, das Projekt pünktlich zu beenden.
-5. **die Entscheidung:** Die Entscheidung war nicht leicht, aber richtig.
+    **ب. اكتب جملة كاملة لكل كلمة من الكلمات التالية: die Erfahrung, der Erfolg, die Aufgabe, das Ziel, die Entscheidung**
+
+??? success "✅ الحل"
+
+    1. **die Erfahrung:** Ich habe viel Erfahrung in der Projektarbeit.
+    2. **der Erfolg:** Der Erfolg des Projekts hängt von der Teamarbeit ab.
+    3. **die Aufgabe:** Meine Aufgabe ist es, den Bericht zu schreiben.
+    4. **das Ziel:** Unser Ziel ist es, das Projekt pünktlich zu beenden.
+    5. **die Entscheidung:** Die Entscheidung war nicht leicht, aber richtig.
 
 ---
 
@@ -159,29 +165,30 @@
 **Anna:** Gute Idee! Dann können wir uns _________ (تقسيم) die Aufgaben.
 **Paul:** Ja, das macht die Arbeit _________ (أسهل).
 
-✅ **الحل:**
-**Anna:** Hallo Paul! Hast du heute schon **angefangen** mit dem Projekt?
-**Paul:** Hallo Anna! Nein, noch nicht. Ich habe noch **Zeit** bis Freitag.
-**Anna:** Aber die **Frist** ist schon nächste Woche!
-**Paul:** Ja, ich weiß. Aber ich arbeite am besten unter **Druck**.
-**Anna:** Ich arbeite lieber **früh**. So habe ich weniger Stress.
-**Paul:** Vielleicht hast du recht. Sollen wir **zusammen** arbeiten?
-**Anna:** Gute Idee! Dann können wir uns **die Aufgaben teilen**.
-**Paul:** Ja, das macht die Arbeit **leichter**.
+??? success "✅ الحل"
 
-**ب. اكتب حواراً بين مدير وموظف يناقشان مشروعاً جديداً (8-10 جمل):**
+    **Anna:** Hallo Paul! Hast du heute schon **angefangen** mit dem Projekt?
+    **Paul:** Hallo Anna! Nein, noch nicht. Ich habe noch **Zeit** bis Freitag.
+    **Anna:** Aber die **Frist** ist schon nächste Woche!
+    **Paul:** Ja, ich weiß. Aber ich arbeite am besten unter **Druck**.
+    **Anna:** Ich arbeite lieber **früh**. So habe ich weniger Stress.
+    **Paul:** Vielleicht hast du recht. Sollen wir **zusammen** arbeiten?
+    **Anna:** Gute Idee! Dann können wir uns **die Aufgaben teilen**.
+    **Paul:** Ja, das macht die Arbeit **leichter**.
 
-✅ **الحل (نموذج):**
-**Chef:** Guten Morgen, Lisa! Hast du einen Moment?
-**Lisa:** Guten Morgen, Herr Schmidt! Ja, natürlich.
-**Chef:** Wir haben ein neues Projekt. Es geht um die neue Website.
-**Lisa:** Das klingt interessant! Was ist meine Aufgabe?
-**Chef:** Du sollst den Text für die Website schreiben.
-**Lisa:** Okay, das kann ich machen. Wann ist die Frist?
-**Chef:** Die Frist ist in drei Wochen. Ist das okay?
-**Lisa:** Ja, das ist genug Zeit. Ich arbeite gern selbstständig.
-**Chef:** Gut. Wenn du Fragen hast, frag einfach.
-**Lisa:** Vielen Dank! Ich werde mein Bestes geben.
+    **ب. اكتب حواراً بين مدير وموظف يناقشان مشروعاً جديداً (8-10 جمل):**
+
+    ✅ **الحل (نموذج):**
+    **Chef:** Guten Morgen, Lisa! Hast du einen Moment?
+    **Lisa:** Guten Morgen, Herr Schmidt! Ja, natürlich.
+    **Chef:** Wir haben ein neues Projekt. Es geht um die neue Website.
+    **Lisa:** Das klingt interessant! Was ist meine Aufgabe?
+    **Chef:** Du sollst den Text für die Website schreiben.
+    **Lisa:** Okay, das kann ich machen. Wann ist die Frist?
+    **Chef:** Die Frist ist in drei Wochen. Ist das okay?
+    **Lisa:** Ja, das ist genug Zeit. Ich arbeite gern selbstständig.
+    **Chef:** Gut. Wenn du Fragen hast, frag einfach.
+    **Lisa:** Vielen Dank! Ich werde mein Bestes geben.
 
 ---
 
@@ -232,15 +239,15 @@ Die selbstständige Arbeit hat Vorteile und Nachteile. Der größte Vorteil ist 
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة الصحيحة |
-|--------|----------------|
-| 1 | b) Die **Frist** für das Projekt ist am Freitag. |
-| 2 | a) **Das Beste** an meinem Job ist die flexible Arbeitszeit. |
-| 3 | c) Wir sprechen über das Projekt in der **Besprechung**. |
-| 4 | d) Er hat viel **Erfahrung** in diesem Bereich. |
-| 5 | a) **Die Teamarbeit** ist sehr wichtig im Beruf. |
+    | الجملة | الإجابة الصحيحة |
+    |--------|----------------|
+    | 1 | b) Die **Frist** für das Projekt ist am Freitag. |
+    | 2 | a) **Das Beste** an meinem Job ist die flexible Arbeitszeit. |
+    | 3 | c) Wir sprechen über das Projekt in der **Besprechung**. |
+    | 4 | d) Er hat viel **Erfahrung** in diesem Bereich. |
+    | 5 | a) **Die Teamarbeit** ist sehr wichtig im Beruf. |
 
 ---
 
@@ -260,15 +267,15 @@ Die selbstständige Arbeit hat Vorteile und Nachteile. Der größte Vorteil ist 
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة |
-|--------|---------|
-| 1 | die Aufgabe |
-| 2 | das Projekt |
-| 3 | die Frist |
-| 4 | die Besprechung |
-| 5 | der Erfolg |
+    | الجملة | الإجابة |
+    |--------|---------|
+    | 1 | die Aufgabe |
+    | 2 | das Projekt |
+    | 3 | die Frist |
+    | 4 | die Besprechung |
+    | 5 | der Erfolg |
 
 ---
 
@@ -288,15 +295,15 @@ Die selbstständige Arbeit hat Vorteile und Nachteile. Der größte Vorteil ist 
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الكلمة | المعنى |
-|--------|--------|
-| 1 | c (القرار) |
-| 2 | d (الهدف) |
-| 3 | a (النجاح) |
-| 4 | e (العمل الجماعي) |
-| 5 | b (الاجتماع) |
+    | الكلمة | المعنى |
+    |--------|--------|
+    | 1 | c (القرار) |
+    | 2 | d (الهدف) |
+    | 3 | a (النجاح) |
+    | 4 | e (العمل الجماعي) |
+    | 5 | b (الاجتماع) |
 
 ---
 

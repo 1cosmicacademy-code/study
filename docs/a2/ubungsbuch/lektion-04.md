@@ -21,18 +21,18 @@
 7. Im \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ sehen wir fern.
 8. Im \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ spielen die Kinder.
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة |
-|--------|---------|
-| 1 | die Küche |
-| 2 | Schlafzimmer |
-| 3 | Miete |
-| 4 | Nachbar |
-| 5 | Balkon |
-| 6 | Wohnung |
-| 7 | Wohnzimmer |
-| 8 | Garten |
+    | الجملة | الإجابة |
+    |--------|---------|
+    | 1 | die Küche |
+    | 2 | Schlafzimmer |
+    | 3 | Miete |
+    | 4 | Nachbar |
+    | 5 | Balkon |
+    | 6 | Wohnung |
+    | 7 | Wohnzimmer |
+    | 8 | Garten |
 
 ---
 
@@ -55,17 +55,17 @@
 5. Man wohnt im Zentrum. Es ist teurer.
    → \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة الموصولة |
-|-----------------|
-| 1. **Wenn** ich Zeit habe, gehe ich spazieren. |
-| 2. **Wenn** meine Nachbarin laut ist, kann ich nicht schlafen. |
-| 3. **Wenn** es regnet, bleiben wir zu Hause. |
-| 4. **Wenn** ich Urlaub habe, reise ich gern. |
-| 5. **Wenn** man im Zentrum wohnt, ist es teurer. |
+    | الجملة الموصولة |
+    |-----------------|
+    | 1. **Wenn** ich Zeit habe, gehe ich spazieren. |
+    | 2. **Wenn** meine Nachbarin laut ist, kann ich nicht schlafen. |
+    | 3. **Wenn** es regnet, bleiben wir zu Hause. |
+    | 4. **Wenn** ich Urlaub habe, reise ich gern. |
+    | 5. **Wenn** man im Zentrum wohnt, ist es teurer. |
 
-**ملاحظة:** في جملة **wenn**، الفعل يذهب إلى نهاية الجملة الأولى (جملة الشرط).
+    **ملاحظة:** في جملة **wenn**، الفعل يذهب إلى نهاية الجملة الأولى (جملة الشرط).
 
 ---
 
@@ -81,17 +81,17 @@
 6. Die Garage ist \_\_\_\_\_\_\_\_\_\_\_ dem Haus. (خلف)
 7. Das Sofa steht \_\_\_\_\_\_\_\_\_\_\_ dem Tisch und dem Schrank. (بين)
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | حرف الجر |
-|--------|----------|
-| 1 | auf (Die Lampe steht **auf** dem Tisch.) |
-| 2 | in (Das Buch liegt **im** Regal. = in + dem) |
-| 3 | unter (Der Hund schläft **unter** dem Bett.) |
-| 4 | vor (Der Schreibtisch ist **vor** dem Fenster.) |
-| 5 | neben (Das Badezimmer ist **neben** dem Schlafzimmer.) |
-| 6 | hinter (Die Garage ist **hinter** dem Haus.) |
-| 7 | zwischen (zwischen dem Tisch und dem Schrank) |
+    | الجملة | حرف الجر |
+    |--------|----------|
+    | 1 | auf (Die Lampe steht **auf** dem Tisch.) |
+    | 2 | in (Das Buch liegt **im** Regal. = in + dem) |
+    | 3 | unter (Der Hund schläft **unter** dem Bett.) |
+    | 4 | vor (Der Schreibtisch ist **vor** dem Fenster.) |
+    | 5 | neben (Das Badezimmer ist **neben** dem Schlafzimmer.) |
+    | 6 | hinter (Die Garage ist **hinter** dem Haus.) |
+    | 7 | zwischen (zwischen dem Tisch und dem Schrank) |
 
 ---
 
@@ -119,27 +119,27 @@
 
 **Frau Klein:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-**Anna:** Guten Tag, ich bin Anna. Ich wohne seit heute in der Wohnung nebenan.
+    **Anna:** Guten Tag, ich bin Anna. Ich wohne seit heute in der Wohnung nebenan.
 
-**Frau Klein:** Oh, herzlich willkommen! Ich heiße Klein und wohne hier schon seit zehn Jahren.
+    **Frau Klein:** Oh, herzlich willkommen! Ich heiße Klein und wohne hier schon seit zehn Jahren.
 
-**Anna:** Ja, ich bin gerade eingezogen. Es ist noch etwas chaotisch.
+    **Anna:** Ja, ich bin gerade eingezogen. Es ist noch etwas chaotisch.
 
-**Frau Klein:** Kein Problem. Wenn Sie Hilfe beim Tragen brauchen, sagen Sie Bescheid.
+    **Frau Klein:** Kein Problem. Wenn Sie Hilfe beim Tragen brauchen, sagen Sie Bescheid.
 
-**Anna:** Das ist sehr nett! Wenn ich Hilfe brauche, melde ich mich.
+    **Anna:** Das ist sehr nett! Wenn ich Hilfe brauche, melde ich mich.
 
-**Frau Klein:** Hier in dem Haus sind alle sehr freundlich. Wir helfen uns gegenseitig.
+    **Frau Klein:** Hier in dem Haus sind alle sehr freundlich. Wir helfen uns gegenseitig.
 
-**Anna:** Ab 22 Uhr ist Ruhe, oder? Das ist gut zu wissen.
+    **Anna:** Ab 22 Uhr ist Ruhe, oder? Das ist gut zu wissen.
 
-**Frau Klein:** Ja, genau. Aber wenn Sie mal eine Party feiern möchten, sagen Sie vorher Bescheid.
+    **Frau Klein:** Ja, genau. Aber wenn Sie mal eine Party feiern möchten, sagen Sie vorher Bescheid.
 
-**Anna:** Danke für die Informationen! Bis bald!
+    **Anna:** Danke für die Informationen! Bis bald!
 
-**Frau Klein:** Bis bald, Frau Anna! Und willkommen im Haus!
+    **Frau Klein:** Bis bald, Frau Anna! Und willkommen im Haus!
 
 ---
 
@@ -177,15 +177,15 @@
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة الصحيحة |
-|--------|----------------|
-| 1 | b) Die Lampe steht **auf** dem Tisch. |
-| 2 | a) Der Hund schläft **unter** dem Bett. |
-| 3 | c) Das Sofa steht **zwischen** dem Tisch und dem Schrank. |
-| 4 | d) Die Garage ist **hinter** dem Haus. |
-| 5 | b) Der Schreibtisch ist **vor** dem Fenster. |
+    | الجملة | الإجابة الصحيحة |
+    |--------|----------------|
+    | 1 | b) Die Lampe steht **auf** dem Tisch. |
+    | 2 | a) Der Hund schläft **unter** dem Bett. |
+    | 3 | c) Das Sofa steht **zwischen** dem Tisch und dem Schrank. |
+    | 4 | d) Die Garage ist **hinter** dem Haus. |
+    | 5 | b) Der Schreibtisch ist **vor** dem Fenster. |
 
 ---
 
@@ -205,15 +205,15 @@
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الجملة | الإجابة |
-|--------|---------|
-| 1 | die Küche |
-| 2 | die Miete |
-| 3 | der Nachbar |
-| 4 | der Balkon |
-| 5 | die Wohnung |
+    | الجملة | الإجابة |
+    |--------|---------|
+    | 1 | die Küche |
+    | 2 | die Miete |
+    | 3 | der Nachbar |
+    | 4 | der Balkon |
+    | 5 | die Wohnung |
 
 ---
 
@@ -233,15 +233,15 @@
 
 </div>
 
-✅ **الحل:**
+??? success "✅ الحل"
 
-| الكلمة | المعنى |
-|--------|--------|
-| 1 | b (المطبخ) |
-| 2 | a (غرفة النوم) |
-| 3 | d (الشرفة) |
-| 4 | e (غرفة الجلوس) |
-| 5 | c (الحديقة) |
+    | الكلمة | المعنى |
+    |--------|--------|
+    | 1 | b (المطبخ) |
+    | 2 | a (غرفة النوم) |
+    | 3 | d (الشرفة) |
+    | 4 | e (غرفة الجلوس) |
+    | 5 | c (الحديقة) |
 
 ---
 

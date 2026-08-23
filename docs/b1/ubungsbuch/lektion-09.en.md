@@ -22,12 +22,13 @@
 
 </div>
 
-✅ **Answer:**
-1. A — **Voluntary work** — "das Ehrenamt" is voluntary work in Germany
-2. B — **die Tafel** — the food bank is the organization that distributes food
-3. A — **Neighbor-to-neighbor help** — "die Nachbarschaftshilfe" means helping neighbors
-4. B — **Helps others without pay** — a volunteer helps without material compensation
-5. B — **Donation** — "die Spende" is money or items donated
+??? success "✅ Answer"
+
+    1. A — **Voluntary work** — "das Ehrenamt" is voluntary work in Germany
+    2. B — **die Tafel** — the food bank is the organization that distributes food
+    3. A — **Neighbor-to-neighbor help** — "die Nachbarschaftshilfe" means helping neighbors
+    4. B — **Helps others without pay** — a volunteer helps without material compensation
+    5. B — **Donation** — "die Spende" is money or items donated
 
 ---
 
@@ -47,12 +48,13 @@
 
 </div>
 
-✅ **Answer:**
-1. **zu engagieren** — I'd like to volunteer (Engagement + zu)
-2. **zu helfen** — he plans to help at a food bank (helfen + zu)
-3. **kennenzulernen** — she's trying to meet new people (kennenlernen — separable verb)
-4. **zu organisieren** — we decided to organize a project (organisieren + zu)
-5. **anzufangen** — he wants to start tomorrow (anfangen — separable: an + zu + fangen)
+??? success "✅ Answer"
+
+    1. **zu engagieren** — I'd like to volunteer (Engagement + zu)
+    2. **zu helfen** — he plans to help at a food bank (helfen + zu)
+    3. **kennenzulernen** — she's trying to meet new people (kennenlernen — separable verb)
+    4. **zu organisieren** — we decided to organize a project (organisieren + zu)
+    5. **anzufangen** — he wants to start tomorrow (anfangen — separable: an + zu + fangen)
 
 ---
 
@@ -69,11 +71,12 @@
 
 </div>
 
-✅ **Answer:**
-1. **b** — Distributing food = die Tafel
-2. **d** — Caring for the elderly = das Pflegeheim
-3. **c** — Community assistance = das Sozialprojekt
-4. **a** — Sports and cultural activities = der Verein
+??? success "✅ Answer"
+
+    1. **b** — Distributing food = die Tafel
+    2. **d** — Caring for the elderly = das Pflegeheim
+    3. **c** — Community assistance = das Sozialprojekt
+    4. **a** — Sports and cultural activities = der Verein
 
 ---
 
@@ -91,14 +94,15 @@
 **Tom:** Es ist toll! Die Gäste sind immer sehr _______. Man merkt, wie wichtig _______ in der _______ ist.
 **Anna:** Das klingt super! Vielleicht möchte ich auch _______.
 
-✅ **Answer:**
-1. **freiwillig** — I work voluntarily at a food bank
-2. **Ehrenamt** — That's voluntary work!
-3. **Erfahrung** — I've gathered a lot of experience
-4. **dankbar** — the guests are always grateful
-5. **Hilfe** — you see how important help is
-6. **Gemeinschaft** — in the community
-7. **mich engagieren** — maybe I'd like to volunteer too
+??? success "✅ Answer"
+
+    1. **freiwillig** — I work voluntarily at a food bank
+    2. **Ehrenamt** — That's voluntary work!
+    3. **Erfahrung** — I've gathered a lot of experience
+    4. **dankbar** — the guests are always grateful
+    5. **Hilfe** — you see how important help is
+    6. **Gemeinschaft** — in the community
+    7. **mich engagieren** — maybe I'd like to volunteer too
 
 ---
 

@@ -22,38 +22,40 @@
 | 9. die Nachrichtensprecherin | i. news presenter (female) |
 | 10. der Zuschauer | j. viewer |
 
-✅ **Solution:**
-1. c (die Nachrichten — news)
-2. a (das Fernsehen — television)
-3. d (die Zeitung — newspaper)
-4. e (das Internet — internet)
-5. b (die Sendung — broadcast/program)
-6. g (der Radiosender — radio station)
-7. f (der Bericht — report)
-8. h (die Zeitschrift — magazine)
-9. i (die Nachrichtensprecherin — news presenter)
-10. j (der Zuschauer — viewer)
+??? success "✅ Solution"
 
-**B. Fill in the blanks with the correct word:**
+    1. c (die Nachrichten — news)
+    2. a (das Fernsehen — television)
+    3. d (die Zeitung — newspaper)
+    4. e (das Internet — internet)
+    5. b (die Sendung — broadcast/program)
+    6. g (der Radiosender — radio station)
+    7. f (der Bericht — report)
+    8. h (die Zeitschrift — magazine)
+    9. i (die Nachrichtensprecherin — news presenter)
+    10. j (der Zuschauer — viewer)
 
-1. Ich sehe gern _________ (news) im Fernsehen.
-2. Meine Schwester liest eine _________ (magazine).
-3. Der _________ (report) ist sehr interessant.
-4. Im _________ (internet) finde ich viele Informationen.
-5. Die _________ (news presenter) spricht klar und langsam.
-6. Meine Eltern lesen jeden Tag die _________ (newspaper).
-7. Die _________ (program) beginnt um 20 Uhr.
-8. Viele _________ (viewers) sehen die Show.
+    **B. Fill in the blanks with the correct word:**
 
-✅ **Solution:**
-1. Ich sehe gern **die Nachrichten** im Fernsehen.
-2. Meine Schwester liest eine **Zeitschrift**.
-3. Der **Bericht** ist sehr interessant.
-4. Im **Internet** finde ich viele Informationen.
-5. Die **Nachrichtensprecherin** spricht klar und langsam.
-6. Meine Eltern lesen jeden Tag die **Zeitung**.
-7. Die **Sendung** beginnt um 20 Uhr.
-8. Viele **Zuschauer** sehen die Show.
+    1. Ich sehe gern _________ (news) im Fernsehen.
+    2. Meine Schwester liest eine _________ (magazine).
+    3. Der _________ (report) ist sehr interessant.
+    4. Im _________ (internet) finde ich viele Informationen.
+    5. Die _________ (news presenter) spricht klar und langsam.
+    6. Meine Eltern lesen jeden Tag die _________ (newspaper).
+    7. Die _________ (program) beginnt um 20 Uhr.
+    8. Viele _________ (viewers) sehen die Show.
+
+??? success "✅ Solution"
+
+    1. Ich sehe gern **die Nachrichten** im Fernsehen.
+    2. Meine Schwester liest eine **Zeitschrift**.
+    3. Der **Bericht** ist sehr interessant.
+    4. Im **Internet** finde ich viele Informationen.
+    5. Die **Nachrichtensprecherin** spricht klar und langsam.
+    6. Meine Eltern lesen jeden Tag die **Zeitung**.
+    7. Die **Sendung** beginnt um 20 Uhr.
+    8. Viele **Zuschauer** sehen die Show.
 
 ---
 
@@ -72,28 +74,30 @@
 5. Ich finde. + Das Buch ist langweilig.
 6. Sie hofft. + Der Zug kommt pünktlich.
 
-✅ **Solution:**
-1. Ich denke, **dass der Film spannend ist.**
-2. Sie sagt, **dass das Wetter morgen besser wird.**
-3. Wir glauben, **dass die Prüfung nicht schwer ist.**
-4. Er meint, **dass die Nachrichten heute interessant sind.**
-5. Ich finde, **dass das Buch langweilig ist.**
-6. Sie hofft, **dass der Zug pünktlich kommt.**
+??? success "✅ Solution"
 
-**B. Correct the following sentences (the verb is in the wrong position):**
+    1. Ich denke, **dass der Film spannend ist.**
+    2. Sie sagt, **dass das Wetter morgen besser wird.**
+    3. Wir glauben, **dass die Prüfung nicht schwer ist.**
+    4. Er meint, **dass die Nachrichten heute interessant sind.**
+    5. Ich finde, **dass das Buch langweilig ist.**
+    6. Sie hofft, **dass der Zug pünktlich kommt.**
 
-1. Er sagt, dass der Film ist langweilig.
-2. Ich glaube, dass sie kommt morgen.
-3. Wir denken, dass das Wetter wird gut.
-4. Sie meint, dass die Sendung ist interessant.
-5. Ich hoffe, dass du hast Zeit.
+    **B. Correct the following sentences (the verb is in the wrong position):**
 
-✅ **Solution:**
-1. Er sagt, dass der Film **langweilig ist.**
-2. Ich glaube, dass sie **morgen kommt.**
-3. Wir denken, dass das Wetter **gut wird.**
-4. Sie meint, dass die Sendung **interessant ist.**
-5. Ich hoffe, dass du **Zeit hast.**
+    1. Er sagt, dass der Film ist langweilig.
+    2. Ich glaube, dass sie kommt morgen.
+    3. Wir denken, dass das Wetter wird gut.
+    4. Sie meint, dass die Sendung ist interessant.
+    5. Ich hoffe, dass du hast Zeit.
+
+??? success "✅ Solution"
+
+    1. Er sagt, dass der Film **langweilig ist.**
+    2. Ich glaube, dass sie **morgen kommt.**
+    3. Wir denken, dass das Wetter **gut wird.**
+    4. Sie meint, dass die Sendung **interessant ist.**
+    5. Ich hoffe, dass du **Zeit hast.**
 
 ---
 
@@ -112,30 +116,32 @@
 5. Er fragt. + Hat der Zug Verspätung?
 6. Ich verstehe nicht. + Ist das ernst gemeint?
 
-✅ **Solution:**
-1. Ich frage mich, **ob der Film gut ist.**
-2. Wir wissen nicht, **ob sie heute kommt.**
-3. Ich bin unsicher, **ob das richtig ist.**
-4. Sie möchte wissen, **ob es Tickets gibt.**
-5. Er fragt, **ob der Zug Verspätung hat.**
-6. Ich verstehe nicht, **ob das ernst gemeint ist.**
+??? success "✅ Solution"
 
-**B. Fill in the blank with "dass" or "ob":**
+    1. Ich frage mich, **ob der Film gut ist.**
+    2. Wir wissen nicht, **ob sie heute kommt.**
+    3. Ich bin unsicher, **ob das richtig ist.**
+    4. Sie möchte wissen, **ob es Tickets gibt.**
+    5. Er fragt, **ob der Zug Verspätung hat.**
+    6. Ich verstehe nicht, **ob das ernst gemeint ist.**
 
-1. Ich glaube, _________ er recht hat.
-2. Sie fragt, _________ wir morgen Zeit haben.
-3. Wir wissen nicht, _________ das Wetter gut wird.
-4. Er sagt, _________ er müde ist.
-5. Ich bin mir nicht sicher, _________ sie kommt.
-6. Die Nachrichten sagen, _________ es morgen regnet.
+    **B. Fill in the blank with "dass" or "ob":**
 
-✅ **Solution:**
-1. Ich glaube, **dass** er recht hat.
-2. Sie fragt, **ob** wir morgen Zeit haben.
-3. Wir wissen nicht, **ob** das Wetter gut wird.
-4. Er sagt, **dass** er müde ist.
-5. Ich bin mir nicht sicher, **ob** sie kommt.
-6. Die Nachrichten sagen, **dass** es morgen regnet.
+    1. Ich glaube, _________ er recht hat.
+    2. Sie fragt, _________ wir morgen Zeit haben.
+    3. Wir wissen nicht, _________ das Wetter gut wird.
+    4. Er sagt, _________ er müde ist.
+    5. Ich bin mir nicht sicher, _________ sie kommt.
+    6. Die Nachrichten sagen, _________ es morgen regnet.
+
+??? success "✅ Solution"
+
+    1. Ich glaube, **dass** er recht hat.
+    2. Sie fragt, **ob** wir morgen Zeit haben.
+    3. Wir wissen nicht, **ob** das Wetter gut wird.
+    4. Er sagt, **dass** er müde ist.
+    5. Ich bin mir nicht sicher, **ob** sie kommt.
+    6. Die Nachrichten sagen, **dass** es morgen regnet.
 
 ---
 
@@ -151,18 +157,20 @@
 3. What temperature do we have on Saturday?
 4. When does it rain on Sunday?
 
-✅ **Solution:**
-1. On Saturday it is **sunny and warm.**
-2. On Sunday it is **cloudy and in the afternoon it rains.**
-3. On Saturday we have **25 degrees.**
-4. On Sunday it rains **in the afternoon.**
+??? success "✅ Solution"
 
-**B. Write a weather forecast for two days in German. Use the words: sonnig, bewölkt, regnerisch, windig, kalt, warm, der Grad:**
+    1. On Saturday it is **sunny and warm.**
+    2. On Sunday it is **cloudy and in the afternoon it rains.**
+    3. On Saturday we have **25 degrees.**
+    4. On Sunday it rains **in the afternoon.**
 
-✅ **Solution:**
-Am Montag ist es sonnig und warm. Die Temperatur liegt bei 28 Grad. Es ist windig, aber es regnet nicht.
+    **B. Write a weather forecast for two days in German. Use the words: sonnig, bewölkt, regnerisch, windig, kalt, warm, der Grad:**
 
-Am Dienstag wird es bewölkt und regnerisch. Die Temperatur fällt auf 20 Grad. Es ist kühler als am Montag.
+??? success "✅ Solution"
+
+    Am Montag ist es sonnig und warm. Die Temperatur liegt bei 28 Grad. Es ist windig, aber es regnet nicht.
+
+    Am Dienstag wird es bewölkt und regnerisch. Die Temperatur fällt auf 20 Grad. Es ist kühler als am Montag.
 
 ---
 
@@ -204,15 +212,15 @@ Ich habe gestern im Radio eine interessante Nachricht gehört. Die Nachricht sag
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Correct Answer |
-|----------|----------------|
-| 1 | a) Ich denke, **dass** der Film spannend ist. (I think that the film is exciting.) |
-| 2 | b) Ich weiß nicht, **ob** er heute kommt. (I don't know whether he is coming today.) |
-| 3 | c) Sie sagt, **dass** sie morgen Zeit hat. (She says that she has time tomorrow.) |
-| 4 | b) Er fragt, **ob** die Sendung interessant ist. (He asks whether the program is interesting.) |
-| 5 | a) Wir hoffen, **dass** das Wetter morgen schön wird. (We hope that the weather will be nice tomorrow.) |
+    | Sentence | Correct Answer |
+    |----------|----------------|
+    | 1 | a) Ich denke, **dass** der Film spannend ist. (I think that the film is exciting.) |
+    | 2 | b) Ich weiß nicht, **ob** er heute kommt. (I don't know whether he is coming today.) |
+    | 3 | c) Sie sagt, **dass** sie morgen Zeit hat. (She says that she has time tomorrow.) |
+    | 4 | b) Er fragt, **ob** die Sendung interessant ist. (He asks whether the program is interesting.) |
+    | 5 | a) Wir hoffen, **dass** das Wetter morgen schön wird. (We hope that the weather will be nice tomorrow.) |
 
 ---
 
@@ -232,15 +240,15 @@ Ich habe gestern im Radio eine interessante Nachricht gehört. Die Nachricht sag
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Answer |
-|----------|--------|
-| 1 | Zeitung (newspaper) |
-| 2 | Sendung (program/broadcast) |
-| 3 | Bericht (report) |
-| 4 | Internet (internet) |
-| 5 | Zuschauer (viewers) |
+    | Sentence | Answer |
+    |----------|--------|
+    | 1 | Zeitung (newspaper) |
+    | 2 | Sendung (program/broadcast) |
+    | 3 | Bericht (report) |
+    | 4 | Internet (internet) |
+    | 5 | Zuschauer (viewers) |
 
 ---
 
@@ -260,15 +268,15 @@ Ich habe gestern im Radio eine interessante Nachricht gehört. Die Nachricht sag
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Word | Meaning |
-|------|---------|
-| 1 | b (newspaper) |
-| 2 | d (radio station) |
-| 3 | a (viewer) |
-| 4 | c (magazine) |
-| 5 | e (internet) |
+    | Word | Meaning |
+    |------|---------|
+    | 1 | b (newspaper) |
+    | 2 | d (radio station) |
+    | 3 | a (viewer) |
+    | 4 | c (magazine) |
+    | 5 | e (internet) |
 
 ---
 

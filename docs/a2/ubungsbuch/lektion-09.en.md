@@ -28,29 +28,29 @@
 | 14. hoch | | | |
 | 15. nah | | | |
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Positive | Komparativ | Superlativ | English |
-|----------|-----------|-----------|---------|
-| 1. groß | größer | am größten | big / tall |
-| 2. klein | kleiner | am kleinsten | small |
-| 3. schnell | schneller | am schnellsten | fast |
-| 4. langsam | langsamer | am langsamsten | slow |
-| 5. jung | jünger | am jüngsten | young |
-| 6. alt | älter | am ältesten | old |
-| 7. stark | stärker | am stärksten | strong |
-| 8. schwach | schwächer | am schwächsten | weak |
-| 9. warm | wärmer | am wärmsten | warm |
-| 10. kalt | kälter | am kältesten | cold |
-| 11. gut | besser | am besten | good |
-| 12. viel | mehr | am meisten | much / many |
-| 13. gern | lieber | am liebsten | gladly / like to |
-| 14. hoch | höher | am höchsten | high / tall |
-| 15. nah | näher | am nächsten | near / close |
+    | Positive | Komparativ | Superlativ | English |
+    |----------|-----------|-----------|---------|
+    | 1. groß | größer | am größten | big / tall |
+    | 2. klein | kleiner | am kleinsten | small |
+    | 3. schnell | schneller | am schnellsten | fast |
+    | 4. langsam | langsamer | am langsamsten | slow |
+    | 5. jung | jünger | am jüngsten | young |
+    | 6. alt | älter | am ältesten | old |
+    | 7. stark | stärker | am stärksten | strong |
+    | 8. schwach | schwächer | am schwächsten | weak |
+    | 9. warm | wärmer | am wärmsten | warm |
+    | 10. kalt | kälter | am kältesten | cold |
+    | 11. gut | besser | am besten | good |
+    | 12. viel | mehr | am meisten | much / many |
+    | 13. gern | lieber | am liebsten | gladly / like to |
+    | 14. hoch | höher | am höchsten | high / tall |
+    | 15. nah | näher | am nächsten | near / close |
 
-**Important Notes:**
-- Adjectives ending in -d, -t, -s, -ss, -ß, -z, -tz add **-e** before -sten: am kältesten, am süßesten, am interessantesten
-- Irregular forms: gut → besser → am besten, viel → mehr → am meisten, gern → lieber → am liebsten
+    **Important Notes:**
+    - Adjectives ending in -d, -t, -s, -ss, -ß, -z, -tz add **-e** before -sten: am kältesten, am süßesten, am interessantesten
+    - Irregular forms: gut → besser → am besten, viel → mehr → am meisten, gern → lieber → am liebsten
 
 ---
 
@@ -79,14 +79,14 @@
 14. Meine Wohnung ist (klein) ___________ als seine Wohnung.
 15. Der Zug ist (langsam) ___________ als das Flugzeug.
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-1. schneller, 2. größer, 3. jünger, 4. kälter, 5. schwerer, 6. schneller, 7. wärmer, 8. interessanter, 9. stärker, 10. heißer, 11. bequemer, 12. freundlicher, 13. teurer, 14. kleiner, 15. langsamer
+    1. schneller, 2. größer, 3. jünger, 4. kälter, 5. schwerer, 6. schneller, 7. wärmer, 8. interessanter, 9. stärker, 10. heißer, 11. bequemer, 12. freundlicher, 13. teurer, 14. kleiner, 15. langsamer
 
-**Note about "als":** After the Komparativ, use **"als"** (than) NOT "wie" (as).
-- Correct: "Er ist größer **als** ich."
-- Incorrect: "Er ist größer **wie** ich."
-- "Wie" is used for equality: "Er ist so groß **wie** ich."
+    **Note about "als":** After the Komparativ, use **"als"** (than) NOT "wie" (as).
+    - Correct: "Er ist größer **als** ich."
+    - Incorrect: "Er ist größer **wie** ich."
+    - "Wie" is used for equality: "Er ist so groß **wie** ich."
 
 ---
 
@@ -123,18 +123,18 @@ B) With der/die/das + adjective + -e/-ste:
 14. Das ist das (teuer) ___________ Hotel der Stadt.
 15. Die (alt) ___________ Frau im Dorf ist 98 Jahre alt.
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-A) With "am":
-1. am schnellsten, 2. am wärmsten, 3. am schwersten, 4. am besten, 5. am kältesten, 6. am schnellsten, 7. am besten, 8. am höchsten, 9. am effizientesten, 10. am interessantesten
+    A) With "am":
+    1. am schnellsten, 2. am wärmsten, 3. am schwersten, 4. am besten, 5. am kältesten, 6. am schnellsten, 7. am besten, 8. am höchsten, 9. am effizientesten, 10. am interessantesten
 
-B) With der/die/das:
-11. größte, 12. jüngste, 13. beste, 14. teuerste, 15. älteste
+    B) With der/die/das:
+    11. größte, 12. jüngste, 13. beste, 14. teuerste, 15. älteste
 
-**Rule:**
-- With "am": am + Adjektiv + **-sten** (am schnellsten)
-- With der/die/das + Noun: der/die/das + Adjektiv + **-ste** (der schnellste Zug)
-- Exceptions: gut → beste-, viel → meiste-, nah → nächst-, hoch → höchst-
+    **Rule:**
+    - With "am": am + Adjektiv + **-sten** (am schnellsten)
+    - With der/die/das + Noun: der/die/das + Adjektiv + **-ste** (der schnellste Zug)
+    - Exceptions: gut → beste-, viel → meiste-, nah → nächst-, hoch → höchst-
 
 ---
 
@@ -158,20 +158,20 @@ B) With der/die/das:
 9. warm: summer / spring / winter →
 10. schwer: math / German / sports →
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-1. Munich is big, but Berlin is bigger than Munich. Hamburg is the biggest.
-2. Germany is old, France is older than Germany. Italy is the oldest.
-3. A bicycle is expensive, but a car is more expensive than a bicycle. A house is the most expensive.
-4. Water is good, but tea is better than water. Coffee is the best. (Or vice versa, depending on taste!)
-5. One child is a lot, but two children are more than one child. Ten children are the most.
-6. A hill is high, but a tower is higher than a hill. A mountain is the highest.
-7. Sports are interesting, but music is more interesting than sports. Books are the most interesting. (Depending on taste)
-8. The supermarket is near, but the school is nearer than the supermarket. The train station is the nearest.
-9. Spring is warm, but summer is warmer than spring. Winter is the coldest / Summer is the warmest.
-10. Sports are difficult, but German is more difficult than sports. Math is the most difficult.
+    1. Munich is big, but Berlin is bigger than Munich. Hamburg is the biggest.
+    2. Germany is old, France is older than Germany. Italy is the oldest.
+    3. A bicycle is expensive, but a car is more expensive than a bicycle. A house is the most expensive.
+    4. Water is good, but tea is better than water. Coffee is the best. (Or vice versa, depending on taste!)
+    5. One child is a lot, but two children are more than one child. Ten children are the most.
+    6. A hill is high, but a tower is higher than a hill. A mountain is the highest.
+    7. Sports are interesting, but music is more interesting than sports. Books are the most interesting. (Depending on taste)
+    8. The supermarket is near, but the school is nearer than the supermarket. The train station is the nearest.
+    9. Spring is warm, but summer is warmer than spring. Winter is the coldest / Summer is the warmest.
+    10. Sports are difficult, but German is more difficult than sports. Math is the most difficult.
 
-*Note: For taste-based comparisons, multiple answers are correct.*
+    *Note: For taste-based comparisons, multiple answers are correct.*
 
 ---
 
@@ -195,8 +195,9 @@ B) With der/die/das:
 4. **The elephant is stronger than the horse. The lion is also strong, but the elephant is the strongest.**
 5. **The train is more comfortable than the bus, but the car is the most comfortable.**
 
-✅ **Solution:**
-*(The model above serves as a sample — students should choose their own comparisons. The key is to use the Komparativ with "als" and the Superlativ with "am …-sten.")*
+??? success "✅ Solution"
+
+    *(The model above serves as a sample — students should choose their own comparisons. The key is to use the Komparativ with "als" and the Superlativ with "am …-sten.")*
 
 ---
 
@@ -218,15 +219,15 @@ B) With der/die/das:
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Correct Answer |
-|----------|----------------|
-| 1 | c) Ein Auto ist **schneller** als ein Fahrrad. (A car is faster than a bicycle.) |
-| 2 | a) Mein Bruder ist **jünger** als ich. (My brother is younger than me.) |
-| 3 | b) Der Winter ist **kälter** als der Herbst. (Winter is colder than autumn.) |
-| 4 | a) Der Löwe ist **stärker** als der Fuchs. (The lion is stronger than the fox.) |
-| 5 | b) Dieses Restaurant ist **teurer** als das andere. (This restaurant is more expensive than the other one.) |
+    | Sentence | Correct Answer |
+    |----------|----------------|
+    | 1 | c) Ein Auto ist **schneller** als ein Fahrrad. (A car is faster than a bicycle.) |
+    | 2 | a) Mein Bruder ist **jünger** als ich. (My brother is younger than me.) |
+    | 3 | b) Der Winter ist **kälter** als der Herbst. (Winter is colder than autumn.) |
+    | 4 | a) Der Löwe ist **stärker** als der Fuchs. (The lion is stronger than the fox.) |
+    | 5 | b) Dieses Restaurant ist **teurer** als das andere. (This restaurant is more expensive than the other one.) |
 
 ---
 
@@ -246,15 +247,15 @@ B) With der/die/das:
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Sentence | Answer |
-|----------|--------|
-| 1 | am schnellsten (fastest) |
-| 2 | am wärmsten (warmest) |
-| 3 | am besten (best) |
-| 4 | am kältesten (coldest) |
-| 5 | am höchsten (highest) |
+    | Sentence | Answer |
+    |----------|--------|
+    | 1 | am schnellsten (fastest) |
+    | 2 | am wärmsten (warmest) |
+    | 3 | am besten (best) |
+    | 4 | am kältesten (coldest) |
+    | 5 | am höchsten (highest) |
 
 ---
 
@@ -274,15 +275,15 @@ B) With der/die/das:
 
 </div>
 
-✅ **Solution:**
+??? success "✅ Solution"
 
-| Word | Meaning |
-|------|---------|
-| 1 | b (slow) |
-| 2 | a (cold) |
-| 3 | d (warm) |
-| 4 | e (near / close) |
-| 5 | c (weak) |
+    | Word | Meaning |
+    |------|---------|
+    | 1 | b (slow) |
+    | 2 | a (cold) |
+    | 3 | d (warm) |
+    | 4 | e (near / close) |
+    | 5 | c (weak) |
 
 ---
 
