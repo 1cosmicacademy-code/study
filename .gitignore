@@ -76,7 +76,11 @@ C*UsersDelta
 # Old agent worktrees (kept on disk, documented as stale)
 worktrees/
 
-# gap-closure monitoring infrastructure (exceptions to *.json/*.py above)
-!gap-closure/tasks.json
-!gap-closure/progress.py
-!gap-closure/validate_exercises.py
+# QA/work session artifacts — documentation only, not part of the site (kept on disk)
+gap-closure/
+تقرير*.md
+لوحة*.md
+
+# Test/QA scratch files at repo root
+-
+*_snap.md
