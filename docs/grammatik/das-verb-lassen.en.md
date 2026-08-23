@@ -66,10 +66,12 @@ The verb **lassen** expresses permission, causation, or a request for something 
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" data-answers='["lasse","zu","reflexive","Objekt"]'>
-1. Choose the correct form: "I ___ the door close." (lassen + infinitive)
-2. Complete with **zu**: "He lets the report ___ finished." (allow the report to be completed)
-3. Which construction is reflexive? "She ___ the hair cut."
-4. Fill the object: "The coach ___ the players train."
+<div class="exercise" markdown="1" data-answers='["lasse","zu","reflexive","Objekt"]'>
+| # | Question | Answer |
+|---|----------|--------|
+| 1 | Choose the correct form: "Ich ___ das Fenster schließen." (permission) | |
+| 2 | Complete with **zu**: "Er lässt das Buch ___ lesen." | |
+| 3 | Which construction is used here? "Sie lässt sich das Haar schneiden." (reflexive) | |
+| 4 | Identify the construction: "Der Trainer lässt die Spieler trainieren." (Objekt + Infinitiv) | |
 </div>
 

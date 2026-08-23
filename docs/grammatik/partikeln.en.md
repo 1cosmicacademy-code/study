@@ -63,10 +63,12 @@ The particles **doch**, **mal**, **ja**, **eben** are *modal particles* (Modalpa
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" data-answers='["doch", "mal", "ja", "eben"]'>
-1. Choose the correct particle: "You must ____ read the book!" (hint: a strong recommendation)
-2. Fill in the particle: "He has ____ won the game." (hint: emphasizes the outcome)
-3. Which particle would you use to stress that something is obvious?
-4. Complete: "We will meet ____ at eight o’clock." (hint: a casual suggestion)
+<div class="exercise" markdown="1" data-answers='["doch", "eben", "ja", "mal"]'>
+| # | Complete with the correct particle | Your answer |
+|---|-------------------------------------|-------------|
+| 1 | Choose the correct particle: "You must ____ read the book!" (hint: a strong recommendation) | |
+| 2 | Fill in the particle: "He has ____ won the game." (hint: emphasizes the outcome) | |
+| 3 | Which particle would you use to stress that something is obvious? | |
+| 4 | Complete: "We will meet ____ at eight o’clock." (hint: a casual suggestion) | |
 </div>
 

@@ -25,45 +25,16 @@
 **اختر a, b أو c:**
 
 <div class="exercise" markdown="1" data-type="choice" data-answers='["B", "A", "B", "A", "B", "B", "C", "A"]'>
-1. ___ tut der Kopf weh.
-   - a) Ich
-   - b) Mir
-   - c) Mein
-
-2. Ich habe ___. (ألم في الحلق)
-   - a) Halsschmerzen
-   - b) Kopfschmerzen
-   - c) Rückenschmerzen
-
-3. Ich ___ krank. Ich ___ Fieber.
-   - a) habe / bin
-   - b) bin / habe
-   - c) bin / tut
-
-4. ___ tun die Beine weh.
-   - a) Mir
-   - b) Ich
-   - c) Mein
-
-5. Ich ___ heute nicht arbeiten.
-   - a) muss
-   - b) kann
-   - c) habe
-
-6. Die Ärztin schreibt mich ___
-   - a) gesund
-   - b) krank
-   - c) gut
-
-7. Ich ___ zum Arzt gehen.
-   - a) habe
-   - b) bin
-   - c) muss
-
-8. Hier ist die ___ für drei Tage.
-   - a) Krankschreibung
-   - b) Krankmeldung
-   - c) Sprechstunde
+| # | الجملة | a | b | c |
+|---|--------|---|---|---|
+| 1 | ___ tut der Kopf weh. | Ich | Mir | Mein |
+| 2 | Ich habe ___. (ألم في الحلق) | Halsschmerzen | Kopfschmerzen | Rückenschmerzen |
+| 3 | Ich ___ krank. Ich ___ Fieber. | habe / bin | bin / habe | bin / tut |
+| 4 | ___ tun die Beine weh. | Mir | Ich | Mein |
+| 5 | Ich ___ heute nicht arbeiten. | muss | kann | habe |
+| 6 | Die Ärztin schreibt mich ___ | gesund | krank | gut |
+| 7 | Ich ___ zum Arzt gehen. | habe | bin | muss |
+| 8 | Hier ist die ___ für drei Tage. | Krankschreibung | Krankmeldung | Sprechstunde |
 
 </div>
 ---
@@ -71,17 +42,17 @@
 
 **صِل الجملة الألمانية بالترجمة العربية الصحيحة:**
 
-<div class="exercise" markdown="1" data-type="match" data-answers='["ج", "أ", "ز", "ب", "ه", "د", "و", "ح"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["C", "A", "G", "B", "E", "D", "F", "H"]'>
 | # | Deutsch | # | Arabisch |
 |---|---------|---|----------|
-| 1 | Ich bin krank. | أ | عندي حمى. |
-| 2 | Ich habe Fieber. | ب | يجب أن أذهب إلى الطبيب. |
-| 3 | Mir tut der Kopf weh. | ج | أنا مريض. |
-| 4 | Ich muss zum Arzt. | د | لا أستطيع القدوم اليوم. |
-| 5 | Ich habe Husten und Schnupfen. | ه | عندي كحة وزكام. |
-| 6 | Ich kann heute nicht kommen. | و | هذه شهادة الإجازة المرضية. |
-| 7 | Hier ist die Krankschreibung. | ز | رأسي يؤلمني. |
-| 8 | Bleib zu Hause und ruh dich aus! | ح | ابق في البيت واسترح! |
+| 1 | Ich bin krank. | A | عندي حمى. |
+| 2 | Ich habe Fieber. | B | يجب أن أذهب إلى الطبيب. |
+| 3 | Mir tut der Kopf weh. | C | أنا مريض. |
+| 4 | Ich muss zum Arzt. | D | لا أستطيع القدوم اليوم. |
+| 5 | Ich habe Husten und Schnupfen. | E | عندي كحة وزكام. |
+| 6 | Ich kann heute nicht kommen. | F | هذه شهادة الإجازة المرضية. |
+| 7 | Hier ist die Krankschreibung. | G | رأسي يؤلمني. |
+| 8 | Bleib zu Hause und ruh dich aus! | H | ابق في البيت واسترح! |
 
 </div>
 ---
@@ -152,7 +123,7 @@
 
 **اختر صح (Richtig) أو خطأ (Falsch):**
 
-<div class="exercise" markdown="1" data-type="choice" data-answers='["خطأ (Falsch)", "صح (Richtig)", "خطأ (Falsch)", "صح (Richtig)", "خطأ (Falsch)", "صح (Richtig)", "خطأ (Falsch)", "صح (Richtig)"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B", "A", "B", "A", "B", "A", "B", "A"]'>
 | # | الجملة | صح | خطأ |
 |---|--------|:--:|:---:|
 | 1 | Tom ist gesund. | ○ | ○ |

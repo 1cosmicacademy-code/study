@@ -49,12 +49,12 @@ If the sentence is in pluperfect, use **war** + **Partizip II** + **worden**.
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" markdown="1" data-answers='["ist","wurde","gebacken","gelöst"]'>
-| # | Sentence (fill the blank) |
-|---|--------------------------|
-| 1 | Das Buch ___ von dem Autor ___. |
-| 2 | Der Kuchen ___ von meiner Mutter ___. |
-| 3 | Die Aufgabe ___ von uns ___. |
+<div class="exercise" markdown="1" data-answers='["geschrieben","gebacken","gelöst"]'>
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Das Buch **ist** von dem Autor ___. | |
+| 2 | Der Kuchen **ist** von meiner Mutter ___. | |
+| 3 | Die Aufgabe **war** von uns ___ worden. | |
 </div>
 
 

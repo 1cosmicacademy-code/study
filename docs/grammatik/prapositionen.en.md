@@ -161,7 +161,7 @@ These prepositions **take Dative or Accusative** depending on the meaning!
 </div>
 ✏️ **Complete the blank:** Write the full answer in the field.
 
-<div class="exercise" markdown="1" data-answers='["unter **dem** Tisch (Dative)"]'>
+<div class="exercise" markdown="1" data-answers='["dem Stuhl","den Stuhl","der Vase","die Vase","dem Tisch"]'>
 | # | Sentence | Answer |
 |---|----------|--------|
 | 1 | Das Kind sitzt auf _______ (der Stuhl). (Dative — fixed) | |
@@ -183,7 +183,7 @@ These prepositions **take Dative or Accusative** depending on the meaning!
 </div>
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" markdown="1" data-answers='["Von Montag bis Freitag arbeite ich im Büro."]'>
+<div class="exercise" markdown="1" data-answers='["Ich wohne seit drei Jahren in Deutschland.|Ich wohne seit drei Jahren in Deutschland.|Seit drei Jahren wohne ich in Deutschland.|Seit drei Jahren wohne ich in Deutschland.|Ich lebe seit drei Jahren in Deutschland.|Ich lebe seit drei Jahren in Deutschland.|Seit drei Jahren lebe ich in Deutschland.|Seit drei Jahren lebe ich in Deutschland.","Im Sommer fahren wir mit dem Zug nach Österreich.|Im Sommer fahren wir mit dem Zug nach Österreich.|Wir fahren im Sommer mit dem Zug nach Österreich.|Wir fahren im Sommer mit dem Zug nach Österreich.|Im Sommer reisen wir mit dem Zug nach Österreich.|Im Sommer reisen wir mit dem Zug nach Österreich.","Ich lege das Buch auf den Tisch.|Ich lege das Buch auf den Tisch","Die Katze ist unter dem Bett.|Die Katze liegt unter dem Bett.|Die Katze ist unter dem Bett|Die Katze liegt unter dem Bett","Von Montag bis Freitag arbeite ich im Büro.|Von Montag bis Freitag arbeite ich im Büro"]'>
 | # | Sentence | Answer |
 |---|----------|--------|
 | 1 | I have been living in Germany for three years. | |

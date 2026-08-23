@@ -32,18 +32,18 @@
 
 <div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "C", "B", "B", "B", "B", "B", "B"]'>
 
-| # | Sentence | Choices |
-|---|----------|---------|
-| 1 | Ich ______________ ein Formular ausfüllen. (must) | a) muss / b) darf / c) kann |
-| 2 | ______________ ich hereinkommen? (may I / am I allowed to) | a) Muss / b) Darf / c) Soll |
-| 3 | Sie ______________ Ihren Pass mitbringen. (are supposed to) | a) müssen / b) dürfen / c) sollen |
-| 4 | ______________ Sie mir bitte helfen? (can) | a) Müssen / b) Dürfen / c) Können |
-| 5 | Hier ______________ Sie nicht parken. (not allowed) | a) müssen / b) dürfen / c) können |
-| 6 | Der ______________ ist am Schalter 4. (the counter) | a) Antrag / b) Schalter / c) Termin |
-| 7 | Ich möchte einen ______________ machen. (appointment) | a) Antrag / b) Termin / c) Ausweis |
-| 8 | Die ______________ für den Pass ist 60 Euro. (the fee) | a) Unterschrift / b) Gebühr / c) Öffnungszeiten |
-| 9 | Sie ______________ das Formular ausfüllen. (must — formal) | a) musst / b) müssen / c) müsst |
-| 10 | ______________ ich morgen kommen? (can I — ich) | a) Darf / b) Kann / c) Soll |
+| # | Sentence | a) | b) | c) |
+|---|----------|----|----|----|
+| 1 | Ich ______________ ein Formular ausfüllen. (must) | muss | darf | kann |
+| 2 | ______________ ich hereinkommen? (may I / am I allowed to) | Muss | Darf | Soll |
+| 3 | Sie ______________ Ihren Pass mitbringen. (are supposed to) | müssen | dürfen | sollen |
+| 4 | ______________ Sie mir bitte helfen? (can) | Müssen | Dürfen | Können |
+| 5 | Hier ______________ Sie nicht parken. (not allowed) | müssen | dürfen | können |
+| 6 | Der ______________ ist am Schalter 4. (the counter) | Antrag | Schalter | Termin |
+| 7 | Ich möchte einen ______________ machen. (appointment) | Antrag | Termin | Ausweis |
+| 8 | Die ______________ für den Pass ist 60 Euro. (the fee) | Unterschrift | Gebühr | Öffnungszeiten |
+| 9 | Sie ______________ das Formular ausfüllen. (must — formal) | musst | müssen | müsst |
+| 10 | ______________ ich morgen kommen? (can I — ich) | Darf | Kann | Soll |
 
 </div>
 
@@ -51,18 +51,18 @@
 
 **Connect the German phrase with the English meaning:**
 
-<div class="exercise" data-type="match" markdown="1" data-answers='["c", "d", "e", "g", "f", "h", "b", "a"]'>
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "D", "E", "G", "F", "H", "B", "A"]'>
 
-| # | German | English |
-|---|--------|---------|
-| 1. Ich muss zum Amt. | a. Do you have an ID with you? |
-| 2. Können Sie mir helfen? | b. Where is the counter? |
-| 3. Ich möchte einen Pass beantragen. | c. I have to go to the office. |
-| 4. Haben Sie einen Termin? | d. Can you help me? |
-| 5. Bitte füllen Sie das Formular aus. | e. I want to apply for a passport. |
-| 6. Hier ist Ihr Antrag. | f. Please fill out the form. |
-| 7. Wo ist der Schalter? | g. Do you have an appointment? |
-| 8. Haben Sie Ihren Ausweis dabei? | h. Here is your application. |
+| German | English | Match |
+|--------|---------|-------|
+| 1. Ich muss zum Amt. | A. Do you have an ID with you? | |
+| 2. Können Sie mir helfen? | B. Where is the counter? | |
+| 3. Ich möchte einen Pass beantragen. | C. I have to go to the office. | |
+| 4. Haben Sie einen Termin? | D. Can you help me? | |
+| 5. Bitte füllen Sie das Formular aus. | E. I want to apply for a passport. | |
+| 6. Hier ist Ihr Antrag. | F. Please fill out the form. | |
+| 7. Wo ist der Schalter? | G. Do you have an appointment? | |
+| 8. Haben Sie Ihren Ausweis dabei? | H. Here is your application. | |
 
 </div>
 
@@ -105,20 +105,20 @@
 
 **Is the sentence correct (✅) or wrong (❌)?**
 
-<div class="exercise" data-type="choice" markdown="1" data-answers='["✅", "\"You ARE allowed to park here\"", "✅", "✅", "✅", "die Gebühr = the fee", "✅", "✅", "✅", "der Antrag = the application"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "A", "A", "A", "B", "A", "A", "A", "B"]'>
 
-| # | Sentence | Correct/Wrong |
-|---|----------|:-------------:|
-| 1 | Ich muss ein Formular ausfüllen. (I have to fill out a form) | |
-| 2 | Du darfst hier parken. means "You are NOT allowed to park here" | |
-| 3 | Können Sie mir bitte helfen? (Can you help me, please?) | |
-| 4 | Sie sollen den Pass mitbringen. (You are supposed to bring your passport) | |
-| 5 | Der Beamte = the civil servant | |
-| 6 | Die Gebühr kostet 20 Euro. means "the appointment" | |
-| 7 | Wo ist der Schalter? (Where is the counter?) | |
-| 8 | Ich möchte einen Termin machen. (I want to make an appointment) | |
-| 9 | Die Öffnungszeiten = opening hours | |
-| 10 | Der Antrag = the signature | |
+| # | Sentence | ✅ Correct | ❌ Wrong |
+|---|----------|:---------:|:--------:|
+| 1 | Ich muss ein Formular ausfüllen. (I have to fill out a form) | ○ | ○ |
+| 2 | Du darfst hier parken. means "You are NOT allowed to park here" | ○ | ○ |
+| 3 | Können Sie mir bitte helfen? (Can you help me, please?) | ○ | ○ |
+| 4 | Sie sollen den Pass mitbringen. (You are supposed to bring your passport) | ○ | ○ |
+| 5 | Der Beamte = the civil servant | ○ | ○ |
+| 6 | Die Gebühr kostet 20 Euro. means "the appointment" | ○ | ○ |
+| 7 | Wo ist der Schalter? (Where is the counter?) | ○ | ○ |
+| 8 | Ich möchte einen Termin machen. (I want to make an appointment) | ○ | ○ |
+| 9 | Die Öffnungszeiten = opening hours | ○ | ○ |
+| 10 | Der Antrag = the signature | ○ | ○ |
 
 </div>
 

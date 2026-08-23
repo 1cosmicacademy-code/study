@@ -49,18 +49,18 @@
 
 **صِل المهنة الألمانية بالوصف العربي:**
 
-<div class="exercise" markdown="1" data-type="match" data-answers='["ج","ه","أ","و","ب","د","ح","ز"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["C","E","A","F","B","D","H","G"]'>
 
 | # | Deutsch | # | Arabisch |
 |---|---------|---|----------|
-| 1 | der Arzt | أ | يطبخ الطعام في المطعم |
-| 2 | der Lehrer | ب | يبيع الأشياء في المحل |
-| 3 | der Koch | ج | يعالج المرضى |
-| 4 | der Polizist | د | يقود السيارة |
-| 5 | der Verkäufer | ه | يعلّم الطلاب في المدرسة |
-| 6 | der Fahrer | و | يحفظ الأمن |
-| 7 | der Ingenieur | ز | يخدم الزبائن في المقهى |
-| 8 | der Kellner | ح | يبني ويصمم |
+| 1 | der Arzt | A | يطبخ الطعام في المطعم |
+| 2 | der Lehrer | B | يبيع الأشياء في المحل |
+| 3 | der Koch | C | يعالج المرضى |
+| 4 | der Polizist | D | يقود السيارة |
+| 5 | der Verkäufer | E | يعلّم الطلاب في المدرسة |
+| 6 | der Fahrer | F | يحفظ الأمن |
+| 7 | der Ingenieur | G | يخدم الزبائن في المقهى |
+| 8 | der Kellner | H | يبني ويصمم |
 
 </div>
 

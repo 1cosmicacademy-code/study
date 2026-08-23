@@ -53,17 +53,17 @@
 
 **صِل الجملة الألمانية بالترجمة العربية الصحيحة:**
 
-<div class="exercise" markdown="1" data-type="match" data-answers='["د","أ","ز","ب","ج","و","ه"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["D","A","G","B","C","F","E"]'>
 
 | # | Deutsch | # | Arabisch |
 |---|---------|---|----------|
-| 1 | Das Buch ist auf dem Tisch. | أ | القطة تحت السرير. |
-| 2 | Die Katze ist unter dem Bett. | ب | المصباح بين الكنبة والكرسي. |
-| 3 | Der Stuhl ist neben dem Tisch. | ج | السرير في غرفة النوم. |
-| 4 | Die Lampe ist zwischen dem Sofa und dem Sessel. | د | الكتاب على الطاولة. |
-| 5 | Das Bett ist im Schlafzimmer. | ه | الصورة على الحائط. |
-| 6 | Der Schrank ist hinter der Tür. | و | الخزانة خلف الباب. |
-| 7 | Das Bild ist an der Wand. | ز | الكرسي بجانب الطاولة. |
+| 1 | Das Buch ist auf dem Tisch. | A | القطة تحت السرير. |
+| 2 | Die Katze ist unter dem Bett. | B | المصباح بين الكنبة والكرسي. |
+| 3 | Der Stuhl ist neben dem Tisch. | C | السرير في غرفة النوم. |
+| 4 | Die Lampe ist zwischen dem Sofa und dem Sessel. | D | الكتاب على الطاولة. |
+| 5 | Das Bett ist im Schlafzimmer. | E | الصورة على الحائط. |
+| 6 | Der Schrank ist hinter der Tür. | F | الخزانة خلف الباب. |
+| 7 | Das Bild ist an der Wand. | G | الكرسي بجانب الطاولة. |
 
 </div>
 

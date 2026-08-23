@@ -71,11 +71,14 @@ Weak masculine nouns (often called **n‑declension** nouns) end in **-(e)n** in
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" data-answers='["den Studenten","einen Studenten","dem Studenten","des Studenten","den Namen"]'>
-1. I see ___ (the student) in the park.\
-2. We met ___ (a student) yesterday.\
-3. She gives ___ (the student) the book.\
-4. That is the house ___ (the student) lives in.\
-5. I don't know ___ (the name).
+<!-- exercise-fixer: E10+E03 — converted numbered lines into a table inside the div, added markdown="1" and dropped trailing line-break backslashes; answers grammatically correct: Accusative den/einen Studenten, Dative dem Studenten, Genitive des Studenten, Accusative den Namen -->
+<div class="exercise" markdown="1" data-answers='["den Studenten","einen Studenten","dem Studenten","des Studenten","den Namen"]'>
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | I see ___ (the student) in the park. | |
+| 2 | We met ___ (a student) yesterday. | |
+| 3 | She gives ___ (the student) the book. | |
+| 4 | That is the house ___ (the student) lives in. | |
+| 5 | I don't know ___ (the name). | |
 </div>
 

@@ -63,10 +63,12 @@ The verb **werden** can serve four distinct grammatical functions in German. It 
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" data-answers='["geworden","wird","werden","wird"]'>
-1. Fill in the correct form for a **state**: "She ___ angry ___ (become)."
-2. Choose the passive auxiliary: "The book ___ read by the class."
-3. Complete the future sentence: "They ___ arrive next week."
-4. Indicate development: "The city ___ larger each year."
+<div class="exercise" markdown="1" data-answers='["geworden","wird","werden","wird"]'>
+| # | Question | Answer |
+|---|----------|--------|
+| 1 | Fill in the correct form for a **state**: "She ___ angry ___ (become)." | |
+| 2 | Choose the passive auxiliary: "The book ___ read by the class." | |
+| 3 | Complete the future sentence: "They ___ arrive next week." | |
+| 4 | Indicate development: "The city ___ larger each year." | |
 </div>
 

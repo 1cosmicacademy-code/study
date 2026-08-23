@@ -59,19 +59,23 @@
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<div class="exercise" data-answers='["wenn", "als", "während", "bevor"]'>
-1. ______ ich ankomme, rufe ich dich an. (when I arrive)
-2. ______ wir gehen, haben wir das Licht aus.
-3. Er liest, ______ sie kocht. (while)
-4. ______ du das Buch liest, kannst du trinken. (before)
+<div class="exercise" markdown="1" data-answers='["wenn","bevor|wenn","während","bevor"]'>
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | ______ ich ankomme, rufe ich dich an. | |
+| 2 | ______ wir gehen, haben wir das Licht aus. | |
+| 3 | Er liest, ______ sie kocht. | |
+| 4 | ______ du das Buch liest, kannst du trinken. | |
 </div>
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<div class="exercise" data-answers='["wenn", "als", "während", "bevor"]'>
-1. ______ es schneit, bauen wir einen Schneemann.
-2. ______ ich ein Kind war, spielte ich gern im Garten.
-3. Sie fotografiert, ______ er ein Bild malt.
-4. ______ wir fertig sind, gehen wir nach Hause.
+<div class="exercise" markdown="1" data-answers='["wenn","als","während","wenn"]'>
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | ______ es schneit, bauen wir einen Schneemann. | |
+| 2 | ______ ich ein Kind war, spielte ich gern im Garten. | |
+| 3 | Sie fotografiert, ______ er ein Bild malt. | |
+| 4 | ______ wir fertig sind, gehen wir nach Hause. | |
 </div>
 

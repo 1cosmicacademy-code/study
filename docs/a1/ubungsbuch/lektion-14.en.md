@@ -25,45 +25,16 @@
 **Choose a, b or c:**
 
 <div class="exercise" markdown="1" data-type="choice" data-answers='["B", "A", "B", "A", "B", "B", "C", "A"]'>
-1. ___ tut der Kopf weh.
-   - a) Ich
-   - b) Mir
-   - c) Mein
-
-2. Ich habe ___. (sore throat)
-   - a) Halsschmerzen
-   - b) Kopfschmerzen
-   - c) Rückenschmerzen
-
-3. Ich ___ krank. Ich ___ Fieber.
-   - a) habe / bin
-   - b) bin / habe
-   - c) bin / tut
-
-4. ___ tun die Beine weh.
-   - a) Mir
-   - b) Ich
-   - c) Mein
-
-5. Ich ___ heute nicht arbeiten.
-   - a) muss
-   - b) kann
-   - c) habe
-
-6. Die Ärztin schreibt mich ___
-   - a) gesund
-   - b) krank
-   - c) gut
-
-7. Ich ___ zum Arzt gehen.
-   - a) habe
-   - b) bin
-   - c) muss
-
-8. Hier ist die ___ für drei Tage.
-   - a) Krankschreibung
-   - b) Krankmeldung
-   - c) Sprechstunde
+| # | Sentence | a | b | c |
+|---|----------|---|---|---|
+| 1 | ___ tut der Kopf weh. | Ich | Mir | Mein |
+| 2 | Ich habe ___. (sore throat) | Halsschmerzen | Kopfschmerzen | Rückenschmerzen |
+| 3 | Ich ___ krank. Ich ___ Fieber. | habe / bin | bin / habe | bin / tut |
+| 4 | ___ tun die Beine weh. | Mir | Ich | Mein |
+| 5 | Ich ___ heute nicht arbeiten. | muss | kann | habe |
+| 6 | Die Ärztin schreibt mich ___ | gesund | krank | gut |
+| 7 | Ich ___ zum Arzt gehen. | habe | bin | muss |
+| 8 | Hier ist die ___ für drei Tage. | Krankschreibung | Krankmeldung | Sprechstunde |
 
 </div>
 ---
@@ -152,7 +123,7 @@
 
 **Choose Richtig (True) or Falsch (False):**
 
-<div class="exercise" markdown="1" data-type="choice" data-answers='["False (Falsch)", "True (Richtig)", "False (Falsch)", "True (Richtig)", "False (Falsch)", "True (Richtig)", "False (Falsch)", "True (Richtig)"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B", "A", "B", "A", "B", "A", "B", "A"]'>
 | # | Statement | True | False |
 |---|-----------|:----:|:-----:|
 | 1 | Tom is healthy. | ○ | ○ |

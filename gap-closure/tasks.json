@@ -32,7 +32,7 @@
       "V": "التحقق النهائي والإغلاق",
       "DEFERRED": "بنود مؤجلة بقرار صريح (خارج النسب)"
     },
-    "last_updated": "2026-08-22 17:23"
+    "last_updated": "2026-08-22 18:30"
   },
   "tasks": [
     {
@@ -107,8 +107,9 @@
       ],
       "defect": "عيوب تمارين: E06x10",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-09.md docs/a1/ubungsbuch/lektion-09.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-09.md docs/a1/ubungsbuch/lektion-09.en.md",
+      "verified_at": "2026-08-22 17:55"
     },
     {
       "id": "p0-a-a1-ub-l10",
@@ -119,8 +120,9 @@
       ],
       "defect": "عيوب تمارين: E01x1 E06x10",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-10.md docs/a1/ubungsbuch/lektion-10.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-10.md docs/a1/ubungsbuch/lektion-10.en.md",
+      "verified_at": "2026-08-22 17:55"
     },
     {
       "id": "p0-a-a1-ub-l11",
@@ -130,8 +132,9 @@
       ],
       "defect": "عيوب تمارين: E07x7",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-11.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-11.md",
+      "verified_at": "2026-08-22 17:55"
     },
     {
       "id": "p0-a-a1-ub-l12",
@@ -141,8 +144,9 @@
       ],
       "defect": "عيوب تمارين: E07x8",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-12.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-12.md",
+      "verified_at": "2026-08-22 17:55"
     },
     {
       "id": "p0-a-a1-ub-l13",
@@ -153,8 +157,9 @@
       ],
       "defect": "عيوب تمارين: E04x2 E05x16 E07x16",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-13.md docs/a1/ubungsbuch/lektion-13.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-13.md docs/a1/ubungsbuch/lektion-13.en.md",
+      "verified_at": "2026-08-22 17:55"
     },
     {
       "id": "p0-a-a1-ub-l14",
@@ -165,8 +170,9 @@
       ],
       "defect": "عيوب تمارين: E03x2 E05x16 E07x8",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-14.md docs/a1/ubungsbuch/lektion-14.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-14.md docs/a1/ubungsbuch/lektion-14.en.md",
+      "verified_at": "2026-08-22 17:55"
     },
     {
       "id": "p0-a-a1-ub-l15",
@@ -177,8 +183,9 @@
       ],
       "defect": "عيوب تمارين: E03x6 E07x10",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-15.md docs/a1/ubungsbuch/lektion-15.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-15.md docs/a1/ubungsbuch/lektion-15.en.md",
+      "verified_at": "2026-08-22 18:14"
     },
     {
       "id": "p0-a-a1-ub-l16",
@@ -189,8 +196,9 @@
       ],
       "defect": "عيوب تمارين: E04x1 E05x3 E06x16 E07x20",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-16.md docs/a1/ubungsbuch/lektion-16.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-16.md docs/a1/ubungsbuch/lektion-16.en.md",
+      "verified_at": "2026-08-22 18:14"
     },
     {
       "id": "p0-a-a1-ub-l17",
@@ -201,8 +209,9 @@
       ],
       "defect": "عيوب تمارين: E04x2 E05x20 E06x10 E07x10",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-17.md docs/a1/ubungsbuch/lektion-17.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-17.md docs/a1/ubungsbuch/lektion-17.en.md",
+      "verified_at": "2026-08-22 18:14"
     },
     {
       "id": "p0-a-a1-ub-l18",
@@ -213,8 +222,9 @@
       ],
       "defect": "عيوب تمارين: E05x20 E06x18 E07x16",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-18.md docs/a1/ubungsbuch/lektion-18.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-18.md docs/a1/ubungsbuch/lektion-18.en.md",
+      "verified_at": "2026-08-22 18:14"
     },
     {
       "id": "p0-a-a1-ub-l19",
@@ -225,8 +235,9 @@
       ],
       "defect": "عيوب تمارين: E03x14 E07x10",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-19.md docs/a1/ubungsbuch/lektion-19.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-19.md docs/a1/ubungsbuch/lektion-19.en.md",
+      "verified_at": "2026-08-22 18:14"
     },
     {
       "id": "p0-a-a1-ub-l20",
@@ -237,8 +248,9 @@
       ],
       "defect": "عيوب تمارين: E04x2 E05x15 E07x10",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-20.md docs/a1/ubungsbuch/lektion-20.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-20.md docs/a1/ubungsbuch/lektion-20.en.md",
+      "verified_at": "2026-08-22 18:14"
     },
     {
       "id": "p0-a-b1-kb-l01",
@@ -769,8 +781,9 @@
       ],
       "defect": "عيوب تمارين: E03x2 E10x2",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/adjektive-als-nomen.md docs/grammatik/adjektive-als-nomen.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/adjektive-als-nomen.md docs/grammatik/adjektive-als-nomen.en.md",
+      "verified_at": "2026-08-22 17:55"
     },
     {
       "id": "p0-a-gram-adverbien",
@@ -781,8 +794,9 @@
       ],
       "defect": "عيوب تمارين: E04x4",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/adverbien.md docs/grammatik/adverbien.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/adverbien.md docs/grammatik/adverbien.en.md",
+      "verified_at": "2026-08-22 17:55"
     },
     {
       "id": "p0-a-gram-artikel-interrogativ-demonstrativ",
@@ -792,8 +806,9 @@
       ],
       "defect": "عيوب تمارين: E03x2 E10x2",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/artikel-interrogativ-demonstrativ.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/artikel-interrogativ-demonstrativ.md",
+      "verified_at": "2026-08-22 17:55"
     },
     {
       "id": "p0-a-gram-das-verb-lassen",
@@ -804,8 +819,9 @@
       ],
       "defect": "عيوب تمارين: E03x2 E10x2",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/das-verb-lassen.md docs/grammatik/das-verb-lassen.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/das-verb-lassen.md docs/grammatik/das-verb-lassen.en.md",
+      "verified_at": "2026-08-22 17:55"
     },
     {
       "id": "p0-a-gram-dativ",
@@ -815,8 +831,9 @@
       ],
       "defect": "عيوب تمارين: E04x1",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/dativ.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/dativ.en.md",
+      "verified_at": "2026-08-22 17:46"
     },
     {
       "id": "p0-a-gram-doppelkonnektoren",
@@ -827,8 +844,9 @@
       ],
       "defect": "عيوب تمارين: E03x2 E10x2",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/doppelkonnektoren.md docs/grammatik/doppelkonnektoren.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/doppelkonnektoren.md docs/grammatik/doppelkonnektoren.en.md",
+      "verified_at": "2026-08-22 17:55"
     },
     {
       "id": "p0-a-gram-finalsaetze",
@@ -839,8 +857,9 @@
       ],
       "defect": "عيوب تمارين: E03x2 E10x2",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/finalsaetze.md docs/grammatik/finalsaetze.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/finalsaetze.md docs/grammatik/finalsaetze.en.md",
+      "verified_at": "2026-08-22 17:48"
     },
     {
       "id": "p0-a-gram-frage-nach-personen-sachen",
@@ -851,8 +870,9 @@
       ],
       "defect": "عيوب تمارين: E03x4 E10x4",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/frage-nach-personen-sachen.md docs/grammatik/frage-nach-personen-sachen.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/frage-nach-personen-sachen.md docs/grammatik/frage-nach-personen-sachen.en.md",
+      "verified_at": "2026-08-22 17:46"
     },
     {
       "id": "p0-a-gram-fragen-bilden",
@@ -862,8 +882,9 @@
       ],
       "defect": "عيوب تمارين: E04x1",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/fragen-bilden.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/fragen-bilden.en.md",
+      "verified_at": "2026-08-22 17:51"
     },
     {
       "id": "p0-a-gram-funktionen-von-werden",
@@ -874,8 +895,9 @@
       ],
       "defect": "عيوب تمارين: E03x2 E10x2",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/funktionen-von-werden.md docs/grammatik/funktionen-von-werden.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/funktionen-von-werden.md docs/grammatik/funktionen-von-werden.en.md",
+      "verified_at": "2026-08-22 17:55"
     },
     {
       "id": "p0-a-gram-futur-i",
@@ -885,8 +907,9 @@
       ],
       "defect": "عيوب تمارين: E04x3",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/futur-i.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/futur-i.en.md",
+      "verified_at": "2026-08-22 17:55"
     },
     {
       "id": "p0-a-gram-genusregeln",
@@ -897,8 +920,9 @@
       ],
       "defect": "عيوب تمارين: E03x4 E10x4",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/genusregeln.md docs/grammatik/genusregeln.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/genusregeln.md docs/grammatik/genusregeln.en.md",
+      "verified_at": "2026-08-22 17:49"
     },
     {
       "id": "p0-a-gram-hauptsaetze-verbinden",
@@ -909,8 +933,9 @@
       ],
       "defect": "عيوب تمارين: E03x4 E10x4",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/hauptsaetze-verbinden.md docs/grammatik/hauptsaetze-verbinden.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/hauptsaetze-verbinden.md docs/grammatik/hauptsaetze-verbinden.en.md",
+      "verified_at": "2026-08-22 17:48"
     },
     {
       "id": "p0-a-gram-indirekte-fragen",
@@ -921,8 +946,9 @@
       ],
       "defect": "عيوب تمارين: E04x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/indirekte-fragen.md docs/grammatik/indirekte-fragen.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/indirekte-fragen.md docs/grammatik/indirekte-fragen.en.md",
+      "verified_at": "2026-08-22 17:48"
     },
     {
       "id": "p0-a-gram-infinitiv-mit-zu",
@@ -933,8 +959,9 @@
       ],
       "defect": "عيوب تمارين: E03x2 E10x2",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/infinitiv-mit-zu.md docs/grammatik/infinitiv-mit-zu.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/infinitiv-mit-zu.md docs/grammatik/infinitiv-mit-zu.en.md",
+      "verified_at": "2026-08-22 17:48"
     },
     {
       "id": "p0-a-gram-infinitiv-ohne-zu",
@@ -945,8 +972,9 @@
       ],
       "defect": "عيوب تمارين: E03x2 E10x2",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/infinitiv-ohne-zu.md docs/grammatik/infinitiv-ohne-zu.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/infinitiv-ohne-zu.md docs/grammatik/infinitiv-ohne-zu.en.md",
+      "verified_at": "2026-08-22 17:48"
     },
     {
       "id": "p0-a-gram-kausal-konzessivsatze",
@@ -957,8 +985,9 @@
       ],
       "defect": "عيوب تمارين: E04x2",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/kausal-konzessivsatze.md docs/grammatik/kausal-konzessivsatze.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/kausal-konzessivsatze.md docs/grammatik/kausal-konzessivsatze.en.md",
+      "verified_at": "2026-08-22 17:55"
     },
     {
       "id": "p0-a-gram-komposita",
@@ -969,8 +998,9 @@
       ],
       "defect": "عيوب تمارين: E03x4 E10x4",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/komposita.md docs/grammatik/komposita.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/komposita.md docs/grammatik/komposita.en.md",
+      "verified_at": "2026-08-22 17:49"
     },
     {
       "id": "p0-a-gram-lokale-praepositionen",
@@ -981,8 +1011,9 @@
       ],
       "defect": "عيوب تمارين: E03x4 E10x4",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/lokale-praepositionen.md docs/grammatik/lokale-praepositionen.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/lokale-praepositionen.md docs/grammatik/lokale-praepositionen.en.md",
+      "verified_at": "2026-08-22 17:46"
     },
     {
       "id": "p0-a-gram-n-deklination",
@@ -993,8 +1024,9 @@
       ],
       "defect": "عيوب تمارين: E03x2 E10x2",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/n-deklination.md docs/grammatik/n-deklination.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/n-deklination.md docs/grammatik/n-deklination.en.md",
+      "verified_at": "2026-08-22 17:49"
     },
     {
       "id": "p0-a-gram-nebensatze",
@@ -1004,8 +1036,9 @@
       ],
       "defect": "عيوب تمارين: E04x3",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/nebensatze.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/nebensatze.en.md",
+      "verified_at": "2026-08-22 17:48"
     },
     {
       "id": "p0-a-gram-partikeln",
@@ -1016,8 +1049,9 @@
       ],
       "defect": "عيوب تمارين: E03x2 E10x2",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/partikeln.md docs/grammatik/partikeln.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/partikeln.md docs/grammatik/partikeln.en.md",
+      "verified_at": "2026-08-22 17:51"
     },
     {
       "id": "p0-a-gram-partizip-1-als-adjektiv",
@@ -1028,8 +1062,9 @@
       ],
       "defect": "عيوب تمارين: E03x2 E10x2",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/partizip-1-als-adjektiv.md docs/grammatik/partizip-1-als-adjektiv.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/partizip-1-als-adjektiv.md docs/grammatik/partizip-1-als-adjektiv.en.md",
+      "verified_at": "2026-08-22 17:49"
     },
     {
       "id": "p0-a-gram-passiv-vergangenheit",
@@ -1040,8 +1075,9 @@
       ],
       "defect": "عيوب تمارين: E04x2",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/passiv-vergangenheit.md docs/grammatik/passiv-vergangenheit.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/passiv-vergangenheit.md docs/grammatik/passiv-vergangenheit.en.md",
+      "verified_at": "2026-08-22 17:55"
     },
     {
       "id": "p0-a-gram-perfekt",
@@ -1052,8 +1088,9 @@
       ],
       "defect": "عيوب تمارين: E04x2",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/perfekt.md docs/grammatik/perfekt.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/perfekt.md docs/grammatik/perfekt.en.md",
+      "verified_at": "2026-08-22 17:49"
     },
     {
       "id": "p0-a-gram-positions-direktionsverben",
@@ -1064,8 +1101,9 @@
       ],
       "defect": "عيوب تمارين: E03x2 E10x2",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/positions-direktionsverben.md docs/grammatik/positions-direktionsverben.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/positions-direktionsverben.md docs/grammatik/positions-direktionsverben.en.md",
+      "verified_at": "2026-08-22 17:51"
     },
     {
       "id": "p0-a-gram-praepositionaladverbien",
@@ -1076,8 +1114,9 @@
       ],
       "defect": "عيوب تمارين: E03x2 E10x2",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/praepositionaladverbien.md docs/grammatik/praepositionaladverbien.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/praepositionaladverbien.md docs/grammatik/praepositionaladverbien.en.md",
+      "verified_at": "2026-08-22 17:55"
     },
     {
       "id": "p0-a-gram-prapositionen",
@@ -1088,8 +1127,9 @@
       ],
       "defect": "عيوب تمارين: E04x4",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/prapositionen.md docs/grammatik/prapositionen.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/prapositionen.md docs/grammatik/prapositionen.en.md",
+      "verified_at": "2026-08-22 17:46"
     },
     {
       "id": "p0-a-gram-satzbau",
@@ -1100,8 +1140,9 @@
       ],
       "defect": "عيوب تمارين: E04x2",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/satzbau.md docs/grammatik/satzbau.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/satzbau.md docs/grammatik/satzbau.en.md",
+      "verified_at": "2026-08-22 17:46"
     },
     {
       "id": "p0-a-gram-superlativ",
@@ -1112,8 +1153,9 @@
       ],
       "defect": "عيوب تمارين: E03x4 E10x4",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/superlativ.md docs/grammatik/superlativ.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/superlativ.md docs/grammatik/superlativ.en.md",
+      "verified_at": "2026-08-22 17:49"
     },
     {
       "id": "p0-a-gram-temporale-nebensaatze",
@@ -1124,8 +1166,9 @@
       ],
       "defect": "عيوب تمارين: E03x4 E10x4",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/temporale-nebensaatze.md docs/grammatik/temporale-nebensaatze.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/temporale-nebensaatze.md docs/grammatik/temporale-nebensaatze.en.md",
+      "verified_at": "2026-08-22 17:55"
     },
     {
       "id": "p0-a-gram-wortstellung-erweitert",
@@ -1136,8 +1179,9 @@
       ],
       "defect": "عيوب تمارين: E04x2",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/wortstellung-erweitert.md docs/grammatik/wortstellung-erweitert.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/wortstellung-erweitert.md docs/grammatik/wortstellung-erweitert.en.md",
+      "verified_at": "2026-08-22 17:55"
     },
     {
       "id": "p0-a-gram-zeitengebrauch",
@@ -1148,8 +1192,9 @@
       ],
       "defect": "عيوب تمارين: E03x4 E10x4",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/zeitengebrauch.md docs/grammatik/zeitengebrauch.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/zeitengebrauch.md docs/grammatik/zeitengebrauch.en.md",
+      "verified_at": "2026-08-22 17:51"
     },
     {
       "id": "m0-1-git-hygiene",
@@ -1211,9 +1256,9 @@
       "files": [],
       "defect": "إعادة توليد Content.md الخمسة من PDF بPyMuPDF مع بوابة مطابقة الفهرس",
       "owner_agent": "general-purpose",
-      "status": "done",
+      "status": "verified",
       "verify_cmd": null,
-      "notes": "أعيد توليد 5 ملفات Content.md من book/*.pdf بPyMuPDF؛ بوابة فهرس 10/10 وتذييلات 10/10 لكل كتاب (Grammatik aktiv 10/11 بمبرر موثق)؛ إزاحات مطبوعة=فيزيائية-1 (B1T2: -89 مستمر)؛ لا شيء متتبع في git"
+      "notes": "[gate-P0] بوابة P0: أعيد توليد Content.md الخمسة ببوابة مطابقة الفهرس (جولة أولى)؛ المدقق الشامل 427 ملفاً = 0 خطأ"
     },
     {
       "id": "p0-b-perfekt-a2",
@@ -1235,9 +1280,9 @@
       "files": [],
       "defect": "آثار تحريرية a1/kursbuch lektion-07:172-174 + النظير الإنجليزي",
       "owner_agent": "content-fixer",
-      "status": "done",
+      "status": "verified",
       "verify_cmd": null,
-      "notes": "أُزيلت 3 أسطر آثار تحريرية (Wait/شوف المثال) من lektion-07.md س169-171؛ النظير الإنجليزي نظيف فحصاً. تحقق يدوي عبر git diff + لا E09"
+      "notes": "[gate-P0] lektion-07:172-174 سليمة عند الفحص المباشر"
     },
     {
       "id": "p0-c-ub-typos",
@@ -1245,9 +1290,9 @@
       "files": [],
       "defect": "a1/ub: lektion-13:23، فيركäuferin 16:179، straight 15، أنه must 14:216",
       "owner_agent": "content-fixer",
-      "status": "done",
+      "status": "verified",
       "verify_cmd": null,
-      "notes": "l13:23 جملة مشوهة نظفت، l14:216 أنه-must←يجب أن، l15 5x-straight←مباشرة (+6 مواضع إضافية اكتشفتها في kursbuch/l15 أصلحتها بنفسي)، l16:179 تبين أنها نظيفة أصلاً. النظائر الإنجليزية سليمة (must/straight صحيحتان إنجليزياً هناك)"
+      "notes": "[gate-P0] straight/must/l13 أصلحت (grep نظيف)؛ بقايا فيركäuferin كانت في kursbuch/lektion-16:179 (وليس ub كما في الوصف) وأصلحها المنسق يدوياً ← die Verkäuferin"
     },
     {
       "id": "p0-c-l19-qmarks",
@@ -1255,9 +1300,9 @@
       "files": [],
       "defect": "علامات استفهام عربية في جمَل ألمانية a1/ub lektion-19:216-227",
       "owner_agent": "content-fixer",
-      "status": "done",
+      "status": "verified",
       "verify_cmd": null,
-      "notes": "4x ؟ العربية بعد جمَل ألمانية ← ? لاتينية في نهاية الكلمة الألمانية مباشرة (س213-227) وفق قاعدة عزل اللاتيني المعتمدة"
+      "notes": "[gate-P0] بقايا واحدة Bahnhof؟ في ub/lektion-19:101 أصلاحها يدوياً ← ?؛ بقية ؟ داخل أقواس الترجمة العربية سليمة"
     },
     {
       "id": "p1-a-k17",

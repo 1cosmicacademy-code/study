@@ -102,7 +102,7 @@
 
 ✏️ **رتّب الكلمات لتكوين جملة صحيحة:**
 
-<div class="exercise" markdown="1" data-answers='["Er will wissen","warum du Deutsch lernst."]'>
+<div class="exercise" markdown="1" data-answers='["wo er wohnt","wann der Bus kommt","was du machst","wie viel das kostet","warum du Deutsch lernst"]'>
 | # | الجملة | الإجابة |
 |---|--------|---------|
 | 1 | Wo wohnt er? → Ich weiß nicht, ______________. | |
@@ -115,7 +115,7 @@
 
 ✏️ **رتّب الكلمات لتكوين جملة صحيحة:**
 
-<div class="exercise" markdown="1" data-answers='["Ich frage mich","ob sie gut kochen kann."]'>
+<div class="exercise" markdown="1" data-answers='["ob er heute kommt","ob ich Zeit habe","ob der Zug pünktlich ist","ob ich Kaffee mag","ob sie gut kochen kann"]'>
 | # | الجملة | الإجابة |
 |---|--------|---------|
 | 1 | Kommt er heute? → Ich frage mich, ______________. | |
@@ -142,7 +142,7 @@
 
 ✏️ **ترجم الجملة إلى الألمانية:**
 
-<div class="exercise" markdown="1" data-answers='["Er will wissen","warum du Deutsch lernst."]'>
+<div class="exercise" markdown="1" data-answers='["Ich weiß nicht, wo er wohnt.","Ich frage mich, ob er heute kommt.","Können Sie mir sagen, wann der Zug kommt?","Er will wissen, warum du Deutsch lernst."]'>
 | # | الجملة | الإجابة |
 |---|--------|---------|
 | 1 | wo / Ich / er / weiß / wohnt / nicht | |

@@ -96,7 +96,7 @@ Subordinate:     Verb at the end
 
 ✏️ **Rearrange the words to form a correct sentence:**
 
-<div class="exercise" markdown="1" data-answers='["... weil ich Deutsch lerne."]'>
+<div class="exercise" markdown="1" data-answers='["Ich lerne Deutsch.|Ich lerne Deutsch","Wo wohnst du?|Wo wohnst du","Hast du Kinder?|Hast du Kinder","Heute kaufe ich ein Brot.|Heute kaufe ich ein Brot","... weil ich Deutsch lerne.|weil ich Deutsch lerne.|... weil ich Deutsch lerne|weil ich Deutsch lerne"]'>
 | # | Sentence | Answer |
 |---|----------|--------|
 | 1 | (lerne / Ich / Deutsch) → ___ | |

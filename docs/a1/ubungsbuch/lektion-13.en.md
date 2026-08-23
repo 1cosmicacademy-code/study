@@ -30,18 +30,18 @@
 
 **Match the German word with the English meaning:**
 
-<div class="exercise" markdown="1" data-type="match" data-answers='["c","a","e","b","d","g","f","h"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["C","A","E","B","D","G","F","H"]'>
 
 | German | English |
 |--------|---------|
-| 1. der Hals | a. shoulder |
-| 2. die Schulter | b. stomach / belly |
-| 3. der Arm | c. neck / throat |
-| 4. der Bauch | d. leg |
-| 5. das Bein | e. arm |
-| 6. der Rücken | f. knee |
-| 7. das Knie | g. back |
-| 8. die Zähne | h. teeth |
+| 1. der Hals | A. shoulder |
+| 2. die Schulter | B. stomach / belly |
+| 3. der Arm | C. neck / throat |
+| 4. der Bauch | D. leg |
+| 5. das Bein | E. arm |
+| 6. der Rücken | F. knee |
+| 7. das Knie | G. back |
+| 8. die Zähne | H. teeth |
 
 </div>
 
@@ -97,14 +97,11 @@
 
 | Speaker | Text | Answer |
 |---------|------|--------|
-| Patient | Guten Tag, Herr Doktor! | |
-| Doctor | Guten Tag! Was fehlt ______________? (you — formal) | |
+| Patient → Doctor | Guten Tag, Herr Doktor! <br> Guten Tag! Was fehlt ______________? (you — formal) | |
 | Patient | Ich ______________ Kopfschmerzen. (I have — conjugate haben) | |
 | Doctor | Haben Sie auch ______________? (fever) | |
-| Patient | Ja, 38 Grad. | |
-| Doctor | Machen Sie bitte den ______________ auf. (the mouth) | |
-| Patient | Aaaaah. | |
-| Doctor | Gute ______________! (get well soon) | |
+| Patient → Doctor | Ja, 38 Grad. <br> Machen Sie bitte den ______________ auf. (the mouth) | |
+| Patient → Doctor | Aaaaah. <br> Gute ______________! (get well soon) | |
 
 </div>
 
@@ -133,18 +130,18 @@
 
 **Is the sentence correct (✅) or wrong (❌)?**
 
-<div class="exercise" markdown="1" data-type="choice" data-answers='["❌","✅","❌","✅","❌","✅","❌","❌"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","A","B","A","B","A","B","B"]'>
 
-| # | Sentence | ✅ / ❌ |
-|---|----------|:-------:|
-| 1 | Ich habe **Fieber** = I have a cough. | |
-| 2 | **Der Mund** = the mouth. | |
-| 3 | **Meine Kopf** tut weh. (correct form) | |
-| 4 | **Gute Besserung** = Get well soon. | |
-| 5 | **Die Zähne** = the tooth (singular). | |
-| 6 | **Ich habe Schmerzen** = I am in pain. | |
-| 7 | **Das Bein** = the arm. | |
-| 8 | **Kopfschmerzen** = stomach ache. | |
+| # | Sentence | ✅ | ❌ |
+|---|----------|:--:|:--:|
+| 1 | Ich habe **Fieber** = I have a cough. | ⬜ | ⬜ |
+| 2 | **Der Mund** = the mouth. | ⬜ | ⬜ |
+| 3 | **Meine Kopf** tut weh. (correct form) | ⬜ | ⬜ |
+| 4 | **Gute Besserung** = Get well soon. | ⬜ | ⬜ |
+| 5 | **Die Zähne** = the tooth (singular). | ⬜ | ⬜ |
+| 6 | **Ich habe Schmerzen** = I am in pain. | ⬜ | ⬜ |
+| 7 | **Das Bein** = the arm. | ⬜ | ⬜ |
+| 8 | **Kopfschmerzen** = stomach ache. | ⬜ | ⬜ |
 
 </div>
 

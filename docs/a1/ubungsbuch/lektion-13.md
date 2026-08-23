@@ -30,18 +30,18 @@
 
 **صِل الألماني بالعربي:**
 
-<div class="exercise" markdown="1" data-type="match" data-answers='["ج","أ","ه","ب","د","ز","و","ح"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["C","A","E","B","D","G","F","H"]'>
 
 | الألمانية | العربية |
 |-----------|---------|
-| 1. der Hals | أ. الكتف |
-| 2. die Schulter | ب. البطن |
-| 3. der Arm | ج. الرقبة / الحلق |
-| 4. der Bauch | د. الساق |
-| 5. das Bein | ه. الذراع |
-| 6. der Rücken | و. الركبة |
-| 7. das Knie | ز. الظهر |
-| 8. die Zähne | ح. الأسنان |
+| 1. der Hals | A. الكتف |
+| 2. die Schulter | B. البطن |
+| 3. der Arm | C. الرقبة / الحلق |
+| 4. der Bauch | D. الساق |
+| 5. das Bein | E. الذراع |
+| 6. der Rücken | F. الركبة |
+| 7. das Knie | G. الظهر |
+| 8. die Zähne | H. الأسنان |
 
 </div>
 
@@ -97,14 +97,11 @@
 
 | المتحدث | النص | الإجابة |
 |---------|------|---------|
-| Patient | Guten Tag, Herr Doktor! | |
-| Arzt | Guten Tag! Was fehlt ______________? (لك — رسمي) | |
+| Patient → Arzt | Guten Tag, Herr Doktor! <br> Guten Tag! Was fehlt ______________? (لك — رسمي) | |
 | Patient | Ich ______________ Kopfschmerzen. (عندي — تصريف haben) | |
 | Arzt | Haben Sie auch ______________? (حرارة) | |
-| Patient | Ja, 38 Grad. | |
-| Arzt | Machen Sie bitte den ______________ auf. (الفم) | |
-| Patient | Aaaaah. | |
-| Arzt | Gute ______________! (الشفاء العاجل) | |
+| Patient → Arzt | Ja, 38 Grad. <br> Machen Sie bitte den ______________ auf. (الفم) | |
+| Patient → Arzt | Aaaaah. <br> Gute ______________! (الشفاء العاجل) | |
 
 </div>
 
@@ -133,18 +130,18 @@
 
 **هل الجملة صحيحة (✅) أم خاطئة (❌)؟**
 
-<div class="exercise" markdown="1" data-type="choice" data-answers='["❌","✅","❌","✅","❌","✅","❌","❌"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","A","B","A","B","A","B","B"]'>
 
-| # | الجملة | ✅ / ❌ |
-|---|--------|:-------:|
-| 1 | Ich habe **Fieber** = عندي كحة. | |
-| 2 | **Der Mund** = الفم. | |
-| 3 | **Meine Kopf** tut weh. (الصحيح) | |
-| 4 | **Gute Besserung** = بالشفاء العاجل. | |
-| 5 | **Die Zähne** = الأسنان (مفرد). | |
-| 6 | **Ich habe Schmerzen** = عندي آلام. | |
-| 7 | **Das Bein** = الذراع. | |
-| 8 | **Kopfschmerzen** = ألم في البطن. | |
+| # | الجملة | ✅ | ❌ |
+|---|--------|:--:|:--:|
+| 1 | Ich habe **Fieber** = عندي كحة. | ⬜ | ⬜ |
+| 2 | **Der Mund** = الفم. | ⬜ | ⬜ |
+| 3 | **Meine Kopf** tut weh. (الصحيح) | ⬜ | ⬜ |
+| 4 | **Gute Besserung** = بالشفاء العاجل. | ⬜ | ⬜ |
+| 5 | **Die Zähne** = الأسنان (مفرد). | ⬜ | ⬜ |
+| 6 | **Ich habe Schmerzen** = عندي آلام. | ⬜ | ⬜ |
+| 7 | **Das Bein** = الذراع. | ⬜ | ⬜ |
+| 8 | **Kopfschmerzen** = ألم في البطن. | ⬜ | ⬜ |
 
 </div>
 

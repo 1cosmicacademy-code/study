@@ -139,7 +139,7 @@ In German, we often use **Präsens** with a time adverb for the future instead o
 </div>
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" markdown="1" data-answers='["Wirst du das Fenster zumachen?"]'>
+<div class="exercise" markdown="1" data-answers='["Ich werde ein Haus kaufen.","Sie wird nach Italien reisen.","Wir werden Deutsch lernen.","Der Zug wird um 10 Uhr kommen.","Wirst du das Fenster zumachen?"]'>
 | # | Sentence | Answer |
 |---|----------|--------|
 | 1 | Ich kaufe ein Haus. | |
@@ -150,7 +150,7 @@ In German, we often use **Präsens** with a time adverb for the future instead o
 </div>
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" markdown="1" data-answers='["Wir werden die Prüfung bestimmt bestehen."]'>
+<div class="exercise" markdown="1" data-answers='["Ich werde morgen mein Zimmer aufräumen.","Wir werden nächstes Jahr ein Haus bauen.","Wirst du mich am Wochenende besuchen?","Es wird heute nicht schneien.","Wir werden die Prüfung bestimmt bestehen."]'>
 | # | Sentence | Answer |
 |---|----------|--------|
 | 1 | morgen / ich / aufräumen / mein Zimmer | |
@@ -161,13 +161,13 @@ In German, we often use **Präsens** with a time adverb for the future instead o
 </div>
 ✏️ **Choose the correct option:**
 
-<div class="exercise" markdown="1" data-answers='["werden besuchen (promise = Futur I)"]'>
+<div class="exercise" markdown="1" data-answers='["kaufe","wird kommen","werde ich beginnen","wird regnen","werden besuchen"]'>
 | # | Sentence | Answer |
 |---|----------|--------|
 | 1 | Ich ______________ (kaufe / werde kaufen) morgen ein Brot. (most common in conversation) | |
 | 2 | Er ______________ (kommt / wird kommen) bestimmt heute. (strong prediction) | |
 | 3 | Nächstes Jahr ______________ (beginne ich / werde ich beginnen) mein Studium. (firm intention) | |
-| 4 | Es ______________ (regnet / wird regnen) morden. (weather forecast) | |
+| 4 | Es ______________ (regnet / wird regnen) morgen. (weather forecast) | |
 | 5 | Wir ______________ (besuchen / werden besuchen) dich am Samstag. (promise) | |
 </div>
 ---

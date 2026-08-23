@@ -62,21 +62,27 @@
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<div class="exercise" data-answers='["der","die","das","die","der"]'>
-1. ___ Baum (شجرة)  
-2. ___ Lampe (مصباح)  
-3. ___ Auto (سيارة)  
-4. ___ Schule (مدرسة)  
-5. ___ Freund (صديق)
+<!-- exercise-fixer: E10+E03 — تحويل القائمة المرقمة إلى جدول داخل div وإضافة markdown="1" حتى يُصيَّر الجدول ويعمل التمرين؛ الإجابات دلالياً صحيحة (der Baum, die Lampe, das Auto, die Schule, der Freund) -->
+<div class="exercise" markdown="1" data-answers='["der","die","das","die","der"]'>
+| # | الاسم | الإجابة |
+|---|--------|---------|
+| 1 | ___ Baum (شجرة) | |
+| 2 | ___ Lampe (مصباح) | |
+| 3 | ___ Auto (سيارة) | |
+| 4 | ___ Schule (مدرسة) | |
+| 5 | ___ Freund (صديق) | |
 </div>
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<div class="exercise" data-answers='["die","das","der","die","das"]'>
-1. ___ Stadt (مدينة)  
-2. ___ Kind (طفل)  
-3. ___ Computer (كمبيوتر)  
-4. ___ Blume (زهرة)  
-5. ___ Meer (بحر)
+<!-- exercise-fixer: E10+E03 — نفس الإصلاح البنيوي؛ الإجابات دلالياً صحيحة (die Stadt, das Kind, der Computer, die Blume, das Meer) -->
+<div class="exercise" markdown="1" data-answers='["die","das","der","die","das"]'>
+| # | الاسم | الإجابة |
+|---|--------|---------|
+| 1 | ___ Stadt (مدينة) | |
+| 2 | ___ Kind (طفل) | |
+| 3 | ___ Computer (كمبيوتر) | |
+| 4 | ___ Blume (زهرة) | |
+| 5 | ___ Meer (بحر) | |
 </div>
 

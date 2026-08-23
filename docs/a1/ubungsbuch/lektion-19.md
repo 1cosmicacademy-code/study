@@ -18,14 +18,16 @@
 
 > *(fahre — fährst — fährt — fahren — fahrt)*
 
-1. Der Zug ______ um 9 Uhr ab. (القطار يُغادر الساعة 9)
-2. Ich ______ mit dem Bus zur Schule.
-3. ______ du mit dem Fahrrad nach Hause?
-4. Meine Eltern ______ nach Italien. (والداي يسافران إلى إيطاليا)
-5. Kinder, ______ ihr mit der U-Bahn?
-6. Wir ______ zum Bahnhof.
-7. Das Taxi ______ zum Flughafen.
-8. Anna und ich ______ nach Berlin.
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Der Zug ______ um 9 Uhr ab. (القطار يُغادر الساعة 9) | ______________ |
+| 2 | Ich ______ mit dem Bus zur Schule. | ______________ |
+| 3 | ______ du mit dem Fahrrad nach Hause? | ______________ |
+| 4 | Meine Eltern ______ nach Italien. (والداي يسافران إلى إيطاليا) | ______________ |
+| 5 | Kinder, ______ ihr mit der U-Bahn? | ______________ |
+| 6 | Wir ______ zum Bahnhof. | ______________ |
+| 7 | Das Taxi ______ zum Flughafen. | ______________ |
+| 8 | Anna und ich ______ nach Berlin. | ______________ |
 
 </div>
 
@@ -35,61 +37,32 @@
 
 **اختر الكلمة الصحيحة:**
 
-1. Ich möchte ______ Berlin fahren.
-   - a) in
-   - b) nach
-   - c) zu
-
-2. Wir fahren ______ dem Bus.
-   - a) mit
-   - b) nach
-   - c) in
-
-3. ______ ist der Bahnhof?
-   - a) Wohin
-   - b) Wann
-   - c) Wo
-
-4. Er möchte ein Ticket ______.
-   - a) fahren
-   - b) kaufen
-   - c) kommen
-
-5. ______ fährt der Zug? — Um 10 Uhr.
-   - a) Wer
-   - b) Wann
-   - c) Wo
-
-6. Ich fahre mit ______ U-Bahn.
-   - a) dem
-   - b) der
-   - c) das
-
-7. Tom fährt ______ München.
-   - a) nach
-   - b) in
-   - c) mit
-
-8. Das ______ ist im 2. Stock.
-   - a) Bahnhof
-   - b) Flughafen
-   - c) Zimmer
+| # | الجملة | a) | b) | c) |
+|---|--------|----|----|----|
+| 1 | Ich möchte ______ Berlin fahren. | in | nach | zu |
+| 2 | Wir fahren ______ dem Bus. | mit | nach | in |
+| 3 | ______ ist der Bahnhof? | Wohin | Wann | Wo |
+| 4 | Er möchte ein Ticket ______. | fahren | kaufen | kommen |
+| 5 | ______ fährt der Zug? — Um 10 Uhr. | Wer | Wann | Wo |
+| 6 | Ich fahre mit ______ U-Bahn. | dem | der | das |
+| 7 | Tom fährt ______ München. | nach | in | mit |
+| 8 | Das ______ ist im 2. Stock. | Bahnhof | Flughafen | Zimmer |
 
 </div>
 
-<div class="exercise" data-type="match" markdown="1" data-answers='["die U-Bahn", "das Fahrrad", "das Flugzeug", "der Zug", "das Auto"]'>
+<div class="exercise" data-type="match" markdown="1" data-answers='["D", "C", "E", "B", "A"]'>
 
 ## 🥉 التمرين 3: ربط — Verkehrsmittel und Sätze
 
 **اربط الجملة بوسيلة النقل المناسبة:**
 
-| الجملة | وسيلة النقل |
-|:-------|:------------|
-| 1. Es fährt unter der Erde. 🚇 | 🔵 das Auto |
-| 2. Es hat zwei Räder. 🚲 | 🟢 der Zug |
-| 3. Es fliegt im Himmel. ✈️ | 🟡 das Fahrrad |
-| 4. Es fährt auf Schienen. 🚆 | 🔴 die U-Bahn |
-| 5. Es hat vier Räder und fährt auf der Straße. 🚗 | 🟣 das Flugzeug |
+| الجملة | وسيلة النقل | ربط |
+|:-------|:------------|:---:|
+| 1. Es fährt unter der Erde. 🚇 | A. das Auto 🔵 | |
+| 2. Es hat zwei Räder. 🚲 | B. der Zug 🟢 | |
+| 3. Es fliegt im Himmel. ✈️ | C. das Fahrrad 🟡 | |
+| 4. Es fährt auf Schienen. 🚆 | D. die U-Bahn 🔴 | |
+| 5. Es hat vier Räder und fährt auf der Straße. 🚗 | E. das Flugzeug 🟣 | |
 
 </div>
 
@@ -99,40 +72,33 @@
 
 **ترجم الجمل التالية إلى الألمانية:**
 
-1. أريد أن أذهب إلى برلين بالقطار.
-2. أين محطة القطار من فضلك؟
-3. نحن نسافر بالطائرة إلى ألمانيا.
-4. متى يغادر الباص؟
-5. أنا أخذ التاكسي إلى المطار.
-6. أود غرفة لشخص واحد.
-7. الدراجة على اليسار.
-8. هم يذهبون بالسيارة إلى السوق.
+| # | العربية | الألمانية |
+|---|---------|-----------|
+| 1 | أريد أن أذهب إلى برلين بالقطار. | ______________ |
+| 2 | أين محطة القطار من فضلك؟ | ______________ |
+| 3 | نحن نسافر بالطائرة إلى ألمانيا. | ______________ |
+| 4 | متى يغادر الباص؟ | ______________ |
+| 5 | أنا أخذ التاكسي إلى المطار. | ______________ |
+| 6 | أود غرفة لشخص واحد. | ______________ |
+| 7 | الدراجة على اليسار. | ______________ |
+| 8 | هم يذهبون بالسيارة إلى السوق. | ______________ |
 
 </div>
 
-<div class="exercise" markdown="1" data-answers='["التصحيح", ":--------", "fährt", "fährst", "möchte", "dem", "in", "Wohin"]'>
+<div class="exercise" markdown="1" data-answers='["fahre","fahren","möchtest","der","nach","Wo"]'>
 
 ## 🏅 التمرين 5: صحح الخطأ — Die Fehler korrigieren
 
 **كل جملة فيها خطأ واحد. صححه:**
 
-1. ❌ Ich fährt nach Berlin.
-   → ✅ ___________________
-
-2. ❌ Wir fährst mit dem Bus.
-   → ✅ ___________________
-
-3. ❌ Du möchte ein Ticket kaufen.
-   → ✅ ___________________
-
-4. ❌ Ich fahre mit dem U-Bahn.
-   → ✅ ___________________
-
-5. ❌ Er fährt in Berlin.
-   → ✅ ___________________
-
-6. ❌ Wohin ist der Bahnhof?
-   → ✅ ___________________
+| # | الجملة الخاطئة | التصحيح |
+|---|----------------|---------|
+| 1 | Ich **fährt** nach Berlin. | ______________ |
+| 2 | Wir **fährst** mit dem Bus. | ______________ |
+| 3 | Du **möchte** ein Ticket kaufen. | ______________ |
+| 4 | Ich fahre mit **dem** U-Bahn. | ______________ |
+| 5 | Er fährt **in** Berlin. | ______________ |
+| 6 | **Wohin** ist der Bahnhof? | ______________ |
 
 </div>
 
@@ -142,12 +108,14 @@
 
 **أكمل الجمل بـ "möchte / möchtest / möchten / möchtet":**
 
-1. Ich ______ ein Eis essen. (أود أن آكل مثلجات)
-2. ______ ihr ein Hotel buchen? (هل تريدون حجز فندق؟)
-3. Wir ______ den Bahnhof sehen. (نحن نريد رؤية المحطة)
-4. ______ du mit dem Zug fahren? (هل تريد الذهاب بالقطار؟)
-5. Er ______ in Deutschland reisen. (هو يريد السفر في ألمانيا)
-6. Sie (formal) ______ ein Ticket nach Berlin. (حضرتك تريد تذكرة إلى برلين)
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich ______ ein Eis essen. (أود أن آكل مثلجات) | ______________ |
+| 2 | ______ ihr ein Hotel buchen? (هل تريدون حجز فندق؟) | ______________ |
+| 3 | Wir ______ den Bahnhof sehen. (نحن نريد رؤية المحطة) | ______________ |
+| 4 | ______ du mit dem Zug fahren? (هل تريد الذهاب بالقطار؟) | ______________ |
+| 5 | Er ______ in Deutschland reisen. (هو يريد السفر في ألمانيا) | ______________ |
+| 6 | Sie (formal) ______ ein Ticket nach Berlin. (حضرتك تريد تذكرة إلى برلين) | ______________ |
 
 </div>
 
@@ -174,38 +142,31 @@
 
 **رتب الكلمات لتكون جملة صحيحة:**
 
-1. nach / Ich / Berlin / fahre
-   → ___________________________________
-
-2. dem / mit / Bus / Er / fährt
-   → ___________________________________
-
-3. ein / Ich / kaufen / Ticket / möchte
-   → ___________________________________
-
-4. ist / Bahnhof / der / Wo
-   → ___________________________________
-
-5. Sie / U-Bahn / der / fährt / mit
-   → ___________________________________
-
-6. du / Wohin / heute / fährst
-   → ___________________________________
+| # | الكلمات | الجملة الصحيحة |
+|---|---------|----------------|
+| 1 | nach / Ich / Berlin / fahre | ______________ |
+| 2 | dem / mit / Bus / Er / fährt | ______________ |
+| 3 | ein / Ich / kaufen / Ticket / möchte | ______________ |
+| 4 | ist / Bahnhof / der / Wo | ______________ |
+| 5 | Sie / U-Bahn / der / fährt / mit | ______________ |
+| 6 | du / Wohin / heute / fährst | ______________ |
 
 </div>
 
-<div class="exercise" data-type="choice" markdown="1" data-answers='["Fahrkarte", "Zimmer", "bleiben", "kommen", "der Bahnsteig", "wo"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["D", "C", "C", "D", "C", "C"]'>
 
 ## 🧠 التمرين 9: أي كلمة لا تنتمي للمجموعة؟
 
 **اختر الكلمة الغريبة:**
 
-1. Zug — Bus — Auto — **Fahrkarte**
-2. Bahnhof — Haltestelle — **Zimmer** — Flughafen
-3. fahren — fliegen — **bleiben** — reisen
-4. links — rechts — geradeaus — **kommen**
-5. das Ticket — die Fahrkarte — der Helm — **der Bahnsteig**
-6. nach — mit — **wo** — in
+| # | المجموعة | a) | b) | c) | d) |
+|---|----------|----|----|----|----|
+| 1 | مركبات مقابل وثيقة سفر | Zug | Bus | Auto | Fahrkarte |
+| 2 | محطات مقابل غرفة | Bahnhof | Haltestelle | Zimmer | Flughafen |
+| 3 | أفعال حركة | fahren | fliegen | bleiben | reisen |
+| 4 | اتجاهات | links | rechts | geradeaus | kommen |
+| 5 | مستلزمات رحلة القطار | das Ticket | die Fahrkarte | der Helm | der Bahnsteig |
+| 6 | حروف جر مقابل أداة استفهام | nach | mit | wo | in |
 
 </div>
 

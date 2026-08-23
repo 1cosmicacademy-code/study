@@ -250,7 +250,7 @@ Es regnet,        trotzdem   gehen  wir spazieren.
 </div>
 ✏️ **ترجم الجملة إلى الألمانية:**
 
-<div class="exercise" markdown="1" data-answers='["Ich bin müde","weil ich viel gearbeitet habe.","Ich habe viel gearbeitet","deshalb bin ich müde.","Obwohl es regnet","gehen wir spazieren.","Da ich keine Zeit habe","kann ich nicht kommen.","Er geht zum Arzt","weil er krank ist."]'>
+<div class="exercise" markdown="1" data-answers='["Ich bin müde, weil ich viel gearbeitet habe.|Weil ich viel gearbeitet habe, bin ich müde.|Ich bin müde, weil ich viel gearbeitet habe","Ich habe viel gearbeitet, deshalb bin ich müde.|Ich habe viel gearbeitet, deshalb bin ich müde","Obwohl es regnet, gehen wir spazieren.|Wir gehen spazieren, obwohl es regnet.|Obwohl es regnet, gehen wir spazieren","Da ich keine Zeit habe, kann ich nicht kommen.|Ich kann nicht kommen, da ich keine Zeit habe.|Da ich keine Zeit habe, kann ich nicht kommen","Er geht zum Arzt, weil er krank ist.|Weil er krank ist, geht er zum Arzt.|Er geht zum Arzt, weil er krank ist"]'>
 | # | الجملة | الإجابة |
 |---|--------|---------|
 | 1 | Ich bin müde. Ich habe viel gearbeitet. (weil) | |

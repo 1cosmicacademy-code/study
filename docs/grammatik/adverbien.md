@@ -168,7 +168,7 @@
 </div>
 ✏️ **ترجم الجملة إلى الألمانية:**
 
-<div class="exercise" markdown="1" data-answers='["Ich habe heute leider keine Zeit."]'>
+<div class="exercise" markdown="1" data-answers='["Ich gehe heute in die Schule.|Heute gehe ich in die Schule.|Ich gehe heute in die Schule","Er fährt morgen nach Berlin mit dem Auto.|Er fährt morgen mit dem Auto nach Berlin.|Morgen fährt er nach Berlin mit dem Auto.|Morgen fährt er mit dem Auto nach Berlin.","Sie war gestern im Park mit Freunden.|Sie war gestern mit Freunden im Park.|Gestern war sie im Park mit Freunden.","Er kommt immer pünktlich.|Immer kommt er pünktlich.","Ich habe heute leider keine Zeit.|Leider habe ich heute keine Zeit.|Ich habe heute leider keine Zeit"]'>
 | # | الجملة | الإجابة |
 |---|--------|---------|
 | 1 | heute / Ich / in die Schule / gehe | |
@@ -190,7 +190,7 @@
 </div>
 ✏️ **ترجم الجملة إلى الألمانية:**
 
-<div class="exercise" markdown="1" data-answers='["Wir gehen oft am Freitag ins Kino."]'>
+<div class="exercise" markdown="1" data-answers='["Heute gehe ich zu Fuß zur Arbeit.|Ich gehe heute zu Fuß zur Arbeit.|Heute gehe ich zu Fuß zur Arbeit","Leider habe ich morgen keine Zeit.|Morgen habe ich leider keine Zeit.|Leider habe ich morgen keine Zeit","Ich esse sehr gern Pizza.|Ich esse Pizza sehr gern.|Ich mag Pizza sehr.|Ich esse sehr gern Pizza","Wo ist er? Er ist dort, rechts.|Wo ist er? Er ist dort rechts.|Wo ist er? Er ist da, rechts.|Wo ist er? - Er ist dort, rechts.","Wir gehen oft am Freitag ins Kino.|Am Freitag gehen wir oft ins Kino.|Wir gehen oft am Freitag ins Kino"]'>
 | # | الجملة | الإجابة |
 |---|--------|---------|
 | 1 | اليوم أذهب إلى العمل مشياً. | |

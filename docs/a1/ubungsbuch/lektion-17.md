@@ -30,16 +30,16 @@
 
 <div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "C", "A", "B", "A", "B", "B"]'>
 
-| # | الجملة | الاختيارات |
-|---|--------|------------|
-| 1 | Er ________ im Büro. | a) arbeite / b) arbeitet / c) arbeiten |
-| 2 | Ich ________ als Lehrerin. | a) arbeite / b) arbeitest / c) arbeitet |
-| 3 | Wir ________ in einer Firma. | a) arbeite / b) arbeitet / c) arbeiten |
-| 4 | ________ du gern? | a) Arbeitest / b) Arbeite / c) Arbeiten |
-| 5 | Ihr ________ viel. | a) arbeite / b) arbeitet / c) arbeiten |
-| 6 | Was ________ du von Beruf? | a) bist / b) bin / c) seid |
-| 7 | Ich ________ Programmierer. | a) bist / b) bin / c) seid |
-| 8 | ________ arbeitet im Krankenhaus. (هي) | a) Er / b) Sie / c) Wir |
+| # | الجملة | a) | b) | c) |
+|---|--------|----|----|----|
+| 1 | Er ________ im Büro. | arbeite | arbeitet | arbeiten |
+| 2 | Ich ________ als Lehrerin. | arbeite | arbeitest | arbeitet |
+| 3 | Wir ________ in einer Firma. | arbeite | arbeitet | arbeiten |
+| 4 | ________ du gern? | Arbeitest | Arbeite | Arbeiten |
+| 5 | Ihr ________ viel. | arbeite | arbeitet | arbeiten |
+| 6 | Was ________ du von Beruf? | bist | bin | seid |
+| 7 | Ich ________ Programmierer. | bist | bin | seid |
+| 8 | ________ arbeitet im Krankenhaus. (هي) | Er | Sie | Wir |
 
 </div>
 
@@ -47,15 +47,15 @@
 
 **صِل المهنة بمكان العمل المناسب:**
 
-<div class="exercise" data-type="match" markdown="1" data-answers='["ج", "د", "أ", "ب", "ه"]'>
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "D", "A", "B", "E"]'>
 
-| المهنة | مكان العمل |
-|--------|------------|
-| 1. der Arzt | أ. in der Schule |
-| 2. der Koch | ب. im Büro |
-| 3. die Lehrerin | ج. im Krankenhaus |
-| 4. der Programmierer | د. im Restaurant |
-| 5. die Verkäuferin | ه. im Supermarkt |
+| المهنة | مكان العمل | ربط |
+|--------|------------|-----|
+| 1. der Arzt | A. in der Schule | |
+| 2. der Koch | B. im Büro | |
+| 3. die Lehrerin | C. im Krankenhaus | |
+| 4. der Programmierer | D. im Restaurant | |
+| 5. die Verkäuferin | E. im Supermarkt | |
 
 </div>
 
@@ -122,20 +122,20 @@
 
 **هل الجملة صحيحة (✅) أم خطأ (❌)؟**
 
-<div class="exercise" data-type="choice" markdown="1" data-answers='["✅", "arbeitet", "✅", "arbeiten", "✅", "✅", "✅", "✅", "✅", "✅"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "A", "B", "A", "A", "A", "A", "A", "A"]'>
 
-| # | الجملة | صح/خطأ |
-|---|--------|:-------:|
-| 1 | Ich arbeite im Büro. (أنا أعمل في المكتب) | |
-| 2 | Er arbeiten als Lehrer. (هو يعمل كمدرس) | |
-| 3 | Sie ist Ärztin. (هي دكتورة) | |
-| 4 | Wir arbeitet in einer Firma. (نحن نعمل في شركة) | |
-| 5 | Was bist du von Beruf? (وش تشتغل؟) | |
-| 6 | Ich bin Studentin. (أنا طالبة) | |
-| 7 | Du arbeitest im Krankenhaus. (أنت تعمل في المستشفى) | |
-| 8 | Ihr arbeitet viel. (أنتم تعملون كثيراً) | |
-| 9 | Sie arbeitet als Polizistin. (هي تشتغل شرطية) | |
-| 10 | Wo arbeitest du? (أين تعمل؟) - eine richtige Frage | |
+| # | الجملة | ✅ صح | ❌ خطأ |
+|---|--------|:-----:|:------:|
+| 1 | Ich arbeite im Büro. (أنا أعمل في المكتب) | ○ | ○ |
+| 2 | Er arbeiten als Lehrer. (هو يعمل كمدرس) | ○ | ○ |
+| 3 | Sie ist Ärztin. (هي دكتورة) | ○ | ○ |
+| 4 | Wir arbeitet in einer Firma. (نحن نعمل في شركة) | ○ | ○ |
+| 5 | Was bist du von Beruf? (وش تشتغل؟) | ○ | ○ |
+| 6 | Ich bin Studentin. (أنا طالبة) | ○ | ○ |
+| 7 | Du arbeitest im Krankenhaus. (أنت تعمل في المستشفى) | ○ | ○ |
+| 8 | Ihr arbeitet viel. (أنتم تعملون كثيراً) | ○ | ○ |
+| 9 | Sie arbeitet als Polizistin. (هي تشتغل شرطية) | ○ | ○ |
+| 10 | Wo arbeitest du? (أين تعمل؟) - eine richtige Frage | ○ | ○ |
 
 </div>
 
@@ -148,10 +148,13 @@
 | المتحدث | النص | الإجابة |
 |---------|------|---------|
 | Ahmed | Hallo Sarah! Wie geht es ______________? *(مرحباً سارة! كيف حالك؟)* | |
-| Sarah | Hallo Ahmed! Mir geht es ______________, danke. Und ______________? *(مرحباً أحمد! أنا بخير، شكراً. وأنت؟)* | |
+| Sarah | Hallo Ahmed! Mir geht es ______________, danke. *(مرحباً أحمد! أنا بخير، شكراً.)* | |
+| Sarah | Und ______________? *(وأنت؟)* | |
 | Ahmed | Auch gut. Sag mal, ______________ machst du beruflich? *(أيضاً بخير. قل لي، وش تشتغلين؟)* | |
-| Sarah | Ich ______________ Studentin. Ich studiere an der Universität. ______________ du? *(أنا طالبة. أدرس في الجامعة. وأنت؟)* | |
-| Ahmed | Ich ______________ Verkäufer. Ich ______________ im Supermarkt. *(أنا بايع. أشتغل في السوبرماركت.)* | |
+| Sarah | Ich ______________ Studentin. Ich studiere an der Universität. *(أنا طالبة. أدرس في الجامعة.)* | |
+| Sarah | ______________ du? *(وأنت؟)* | |
+| Ahmed | Ich ______________ Verkäufer. *(أنا بايع.)* | |
+| Ahmed | Ich ______________ im Supermarkt. *(أشتغل في السوبرماركت.)* | |
 | Sarah | ______________ du gern? *(تحب شغلك؟)* | |
 | Ahmed | Ja, ich arbeite sehr ______________. Die Arbeit ist interessant. *(أيوه، أحب أشتغل كثيراً. الشغل مثير للاهتمام.)* | |
 

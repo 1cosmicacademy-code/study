@@ -30,16 +30,16 @@
 
 <div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "C", "A", "B", "A", "B", "B"]'>
 
-| # | Sentence | Choices |
-|---|----------|---------|
-| 1 | Er ________ im Büro. | a) arbeite / b) arbeitet / c) arbeiten |
-| 2 | Ich ________ als Lehrerin. | a) arbeite / b) arbeitest / c) arbeitet |
-| 3 | Wir ________ in einer Firma. | a) arbeite / b) arbeitet / c) arbeiten |
-| 4 | ________ du gern? | a) Arbeitest / b) Arbeite / c) Arbeiten |
-| 5 | Ihr ________ viel. | a) arbeite / b) arbeitet / c) arbeiten |
-| 6 | Was ________ du von Beruf? | a) bist / b) bin / c) seid |
-| 7 | Ich ________ Programmierer. | a) bist / b) bin / c) seid |
-| 8 | ________ arbeitet im Krankenhaus. (She) | a) Er / b) Sie / c) Wir |
+| # | Sentence | a) | b) | c) |
+|---|----------|----|----|----|
+| 1 | Er ________ im Büro. | arbeite | arbeitet | arbeiten |
+| 2 | Ich ________ als Lehrerin. | arbeite | arbeitest | arbeitet |
+| 3 | Wir ________ in einer Firma. | arbeite | arbeitet | arbeiten |
+| 4 | ________ du gern? | Arbeitest | Arbeite | Arbeiten |
+| 5 | Ihr ________ viel. | arbeite | arbeitet | arbeiten |
+| 6 | Was ________ du von Beruf? | bist | bin | seid |
+| 7 | Ich ________ Programmierer. | bist | bin | seid |
+| 8 | ________ arbeitet im Krankenhaus. (She) | Er | Sie | Wir |
 
 </div>
 
@@ -47,15 +47,15 @@
 
 **Connect the job with the correct workplace:**
 
-<div class="exercise" data-type="match" markdown="1" data-answers='["c", "d", "a", "b", "e"]'>
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "D", "A", "B", "E"]'>
 
-| Job | Workplace |
-|-----|-----------|
-| 1. der Arzt | a. in der Schule |
-| 2. der Koch | b. im Büro |
-| 3. die Lehrerin | c. im Krankenhaus |
-| 4. der Programmierer | d. im Restaurant |
-| 5. die Verkäuferin | e. im Supermarkt |
+| Job | Workplace | Match |
+|-----|-----------|-------|
+| 1. der Arzt | A. in der Schule | |
+| 2. der Koch | B. im Büro | |
+| 3. die Lehrerin | C. im Krankenhaus | |
+| 4. der Programmierer | D. im Restaurant | |
+| 5. die Verkäuferin | E. im Supermarkt | |
 
 </div>
 
@@ -122,20 +122,20 @@
 
 **Is the sentence correct (✅) or wrong (❌)?**
 
-<div class="exercise" data-type="choice" markdown="1" data-answers='["✅", "arbeitet", "✅", "arbeiten", "✅", "✅", "✅", "✅", "✅", "✅"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "A", "B", "A", "A", "A", "A", "A", "A"]'>
 
-| # | Sentence | Correct/Wrong |
-|---|----------|:-------------:|
-| 1 | Ich arbeite im Büro. (I work in the office) | |
-| 2 | Er arbeiten als Lehrer. (He works as a teacher) | |
-| 3 | Sie ist Ärztin. (She is a doctor) | |
-| 4 | Wir arbeitet in einer Firma. (We work in a company) | |
-| 5 | Was bist du von Beruf? (What do you do?) | |
-| 6 | Ich bin Studentin. (I am a student — female) | |
-| 7 | Du arbeitest im Krankenhaus. (You work at the hospital) | |
-| 8 | Ihr arbeitet viel. (You all work a lot) | |
-| 9 | Sie arbeitet als Polizistin. (She works as a police officer) | |
-| 10 | Wo arbeitest du? (Where do you work?) | |
+| # | Sentence | ✅ Correct | ❌ Wrong |
+|---|----------|:---------:|:--------:|
+| 1 | Ich arbeite im Büro. (I work in the office) | ○ | ○ |
+| 2 | Er arbeiten als Lehrer. (He works as a teacher) | ○ | ○ |
+| 3 | Sie ist Ärztin. (She is a doctor) | ○ | ○ |
+| 4 | Wir arbeitet in einer Firma. (We work in a company) | ○ | ○ |
+| 5 | Was bist du von Beruf? (What do you do?) | ○ | ○ |
+| 6 | Ich bin Studentin. (I am a student — female) | ○ | ○ |
+| 7 | Du arbeitest im Krankenhaus. (You work at the hospital) | ○ | ○ |
+| 8 | Ihr arbeitet viel. (You all work a lot) | ○ | ○ |
+| 9 | Sie arbeitet als Polizistin. (She works as a police officer) | ○ | ○ |
+| 10 | Wo arbeitest du? (Where do you work?) | ○ | ○ |
 
 </div>
 
@@ -148,10 +148,13 @@
 | Speaker | Text | Answer |
 |---------|------|--------|
 | Ahmed | Hallo Sarah! Wie geht es ______________? *(Hello Sarah! How are you?)* | |
-| Sarah | Hallo Ahmed! Mir geht es ______________, danke. Und ______________? *(Hello Ahmed! I'm fine, thanks. And you?)* | |
+| Sarah | Hallo Ahmed! Mir geht es ______________, danke. *(Hello Ahmed! I'm fine, thanks.)* | |
+| Sarah | Und ______________? *(And you?)* | |
 | Ahmed | Auch gut. Sag mal, ______________ machst du beruflich? *(Also good. Tell me, what do you do for work?)* | |
-| Sarah | Ich ______________ Studentin. Ich studiere an der Universität. ______________ du? *(I am a student. I study at the university. And you?)* | |
-| Ahmed | Ich ______________ Verkäufer. Ich ______________ im Supermarkt. *(I am a salesperson. I work at the supermarket.)* | |
+| Sarah | Ich ______________ Studentin. Ich studiere an der Universität. *(I am a student. I study at the university.)* | |
+| Sarah | ______________ du? *(And you?)* | |
+| Ahmed | Ich ______________ Verkäufer. *(I am a salesperson.)* | |
+| Ahmed | Ich ______________ im Supermarkt. *(I work at the supermarket.)* | |
 | Sarah | ______________ du gern? *(Do you like your work?)* | |
 | Ahmed | Ja, ich arbeite sehr ______________. Die Arbeit ist interessant. *(Yes, I like working very much. The work is interesting.)* | |
 

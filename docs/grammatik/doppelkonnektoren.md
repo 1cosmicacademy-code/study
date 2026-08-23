@@ -54,10 +54,12 @@
 
 ✏️ **أكمل الفراغ:** اكتب الإجابة كاملة في الخانة.
 
-<div class="exercise" data-answers='["sowohl ... als auch","nicht nur ... sondern auch","entweder ... oder","weder ... noch"]'>
-1. أكمل الجملة بالربط المناسب: "___ die Prüfung bestanden, ___ er sehr glücklich war."
-2. أكمل الجملة: "___ das Wetter gut ist, ___ wir spazieren gehen können."
-3. استخدم "entweder ... oder" لتكوين جملة عن الاختيار بين القهوة والشاي.
-4. استخدم "weder ... noch" لإنشاء جملة سلبية حول الطعام والشراب.
+<div class="exercise" markdown="1" data-answers='["nicht nur ... sondern auch|nicht nur...sondern auch","sowohl ... als auch|sowohl...als auch","entweder ... oder|entweder...oder","weder ... noch|weder...noch"]'>
+| # | المهمة | الإجابة |
+|---|--------|---------|
+| 1 | أكمل الجملة بالزوج المناسب: "___ die Prüfung bestanden, ___ er sehr glücklich war." | |
+| 2 | أكمل الجملة بالزوج المناسب: "___ das Wetter ___ die Stimmung sind gut." | |
+| 3 | للاختيار بين القهوة والشاي نستخدم الزوج: | |
+| 4 | لنفي الطعام والشراب معاً نستخدم الزوج: | |
 </div>
 

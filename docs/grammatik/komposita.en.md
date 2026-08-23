@@ -59,19 +59,25 @@ An instructional video explaining this grammar topic with practical examples.
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" data-answers='["Wohnzimmer", "Sonnenblume", "Staubsauger", "Kindergarten"]'>
-1. What is the compound noun for *living* + *room*?
-2. What is the compound noun for *sun* + *flower*?
-3. What is the compound noun for *dust* + *sucker*?
-4. What is the compound noun for *children* + *gardens*?
+<!-- exercise-fixer: E10+E03 — converted numbered questions into a table inside the div and added markdown="1"; answers match the lesson examples (Wohnzimmer, Sonnenblume, Staubsauger, Kindergarten) -->
+<div class="exercise" markdown="1" data-answers='["Wohnzimmer", "Sonnenblume", "Staubsauger", "Kindergarten"]'>
+| # | Question | Answer |
+|---|----------|--------|
+| 1 | What is the compound noun for *living* + *room*? | |
+| 2 | What is the compound noun for *sun* + *flower*? | |
+| 3 | What is the compound noun for *dust* + *sucker*? | |
+| 4 | What is the compound noun for *children* + *gardens*? | |
 </div>
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" data-answers='["Kraftfahrzeug", "Fahrrad", "Waschmaschine", "Geschwindigkeitsbegrenzung"]'>
-1. Build a compound noun from *power* + *vehicle*.
-2. Create a compound for *bike* (use the base word *Fahrrad* as the answer).
-3. Form a compound from *wash* + *machine*.
-4. Combine *speed* + *limit* into a German compound noun.
+<!-- exercise-fixer: E10+E03 — same structural fix; answers semantically correct (Kraft = power, Wasch+Maschine from lesson example, Geschwindigkeit+Begrenzung = speed + limit) -->
+<div class="exercise" markdown="1" data-answers='["Kraftfahrzeug", "Fahrrad", "Waschmaschine", "Geschwindigkeitsbegrenzung"]'>
+| # | Question | Answer |
+|---|----------|--------|
+| 1 | Build a compound noun from *power* + *vehicle*. | |
+| 2 | Create a compound for *bike* (use the base word *Fahrrad* as the answer). | |
+| 3 | Form a compound from *wash* + *machine*. | |
+| 4 | Combine *speed* + *limit* into a German compound noun. | |
 </div>
 

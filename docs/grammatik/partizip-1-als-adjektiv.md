@@ -58,10 +58,13 @@ Partizip I (المصدر الفاعلي) يتكون بإضافة **-end** إلى
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<div class="exercise" data-answers='["lachend","spielend","lernend"]'>
-1. حول فعل "lachen" إلى صفة Partizip I.
-2. حول فعل "spielen" إلى صفة.
-3. حول فعل "lernen" إلى صفة.
-4. التطبيق في جمل منشر: "Das ___ Kind ist früh aufgestanden."
+<!-- exercise-fixer: E10+E03 + E04 كامن — تحويل الأسطر إلى جدول داخل div وإضافة markdown="1"؛ وأُضيفت إجابة الصف الرابع "lachende" لأن الصفة قبل الاسم تأخذ النهاية -e حسب مثال الدرس المطبوع نفسه "das lachende Kind" -->
+<div class="exercise" markdown="1" data-answers='["lachend","spielend","lernend","lachende"]'>
+| # | السؤال | الإجابة |
+|---|--------|---------|
+| 1 | حول فعل "lachen" إلى صفة Partizip I. | |
+| 2 | حول فعل "spielen" إلى صفة. | |
+| 3 | حول فعل "lernen" إلى صفة. | |
+| 4 | التطبيق في جمل منشر: "Das ___ Kind ist früh aufgestanden." | |
 </div>
 

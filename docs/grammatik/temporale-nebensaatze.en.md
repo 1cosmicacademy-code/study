@@ -59,19 +59,23 @@ An instructional video explaining this grammar topic with practical examples.
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" data-answers='["wenn", "als", "während", "bevor"]'>
-1. ______ I arrive, I will call you. (when I arrive)
-2. ______ we leave, we have turned the lights off.
-3. He reads, ______ she cooks. (while)
-4. ______ you read the book, you can drink. (before)
+<div class="exercise" markdown="1" data-answers='["wenn","bevor|wenn","während","bevor"]'>
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | ______ ich ankomme, rufe ich dich an. | |
+| 2 | ______ wir gehen, haben wir das Licht aus. | |
+| 3 | Er liest, ______ sie kocht. | |
+| 4 | ______ du das Buch liest, kannst du trinken. | |
 </div>
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" data-answers='["wenn", "als", "während", "bevor"]'>
-1. ______ it snows, we build a snowman.
-2. ______ I was a child, I liked playing in the garden.
-3. She photographs, ______ he paints a picture.
-4. ______ we are finished, we go home.
+<div class="exercise" markdown="1" data-answers='["wenn","als","während","wenn"]'>
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | ______ es schneit, bauen wir einen Schneemann. | |
+| 2 | ______ ich ein Kind war, spielte ich gern im Garten. | |
+| 3 | Sie fotografiert, ______ er ein Bild malt. | |
+| 4 | ______ wir fertig sind, gehen wir nach Hause. | |
 </div>
 

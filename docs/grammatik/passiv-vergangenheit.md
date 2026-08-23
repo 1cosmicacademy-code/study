@@ -52,12 +52,12 @@ Der Brief **war** von ihr **geschickt** worden.
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<div class="exercise" markdown="1" data-answers='["ist","wurde","gebacken","gelöst"]'>
-| # | الجملة (ال%D9%81%D8%B9%D9%84 أ%D8%B3%D8%A7%D8%B3%D9%8A) |
-|---|--------------------------|
-| 1 | Das Buch ___ von dem Autor ___. |
-| 2 | Der Kuchen ___ von meiner Mutter ___. |
-| 3 | Die Aufgabe ___ von uns ___. |
+<div class="exercise" markdown="1" data-answers='["geschrieben","gebacken","gelöst"]'>
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Das Buch **ist** von dem Autor ___. | |
+| 2 | Der Kuchen **ist** von meiner Mutter ___. | |
+| 3 | Die Aufgabe **war** von uns ___ worden. | |
 </div>
 
 

@@ -266,7 +266,7 @@ TE — KA — MO — LO
 </div>
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" markdown="1" data-answers='["Ich fahre heute mit dem Zug nach Berlin.","Er hat gestern einen Film gesehen.","Kannst du mich morgen anrufen?","Ich komme nicht heute","sondern morgen.","Er steht jeden Tag um 7 Uhr auf."]'>
+<div class="exercise" markdown="1" data-answers='["Ich fahre heute mit dem Zug nach Berlin.|Heute fahre ich mit dem Zug nach Berlin.|Ich fahre heute mit dem Zug nach Berlin","Er hat gestern einen Film gesehen.|Gestern hat er einen Film gesehen.|Er hat gestern einen Film gesehen","Kannst du mich morgen anrufen?|Morgen kannst du mich anrufen?|Kannst du mich morgen anrufen","Ich komme nicht heute, sondern morgen.|Ich komme nicht heute sondern morgen|Ich komme nicht heute, sondern morgen","Er steht jeden Tag um 7 Uhr auf.|Jeden Tag steht er um 7 Uhr auf.|Er steht jeden Tag um 7 Uhr auf"]'>
 | # | Sentence | Answer |
 |---|----------|--------|
 | 1 | heute / fahre / Ich / nach Berlin / mit dem Zug | |

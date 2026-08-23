@@ -134,7 +134,7 @@ In a subordinate clause (Nebensatz) ← the verb goes to the END of the sentence
 </div>
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" markdown="1" data-answers='["Sie lernt Deutsch","weil sie in Berlin studieren will."]'>
+<div class="exercise" markdown="1" data-answers='["Ich bin müde, weil ich viel gearbeitet habe.","Er kommt nicht, weil er krank ist.","Sie lernt Deutsch, weil sie in Berlin studieren will."]'>
 | # | Sentence | Answer |
 |---|----------|--------|
 | 1 | Ich bin müde. Ich habe viel gearbeitet. | |
@@ -143,7 +143,7 @@ In a subordinate clause (Nebensatz) ← the verb goes to the END of the sentence
 </div>
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" markdown="1" data-answers='["Er geht ins Kino","obwohl er krank ist."]'>
+<div class="exercise" markdown="1" data-answers='["Ich denke, dass er kommt.","Sie lernt Deutsch, weil sie die Sprache liebt.","Wenn du mich brauchst, rufe ich an.","Er geht ins Kino, obwohl er krank ist."]'>
 | # | Sentence | Answer |
 |---|----------|--------|
 | 1 | dass / Ich / er / denke / kommt | |
@@ -153,7 +153,7 @@ In a subordinate clause (Nebensatz) ← the verb goes to the END of the sentence
 </div>
 ✏️ **Complete the blank:** Write the full answer in the field.
 
-<div class="exercise" markdown="1" data-answers='["Ich mache weiter..."]'>
+<div class="exercise" markdown="1" data-answers='["Ich bin froh, dass du da bist.","Er bleibt zu Hause, weil er krank ist.","Ich lese ein Buch, wenn ich Zeit habe.","Ich mache weiter, obwohl es schwierig ist."]'>
 | # | Sentence | Answer |
 |---|----------|--------|
 | 1 | Ich bin froh, dass ___________________. | |

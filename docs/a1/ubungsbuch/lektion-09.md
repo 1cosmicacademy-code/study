@@ -50,16 +50,16 @@
 
 <div class="exercise" markdown="1" data-type="choice" data-answers='["B","C","A","C","B","A","C","A"]'>
 
-| # | الجملة | الخيارات |
-|---|--------|----------|
-| 1 | Ich habe _____ 8 Uhr einen Termin. | a) am b) um c) im |
-| 2 | _____ Sommer ist es heiß. | a) Am b) Um c) Im |
-| 3 | Der Kurs beginnt _____ Montag. | a) am b) um c) im |
-| 4 | _____ Januar ist es kalt. | a) Am b) Um c) Im |
-| 5 | Wir treffen uns _____ 15 Uhr. | a) am b) um c) im |
-| 6 | _____ Abend gehe ich schlafen. | a) Am b) Um c) Im |
-| 7 | _____ Winter schneit es. | a) Am b) Um c) Im |
-| 8 | Hast du _____ Samstag Zeit? | a) am b) um c) im |
+| # | الجملة | am | um | im |
+|---|--------|----|----|----|
+| 1 | Ich habe _____ 8 Uhr einen Termin. | am | um | im |
+| 2 | _____ Sommer ist es heiß. | Am | Um | Im |
+| 3 | Der Kurs beginnt _____ Montag. | am | um | im |
+| 4 | _____ Januar ist es kalt. | Am | Um | Im |
+| 5 | Wir treffen uns _____ 15 Uhr. | am | um | im |
+| 6 | _____ Abend gehe ich schlafen. | Am | Um | Im |
+| 7 | _____ Winter schneit es. | Am | Um | Im |
+| 8 | Hast du _____ Samstag Zeit? | am | um | im |
 
 </div>
 

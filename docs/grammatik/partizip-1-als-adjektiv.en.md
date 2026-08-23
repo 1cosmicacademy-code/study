@@ -60,10 +60,13 @@ The present participle (Partizip I) is formed by adding **-end** (or **-ierend**
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" data-answers='["lachend","spielend","lernend"]'>
-1. Convert the verb **lachen** (to laugh) into a Partizip I adjective.
-2. Convert the verb **spielen** (to play) into a Partizip I adjective.
-3. Convert the verb **lernen** (to learn) into a Partizip I adjective.
-4. Fill in the blank with the correct participle: "Das ___ Kind ist früh aufgestanden."
+<!-- exercise-fixer: latent E04 alongside E10+E03 — converted numbered lines into a table inside the div and added markdown="1"; added the missing 4th answer "lachende": attributive participle takes the adjective ending -e per the lesson printed example "das lachende Kind" -->
+<div class="exercise" markdown="1" data-answers='["lachend","spielend","lernend","lachende"]'>
+| # | Question | Answer |
+|---|----------|--------|
+| 1 | Convert the verb **lachen** (to laugh) into a Partizip I adjective. | |
+| 2 | Convert the verb **spielen** (to play) into a Partizip I adjective. | |
+| 3 | Convert the verb **lernen** (to learn) into a Partizip I adjective. | |
+| 4 | Fill in the blank with the correct participle: "Das ___ Kind ist früh aufgestanden." | |
 </div>
 
