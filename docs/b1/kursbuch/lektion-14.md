@@ -94,7 +94,7 @@ Ich denke, dass Technologie unser Leben einfacher gemacht hat. Aber manchmal mus
 
 ### التمرين 1: اختر الإجابة الصحيحة — als vs. wenn
 
-<div class="exercise" data-type="choice" data-answers='["A","B","C","A"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","C","A"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -113,7 +113,7 @@ Ich denke, dass Technologie unser Leben einfacher gemacht hat. Aber manchmal mus
 
 ### التمرين 2: أكمل الفراغ — Digitale Welt
 
-<div class="exercise" data-type="text" data-answers='["Passwort","Bildschirmzeit","downloaden"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Passwort","Bildschirmzeit","downloaden"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -130,7 +130,7 @@ Ich denke, dass Technologie unser Leben einfacher gemacht hat. Aber manchmal mus
 
 ### التمرين 3: وصّل الصواب بالصواب — Digitale Welt
 
-<div class="exercise" data-type="match" data-answers='["ب","أ","د","ج"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["B","A","D","C"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|

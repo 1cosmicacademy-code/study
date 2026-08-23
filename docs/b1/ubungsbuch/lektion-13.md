@@ -6,7 +6,7 @@
 
 ## التمرين 1: اختر الإجابة الصحيحة — Präteritum
 
-<div class="exercise" data-type="choice" data-answers='["A","C","B","A","C"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A","C","B","A","C"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -29,7 +29,7 @@
 
 ## التمرين 2: أكمل الفراغ — Erinnerungen
 
-<div class="exercise" data-type="text" data-answers='["erinnern","Erlebnis","Kindheit","vergessen"]'>
+<div class="exercise" data-type="text" markdown="1" data-answers='["Kindheit","Erlebnis","erinnere mich","vergessen","Erfahrung"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -52,7 +52,7 @@
 
 ## التمرين 3: وصّل المعاني — Aus dem Leben
 
-<div class="exercise" data-type="match" data-answers='["ب","ج","أ","د","ه"]'>
+<div class="exercise" data-type="match" markdown="1" data-answers='["B","C","A","D","E"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|
@@ -75,7 +75,7 @@
 
 ## التمرين 4: صحح الأخطاء في Präteritum — Korrektur
 
-<div class="exercise" data-type="choice" data-answers='["A","B","A","C","B"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A","B","A","C","B"]'>
 
 | # | الجملة | A (صحيح) | B | C |
 |---|--------|---------|---|---|

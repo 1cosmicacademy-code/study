@@ -10,7 +10,7 @@
 
 **اختر الإجابة الصحيحة:**
 
-<div class="exercise" data-type="choice" data-answers='["A","C","B","A","C"]'>
+<div class="exercise" data-type="choice" data-answers='["A","C","B","B","C"]' markdown="1">
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -37,7 +37,7 @@
 
 **مثال:** Die Versicherung _______ (mein Auto) → Die Versicherung **meines Autos**
 
-<div class="exercise" data-type="text" data-answers='["meines Autos","des Kunden","unserer Wohnung","der Firma","der Kinder"]'>
+<div class="exercise" data-type="text" data-answers='["meines Autos","des Kunden","unserer Wohnung","der Firma","der Kinder"]' markdown="1">
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -60,7 +60,7 @@
 
 ## التمرين 3: وصل أنواع التأمين بوصفها 📋
 
-<div class="exercise" data-type="match" data-answers='["ب","ج","د","أ"]'>
+<div class="exercise" data-type="match" data-answers='["B","A","C","D"]' markdown="1">
 
 | # | نوع التأمين | الوصف |
 |---|------------|-------|

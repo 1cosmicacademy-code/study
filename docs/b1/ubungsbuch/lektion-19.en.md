@@ -5,7 +5,7 @@
 
 ## Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["B","A","C","B","A","C"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","A","A","A","A","A"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -28,7 +28,7 @@
 
 ## Exercise 2: Fill in the Blanks
 
-<div class="exercise" data-type="text" data-answers='["Antrag","Gebühren","Formular","Termin","Urkunde"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Antrag","Gebühren","Formular","Termin","Urkunde"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -49,7 +49,7 @@
 
 ## Exercise 3: Use a Polite Expression
 
-<div class="exercise" data-type="text" data-answers='["Ich hätte gerne eine Auskunft über meinen Antrag.","Können Sie bitte meinen Termin verschieben?","Wäre es möglich, dass ich morgen komme?"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Ich hätte gerne eine Auskunft über meinen Antrag.","Können Sie bitte meinen Termin verschieben?","Wäre es möglich, dass ich morgen komme?"]'>
 
 | # | Correct Answer |
 |---|----------------|
@@ -66,7 +66,7 @@
 
 ## Exercise 4: Match
 
-<div class="exercise" data-type="match" data-answers='["b","c","a","e","d"]'>
+<div class="exercise" markdown="1" data-type="match" data-options='["information","government authority","appointment","application","fees"]' data-answers='["information","government authority","appointment","application","fees"]'>
 
 | # | German | English |
 |---|--------|---------|

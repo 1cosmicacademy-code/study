@@ -57,7 +57,7 @@ Der Wandel in der Gesellschaft bietet viele Chancen. Wer sich verändert und neu
 
 ### التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["B","C","A","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","C","A","C"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -76,7 +76,7 @@ Der Wandel in der Gesellschaft bietet viele Chancen. Wer sich verändert und neu
 
 ### التمرين 2: أكمل الفراغ
 
-<div class="exercise" data-type="text" data-answers='["Veränderung","Herausforderung","Chance","Gewohnheit","Erfahrung"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Veränderung","Herausforderung","Chance","Gewohnheit","Erfahrung"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -97,7 +97,7 @@ Der Wandel in der Gesellschaft bietet viele Chancen. Wer sich verändert und neu
 
 ### التمرين 3: وصّل الصواب بالصواب
 
-<div class="exercise" data-type="match" data-answers='["أ","ج","هـ","د","ب"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["A","C","E","D","B"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|

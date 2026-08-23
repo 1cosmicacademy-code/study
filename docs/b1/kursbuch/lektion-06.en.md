@@ -84,7 +84,7 @@ In German, we use the Genitive case to express ownership or relationships betwee
 
 ### Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["B","A","C","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","B","B","B"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -97,13 +97,13 @@ In German, we use the Genitive case to express ownership or relationships betwee
 
 ✅ **Answer:**
 1. B — **Krankenversicherung** — health insurance is mandatory for every resident in Germany
-2. A — **Den Schaden sofort melden** — you must report immediately or the policy may be cancelled
+2. B — **Den Schaden sofort melden** — you must report immediately or the policy may be cancelled
 3. B — **Gesetzliche für Arbeitnehmer, Private für Selbstständige** — public insurance for employees, private for self-employed
 4. B — **Angebote vergleichen** — it's always recommended to compare at least 3 offers
 
 ### Exercise 2: Fill in the Blanks
 
-<div class="exercise" data-type="text" data-answers='["Krankenversicherung","Vertrag","Versicherungsfall","Schaden","Prämie"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Krankenversicherung","Vertrag","Versicherungsfall","Schaden","Prämie"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -124,7 +124,7 @@ In German, we use the Genitive case to express ownership or relationships betwee
 
 ### Exercise 3: Match
 
-<div class="exercise" data-type="match" data-answers='["b","d","a","c"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["B","D","A","C"]'>
 
 | # | German | English |
 |---|--------|---------|

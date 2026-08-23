@@ -88,7 +88,7 @@ Relative clauses (Relativsätze) are used to describe or clarify a noun or idea 
 
 ### Exercise 1: Multiple Choice — Relative Clauses
 
-<div class="exercise" data-type="choice" data-answers='["B","A","C","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","A","B","B"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -107,7 +107,7 @@ Relative clauses (Relativsätze) are used to describe or clarify a noun or idea 
 
 ### Exercise 2: Fill in the Blanks — Job Application
 
-<div class="exercise" data-type="text" data-answers='["Bewerbung","Vorstellungsgespräch","Erfahrung"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Bewerbung","Vorstellungsgespräch","Erfahrung"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -124,7 +124,7 @@ Relative clauses (Relativsätze) are used to describe or clarify a noun or idea 
 
 ### Exercise 3: Match — Job Application
 
-<div class="exercise" data-type="match" data-answers='["c","a","b","d"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["C","A","B","D"]'>
 
 | # | German | English |
 |---|--------|---------|

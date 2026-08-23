@@ -5,7 +5,7 @@
 
 ## التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["A","B","C","B","C","A"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A","A","A","A","A","A"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -28,7 +28,7 @@
 
 ## التمرين 2: أكمل الفراغ
 
-<div class="exercise" data-type="text" data-answers='["Arbeitsvertrag","Fahrkarte","Bewerbungsgespräch","Genehmigung","Lebenslauf"]'>
+<div class="exercise" data-type="text" markdown="1" data-answers='["Arbeitsvertrag","Fahrkarte","Bewerbungsgespräch","Genehmigung","Lebenslauf"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -49,7 +49,7 @@
 
 ## التمرين 3: وصّل المعاني
 
-<div class="exercise" data-type="match" data-answers='["ب","أ","ج","د","هـ"]'>
+<div class="exercise" data-type="match" markdown="1" data-answers='["B","A","C","D","E"]'>
 
 | # | Deutsch | Arabisch |
 |---|---------|----------|
@@ -70,7 +70,7 @@
 
 ## التمرين 4: رتّب الجملة
 
-<div class="exercise" data-type="text" data-answers='["Bevor ich umziehe, muss ich eine Wohnung suchen.","Nachdem er angekommen ist, hat er sich umgemeldet.","Sobald ich Zeit habe, rufe ich dich an."]'>
+<div class="exercise" data-type="text" markdown="1" data-answers='["Bevor ich umziehe, muss ich eine Wohnung suchen.","Nachdem er angekommen ist, hat er sich umgemeldet.","Sobald ich Zeit habe, rufe ich dich an."]'>
 
 | # | الإجابة الصحيحة |
 |---|-----------------|

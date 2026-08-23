@@ -94,7 +94,7 @@ Ich empfehle jedem, sich zu **engagieren**. Es macht nicht nur anderen Freude, s
 
 ### التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["B","A","C","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","B","B","B"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -113,7 +113,7 @@ Ich empfehle jedem, sich zu **engagieren**. Es macht nicht nur anderen Freude, s
 
 ### التمرين 2: أكمل بـ Infinitiv mit "zu"
 
-<div class="exercise" data-type="text" data-answers='["zu helfen","zu engagieren","kennenzulernen","zu organisieren","zu beteiligen"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["zu engagieren","zu helfen","kennenzulernen","zu organisieren","zu beteiligen"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -134,7 +134,7 @@ Ich empfehle jedem, sich zu **engagieren**. Es macht nicht nur anderen Freude, s
 
 ### التمرين 3: وصّل النشاط بالتنظيم 🔗
 
-<div class="exercise" data-type="match" data-answers='["ج","أ","ب","د"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["B","D","C","A"]'>
 
 | # | النشاط | المنظمة |
 |---|--------|---------|

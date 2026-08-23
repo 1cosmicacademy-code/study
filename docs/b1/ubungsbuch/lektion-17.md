@@ -5,7 +5,7 @@
 
 ## التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["B","A","C","B","A","C"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A","A","A","A","B","A"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -28,7 +28,7 @@
 
 ## التمرين 2: أكمل الفراغ
 
-<div class="exercise" data-type="text" data-answers='["Wahl","Wähler","Regierung","Gesetz","abstimmen"]'>
+<div class="exercise" data-type="text" markdown="1" data-answers='["Wahl","Wähler","Regierung","Gesetz","abstimmen"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -49,7 +49,7 @@
 
 ## التمرين 3: حوّل إلى صيغة المبني للمجهول
 
-<div class="exercise" data-type="text" data-answers='["Das Gesetz wird von der Regierung verabschiedet.","Die Bürgerinitiative wird von vielen Menschen unterstützt.","Das Wahlrecht wurde 1919 eingeführt."]'>
+<div class="exercise" data-type="text" markdown="1" data-answers='["Das Gesetz wird von der Regierung verabschiedet.","Die Bürgerinitiative wird von vielen Menschen unterstützt.","Das Wahlrecht wurde 1919 eingeführt."]'>
 
 | # | الإجابة الصحيحة |
 |---|-----------------|
@@ -66,7 +66,7 @@
 
 ## التمرين 4: وصّل المعاني
 
-<div class="exercise" data-type="match" data-answers='["د","ب","أ","ج","هـ"]'>
+<div class="exercise" data-type="match" markdown="1" data-answers='["D","B","A","C","E"]'>
 
 | # | Deutsch | Arabisch |
 |---|---------|----------|

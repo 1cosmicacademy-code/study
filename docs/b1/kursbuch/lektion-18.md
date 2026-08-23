@@ -57,7 +57,7 @@ Das wichtigste bei der Zusammenarbeit ist, dass man zuhört und die Meinung der 
 
 ### التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["B","A","C","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","A","A","A"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -76,7 +76,7 @@ Das wichtigste bei der Zusammenarbeit ist, dass man zuhört und die Meinung der 
 
 ### التمرين 2: أكمل الفراغ
 
-<div class="exercise" data-type="text" data-answers='["Team","Aufgabe","Kompromiss","Verantwortung","Ergebnis"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Team","Aufgabe","Kompromiss","Verantwortung","Ergebnis"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -97,7 +97,7 @@ Das wichtigste bei der Zusammenarbeit ist, dass man zuhört und die Meinung der 
 
 ### التمرين 3: وصّل الصواب بالصواب
 
-<div class="exercise" data-type="match" data-answers='["ب","ج","أ","د","هـ"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["B","C","A","D","E"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|

@@ -117,7 +117,7 @@ Heute, wenn ich an diese Reise zurückdenke, merke ich, wie wichtig sie war. Sie
 
 ### التمرين 1: اختر الإجابة الصحيحة — Präteritum
 
-<div class="exercise" data-type="choice" data-answers='["A","C","B","A"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","C","B","A"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -136,7 +136,7 @@ Heute, wenn ich an diese Reise zurückdenke, merke ich, wie wichtig sie war. Sie
 
 ### التمرين 2: أكمل الفراغ — Erinnerungen
 
-<div class="exercise" data-type="text" data-answers='["erinnern","Erlebnis","Kindheit"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["erinnern","Erlebnis","Kindheit"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -153,7 +153,7 @@ Heute, wenn ich an diese Reise zurückdenke, merke ich, wie wichtig sie war. Sie
 
 ### التمرين 3: وصّل الصواب بالصواب — Aus dem Leben
 
-<div class="exercise" data-type="match" data-answers='["ب","ج","أ","د"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["B","C","A","D"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|

@@ -89,7 +89,7 @@ Am Ende bekam ich die Stelle! Mein Tipp: Bereiten Sie sich gut vor und seien Sie
 
 ### التمرين 1: اختر الإجابة الصحيحة — Relativsätze
 
-<div class="exercise" data-type="choice" data-answers='["B","A","C","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","A","B","B"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -108,7 +108,7 @@ Am Ende bekam ich die Stelle! Mein Tipp: Bereiten Sie sich gut vor und seien Sie
 
 ### التمرين 2: أكمل الفراغ — Bewerbung
 
-<div class="exercise" data-type="text" data-answers='["Bewerbung","Vorstellungsgespräch","Erfahrung"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Bewerbung","Vorstellungsgespräch","Erfahrung"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -125,7 +125,7 @@ Am Ende bekam ich die Stelle! Mein Tipp: Bereiten Sie sich gut vor und seien Sie
 
 ### التمرين 3: وصّل الصواب بالصواب — Bewerbung
 
-<div class="exercise" data-type="match" data-answers='["ج","أ","ب","د"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["C","A","B","D"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|

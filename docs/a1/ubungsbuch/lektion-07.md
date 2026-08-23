@@ -4,7 +4,7 @@
 > 💡 **نصيحة:** حاول تحل التمارين بنفسك أولاً، بعدين شوف الحل!
 
 ---
-<div class="exercise" markdown="1" data-answers='["der Apfel","der Saft ... der Orangensaft","das Brot","die Milch","der Fisch","der Salat","der Kuchen","die Kartoffel","das Hähnchen","die Nudeln"]'>
+<div class="exercise" markdown="1" data-answers='["der Apfel","der Saft|der Orangensaft","das Brot","die Milch","der Fisch","der Salat","der Kuchen","die Kartoffel","das Hähnchen","die Nudeln"]'>
 
 
 ## التمرين 1: املأ الفراغ — الطعام 🖊️
@@ -70,7 +70,7 @@
 
 </div>
 ---
-<div class="exercise" markdown="1" data-answers='["ج","ز","أ","ه","و","ب","د","ط","ي","ح"]' data-type="match">
+<div class="exercise" markdown="1" data-answers='["C","G","A","E","F","B","D","I","J","H"]' data-type="match">
 
 
 ## التمرين 4: صِل (Match) 🔗
@@ -79,16 +79,16 @@
 
 | الألمانية | العربية |
 |-----------|---------|
-| 1. der Honig | أ. الجوع |
-| 2. das Hähnchen | ب. السكين |
-| 3. der Hunger | ج. العسل |
-| 4. die Gabel | د. كأس |
-| 5. lecker | ه. الشوكة |
-| 6. das Messer | و. لذيذ |
-| 7. das Glas | ز. الدجاج |
-| 8. süß | ح. حامض |
-| 9. die Rechnung | ط. حلو |
-| 10. sauer | ي. الفاتورة |
+| 1. der Honig | A. الجوع |
+| 2. das Hähnchen | B. السكين |
+| 3. der Hunger | C. العسل |
+| 4. die Gabel | D. كأس |
+| 5. lecker | E. الشوكة |
+| 6. das Messer | F. لذيذ |
+| 7. das Glas | G. الدجاج |
+| 8. süß | H. حامض |
+| 9. die Rechnung | I. حلو |
+| 10. sauer | J. الفاتورة |
 
 </div>
 ---
@@ -131,7 +131,7 @@
 
 </div>
 ---
-<div class="exercise" markdown="1" data-answers='["","keine","","kein","nicht","","","","",""]'>
+<div class="exercise" markdown="1" data-answers='["richtig|r","falsch|f","richtig|r","falsch|f","falsch|f","richtig|r","richtig|r","richtig|r","richtig|r","richtig|r"]'>
 
 
 ## التمرين 7: صح أم خطأ؟ ❌✅

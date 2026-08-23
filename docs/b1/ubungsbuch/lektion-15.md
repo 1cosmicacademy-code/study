@@ -6,7 +6,7 @@
 
 ## التمرين 1: اختر الإجابة الصحيحة — Temporalkonnektoren
 
-<div class="exercise" data-type="choice" data-answers='["C","A","B","C","B"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["C","A","B","B","B"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -29,7 +29,7 @@
 
 ## التمرين 2: أكمل الفراغ — Rund ums Wohnen
 
-<div class="exercise" data-type="text" data-answers='["Miete","Kaution","umziehen"]'>
+<div class="exercise" data-type="text" markdown="1" data-answers='["Miete","Kaution","umziehen","unterschrieben","streichen"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -52,7 +52,7 @@
 
 ## التمرين 3: وصّل المعاني — Rund ums Wohnen
 
-<div class="exercise" data-type="match" data-answers='["أ","ج","ب","د","ه"]'>
+<div class="exercise" data-type="match" markdown="1" data-answers='["A","C","B","D","E"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|
@@ -75,7 +75,7 @@
 
 ## التمرين 4: صحح الأخطاء — Korrektur
 
-<div class="exercise" data-type="choice" data-answers='["A","B","A","C","A"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A","A","A","A","A"]'>
 
 | # | الجملة | A (صحيح) | B | C |
 |---|--------|---------|---|---|

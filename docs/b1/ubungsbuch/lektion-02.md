@@ -5,7 +5,7 @@
 
 ## التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["A","C","B","C","A"]'>
+<div class="exercise" data-type="choice" data-answers='["A","C","B","B","C"]' markdown="1">
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -26,7 +26,7 @@
 
 ## التمرين 2: أكمل الفراغ (Passiv)
 
-<div class="exercise" data-type="text" data-answers='["geleitet","eingestellt","unterschrieben","organisiert","geschrieben"]'>
+<div class="exercise" data-type="text" data-answers='["geleitet","eingestellt","unterschrieben","organisiert","geschrieben"]' markdown="1">
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -47,7 +47,7 @@
 
 ## التمرين 3: وصّل المعاني
 
-<div class="exercise" data-type="match" data-answers='["ج","أ","د","ب"]'>
+<div class="exercise" data-type="match" data-answers='["C","A","D","B"]' markdown="1">
 
 | # | الكلمة | المعنى |
 |---|--------|--------|
@@ -66,7 +66,7 @@
 
 ## التمرين 4: حوّل إلى Passiv
 
-<div class="exercise" data-type="text" data-answers='["wurde","ist","werden","wurde","wird"]'>
+<div class="exercise" data-type="text" data-answers='["wurde","ist","werden","wurde","wird"]' markdown="1">
 
 | # | الجملة | الإجابة |
 |---|--------|---------|

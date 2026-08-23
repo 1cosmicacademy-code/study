@@ -101,7 +101,7 @@ Indirect questions are used to ask for information more politely than direct que
 
 ### Exercise 1: Multiple Choice — Indirect Questions
 
-<div class="exercise" data-type="choice" data-answers='["A","B","C","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","B","C","B"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -120,7 +120,7 @@ Indirect questions are used to ask for information more politely than direct que
 
 ### Exercise 2: Fill in the Blanks — Communication Verbs
 
-<div class="exercise" data-type="text" data-answers='["antworten","verstehen","erzählen"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["antworten","verstehen","erzählen"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -137,7 +137,7 @@ Indirect questions are used to ask for information more politely than direct que
 
 ### Exercise 3: Match — Language and Communication
 
-<div class="exercise" data-type="match" data-answers='["b","a","c","d"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["B","A","C","D"]'>
 
 | # | German | English |
 |---|--------|---------|

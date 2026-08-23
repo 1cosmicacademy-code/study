@@ -58,7 +58,7 @@ In this lesson we learn how to express wishes and suggestions politely:
 
 ### Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["A","B","C","A"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","A","A","A"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -77,7 +77,7 @@ In this lesson we learn how to express wishes and suggestions politely:
 
 ### Exercise 2: Fill in the Blanks
 
-<div class="exercise" data-type="text" data-answers='["Antrag","Gebühren","Formular","Termin","Sachbearbeiter"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Antrag","Gebühren","Formular","Termin","Sachbearbeiter"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -98,7 +98,7 @@ In this lesson we learn how to express wishes and suggestions politely:
 
 ### Exercise 3: Match
 
-<div class="exercise" data-type="match" data-answers='["c","a","d","b","e"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["C","A","D","B","E"]'>
 
 | # | German | English |
 |---|--------|---------|

@@ -6,7 +6,7 @@
 
 ## Exercise 1: Multiple Choice — Indirect Questions
 
-<div class="exercise" data-type="choice" data-answers='["A","B","C","B","C"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","B","B","B","A"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -29,7 +29,7 @@
 
 ## Exercise 2: Fill in the Blanks — Communication Verbs
 
-<div class="exercise" data-type="text" data-answers='["verstehen","erzählen","wiederholen"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["verstehen","erzählen","wiederholen","erzählen","antworten"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -52,7 +52,7 @@
 
 ## Exercise 3: Match — Language and Communication
 
-<div class="exercise" data-type="match" data-answers='["b","a","c","d","e"]'>
+<div class="exercise" markdown="1" data-type="match" data-options='["conversation","grammar","pronunciation","understanding","vocabulary"]' data-answers='["grammar","conversation","pronunciation","understanding","vocabulary"]'>
 
 | # | German | English |
 |---|--------|---------|
@@ -75,7 +75,7 @@
 
 ## Exercise 4: Error Correction — Indirect Questions
 
-<div class="exercise" data-type="choice" data-answers='["A","B","A","C","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","A","A","A","A"]'>
 
 | # | Sentence | A (Correct) | B | C |
 |---|----------|------------|---|---|

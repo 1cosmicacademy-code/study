@@ -6,7 +6,7 @@
 
 ## Exercise 1: Multiple Choice — Präteritum
 
-<div class="exercise" data-type="choice" data-answers='["A","C","B","A","C"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A","C","B","A","C"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -29,7 +29,7 @@
 
 ## Exercise 2: Fill in the Blanks — Memories
 
-<div class="exercise" data-type="text" data-answers='["erinnern","Erlebnis","Kindheit","vergessen"]'>
+<div class="exercise" data-type="text" markdown="1" data-answers='["Kindheit","Erlebnis","erinnere mich","vergessen","Erfahrung"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -52,7 +52,7 @@
 
 ## Exercise 3: Match — From Life
 
-<div class="exercise" data-type="match" data-answers='["b","c","a","d","e"]'>
+<div class="exercise" data-type="match" markdown="1" data-answers='["B","C","A","D","E"]'>
 
 | # | German | English |
 |---|--------|---------|
@@ -75,7 +75,7 @@
 
 ## Exercise 4: Error Correction — Präteritum
 
-<div class="exercise" data-type="choice" data-answers='["A","B","A","C","B"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A","B","A","C","B"]'>
 
 | # | Sentence | A (Correct) | B | C |
 |---|----------|------------|---|---|

@@ -6,7 +6,7 @@
 
 ## Exercise 1: Multiple Choice — als vs. wenn
 
-<div class="exercise" data-type="choice" data-answers='["A","B","C","A","B"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A","A","A","A","A"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -29,7 +29,7 @@
 
 ## Exercise 2: Fill in the Blanks — Digital World
 
-<div class="exercise" data-type="text" data-answers='["downloaden","chatten","Passwort"]'>
+<div class="exercise" data-type="text" markdown="1" data-answers='["Passwort","chatten","downloaden","checke","streame"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -52,7 +52,7 @@
 
 ## Exercise 3: Match — Digital World
 
-<div class="exercise" data-type="match" data-answers='["b","a","d","c","e"]'>
+<div class="exercise" data-type="match" markdown="1" data-answers='["B","A","D","C","E"]'>
 
 | # | German | English |
 |---|--------|---------|
@@ -75,7 +75,7 @@
 
 ## Exercise 4: Error Correction — als / wenn
 
-<div class="exercise" data-type="choice" data-answers='["A","C","B","A","C"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A","A","A","A","A"]'>
 
 | # | Sentence | A (Correct) | B | C |
 |---|----------|------------|---|---|

@@ -99,7 +99,7 @@ Wir haben den Mietvertrag unterschrieben und ziehen nächsten Monat ein. Ich fre
 
 ### التمرين 1: اختر الإجابة الصحيحة — Temporalkonnektoren
 
-<div class="exercise" data-type="choice" data-answers='["C","A","B","C"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["C","A","B","C"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -118,7 +118,7 @@ Wir haben den Mietvertrag unterschrieben und ziehen nächsten Monat ein. Ich fre
 
 ### التمرين 2: أكمل الفراغ — Rund ums Wohnen
 
-<div class="exercise" data-type="text" data-answers='["Miete","Kaution","umziehen"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Miete","Kaution","umziehen"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -135,7 +135,7 @@ Wir haben den Mietvertrag unterschrieben und ziehen nächsten Monat ein. Ich fre
 
 ### التمرين 3: وصّل الصواب بالصواب — Rund ums Wohnen
 
-<div class="exercise" data-type="match" data-answers='["أ","ج","ب","د"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["A","C","B","D"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|

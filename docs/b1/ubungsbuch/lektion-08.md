@@ -10,7 +10,7 @@
 
 **اختر الإجابة الصحيحة:**
 
-<div class="exercise" data-type="choice" data-answers='["C","A","B","C","A"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","C","B","C","A"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -35,7 +35,7 @@
 
 **أكمل الجمل بـ "dass" أو "ob":**
 
-<div class="exercise" data-type="text" data-answers='["ob","dass","ob","dass","ob","dass"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["ob","dass","ob","dass","ob","dass"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -60,14 +60,14 @@
 
 ## التمرين 3: وصل المرض بالعلاج 🔗
 
-<div class="exercise" data-type="match" data-answers='["ج","أ","ب","د"]'>
+<div class="exercise" markdown="1" data-type="match" data-options='["راحة وماء كثير","دواء للحمى","حبة مسكنة","غذاء خفيف واستراحة"]' data-answers='["حبة مسكنة","راحة وماء كثير","دواء للحمى","غذاء خفيف واستراحة"]'>
 
 | # | المرض | العلاج |
 |---|--------|--------|
 | 1 | Kopfschmerzen | أ. راحة وماء كثير |
 | 2 | Erkältung | ب. دواء للحمى |
 | 3 | Grippe | ج. حبة مسكنة |
-| 4 | Bauchschmerzen | د. غذاء خفيف و rest |
+| 4 | Bauchschmerzen | د. غذاء خفيف واستراحة |
 
 </div>
 

@@ -79,7 +79,7 @@ In German workplace language, we often need to talk about what "is done" rather 
 
 ### Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["B","C","A","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","B","B","B"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -92,13 +92,13 @@ In German workplace language, we often need to talk about what "is done" rather 
 
 ✅ **Answer:**
 1. B — **End of the workday** — Feierabend means the end of the workday
-2. C — **You introduce yourself and answer questions** — At a job interview you present yourself and answer questions
+2. B — **You introduce yourself and answer questions** — At a job interview you present yourself and answer questions
 3. B — **The place where you work** — Arbeitsplatz is the place where you work
-4. C — **A planned time/date** — Termin is a scheduled appointment
+4. B — **A planned time/date** — Termin is a scheduled appointment
 
 ### Exercise 2: Fill in the Blanks
 
-<div class="exercise" data-type="text" data-answers='["eingestellt","organisiert","unterschrieben","vorbereitet"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["eingestellt","organisiert","unterschrieben","vorbereitet"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -117,7 +117,7 @@ In German workplace language, we often need to talk about what "is done" rather 
 
 ### Exercise 3: Match
 
-<div class="exercise" data-type="match" data-answers='["c","a","d","b"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["C","A","D","B"]'>
 
 | # | German | English |
 |---|--------|---------|

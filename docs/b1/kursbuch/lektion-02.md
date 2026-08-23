@@ -79,7 +79,7 @@ Um 17 Uhr ist mein **Feierabend**. Dann gehe ich gerne ins Fitnessstudio oder tr
 
 ### التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["B","C","A","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","B","B","B"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -92,13 +92,13 @@ Um 17 Uhr ist mein **Feierabend**. Dann gehe ich gerne ins Fitnessstudio oder tr
 
 ✅ **الحل:**
 1. B — **Das Ende des Arbeitstages** — Feierabend يعني انتهاء الدوام
-2. C — **Man stellt sich vor und beantwortet Fragen** — في مقابلة العمل تقدم عن نفسك وتجلس للأسئلة
+2. B — **Man stellt sich vor und beantwortet Fragen** — في مقابلة العمل تقدم عن نفسك وتجلس للأسئلة
 3. B — **Der Ort, an dem man arbeitet** — Arbeitsplatz هو المكان الذي تعمل فيه
-4. C — **Ein geplanter Zeitpunkt** — Termin هو موعد محدد
+4. B — **Ein geplanter Zeitpunkt** — Termin هو موعد محدد
 
 ### التمرين 2: أكمل الفراغ
 
-<div class="exercise" data-type="text" data-answers='["eingestellt","organisiert","unterschrieben","vorbereitet"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["eingestellt","organisiert","unterschrieben","vorbereitet"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -117,7 +117,7 @@ Um 17 Uhr ist mein **Feierabend**. Dann gehe ich gerne ins Fitnessstudio oder tr
 
 ### التمرين 3: وصّل الصواب بالصواب
 
-<div class="exercise" data-type="match" data-answers='["ج","أ","د","ب"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["C","A","B","D"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|

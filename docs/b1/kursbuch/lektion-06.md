@@ -85,7 +85,7 @@ Wichtig ist auch: Im **Versicherungsfall** muss man den **Schaden** sofort **mel
 
 ### التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["B","A","C","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","B","B","B"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -98,13 +98,13 @@ Wichtig ist auch: Im **Versicherungsfall** muss man den **Schaden** sofort **mel
 
 ✅ **الحل:**
 1. B — **Krankenversicherung** — التأمين الصحي إلزامي لكل مقيم في ألمانيا
-2. A — **Dem Versicherer sofort melden** — يجب الإبلاغ فوراً حتى لا تُلغى البوليصة
+2. B — **Dem Versicherer sofort melden** — يجب الإبلاغ فوراً حتى لا تُلغى البوليصة
 3. B — **Gesetzliche für Arbeitnehmer, Private für Selbstständige** — التأمين العام للموظفين والخاص للعملاء لحسابهم
 4. B — **Angebote vergleichen** — يُنصح دائماً بمقارنة 3 عروض على الأقل
 
 ### التمرين 2: أكمل الفراغ
 
-<div class="exercise" data-type="text" data-answers='["Versicherung","Vertrag","Schaden","Police","Prämie"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Krankenversicherung","Vertrag","Versicherungsfall","Schaden","Prämie"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -125,7 +125,7 @@ Wichtig ist auch: Im **Versicherungsfall** muss man den **Schaden** sofort **mel
 
 ### التمرين 3: وصّل الصواب بالصواب
 
-<div class="exercise" data-type="match" data-answers='["ب","د","أ","ج"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["B","A","C","D"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|
@@ -138,9 +138,9 @@ Wichtig ist auch: Im **Versicherungsfall** muss man den **Schaden** sofort **mel
 
 ✅ **الحل:**
 1. **ب** — die Police = البوليصة (وثيقة التأمين)
-2. **د** — der Vertrag = العقد
-3. **أ** — die Prämie = القسط
-4. **ج** — der Schaden = الضرر
+2. **أ** — der Vertrag = العقد
+3. **ج** — die Prämie = القسط
+4. **د** — der Schaden = الضرر
 
 ---
 

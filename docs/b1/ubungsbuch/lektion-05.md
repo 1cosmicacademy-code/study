@@ -5,7 +5,7 @@
 
 ## التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["C","B","A","C","A"]'>
+<div class="exercise" data-type="choice" data-answers='["C","B","C","C","B"]' markdown="1">
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -26,7 +26,7 @@
 
 ## التمرين 2: أكمل الفراغ (Partizipien كصفات)
 
-<div class="exercise" data-type="text" data-answers='["verschmutzter","wachsende","erneuerbare","zerstörte","interessierte"]'>
+<div class="exercise" data-type="text" data-answers='["verschmutzte","wachsende","erneuerbare","zerstörten","interessierten"]' markdown="1">
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -47,7 +47,7 @@
 
 ## التمرين 3: وصّل المعاني
 
-<div class="exercise" data-type="match" data-answers='["ب","د","ج","أ"]'>
+<div class="exercise" data-type="match" data-answers='["B","C","D","A"]' markdown="1">
 
 | # | الكلمة | المعنى |
 |---|--------|--------|
@@ -66,7 +66,7 @@
 
 ## التمرين 4: صِف بالصيغة المناسبة (Partizip I أو II)
 
-<div class="exercise" data-type="text" data-answers='["zerstörter","aufgehende","verschmutztes","wachsenden","recyceltes"]'>
+<div class="exercise" data-type="text" data-answers='["zerstörter","aufgehende","verschmutztes","wachsende","recycelte"]' markdown="1">
 
 | # | الجملة | الإجابة |
 |---|--------|---------|

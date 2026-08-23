@@ -10,7 +10,7 @@
 
 **Choose the correct answer:**
 
-<div class="exercise" data-type="choice" data-answers='["C","A","B","C","A"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","C","B","C","A"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -35,7 +35,7 @@
 
 **Complete the sentences with "dass" or "ob":**
 
-<div class="exercise" data-type="text" data-answers='["dass","ob","dass","ob","dass","ob"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["dass","ob","dass","ob","dass","ob"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -60,7 +60,7 @@
 
 ## Exercise 3: Match Illness with Treatment 🔗
 
-<div class="exercise" data-type="match" data-answers='["c","a","b","d"]'>
+<div class="exercise" markdown="1" data-type="match" data-options='["Rest and lots of water","Fever medicine","Pain relief tablet","Light food and rest"]' data-answers='["Pain relief tablet","Rest and lots of water","Fever medicine","Light food and rest"]'>
 
 | # | Illness | Treatment |
 |---|---------|-----------|

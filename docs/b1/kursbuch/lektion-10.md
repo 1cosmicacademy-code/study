@@ -106,7 +106,7 @@ Sarah ist 25 Jahre alt und studiert Medizin. Ihr größter **Traum** ist es, als
 
 ### التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["B","C","A","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","A","B","B"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -125,7 +125,7 @@ Sarah ist 25 Jahre alt und studiert Medizin. Ihr größter **Traum** ist es, als
 
 ### التمرين 2: أكمل بـ Konjunktiv II
 
-<div class="exercise" data-type="text" data-answers='["würde","hätte","könnte","wäre","sollte"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["hätte","wäre","möchte","hätte","solltest"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -146,7 +146,7 @@ Sarah ist 25 Jahre alt und studiert Medizin. Ihr größter **Traum** ist es, als
 
 ### التمرين 3: وصّل الأمنية بالسبيل 🔗
 
-<div class="exercise" data-type="match" data-answers='["ب","ج","أ","د"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["B","C","A","D"]'>
 
 | # | الأمنية | السبيل |
 |---|--------|--------|

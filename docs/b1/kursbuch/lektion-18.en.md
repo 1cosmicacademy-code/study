@@ -57,7 +57,7 @@ In this lesson we learn how to use Partizip I and Partizip II as adjectives in s
 
 ### Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["B","A","C","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","A","A","A"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -76,7 +76,7 @@ In this lesson we learn how to use Partizip I and Partizip II as adjectives in s
 
 ### Exercise 2: Fill in the Blanks
 
-<div class="exercise" data-type="text" data-answers='["Team","Aufgabe","Kompromiss","Verantwortung","Ergebnis"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Team","Aufgabe","Kompromiss","Verantwortung","Ergebnis"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -97,7 +97,7 @@ In this lesson we learn how to use Partizip I and Partizip II as adjectives in s
 
 ### Exercise 3: Match
 
-<div class="exercise" data-type="match" data-answers='["b","c","a","d","e"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["B","C","A","D","E"]'>
 
 | # | German | English |
 |---|--------|---------|

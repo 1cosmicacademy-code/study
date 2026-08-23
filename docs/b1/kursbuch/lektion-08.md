@@ -98,7 +98,7 @@ Maria hat das **Rezept** in der **Apotheke** abgeholt. Nach drei Tagen hat sie s
 
 ### التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["A","B","C","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","A","B"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -117,7 +117,7 @@ Maria hat das **Rezept** in der **Apotheke** abgeholt. Nach drei Tagen hat sie s
 
 ### التمرين 2: أكمل الجمل بـ dass أو ob
 
-<div class="exercise" data-type="text" data-answers='["dass","ob","dass","ob","dass"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["dass","ob","dass","ob","dass"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -138,7 +138,7 @@ Maria hat das **Rezept** in der **Apotheke** abgeholt. Nach drei Tagen hat sie s
 
 ### التمرين 3: وصّل المرض بالأعراض 🔗
 
-<div class="exercise" data-type="match" data-answers='["ب","ج","أ","د"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["B","C","A","D"]'>
 
 | # | المرض | الأعراض |
 |---|--------|---------|

@@ -57,7 +57,7 @@ We use `indem` to express the way in which something happens (manner/Sammelart):
 
 ### Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["B","C","A","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","C","A","C"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -76,7 +76,7 @@ We use `indem` to express the way in which something happens (manner/Sammelart):
 
 ### Exercise 2: Fill in the Blanks
 
-<div class="exercise" data-type="text" data-answers='["Veränderung","Herausforderung","Chance","Gewohnheit","Erfahrung"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Veränderung","Herausforderung","Chance","Gewohnheit","Erfahrung"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -97,7 +97,7 @@ We use `indem` to express the way in which something happens (manner/Sammelart):
 
 ### Exercise 3: Match
 
-<div class="exercise" data-type="match" data-answers='["a","c","e","d","b"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["A","C","E","D","B"]'>
 
 | # | German | English |
 |---|--------|---------|

@@ -5,7 +5,7 @@
 
 ## التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["B","A","C","B","A","C"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","A","A","A","A","A"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -28,7 +28,7 @@
 
 ## التمرين 2: أكمل الفراغ
 
-<div class="exercise" data-type="text" data-answers='["Antrag","Gebühren","Formular","Termin","Urkunde"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Antrag","Gebühren","Formular","Termin","Urkunde"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -49,7 +49,7 @@
 
 ## التمرين 3: استخدم صيغة لطيفة
 
-<div class="exercise" data-type="text" data-answers='["Ich hätte gerne eine Auskunft über meinen Antrag.","Können Sie bitte meinen Termin verschieben?","Wäre es möglich, dass ich morgen komme?"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Ich hätte gerne eine Auskunft über meinen Antrag.","Können Sie bitte meinen Termin verschieben?","Wäre es möglich, dass ich morgen komme?"]'>
 
 | # | الإجابة الصحيحة |
 |---|-----------------|
@@ -66,7 +66,7 @@
 
 ## التمرين 4: وصّل المعاني
 
-<div class="exercise" data-type="match" data-answers='["ب","ج","أ","هـ","د"]'>
+<div class="exercise" markdown="1" data-type="match" data-options='["الجهة الحكومية","الموعد","المعلومات","الرسوم","الطلب"]' data-answers='["المعلومات","الجهة الحكومية","الموعد","الطلب","الرسوم"]'>
 
 | # | Deutsch | Arabisch |
 |---|---------|----------|

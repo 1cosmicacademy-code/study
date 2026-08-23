@@ -6,7 +6,7 @@
 
 ## التمرين 1: اختر الإجابة الصحيحة — Indirekte Fragen
 
-<div class="exercise" data-type="choice" data-answers='["A","B","C","B","C"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","B","B","B","A"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -29,7 +29,7 @@
 
 ## التمرين 2: أكمل الفراغ — Kommunikationsverben
 
-<div class="exercise" data-type="text" data-answers='["verstehen","erzählen","wiederholen"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["verstehen","erzählen","wiederholen","erzählen","antworten"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -52,7 +52,7 @@
 
 ## التمرين 3: وصّل المعاني — Sprache und Kommunikation
 
-<div class="exercise" data-type="match" data-answers='["ب","أ","ج","د","ه"]'>
+<div class="exercise" markdown="1" data-type="match" data-options='["النطق","القواعد النحوية","المحادثة","الفهم","المفردات"]' data-answers='["القواعد النحوية","المحادثة","النطق","الفهم","المفردات"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|
@@ -75,7 +75,7 @@
 
 ## التمرين 4: صحح الأخطاء — Korrektur
 
-<div class="exercise" data-type="choice" data-answers='["A","B","A","C","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","A","A","A","A"]'>
 
 | # | الجملة | A (صحيح) | B | C |
 |---|--------|---------|---|---|

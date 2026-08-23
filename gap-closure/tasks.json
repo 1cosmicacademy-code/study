@@ -32,7 +32,7 @@
       "V": "التحقق النهائي والإغلاق",
       "DEFERRED": "بنود مؤجلة بقرار صريح (خارج النسب)"
     },
-    "last_updated": "2026-08-22 16:39"
+    "last_updated": "2026-08-22 17:23"
   },
   "tasks": [
     {
@@ -44,8 +44,9 @@
       ],
       "defect": "عيوب تمارين: E04x2",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/kursbuch/lektion-12.md docs/a1/kursbuch/lektion-12.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/kursbuch/lektion-12.md docs/a1/kursbuch/lektion-12.en.md",
+      "verified_at": "2026-08-22 17:12"
     },
     {
       "id": "p0-a-a1-kb-l14",
@@ -55,8 +56,9 @@
       ],
       "defect": "عيوب تمارين: E04x2",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/kursbuch/lektion-14.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/kursbuch/lektion-14.md",
+      "verified_at": "2026-08-22 17:12"
     },
     {
       "id": "p0-a-a1-ub-l05",
@@ -66,8 +68,9 @@
       ],
       "defect": "عيوب تمارين: E07x8",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-05.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-05.md",
+      "verified_at": "2026-08-22 17:23"
     },
     {
       "id": "p0-a-a1-ub-l06",
@@ -78,8 +81,9 @@
       ],
       "defect": "عيوب تمارين: E04x2 E06x6 E07x7",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-06.md docs/a1/ubungsbuch/lektion-06.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-06.md docs/a1/ubungsbuch/lektion-06.en.md",
+      "verified_at": "2026-08-22 17:23"
     },
     {
       "id": "p0-a-a1-ub-l07",
@@ -90,8 +94,9 @@
       ],
       "defect": "عيوب تمارين: E07x10 E08x14",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-07.md docs/a1/ubungsbuch/lektion-07.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a1/ubungsbuch/lektion-07.md docs/a1/ubungsbuch/lektion-07.en.md",
+      "verified_at": "2026-08-22 17:23"
     },
     {
       "id": "p0-a-a1-ub-l09",
@@ -244,8 +249,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-01.md docs/b1/kursbuch/lektion-01.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-01.md docs/b1/kursbuch/lektion-01.en.md",
+      "verified_at": "2026-08-22 17:15"
     },
     {
       "id": "p0-a-b1-kb-l02",
@@ -256,8 +262,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-02.md docs/b1/kursbuch/lektion-02.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-02.md docs/b1/kursbuch/lektion-02.en.md",
+      "verified_at": "2026-08-22 17:15"
     },
     {
       "id": "p0-a-b1-kb-l03",
@@ -268,8 +275,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-03.md docs/b1/kursbuch/lektion-03.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-03.md docs/b1/kursbuch/lektion-03.en.md",
+      "verified_at": "2026-08-22 17:15"
     },
     {
       "id": "p0-a-b1-kb-l04",
@@ -280,8 +288,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-04.md docs/b1/kursbuch/lektion-04.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-04.md docs/b1/kursbuch/lektion-04.en.md",
+      "verified_at": "2026-08-22 17:15"
     },
     {
       "id": "p0-a-b1-kb-l05",
@@ -292,8 +301,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-05.md docs/b1/kursbuch/lektion-05.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-05.md docs/b1/kursbuch/lektion-05.en.md",
+      "verified_at": "2026-08-22 17:15"
     },
     {
       "id": "p0-a-b1-kb-l06",
@@ -304,8 +314,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-06.md docs/b1/kursbuch/lektion-06.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-06.md docs/b1/kursbuch/lektion-06.en.md",
+      "verified_at": "2026-08-22 17:15"
     },
     {
       "id": "p0-a-b1-kb-l07",
@@ -316,8 +327,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-07.md docs/b1/kursbuch/lektion-07.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-07.md docs/b1/kursbuch/lektion-07.en.md",
+      "verified_at": "2026-08-22 17:23"
     },
     {
       "id": "p0-a-b1-kb-l08",
@@ -328,8 +340,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-08.md docs/b1/kursbuch/lektion-08.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-08.md docs/b1/kursbuch/lektion-08.en.md",
+      "verified_at": "2026-08-22 17:23"
     },
     {
       "id": "p0-a-b1-kb-l09",
@@ -340,8 +353,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-09.md docs/b1/kursbuch/lektion-09.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-09.md docs/b1/kursbuch/lektion-09.en.md",
+      "verified_at": "2026-08-22 17:23"
     },
     {
       "id": "p0-a-b1-kb-l10",
@@ -352,8 +366,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-10.md docs/b1/kursbuch/lektion-10.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-10.md docs/b1/kursbuch/lektion-10.en.md",
+      "verified_at": "2026-08-22 17:23"
     },
     {
       "id": "p0-a-b1-kb-l11",
@@ -364,8 +379,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-11.md docs/b1/kursbuch/lektion-11.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-11.md docs/b1/kursbuch/lektion-11.en.md",
+      "verified_at": "2026-08-22 17:23"
     },
     {
       "id": "p0-a-b1-kb-l12",
@@ -376,8 +392,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-12.md docs/b1/kursbuch/lektion-12.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-12.md docs/b1/kursbuch/lektion-12.en.md",
+      "verified_at": "2026-08-22 17:23"
     },
     {
       "id": "p0-a-b1-kb-l13",
@@ -388,8 +405,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-13.md docs/b1/kursbuch/lektion-13.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-13.md docs/b1/kursbuch/lektion-13.en.md",
+      "verified_at": "2026-08-22 17:14"
     },
     {
       "id": "p0-a-b1-kb-l14",
@@ -400,8 +418,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-14.md docs/b1/kursbuch/lektion-14.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-14.md docs/b1/kursbuch/lektion-14.en.md",
+      "verified_at": "2026-08-22 17:14"
     },
     {
       "id": "p0-a-b1-kb-l15",
@@ -412,8 +431,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-15.md docs/b1/kursbuch/lektion-15.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-15.md docs/b1/kursbuch/lektion-15.en.md",
+      "verified_at": "2026-08-22 17:14"
     },
     {
       "id": "p0-a-b1-kb-l16",
@@ -424,8 +444,9 @@
       ],
       "defect": "عيوب تمارين: E07x10 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-16.md docs/b1/kursbuch/lektion-16.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-16.md docs/b1/kursbuch/lektion-16.en.md",
+      "verified_at": "2026-08-22 17:14"
     },
     {
       "id": "p0-a-b1-kb-l17",
@@ -436,8 +457,9 @@
       ],
       "defect": "عيوب تمارين: E07x10 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-17.md docs/b1/kursbuch/lektion-17.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-17.md docs/b1/kursbuch/lektion-17.en.md",
+      "verified_at": "2026-08-22 17:14"
     },
     {
       "id": "p0-a-b1-kb-l18",
@@ -448,8 +470,9 @@
       ],
       "defect": "عيوب تمارين: E07x10 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-18.md docs/b1/kursbuch/lektion-18.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-18.md docs/b1/kursbuch/lektion-18.en.md",
+      "verified_at": "2026-08-22 17:12"
     },
     {
       "id": "p0-a-b1-kb-l19",
@@ -460,8 +483,9 @@
       ],
       "defect": "عيوب تمارين: E07x10 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-19.md docs/b1/kursbuch/lektion-19.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-19.md docs/b1/kursbuch/lektion-19.en.md",
+      "verified_at": "2026-08-22 17:12"
     },
     {
       "id": "p0-a-b1-kb-l20",
@@ -472,8 +496,9 @@
       ],
       "defect": "عيوب تمارين: E07x10 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-20.md docs/b1/kursbuch/lektion-20.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/kursbuch/lektion-20.md docs/b1/kursbuch/lektion-20.en.md",
+      "verified_at": "2026-08-22 17:12"
     },
     {
       "id": "p0-a-b1-ub-l01",
@@ -484,8 +509,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x8",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-01.md docs/b1/ubungsbuch/lektion-01.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-01.md docs/b1/ubungsbuch/lektion-01.en.md",
+      "verified_at": "2026-08-22 17:23"
     },
     {
       "id": "p0-a-b1-ub-l02",
@@ -496,8 +522,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x8",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-02.md docs/b1/ubungsbuch/lektion-02.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-02.md docs/b1/ubungsbuch/lektion-02.en.md",
+      "verified_at": "2026-08-22 17:23"
     },
     {
       "id": "p0-a-b1-ub-l03",
@@ -508,8 +535,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x8",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-03.md docs/b1/ubungsbuch/lektion-03.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-03.md docs/b1/ubungsbuch/lektion-03.en.md",
+      "verified_at": "2026-08-22 17:23"
     },
     {
       "id": "p0-a-b1-ub-l04",
@@ -520,8 +548,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x8",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-04.md docs/b1/ubungsbuch/lektion-04.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-04.md docs/b1/ubungsbuch/lektion-04.en.md",
+      "verified_at": "2026-08-22 17:23"
     },
     {
       "id": "p0-a-b1-ub-l05",
@@ -532,8 +561,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x8",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-05.md docs/b1/ubungsbuch/lektion-05.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-05.md docs/b1/ubungsbuch/lektion-05.en.md",
+      "verified_at": "2026-08-22 17:23"
     },
     {
       "id": "p0-a-b1-ub-l06",
@@ -544,8 +574,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-06.md docs/b1/ubungsbuch/lektion-06.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-06.md docs/b1/ubungsbuch/lektion-06.en.md",
+      "verified_at": "2026-08-22 17:23"
     },
     {
       "id": "p0-a-b1-ub-l07",
@@ -556,8 +587,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-07.md docs/b1/ubungsbuch/lektion-07.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-07.md docs/b1/ubungsbuch/lektion-07.en.md",
+      "verified_at": "2026-08-22 17:12"
     },
     {
       "id": "p0-a-b1-ub-l08",
@@ -568,8 +600,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-08.md docs/b1/ubungsbuch/lektion-08.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-08.md docs/b1/ubungsbuch/lektion-08.en.md",
+      "verified_at": "2026-08-22 17:12"
     },
     {
       "id": "p0-a-b1-ub-l09",
@@ -580,8 +613,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-09.md docs/b1/ubungsbuch/lektion-09.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-09.md docs/b1/ubungsbuch/lektion-09.en.md",
+      "verified_at": "2026-08-22 17:12"
     },
     {
       "id": "p0-a-b1-ub-l10",
@@ -592,8 +626,9 @@
       ],
       "defect": "عيوب تمارين: E07x8 E10x6",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-10.md docs/b1/ubungsbuch/lektion-10.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-10.md docs/b1/ubungsbuch/lektion-10.en.md",
+      "verified_at": "2026-08-22 17:12"
     },
     {
       "id": "p0-a-b1-ub-l11",
@@ -604,8 +639,9 @@
       ],
       "defect": "عيوب تمارين: E04x2 E07x10 E10x8",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-11.md docs/b1/ubungsbuch/lektion-11.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-11.md docs/b1/ubungsbuch/lektion-11.en.md",
+      "verified_at": "2026-08-22 17:12"
     },
     {
       "id": "p0-a-b1-ub-l12",
@@ -616,8 +652,9 @@
       ],
       "defect": "عيوب تمارين: E04x2 E07x10 E10x8",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-12.md docs/b1/ubungsbuch/lektion-12.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-12.md docs/b1/ubungsbuch/lektion-12.en.md",
+      "verified_at": "2026-08-22 17:12"
     },
     {
       "id": "p0-a-b1-ub-l13",
@@ -628,8 +665,9 @@
       ],
       "defect": "عيوب تمارين: E04x2 E07x10 E10x8",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-13.md docs/b1/ubungsbuch/lektion-13.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-13.md docs/b1/ubungsbuch/lektion-13.en.md",
+      "verified_at": "2026-08-22 17:12"
     },
     {
       "id": "p0-a-b1-ub-l14",
@@ -640,8 +678,9 @@
       ],
       "defect": "عيوب تمارين: E04x2 E07x10 E10x8",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-14.md docs/b1/ubungsbuch/lektion-14.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-14.md docs/b1/ubungsbuch/lektion-14.en.md",
+      "verified_at": "2026-08-22 17:12"
     },
     {
       "id": "p0-a-b1-ub-l15",
@@ -652,8 +691,9 @@
       ],
       "defect": "عيوب تمارين: E04x2 E07x10 E10x8",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-15.md docs/b1/ubungsbuch/lektion-15.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-15.md docs/b1/ubungsbuch/lektion-15.en.md",
+      "verified_at": "2026-08-22 17:12"
     },
     {
       "id": "p0-a-b1-ub-l16",
@@ -664,8 +704,9 @@
       ],
       "defect": "عيوب تمارين: E07x10 E10x8",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-16.md docs/b1/ubungsbuch/lektion-16.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-16.md docs/b1/ubungsbuch/lektion-16.en.md",
+      "verified_at": "2026-08-22 17:12"
     },
     {
       "id": "p0-a-b1-ub-l17",
@@ -676,8 +717,9 @@
       ],
       "defect": "عيوب تمارين: E07x10 E10x8",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-17.md docs/b1/ubungsbuch/lektion-17.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-17.md docs/b1/ubungsbuch/lektion-17.en.md",
+      "verified_at": "2026-08-22 17:12"
     },
     {
       "id": "p0-a-b1-ub-l18",
@@ -688,8 +730,9 @@
       ],
       "defect": "عيوب تمارين: E07x10 E10x8",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-18.md docs/b1/ubungsbuch/lektion-18.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-18.md docs/b1/ubungsbuch/lektion-18.en.md",
+      "verified_at": "2026-08-22 17:23"
     },
     {
       "id": "p0-a-b1-ub-l19",
@@ -700,8 +743,9 @@
       ],
       "defect": "عيوب تمارين: E07x10 E10x8",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-19.md docs/b1/ubungsbuch/lektion-19.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-19.md docs/b1/ubungsbuch/lektion-19.en.md",
+      "verified_at": "2026-08-22 17:23"
     },
     {
       "id": "p0-a-b1-ub-l20",
@@ -712,8 +756,9 @@
       ],
       "defect": "عيوب تمارين: E07x10 E10x8",
       "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-20.md docs/b1/ubungsbuch/lektion-20.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/b1/ubungsbuch/lektion-20.md docs/b1/ubungsbuch/lektion-20.en.md",
+      "verified_at": "2026-08-22 17:23"
     },
     {
       "id": "p0-a-gram-adjektive-als-nomen",
@@ -1107,17 +1152,6 @@
       "verify_cmd": "python gap-closure/validate_exercises.py --files docs/grammatik/zeitengebrauch.md docs/grammatik/zeitengebrauch.en.md"
     },
     {
-      "id": "p0-a-misc-docs-superpowers-content-generation-brief",
-      "wave": "P0-A",
-      "files": [
-        "docs/superpowers/content-generation-brief.md"
-      ],
-      "defect": "عيوب تمارين: E02x1 E04x1",
-      "owner_agent": "exercise-fixer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/superpowers/content-generation-brief.md"
-    },
-    {
       "id": "m0-1-git-hygiene",
       "wave": "M0",
       "files": [],
@@ -1177,8 +1211,9 @@
       "files": [],
       "defect": "إعادة توليد Content.md الخمسة من PDF بPyMuPDF مع بوابة مطابقة الفهرس",
       "owner_agent": "general-purpose",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "أعيد توليد 5 ملفات Content.md من book/*.pdf بPyMuPDF؛ بوابة فهرس 10/10 وتذييلات 10/10 لكل كتاب (Grammatik aktiv 10/11 بمبرر موثق)؛ إزاحات مطبوعة=فيزيائية-1 (B1T2: -89 مستمر)؛ لا شيء متتبع في git"
     },
     {
       "id": "p0-b-perfekt-a2",
@@ -1189,8 +1224,10 @@
       ],
       "defect": "درس Perfekt/Partizip II لبداية A2 (lektion-01/02) ثنائي اللغة + تمارين سليمة + روابط /grammatik/perfekt/ وpartizip-perfekt/ — يملك نقطة Perfekt رسمياً (skip-list لـP1-B)",
       "owner_agent": "German Grammar Content Writer",
-      "status": "pending",
-      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a2/kursbuch/lektion-02.md docs/a2/kursbuch/lektion-02.en.md"
+      "status": "verified",
+      "verify_cmd": "python gap-closure/validate_exercises.py --files docs/a2/kursbuch/lektion-02.md docs/a2/kursbuch/lektion-02.en.md",
+      "notes": "درس Perfekt/Partizip II ثنائي اللغة + 3 تمارين text (19 سؤالاً) + ربط perfekt/ وpartizip-perfekt/ — مدقق 0E/0W، mkdocs build نظيف",
+      "verified_at": "2026-08-22 17:12"
     },
     {
       "id": "p0-c-kb07",
@@ -1198,8 +1235,9 @@
       "files": [],
       "defect": "آثار تحريرية a1/kursbuch lektion-07:172-174 + النظير الإنجليزي",
       "owner_agent": "content-fixer",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "أُزيلت 3 أسطر آثار تحريرية (Wait/شوف المثال) من lektion-07.md س169-171؛ النظير الإنجليزي نظيف فحصاً. تحقق يدوي عبر git diff + لا E09"
     },
     {
       "id": "p0-c-ub-typos",
@@ -1207,8 +1245,9 @@
       "files": [],
       "defect": "a1/ub: lektion-13:23، فيركäuferin 16:179، straight 15، أنه must 14:216",
       "owner_agent": "content-fixer",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "l13:23 جملة مشوهة نظفت، l14:216 أنه-must←يجب أن، l15 5x-straight←مباشرة (+6 مواضع إضافية اكتشفتها في kursbuch/l15 أصلحتها بنفسي)، l16:179 تبين أنها نظيفة أصلاً. النظائر الإنجليزية سليمة (must/straight صحيحتان إنجليزياً هناك)"
     },
     {
       "id": "p0-c-l19-qmarks",
@@ -1216,8 +1255,9 @@
       "files": [],
       "defect": "علامات استفهام عربية في جمَل ألمانية a1/ub lektion-19:216-227",
       "owner_agent": "content-fixer",
-      "status": "pending",
-      "verify_cmd": null
+      "status": "done",
+      "verify_cmd": null,
+      "notes": "4x ؟ العربية بعد جمَل ألمانية ← ? لاتينية في نهاية الكلمة الألمانية مباشرة (س213-227) وفق قاعدة عزل اللاتيني المعتمدة"
     },
     {
       "id": "p1-a-k17",

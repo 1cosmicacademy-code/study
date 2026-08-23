@@ -58,7 +58,7 @@ Thomas ist überzeugt, dass der Umzug sein Leben verbessern wird. Sobald er näh
 
 ### التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["A","B","C","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","C","B"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -77,7 +77,7 @@ Thomas ist überzeugt, dass der Umzug sein Leben verbessern wird. Sobald er näh
 
 ### التمرين 2: أكمل الفراغ
 
-<div class="exercise" data-type="text" data-answers='["umziehen","Fahrkarte","Bewerbungsgespräch","Genehmigung"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["umziehen","Fahrkarte","Bewerbungsgespräch","Genehmigung"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -96,7 +96,7 @@ Thomas ist überzeugt, dass der Umzug sein Leben verbessern wird. Sobald er näh
 
 ### التمرين 3: وصّل الصواب بالصواب
 
-<div class="exercise" data-type="match" data-answers='["ب","أ","ج","د","هـ"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["C","A","B","D","E"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|

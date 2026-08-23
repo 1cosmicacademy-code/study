@@ -56,7 +56,7 @@ In this lesson we learn the passive voice with modal verbs:
 
 ### Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["B","C","A","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","A","A","A"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -75,7 +75,7 @@ In this lesson we learn the passive voice with modal verbs:
 
 ### Exercise 2: Fill in the Blanks
 
-<div class="exercise" data-type="text" data-answers='["Demokratie","abstimmen","Regierung","Gesetz","Mehrheit"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Demokratie","abstimmen","Regierung","Gesetz","Mehrheit"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -96,7 +96,7 @@ In this lesson we learn the passive voice with modal verbs:
 
 ### Exercise 3: Match
 
-<div class="exercise" data-type="match" data-answers='["c","a","d","b","e"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["C","D","B","A","E"]'>
 
 | # | German | English |
 |---|--------|---------|

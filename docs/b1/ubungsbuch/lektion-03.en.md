@@ -5,7 +5,7 @@
 
 ## Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["C","A","B","C","A"]'>
+<div class="exercise" data-type="choice" data-answers='["C","A","B","C","B"]' markdown="1">
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -26,7 +26,7 @@
 
 ## Exercise 2: Fill in the Blanks (Relative Clauses)
 
-<div class="exercise" data-type="text" data-answers='["der","die","das","den","die"]'>
+<div class="exercise" data-type="text" data-answers='["der","die","das","den","die"]' markdown="1">
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -47,7 +47,7 @@
 
 ## Exercise 3: Match
 
-<div class="exercise" data-type="match" data-answers='["b","d","a","c"]'>
+<div class="exercise" data-type="match" data-answers='["B","D","A","C"]' markdown="1">
 
 | # | German | English |
 |---|--------|---------|
@@ -66,7 +66,7 @@
 
 ## Exercise 4: Fill in the Correct Relative Pronoun
 
-<div class="exercise" data-type="text" data-answers='["der","die","das","die","der"]'>
+<div class="exercise" data-type="text" data-answers='["der","die","das","die","der"]' markdown="1">
 
 | # | Sentence | Answer |
 |---|----------|--------|

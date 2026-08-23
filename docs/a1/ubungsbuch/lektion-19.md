@@ -213,18 +213,18 @@
 
 **أجب بجملة ألمانية كاملة:**
 
-1. Wohin fährst du gern؟ (إلى أين تحب أن تذهب؟)
+1. Wohin fährst du gern? (إلى أين تحب أن تذهب؟)
    → ___________________________________
 
-2. Mit welchem Verkehrsmittel fährst du zur Schule / zur Arbeit؟
+2. Mit welchem Verkehrsmittel fährst du zur Schule / zur Arbeit?
    (بأي وسيلة نقل تذهب إلى المدرسة / العمل؟)
    → ___________________________________
 
-3. Wohin reist du im Urlaub؟
+3. Wohin reist du im Urlaub?
    (إلى أين تسافر في العطلة؟)
    → ___________________________________
 
-4. Was möchtest du in Deutschland sehen؟
+4. Was möchtest du in Deutschland sehen?
    (ماذا تريد أن ترى في ألمانيا؟)
    → ___________________________________
 

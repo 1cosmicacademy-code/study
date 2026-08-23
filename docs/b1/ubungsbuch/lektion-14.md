@@ -6,7 +6,7 @@
 
 ## التمرين 1: اختر الإجابة الصحيحة — als vs. wenn
 
-<div class="exercise" data-type="choice" data-answers='["A","B","C","A","B"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A","A","A","A","A"]'>
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -29,7 +29,7 @@
 
 ## التمرين 2: أكمل الفراغ — Digitale Welt
 
-<div class="exercise" data-type="text" data-answers='["downloaden","chatten","Passwort"]'>
+<div class="exercise" data-type="text" markdown="1" data-answers='["Passwort","chatten","downloaden","checke","streame"]'>
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -52,7 +52,7 @@
 
 ## التمرين 3: وصّل المعاني — Digitale Welt
 
-<div class="exercise" data-type="match" data-answers='["ب","أ","د","ج","ه"]'>
+<div class="exercise" data-type="match" markdown="1" data-answers='["B","A","D","C","E"]'>
 
 | # | الكلمة | المعنى |
 |---|--------|--------|
@@ -75,7 +75,7 @@
 
 ## التمرين 4: صحح الأخطاء — Korrektur
 
-<div class="exercise" data-type="choice" data-answers='["A","C","B","A","C"]'>
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A","A","A","A","A"]'>
 
 | # | الجملة | A (صحيح) | B | C |
 |---|--------|---------|---|---|

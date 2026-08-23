@@ -10,7 +10,7 @@
 
 **Choose the correct answer:**
 
-<div class="exercise" data-type="choice" data-answers='["A","B","C","A","B"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","A","B","B"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -35,7 +35,7 @@
 
 **Complete the sentences with infinitive + "zu":**
 
-<div class="exercise" data-type="text" data-answers='["zu engagieren","zu helfen","kennenzulernen","zu organisieren","anzufangen"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["zu engagieren","zu helfen","kennenzulernen","zu organisieren","anzufangen"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -58,7 +58,7 @@
 
 ## Exercise 3: Match Activity with Organization 🔗
 
-<div class="exercise" data-type="match" data-answers='["b","d","c","a"]'>
+<div class="exercise" markdown="1" data-type="match" data-options='["der Verein","die Tafel","das Sozialprojekt","das Pflegeheim"]' data-answers='["die Tafel","das Pflegeheim","das Sozialprojekt","der Verein"]'>
 
 | # | Activity | Organization |
 |---|----------|-------------|

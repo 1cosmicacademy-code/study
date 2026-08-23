@@ -93,7 +93,7 @@ We use "als" (when / back when) to express events in the past. A subordinate cla
 
 ### Exercise 1: Multiple Choice — als vs. wenn
 
-<div class="exercise" data-type="choice" data-answers='["A","B","C","A"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","C","A"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -112,7 +112,7 @@ We use "als" (when / back when) to express events in the past. A subordinate cla
 
 ### Exercise 2: Fill in the Blanks — Digital World
 
-<div class="exercise" data-type="text" data-answers='["Passwort","Bildschirmzeit","downloaden"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["Passwort","Bildschirmzeit","downloaden"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -129,7 +129,7 @@ We use "als" (when / back when) to express events in the past. A subordinate cla
 
 ### Exercise 3: Match — Digital World
 
-<div class="exercise" data-type="match" data-answers='["b","a","d","c"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["B","A","D","C"]'>
 
 | # | German | English |
 |---|--------|---------|

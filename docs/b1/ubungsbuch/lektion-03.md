@@ -5,7 +5,7 @@
 
 ## التمرين 1: اختر الإجابة الصحيحة
 
-<div class="exercise" data-type="choice" data-answers='["C","A","B","C","A"]'>
+<div class="exercise" data-type="choice" data-answers='["C","A","B","C","B"]' markdown="1">
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -26,7 +26,7 @@
 
 ## التمرين 2: أكمل الفراغ (Relativsätze)
 
-<div class="exercise" data-type="text" data-answers='["der","die","das","den","die"]'>
+<div class="exercise" data-type="text" data-answers='["der","die","das","den","die"]' markdown="1">
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -47,7 +47,7 @@
 
 ## التمرين 3: وصّل المعاني
 
-<div class="exercise" data-type="match" data-answers='["ب","د","أ","ج"]'>
+<div class="exercise" data-type="match" data-answers='["B","D","A","C"]' markdown="1">
 
 | # | الكلمة | المعنى |
 |---|--------|--------|
@@ -66,7 +66,7 @@
 
 ## التمرين 4: أكمل بضمير الوصل الصحيح
 
-<div class="exercise" data-type="text" data-answers='["der","die","das","die","der"]'>
+<div class="exercise" data-type="text" data-answers='["der","die","das","die","der"]' markdown="1">
 
 | # | الجملة | الإجابة |
 |---|--------|---------|

@@ -103,7 +103,7 @@
 
 </div>
 ---
-<div class="exercise" markdown="1" data-answers='["د","أ","ب","ج","و","ه","ح","ز"]' data-type="match">
+<div class="exercise" markdown="1" data-answers='["D","A","B","C","F","E","H","G"]' data-type="match">
 
 
 ## التمرين 6: صِل (Match) 🔗
@@ -112,14 +112,14 @@
 
 | الألمانية | العربية |
 |-----------|---------|
-| 1. **Fußball spielen** | أ. يسمع موسيقى |
-| 2. **Musik hören** | ب. يقرأ |
-| 3. **lesen** | ج. يسبح |
-| 4. **schwimmen** | د. يلعب كرة قدم |
-| 5. **Freunde treffen** | ه. يروح السينما |
-| 6. **Kino gehen** | و. يقابل الأصدقاء |
-| 7. **fernsehen** | ز. يركب دراجة |
-| 8. **Fahrrad fahren** | ح. يتفرج على تلفزيون |
+| 1. **Fußball spielen** | A. يسمع موسيقى |
+| 2. **Musik hören** | B. يقرأ |
+| 3. **lesen** | C. يسبح |
+| 4. **schwimmen** | D. يلعب كرة قدم |
+| 5. **Freunde treffen** | E. يروح السينما |
+| 6. **Kino gehen** | F. يقابل الأصدقاء |
+| 7. **fernsehen** | G. يركب دراجة |
+| 8. **Fahrrad fahren** | H. يتفرج على تلفزيون |
 
 </div>
 ---

@@ -105,7 +105,7 @@ In German, we use Komparison to compare two or more things. There are three degr
 
 ### Exercise 1: Multiple Choice
 
-<div class="exercise" data-type="choice" data-answers='["C","A","B","C"]'>
+<div class="exercise" markdown="1" data-type="choice" data-answers='["B","C","B","A"]'>
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -124,7 +124,7 @@ In German, we use Komparison to compare two or more things. There are three degr
 
 ### Exercise 2: Fill in the Blanks
 
-<div class="exercise" data-type="text" data-answers='["billiger","bessere","teurer","schlechter"]'>
+<div class="exercise" markdown="1" data-type="text" data-answers='["billiger","bessere","teurer","schlechter"]'>
 
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -143,7 +143,7 @@ In German, we use Komparison to compare two or more things. There are three degr
 
 ### Exercise 3: Match
 
-<div class="exercise" data-type="match" data-answers='["c","a","d","b"]'>
+<div class="exercise" markdown="1" data-type="match" data-answers='["C","A","D","B"]'>
 
 | # | German | English |
 |---|--------|---------|
