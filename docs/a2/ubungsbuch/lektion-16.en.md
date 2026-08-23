@@ -134,6 +134,92 @@
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "D", "B"]'>
+
+## Exercise 6: Choose the Correct Imperative Form 🎯
+
+**Choose the correct imperative (Imperativ) form:**
+
+| # | Sentence | a) | b) | c) | d) |
+|---|----------|----|----|----|----|
+| 1 | ______ das Wasser! (du) | Koche | Kochst | Kochen | Kocht |
+| 2 | ______ Sie mehr Obst und Gemüse! | Iss | Esse | Isst | Essen |
+| 3 | ______ die Eier in die Pfanne! (du) | Geben | Gibst | Gib | Gibt |
+| 4 | ______ Sie regelmäßig Sport! | Mach | Mache | Macht | Machen |
+| 5 | ______ mehr Wasser! (du) | Trinkst | Trink | Trinken | Trinkt |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | a) **Koche** das Wasser! (regular verb with du + e) |
+| 2 | b) **Essen** Sie mehr Obst und Gemüse! (with Sie, use the infinitive form) |
+| 3 | c) **Gib** die Eier in die Pfanne! (irregular e → i, no -e ending) |
+| 4 | d) **Machen** Sie regelmäßig Sport! (with Sie, use the infinitive form) |
+| 5 | b) **Trink** mehr Wasser! (irregular e → i, no -e ending) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["die Banane|Banane", "der Käse|Käse", "die Milch|Milch", "die Nudeln|Nudeln", "die Tomate|Tomate"]'>
+
+## Exercise 7: Fill in the Blank with Food Vocabulary 🖊️
+
+**Complete the sentences with the correct word (including the definite article):**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | ______ ist gelb. (banana) | ______________ |
+| 2 | ______ schmeckt gut auf dem Brot. (cheese) | ______________ |
+| 3 | ______ trinke ich oft zum Frühstück. (milk) | ______________ |
+| 4 | ______ essen wir mit Tomatensoße. (pasta) | ______________ |
+| 5 | ______ ist rot und rund. (tomato) | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | die Banane (banana) |
+| 2 | der Käse (cheese) |
+| 3 | die Milch (milk) |
+| 4 | die Nudeln (pasta) |
+| 5 | die Tomate (tomato) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "D", "A", "B", "E"]'>
+
+## Exercise 8: Match German Word to Meaning 🔗
+
+**Match each German word to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. die Ernährung | a. recipe | |
+| 2. das Mitglied | b. movement | |
+| 3. das Rezept | c. nutrition | |
+| 4. die Bewegung | d. member | |
+| 5. die Zutat | e. ingredient | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | c (nutrition) |
+| 2 | d (member) |
+| 3 | a (recipe) |
+| 4 | b (movement) |
+| 5 | e (ingredient) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

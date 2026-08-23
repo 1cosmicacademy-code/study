@@ -199,6 +199,92 @@
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "C", "B", "C"]'>
+
+## التمرين 6: Konjunktiv II — اختر الصيغة الصحيحة 🎯
+
+**اختر الشكل الصحيح من صيغة المهذب (Konjunktiv II):**
+
+| # | الجملة | a) | b) | c) | d) |
+|---|--------|----|----|----|----|
+| 1 | ______ Sie bitte das Fenster öffnen? | Könntest | Könnten | Könnte | Könnt |
+| 2 | ______ du mir bitte helfen? | Würdest | Würden | Würde | Würdet |
+| 3 | Man ______ gesünder essen. | solltest | sollten | sollte | sollt |
+| 4 | ______ ihr bitte leiser sein? | Könnten | Könntet | Könntest | Könnte |
+| 5 | Ich ______ gern einen Termin machen. | würdest | würden | würde | würdet |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | b) **Könnten** Sie bitte das Fenster öffnen? (صيغة Sie) |
+| 2 | a) **Würdest** du mir bitte helfen? (صيغة du) |
+| 3 | c) Man **sollte** gesünder essen. (صيغة man) |
+| 4 | b) **Könntet** ihr bitte leiser sein? (صيغة ihr) |
+| 5 | c) Ich **würde** gern einen Termin machen. (صيغة ich) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Tablette|Tabletten", "Rezept", "Zähne", "Fieber", "krankgeschrieben"]'>
+
+## التمرين 7: املأ الفراغ بمفردات الطبيب 🖊️
+
+**أكمل الجمل بالكلمة المناسبة:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich nehme die ______ gegen Kopfschmerzen. | ______________ |
+| 2 | Der Arzt schreibt ein ______ für mich. | ______________ |
+| 3 | Meine ______ tun weh, ich kann nicht schlafen. | ______________ |
+| 4 | Ich habe 39 Grad ______ und muss im Bett bleiben. | ______________ |
+| 5 | Nach der Untersuchung war ich drei Tage ______. | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | Tablette / Tabletten |
+| 2 | Rezept |
+| 3 | Zähne |
+| 4 | Fieber |
+| 5 | krankgeschrieben |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "D", "B", "E", "A"]'>
+
+## التمرين 8: طابق جزء الجسم مع معناه 🔗
+
+**صل كل جزء من الجسم بمعناه الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. die Schulter | a. المعدة | |
+| 2. der Rücken | b. الركبة | |
+| 3. das Knie | c. الكتف | |
+| 4. der Zahn | d. الظهر | |
+| 5. der Magen | e. السن | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | c (الكتف) |
+| 2 | d (الظهر) |
+| 3 | b (الركبة) |
+| 4 | e (السن) |
+| 5 | a (المعدة) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

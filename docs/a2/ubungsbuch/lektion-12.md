@@ -169,6 +169,82 @@ Mein Lieblingsfach ist Englisch. Ich mag Englisch, weil ich Sprachen interessant
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["C", "B", "A", "B", "C"]'>
+
+## التمرين 6: ترتيب الكلمات والتعبير عن الوقت — اختر الصحيح 🎯
+
+**اختر الخيار الصحيح لإكمال الجملة:**
+
+| # | الجملة | a) | b) | c) |
+|---|--------|----|----|----|
+| 1 | Zuerst habe ich Mathe, ______ habe ich Englisch. | deshalb | trotzdem | danach |
+| 2 | ______ hast du heute in der ersten Stunde? | Was Fach | Welches Fach | Welche Fach |
+| 3 | In der großen Pause essen wir unser Frühstück und ______ mit Freunden. | reden | redet | rede |
+| 4 | Der Schüler meldet ______, denn er hat eine Frage. | ihn | sich | ihm |
+| 5 | Am Nachmittag ______ ich meine Hausaufgaben. | machen | macht | mache |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | c) Zuerst habe ich Mathe, **danach** habe ich Englisch. |
+| 2 | b) **Welches Fach** hast du heute in der ersten Stunde? |
+| 3 | a) ...essen wir unser Frühstück und **reden** mit Freunden. |
+| 4 | b) Der Schüler meldet **sich**, denn er hat eine Frage. |
+| 5 | c) Am Nachmittag **mache** ich meine Hausaufgaben. |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Fächer|Schulfächer", "Pause", "Lehrer", "Heft", "Hausaufgaben"]'>
+
+## التمرين 7: املأ الفراغ بمفردات المدرسة 🖊️
+
+**أكمل الجمل بالكلمة المناسبة:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Mathe, Deutsch und Englisch sind meine ______. | ______________ |
+| 2 | Um 10 Uhr haben wir eine große ______. | ______________ |
+| 3 | Der ______ erklärt die Grammatik vor der Tafel. | ______________ |
+| 4 | Wir schreiben neue Wörter ins ______. | ______________ |
+| 5 | Nach der Schule mache ich meine ______. | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | Fächer / Schulfächer (المواد الدراسية) |
+| 2 | Pause (الاستراحة) |
+| 3 | Lehrer (المعلم) |
+| 4 | Heft (الدفتر) |
+| 5 | Hausaufgaben (الواجبات المنزلية) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "A", "E", "B", "D"]'>
+
+## التمرين 8: طابق المادة الدراسية بوصفها 🔗
+
+**صل كل مادة دراسية بوصفها الصحيح:**
+
+| Deutsch | الوصف | ربط |
+|---------|--------|:---:|
+| 1. Mathematik | a. التاريخ والأحداث الماضية | |
+| 2. Geschichte | b. النبات والحيوان وجسم الإنسان | |
+| 3. Erdkunde | c. الأرقام والحساب | |
+| 4. Biologie | d. قوانين الطبيعة والتجارب | |
+| 5. Physik | e. الدول والقارات والخرائط | |
+
+</div>
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

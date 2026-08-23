@@ -188,6 +188,92 @@
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "C", "C", "A", "D"]'>
+
+## التمرين 6: اختر أداة الربط الصحيحة 🎯
+
+**اختر أداة الربط الصحيحة (als / wenn / wann):**
+
+| # | الجملة | a) | b) | c) | d) |
+|---|--------|----|----|----|----|
+| 1 | ______ ich klein war, spielte ich viel im Park. | Wenn | Als | Wann | Ob |
+| 2 | ______ ich Zeit habe, gehe ich spazieren. | Als | Wann | Wenn | Dass |
+| 3 | ______ fängt der Deutschkurs an? | Wenn | Als | Wann | Ob |
+| 4 | Immer ______ wir uns trafen, hatten wir viel Spaß. | wenn | als | wann | dass |
+| 5 | ______ wir uns zum ersten Mal trafen, waren wir beide nervös. | wenn | wann | ob | als |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | b) **Als** ich klein war, ... (حدث ماضٍ حدث مرة واحدة) |
+| 2 | c) **Wenn** ich Zeit habe, ... (حاضر أو مستقبل) |
+| 3 | c) **Wann** fängt der Deutschkurs an? (سؤال عن الوقت) |
+| 4 | a) Immer **wenn** wir uns trafen, ... (ماضٍ متكرر) |
+| 5 | d) **Als** wir uns zum ersten Mal trafen, ... (حدث ماضٍ مرة واحدة) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["die Erinnerung|Erinnerung", "der Traum|Traum", "die Kindheit|Kindheit", "die Vergangenheit|Vergangenheit", "die Zukunft|Zukunft"]'>
+
+## التمرين 7: املأ الفراغ بمفردات الذكريات 🖊️
+
+**أكمل الجمل بالكلمة المناسبة:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich habe eine schöne ______ an meinen ersten Schultag. (ذكرى) | ______________ |
+| 2 | Mein größter ______ ist eine Weltreise. (حلم) | ______________ |
+| 3 | Früher, in meiner ______, spielte ich jeden Tag draußen. (طفولة) | ______________ |
+| 4 | In der ______ war das Leben langsamer als heute. (الماضي) | ______________ |
+| 5 | In der ______ möchte ich in Deutschland arbeiten. (المستقبل) | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | die Erinnerung |
+| 2 | der Traum |
+| 3 | die Kindheit |
+| 4 | die Vergangenheit |
+| 5 | die Zukunft |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "E", "D", "A", "B"]'>
+
+## التمرين 8: طابق الكلمة الألمانية مع معناها 🔗
+
+**صل كل كلمة ألمانية بمعناها الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. der Wunsch | a. المستقبل | |
+| 2. die Hoffnung | b. اللحظة | |
+| 3. die Sehnsucht | c. الرغبة | |
+| 4. die Zukunft | d. الشوق | |
+| 5. der Moment | e. الأمل | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | c (الرغبة) |
+| 2 | e (الأمل) |
+| 3 | d (الشوق) |
+| 4 | a (المستقبل) |
+| 5 | b (اللحظة) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

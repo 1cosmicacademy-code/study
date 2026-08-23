@@ -1,5 +1,5 @@
 site_name: تعلم الألمانية | Learn German
-site_description: موقع تعلم اللغة الألمانية للمبتدئين — Integrationskurs A1/A2
+site_description: موقع تعلم اللغة الألمانية للمبتدئين — Integrationskurs A1–B1
 site_author: Ahmad Sharf
 site_url: https://study-german.pages.dev
 
@@ -560,6 +560,10 @@ nav:
       - 'Partizip 2 als Adjektiv': grammatik/partizip-2-als-adjektiv.md
       - Partizipialattribute: grammatik/partizipialattribute.md
       - 'Adjektive mit Präpositionen': grammatik/adjektive-mit-praeposition.md
+  - 📚 References:
+    - 'Unregelmäßige Verben': references/unregelmaessige-verben.md
+    - Redemittel: references/redemittel.md
+    - Wortliste: references/wortliste.md
   - Study Plan:
     - Overview: plan/index.md
     - 🚀 Smart Track: plan/smart.md

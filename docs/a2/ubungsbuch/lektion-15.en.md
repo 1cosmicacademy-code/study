@@ -239,7 +239,89 @@ Meine Traumreise mit dem Auto geht durch Europa. Ich möchte mit meinen Freunden
 
 ---
 
+## Übungen / Additional Interactive Exercises
 
+<div class="exercise" data-type="choice" markdown="1" data-answers='["C", "B", "B", "D", "B"]'>
+
+## Exercise 6: Choose the Correct Demonstrative Pronoun 🎯
+
+**Choose the correct form of dieser/diese/dieses according to gender and case:**
+
+| # | Sentence | a) | b) | c) | d) |
+|---|----------|----|----|----|----|
+| 1 | ______ Auto ist sehr schnell. | Dieser | Diese | Dieses | Diesen |
+| 2 | ______ Straße führt nach München. | Dieser | Diese | Dieses | Diesen |
+| 3 | Ich kaufe ______ Wagen. (Akkusativ) | dieser | diesen | diesem | dieses |
+| 4 | Mit ______ Auto fahren wir nach Berlin. (Dativ) | dieser | dieses | diesen | diesem |
+| 5 | Wir tanken an ______ Tankstelle. (Dativ) | diese | dieser | dieses | diesen |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | c) **Dieses** Auto ist sehr schnell. (das Auto — neuter, Nominativ) |
+| 2 | b) **Diese** Straße führt nach München. (die Straße — feminine, Nominativ) |
+| 3 | b) Ich kaufe **diesen** Wagen. (der Wagen — masculine, Akkusativ) |
+| 4 | d) Mit **diesem** Auto fahren wir nach Berlin. (das Auto — neuter, Dativ) |
+| 5 | b) Wir tanken an **dieser** Tankstelle. (die Tankstelle — feminine, Dativ) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["der Fahrer|Fahrer", "die Tankstelle|Tankstelle", "die Autobahn|Autobahn", "das Benzin|Benzin", "die Panne|Panne"]'>
+
+## Exercise 7: Fill in the Blank with Car/Travel Vocabulary 🖊️
+
+**Complete the sentences with the correct word (including the definite article):**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Der ______ muss vorsichtig sein. (driver) | ______________ |
+| 2 | Wir müssen zur ______, der Tank ist fast leer. (gas station) | ______________ |
+| 3 | Auf der ______ dürfen wir schnell fahren. (highway) | ______________ |
+| 4 | Das ______ ist sehr teuer geworden. (petrol) | ______________ |
+| 5 | Leider hatten wir eine ______ auf der Autobahn. (breakdown) | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | der Fahrer (driver) |
+| 2 | die Tankstelle (gas station) |
+| 3 | die Autobahn (highway) |
+| 4 | das Benzin (petrol) |
+| 5 | die Panne (breakdown) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "D", "A", "B", "E"]'>
+
+## Exercise 8: Match German Word to Meaning 🔗
+
+**Match each German word to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. der Verkehr | a. journey / trip | |
+| 2. die Landkarte | b. gas station | |
+| 3. die Reise | c. traffic | |
+| 4. die Tankstelle | d. road map | |
+| 5. der Stau | e. traffic jam | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | c (traffic) |
+| 2 | d (road map) |
+| 3 | a (journey / trip) |
+| 4 | b (gas station) |
+| 5 | e (traffic jam) |
 
 ---
 

@@ -197,6 +197,92 @@
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "C", "B", "C"]'>
+
+## Exercise 6: Konjunktiv II — Choose the Correct Form 🎯
+
+**Choose the correct polite form (Konjunktiv II):**
+
+| # | Sentence | a) | b) | c) | d) |
+|---|----------|----|----|----|----|
+| 1 | ______ Sie bitte das Fenster öffnen? | Könntest | Könnten | Könnte | Könnt |
+| 2 | ______ du mir bitte helfen? | Würdest | Würden | Würde | Würdet |
+| 3 | Man ______ gesünder essen. | solltest | sollten | sollte | sollt |
+| 4 | ______ ihr bitte leiser sein? | Könnten | Könntet | Könntest | Könnte |
+| 5 | Ich ______ gern einen Termin machen. | würdest | würden | würde | würdet |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | b) **Könnten** Sie bitte das Fenster öffnen? (Sie form) |
+| 2 | a) **Würdest** du mir bitte helfen? (du form) |
+| 3 | c) Man **sollte** gesünder essen. (man form) |
+| 4 | b) **Könntet** ihr bitte leiser sein? (ihr form) |
+| 5 | c) Ich **würde** gern einen Termin machen. (ich form) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Tablette|Tabletten", "Rezept", "Zähne", "Fieber", "krankgeschrieben"]'>
+
+## Exercise 7: Fill in the Doctor Vocabulary 🖊️
+
+**Complete the sentences with the correct word:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Ich nehme die ______ gegen Kopfschmerzen. | ______________ |
+| 2 | Der Arzt schreibt ein ______ für mich. | ______________ |
+| 3 | Meine ______ tun weh, ich kann nicht schlafen. | ______________ |
+| 4 | Ich habe 39 Grad ______ und muss im Bett bleiben. | ______________ |
+| 5 | Nach der Untersuchung war ich drei Tage ______. | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | die Tablette / Tabletten (tablet) |
+| 2 | das Rezept (prescription) |
+| 3 | die Zähne (teeth) |
+| 4 | das Fieber (fever) |
+| 5 | krankgeschrieben (on sick leave) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "D", "B", "E", "A"]'>
+
+## Exercise 8: Match Body Part to Meaning 🔗
+
+**Match each body part to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. die Schulter | a. stomach | |
+| 2. der Rücken | b. knee | |
+| 3. das Knie | c. shoulder | |
+| 4. der Zahn | d. back | |
+| 5. der Magen | e. tooth | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | c (shoulder) |
+| 2 | d (back) |
+| 3 | b (knee) |
+| 4 | e (tooth) |
+| 5 | a (stomach) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

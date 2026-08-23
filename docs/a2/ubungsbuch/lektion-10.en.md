@@ -223,6 +223,92 @@ The walk only took 20 minutes. I should walk through the city more often — it'
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "C", "B", "B"]'>
+
+## Exercise 6: Präteritum of Modal Verbs — Choose the Correct Form 🎯
+
+**Choose the correct simple past (Präteritum) form of the modal verb:**
+
+| # | Sentence | a) | b) | c) | d) |
+|---|----------|----|----|----|----|
+| 1 | Ich ______ gut singen. (können) | kann | konnte | konntet | konnten |
+| 2 | Du ______ pünktlich sein. (müssen) | musstest | musste | mussten | musstet |
+| 3 | Er ______ heute nicht kommen. (dürfen) | durften | durftet | durfte | durftest |
+| 4 | Wir ______ ins Kino gehen. (wollen) | wollte | wollten | wolltet | wolltest |
+| 5 | Ihr ______ die Hausaufgaben machen. (sollen) | sollten | solltet | sollte | sollst |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | b) Ich **konnte** gut singen. (I could sing well.) |
+| 2 | a) Du **musstest** pünktlich sein. (You had to be on time.) |
+| 3 | c) Er **durfte** heute nicht kommen. (He was not allowed to come today.) |
+| 4 | b) Wir **wollten** ins Kino gehen. (We wanted to go to the cinema.) |
+| 5 | b) Ihr **solltet** die Hausaufgaben machen. (You were supposed to do the homework.) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ampel", "Kreuzung", "Bahnhof", "Haltestelle", "Museum"]'>
+
+## Exercise 7: Fill in the City Vocabulary 🖊️
+
+**Complete the sentences with the correct word:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | An der ______ müssen die Autos halten. | ______________ |
+| 2 | An der nächsten ______ bitte links abbiegen. | ______________ |
+| 3 | Der Zug fährt um neun Uhr vom ______ ab. | ______________ |
+| 4 | Ich warte an der ______ auf den Bus. | ______________ |
+| 5 | Im ______ sieht man alte Kunst. | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | die Ampel (traffic light) |
+| 2 | die Kreuzung (intersection) |
+| 3 | der Bahnhof (train station) |
+| 4 | die Haltestelle (bus/tram stop) |
+| 5 | das Museum (museum) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "D", "E", "C", "A"]'>
+
+## Exercise 8: Match City Word to Meaning 🔗
+
+**Match each German city word to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. die Brücke | a. pharmacy | |
+| 2. die Ampel | b. bridge | |
+| 3. der Zebrastreifen | c. town hall / city hall | |
+| 4. das Rathaus | d. traffic light | |
+| 5. die Apotheke | e. pedestrian crossing (zebra) | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | b (bridge) |
+| 2 | d (traffic light) |
+| 3 | e (pedestrian crossing / zebra crossing) |
+| 4 | c (town hall / city hall) |
+| 5 | a (pharmacy) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

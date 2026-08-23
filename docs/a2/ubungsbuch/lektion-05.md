@@ -165,6 +165,92 @@
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "B", "C", "D"]'>
+
+## التمرين 6: Präteritum — اختر التصريف الصحيح 🎯
+
+**اختر الشكل الصحيح من sein أو haben في الماضي البسيط:**
+
+| # | الجملة | a) | b) | c) | d) |
+|---|--------|----|----|----|----|
+| 1 | Ich ______ gestern im Büro. | war | hatte | wart | waren |
+| 2 | Wir ______ letzte Woche sehr viel Arbeit. | warst | hatten | war | hattest |
+| 3 | Du ______ früher in Berlin, oder? | wart | warst | hast | bist |
+| 4 | Meine Kollegen ______ alle sehr nett. | war | hatten | waren | wart |
+| 5 | Das Gehalt ______ letztes Jahr höher. | hattet | hatten | wart | war |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | a) Ich **war** gestern im Büro. |
+| 2 | b) Wir **hatten** letzte Woche sehr viel Arbeit. |
+| 3 | b) Du **warst** früher in Berlin, oder? |
+| 4 | c) Meine Kollegen **waren** alle sehr nett. |
+| 5 | d) Das Gehalt **war** letztes Jahr höher. |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["war", "waren", "war", "hatten", "warst"]'>
+
+## التمرين 7: املأ الفراغ بـ sein أو haben في Präteritum 🖊️
+
+**أكمل الجمل بالشكل الصحيح في الماضي:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Früher ______ ich in einer kleinen Firma. | ______________ |
+| 2 | Meine Eltern ______ letztes Jahr in der Türkei. | ______________ |
+| 3 | Mein erster Arbeitstag ______ wirklich spannend. | ______________ |
+| 4 | Wir ______ zum Glück genug Zeit für das Projekt. | ______________ |
+| 5 | Wie lange ______ du arbeitslos? | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | war |
+| 2 | waren |
+| 3 | war |
+| 4 | hatten |
+| 5 | warst |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "D", "E", "A", "C"]'>
+
+## التمرين 8: طابق كلمة العمل مع معناها 🔗
+
+**صل كل كلمة ألمانية من عالم الوظيفة بمعناها الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. die Bewerbung | a. الموعد | |
+| 2. das Gehalt | b. طلب التوظيف | |
+| 3. die Abteilung | c. نقطة القوة | |
+| 4. der Termin | d. الراتب | |
+| 5. die Stärke | e. القسم | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | b (طلب التوظيف) |
+| 2 | d (الراتب) |
+| 3 | e (القسم) |
+| 4 | a (الموعد) |
+| 5 | c (نقطة القوة) |
+
+---
+
 ## مفردات الدرس 📖
 
 | Deutsch | العربية |

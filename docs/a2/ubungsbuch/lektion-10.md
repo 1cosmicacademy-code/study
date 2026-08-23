@@ -238,6 +238,92 @@ Der Weg dauerte nur 20 Minuten. Ich sollte öfter durch die Stadt laufen — es 
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "C", "B", "B"]'>
+
+## التمرين 6: Präteritum للأفعال الناقصة — اختر الصيغة الصحيحة 🎯
+
+**اختر صيغة الماضي البسيط (Präteritum) الصحيحة للفعل الناقص:**
+
+| # | الجملة | a) | b) | c) | d) |
+|---|--------|----|----|----|----|
+| 1 | Ich ______ gut singen. (können) | kann | konnte | konntet | konnten |
+| 2 | Du ______ pünktlich sein. (müssen) | musstest | musste | mussten | musstet |
+| 3 | Er ______ heute nicht kommen. (dürfen) | durften | durftet | durfte | durftest |
+| 4 | Wir ______ ins Kino gehen. (wollen) | wollte | wollten | wolltet | wolltest |
+| 5 | Ihr ______ die Hausaufgaben machen. (sollen) | sollten | solltet | sollte | sollst |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | b) Ich **konnte** gut singen. |
+| 2 | a) Du **musstest** pünktlich sein. |
+| 3 | c) Er **durfte** heute nicht kommen. |
+| 4 | b) Wir **wollten** ins Kino gehen. |
+| 5 | b) Ihr **solltet** die Hausaufgaben machen. |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ampel", "Kreuzung", "Bahnhof", "Haltestelle", "Museum"]'>
+
+## التمرين 7: املأ الفراغ بمفردات المدينة 🖊️
+
+**أكمل الجمل بالكلمة المناسبة:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | An der ______ müssen die Autos halten. | ______________ |
+| 2 | An der nächsten ______ bitte links abbiegen. | ______________ |
+| 3 | Der Zug fährt um neun Uhr vom ______ ab. | ______________ |
+| 4 | Ich warte an der ______ auf den Bus. | ______________ |
+| 5 | Im ______ sieht man alte Kunst. | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | Ampel (الإشارة الضوئية) |
+| 2 | Kreuzung (مفترق الطرق) |
+| 3 | Bahnhof (محطة القطار) |
+| 4 | Haltestelle (المحطة) |
+| 5 | Museum (المتحف) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "D", "E", "C", "A"]'>
+
+## التمرين 8: طابق كلمة المدينة مع معناها 🔗
+
+**صل كل كلمة ألمانية من المدينة بمعناها الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. die Brücke | a. الصيدلية | |
+| 2. die Ampel | b. الجسر | |
+| 3. der Zebrastreifen | c. قاعة البلدية | |
+| 4. das Rathaus | d. الإشارة الضوئية | |
+| 5. die Apotheke | e. ممر المشاة | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | b (الجسر) |
+| 2 | d (الإشارة الضوئية) |
+| 3 | e (ممر المشاة) |
+| 4 | c (قاعة البلدية) |
+| 5 | a (الصيدلية) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

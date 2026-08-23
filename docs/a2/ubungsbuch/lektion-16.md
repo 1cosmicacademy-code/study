@@ -133,6 +133,92 @@
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["A", "B", "C", "D", "B"]'>
+
+## التمرين 6: اختر صيغة الأمر الصحيحة 🎯
+
+**اختر صيغة الأمر (Imperativ) الصحيحة:**
+
+| # | الجملة | a) | b) | c) | d) |
+|---|--------|----|----|----|----|
+| 1 | ______ das Wasser! (du) | Koche | Kochst | Kochen | Kocht |
+| 2 | ______ Sie mehr Obst und Gemüse! | Iss | Esse | Isst | Essen |
+| 3 | ______ die Eier in die Pfanne! (du) | Geben | Gibst | Gib | Gibt |
+| 4 | ______ Sie regelmäßig Sport! | Mach | Mache | Macht | Machen |
+| 5 | ______ mehr Wasser! (du) | Trinkst | Trink | Trinken | Trinkt |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | a) **Koche** das Wasser! (فعل منتظم مع du + e) |
+| 2 | b) **Essen** Sie mehr Obst und Gemüse! (مع Sie نستخدم صيغة المصدر) |
+| 3 | c) **Gib** die Eier in die Pfanne! (فعل شاذ e → i بدون -e) |
+| 4 | d) **Machen** Sie regelmäßig Sport! (مع Sie نستخدم صيغة المصدر) |
+| 5 | b) **Trink** mehr Wasser! (فعل شاذ e → i بدون -e) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["die Banane|Banane", "der Käse|Käse", "die Milch|Milch", "die Nudeln|Nudeln", "die Tomate|Tomate"]'>
+
+## التمرين 7: املأ الفراغ بمفردات التغذية 🖊️
+
+**أكمل الجمل بالكلمة المناسبة (مع أداة التعريف):**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | ______ ist gelb. (الموز) | ______________ |
+| 2 | ______ schmeckt gut auf dem Brot. (الجبن) | ______________ |
+| 3 | ______ trinke ich oft zum Frühstück. (الحليب) | ______________ |
+| 4 | ______ essen wir mit Tomatensoße. (المعكرونة) | ______________ |
+| 5 | ______ ist rot und rund. (الطماطم) | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | die Banane |
+| 2 | der Käse |
+| 3 | die Milch |
+| 4 | die Nudeln |
+| 5 | die Tomate |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "D", "A", "B", "E"]'>
+
+## التمرين 8: طابق الكلمة الألمانية مع معناها 🔗
+
+**صل كل كلمة ألمانية بمعناها الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. die Ernährung | a. الوصفة | |
+| 2. das Mitglied | b. الحركة | |
+| 3. das Rezept | c. التغذية | |
+| 4. die Bewegung | d. العضو | |
+| 5. die Zutat | e. المكوّن | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | c (التغذية) |
+| 2 | d (العضو) |
+| 3 | a (الوصفة) |
+| 4 | b (الحركة) |
+| 5 | e (المكوّن) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

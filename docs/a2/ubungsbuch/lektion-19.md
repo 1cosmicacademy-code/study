@@ -176,6 +176,92 @@
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "C", "B", "D"]'>
+
+## التمرين 6: اختر الفعل المساعد الصحيح في Perfekt 🎯
+
+**اختر الفعل المساعد الصحيح (sein أو haben) في زمن Perfekt:**
+
+| # | الجملة | a) | b) | c) | d) |
+|---|--------|----|----|----|----|
+| 1 | Ich ______ nach Spanien geflogen. (fliegen) | habe | bin | war | werde |
+| 2 | Wir ______ mit dem Zug gefahren. (fahren) | sind | haben | waren | werden |
+| 3 | Sie ______ ein Hotelzimmer gebucht. (buchen) | ist | wird | hat | hatte |
+| 4 | Er ______ seinen Koffer gepackt. (packen) | ist | hat | war | wird |
+| 5 | Meine Eltern ______ uns in Berlin besucht. (besuchen) | sind | waren | werden | haben |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | b) Ich **bin** nach Spanien geflogen. (فعل حركة → sein) |
+| 2 | a) Wir **sind** mit dem Zug gefahren. (فعل حركة → sein) |
+| 3 | c) Sie **hat** ein Hotelzimmer gebucht. (فعل عادي → haben) |
+| 4 | b) Er **hat** seinen Koffer gepackt. (فعل عادي → haben) |
+| 5 | d) Meine Eltern **haben** uns in Berlin besucht. (فعل مع مفعول به → haben) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["der Flughafen|Flughafen", "der Koffer|Koffer", "die Bushaltestelle|Bushaltestelle", "der Fahrplan|Fahrplan", "die Reise|Reise"]'>
+
+## التمرين 7: املأ الفراغ بمفردات السفر 🖊️
+
+**أكمل الجمل بالكلمة المناسبة:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Das Flugzeug startet und landet auf dem ______. (المطار) | ______________ |
+| 2 | Ich packe meine Kleidung in den ______. (الحقيبة) | ______________ |
+| 3 | An der ______ steigt man in den Bus ein. (موقف الباص) | ______________ |
+| 4 | Auf dem ______ stehen die Abfahrtszeiten. (جدول المواعيد) | ______________ |
+| 5 | Die ______ nach Berlin dauert ungefähr zwei Stunden. (الرحلة) | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | der Flughafen |
+| 2 | der Koffer |
+| 3 | die Bushaltestelle |
+| 4 | der Fahrplan |
+| 5 | die Reise |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "E", "A", "B", "D"]'>
+
+## التمرين 8: طابق الكلمة الألمانية مع معناها 🔗
+
+**صل كل كلمة ألمانية بمعناها الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. der Urlaub | a. المعلم السياحي | |
+| 2. die Unterkunft | b. المغادرة | |
+| 3. die Sehenswürdigkeit | c. الإجازة | |
+| 4. die Abfahrt | d. الرحلة الاستكشافية | |
+| 5. der Ausflug | e. مكان الإقامة | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | c (الإجازة) |
+| 2 | e (مكان الإقامة) |
+| 3 | a (المعلم السياحي) |
+| 4 | b (المغادرة) |
+| 5 | d (الرحلة الاستكشافية) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

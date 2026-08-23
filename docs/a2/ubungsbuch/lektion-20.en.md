@@ -175,6 +175,92 @@
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "C", "C", "A", "D"]'>
+
+## Exercise 6: Choose the Correct Connector 🎯
+
+**Choose the correct connector (als / wenn / wann):**
+
+| # | Sentence | a) | b) | c) | d) |
+|---|----------|----|----|----|----|
+| 1 | ______ ich klein war, spielte ich viel im Park. | Wenn | Als | Wann | Ob |
+| 2 | ______ ich Zeit habe, gehe ich spazieren. | Als | Wann | Wenn | Dass |
+| 3 | ______ fängt der Deutschkurs an? | Wenn | Als | Wann | Ob |
+| 4 | Immer ______ wir uns trafen, hatten wir viel Spaß. | wenn | als | wann | dass |
+| 5 | ______ wir uns zum ersten Mal trafen, waren wir beide nervös. | wenn | wann | ob | als |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | b) **Als** ich klein war, ... (past, one-time event) |
+| 2 | c) **Wenn** ich Zeit habe, ... (present or future) |
+| 3 | c) **Wann** fängt der Deutschkurs an? (question about time) |
+| 4 | a) Immer **wenn** wir uns trafen, ... (repeated past) |
+| 5 | d) **Als** wir uns zum ersten Mal trafen, ... (past, one-time event) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["die Erinnerung|Erinnerung", "der Traum|Traum", "die Kindheit|Kindheit", "die Vergangenheit|Vergangenheit", "die Zukunft|Zukunft"]'>
+
+## Exercise 7: Fill in the Blank with Memory Vocabulary 🖊️
+
+**Complete the sentences with the correct word:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Ich habe eine schöne ______ an meinen ersten Schultag. (memory) | ______________ |
+| 2 | Mein größter ______ ist eine Weltreise. (dream) | ______________ |
+| 3 | Früher, in meiner ______, spielte ich jeden Tag draußen. (childhood) | ______________ |
+| 4 | In der ______ war das Leben langsamer als heute. (past) | ______________ |
+| 5 | In der ______ möchte ich in Deutschland arbeiten. (future) | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | die Erinnerung (memory) |
+| 2 | der Traum (dream) |
+| 3 | die Kindheit (childhood) |
+| 4 | die Vergangenheit (past) |
+| 5 | die Zukunft (future) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "E", "D", "A", "B"]'>
+
+## Exercise 8: Match German Word to Meaning 🔗
+
+**Match each German word to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. der Wunsch | a. future | |
+| 2. die Hoffnung | b. moment | |
+| 3. die Sehnsucht | c. wish | |
+| 4. die Zukunft | d. longing | |
+| 5. der Moment | e. hope | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | c (wish) |
+| 2 | e (hope) |
+| 3 | d (longing) |
+| 4 | a (future) |
+| 5 | b (moment) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

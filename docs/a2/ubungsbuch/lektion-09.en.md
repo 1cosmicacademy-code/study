@@ -200,6 +200,92 @@ B) With der/die/das:
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["C", "A", "B", "A", "B"]'>
+
+## Exercise 6: Komparativ — Choose the Correct Form 🎯
+
+**Choose the correct comparative form for the adjective in brackets:**
+
+| # | Sentence | a) | b) | c) | d) |
+|---|----------|----|----|----|----|
+| 1 | Ein Auto ist ______ (schnell) als ein Fahrrad. | schnell | schnelle | schneller | am schnellsten |
+| 2 | Mein Bruder ist ______ (jung) als ich. | jünger | junger | jung | am jüngsten |
+| 3 | Der Winter ist ______ (kalt) als der Herbst. | kalter | kälter | kalt | am kältesten |
+| 4 | Der Löwe ist ______ (stark) als der Fuchs. | stärker | starke | stark | am stärksten |
+| 5 | Dieses Restaurant ist ______ (teuer) als das andere. | teuerer | teurer | das teuerste | am teuerste |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | c) Ein Auto ist **schneller** als ein Fahrrad. (A car is faster than a bicycle.) |
+| 2 | a) Mein Bruder ist **jünger** als ich. (My brother is younger than me.) |
+| 3 | b) Der Winter ist **kälter** als der Herbst. (Winter is colder than autumn.) |
+| 4 | a) Der Löwe ist **stärker** als der Fuchs. (The lion is stronger than the fox.) |
+| 5 | b) Dieses Restaurant ist **teurer** als das andere. (This restaurant is more expensive than the other one.) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["am schnellsten", "am wärmsten", "am besten", "am kältesten", "am höchsten"]'>
+
+## Exercise 7: Superlativ with "am" — Fill in the Blank 🖊️
+
+**Complete the sentences with the correct Superlativ form using "am":**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Dieses Auto fährt ______ . (schnell) | ______________ |
+| 2 | Im Sommer ist es ______ . (warm) | ______________ |
+| 3 | Er singt ______ . (gut) | ______________ |
+| 4 | Im Januar ist es ______ . (kalt) | ______________ |
+| 5 | Der Mount Everest ist ______ . (hoch) | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | am schnellsten (fastest) |
+| 2 | am wärmsten (warmest) |
+| 3 | am besten (best) |
+| 4 | am kältesten (coldest) |
+| 5 | am höchsten (highest) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "A", "D", "E", "C"]'>
+
+## Exercise 8: Match Adjective to Meaning 🔗
+
+**Match each German adjective to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. langsam | a. cold | |
+| 2. kalt | b. slow | |
+| 3. warm | c. weak | |
+| 4. nah | d. warm | |
+| 5. schwach | e. near / close | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | b (slow) |
+| 2 | a (cold) |
+| 3 | d (warm) |
+| 4 | e (near / close) |
+| 5 | c (weak) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">

@@ -214,6 +214,90 @@ Die selbstständige Arbeit hat Vorteile und Nachteile. Der größte Vorteil ist 
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "C", "D", "A"]'>
+
+## Exercise 6: Choose the Correct Word 🎯
+
+**Choose the correct word to complete each sentence (work vocabulary and adjectives as nouns):**
+
+| # | Sentence | a) | b) | c) | d) |
+|---|----------|----|----|----|----|
+| 1 | Die ______ für das Projekt ist am Freitag. | Aufgabe | Frist | Erfahrung | Teamarbeit |
+| 2 | ______ an meinem Job ist die flexible Arbeitszeit. | Das Beste | Das Bestes | Die Beste | Das Best |
+| 3 | Wir sprechen über das Projekt in der ______. | Frist | Erfahrung | Besprechung | Entscheidung |
+| 4 | Er hat viel ______ in diesem Bereich. | Ziel | Erfolg | Entscheidung | Erfahrung |
+| 5 | ______ ist sehr wichtig im Beruf. | Die Teamarbeit | Das Teamarbeit | Der Teamarbeit | Die Teilarbeit |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | b) Die **Frist** für das Projekt ist am Freitag. (The deadline for the project is on Friday.) |
+| 2 | a) **Das Beste** an meinem Job ist die flexible Arbeitszeit. (The best thing about my job is the flexible working hours.) |
+| 3 | c) Wir sprechen über das Projekt in der **Besprechung**. (We talk about the project in the meeting.) |
+| 4 | d) Er hat viel **Erfahrung** in diesem Bereich. (He has a lot of experience in this field.) |
+| 5 | a) **Die Teamarbeit** ist sehr wichtig im Beruf. (Teamwork is very important at work.) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["die Aufgabe|Aufgabe", "das Projekt|Projekt", "die Frist|Frist", "die Besprechung|Besprechung", "der Erfolg|Erfolg"]'>
+
+## Exercise 7: Fill in the Blank with Work Vocabulary 🖊️
+
+**Complete the sentences with the correct word (including the definite article):**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Ich habe morgen eine wichtige ______. (task) | ______________ |
+| 2 | Wir arbeiten an einem großen ______. (project) | ______________ |
+| 3 | Die ______ für den Bericht ist am Freitag. (deadline) | ______________ |
+| 4 | Morgen habe ich eine ______ mit meinem Chef. (meeting) | ______________ |
+| 5 | Der ______ des Projekts macht uns alle glücklich. (success) | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | die Aufgabe (task) |
+| 2 | das Projekt (project) |
+| 3 | die Frist (deadline) |
+| 4 | die Besprechung (meeting) |
+| 5 | der Erfolg (success) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "D", "A", "E", "B"]'>
+
+## Exercise 8: Match German Word to Meaning 🔗
+
+**Match each German word to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. die Entscheidung | a. success | |
+| 2. das Ziel | b. meeting | |
+| 3. der Erfolg | c. decision | |
+| 4. die Teamarbeit | d. goal | |
+| 5. die Besprechung | e. teamwork | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | c (decision) |
+| 2 | d (goal) |
+| 3 | a (success) |
+| 4 | e (teamwork) |
+| 5 | b (meeting) |
+
 ---
 
 ## 📚 Related Grammar

@@ -159,6 +159,92 @@
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "C", "D", "B"]'>
+
+## التمرين 6: اختر حرف الجر الصحيح 🎯
+
+**اختر حرف الجر المكاني الصحيح (in, auf, unter, neben, zwischen, vor, hinter):**
+
+| # | الجملة | a) | b) | c) | d) |
+|---|--------|----|----|----|----|
+| 1 | Die Lampe steht ______ dem Tisch. | unter | auf | vor | hinter |
+| 2 | Der Hund schläft ______ dem Bett. | unter | auf | neben | vor |
+| 3 | Das Sofa steht ______ dem Tisch und dem Schrank. | neben | vor | zwischen | hinter |
+| 4 | Die Garage ist ______ dem Haus. | vor | auf | in | hinter |
+| 5 | Der Schreibtisch ist ______ dem Fenster. | hinter | vor | unter | zwischen |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | b) Die Lampe steht **auf** dem Tisch. |
+| 2 | a) Der Hund schläft **unter** dem Bett. |
+| 3 | c) Das Sofa steht **zwischen** dem Tisch und dem Schrank. |
+| 4 | d) Die Garage ist **hinter** dem Haus. |
+| 5 | b) Der Schreibtisch ist **vor** dem Fenster. |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["die Küche|Küche", "die Miete|Miete", "der Nachbar|Nachbar", "der Balkon|Balkon", "die Wohnung|Wohnung"]'>
+
+## التمرين 7: املأ الفراغ بمفردات السكن 🖊️
+
+**أكمل الجمل بالكلمة المناسبة (مع أداة التعريف):**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Im ______ koche ich das Abendessen. | ______________ |
+| 2 | Die ______ für unsere Wohnung kostet 900 Euro. | ______________ |
+| 3 | Mein ______ Herr Braun grüßt mich jeden Morgen. | ______________ |
+| 4 | Im Sommer trinke ich Kaffee auf dem ______. | ______________ |
+| 5 | Wir wohnen seit einem Jahr in dieser ______. | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | die Küche |
+| 2 | die Miete |
+| 3 | der Nachbar |
+| 4 | der Balkon |
+| 5 | die Wohnung |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "A", "D", "E", "C"]'>
+
+## التمرين 8: طابق الكلمة الألمانية مع معناها 🔗
+
+**صل كل كلمة ألمانية بمعناها الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. die Küche | a. غرفة النوم | |
+| 2. das Schlafzimmer | b. المطبخ | |
+| 3. der Balkon | c. الحديقة | |
+| 4. das Wohnzimmer | d. الشرفة | |
+| 5. der Garten | e. غرفة الجلوس | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | b (المطبخ) |
+| 2 | a (غرفة النوم) |
+| 3 | d (الشرفة) |
+| 4 | e (غرفة الجلوس) |
+| 5 | c (الحديقة) |
+
+---
+
 ## مفردات الدرس 📖
 
 | Deutsch | العربية |

@@ -214,6 +214,90 @@ Die selbstständige Arbeit hat Vorteile und Nachteile. Der größte Vorteil ist 
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "C", "D", "A"]'>
+
+## التمرين 6: اختر الكلمة الصحيحة 🎯
+
+**اختر الكلمة الصحيحة لإكمال الجملة (مفردات العمل والصفات كأسماء):**
+
+| # | الجملة | a) | b) | c) | d) |
+|---|--------|----|----|----|----|
+| 1 | Die ______ für das Projekt ist am Freitag. | Aufgabe | Frist | Erfahrung | Teamarbeit |
+| 2 | ______ an meinem Job ist die flexible Arbeitszeit. | Das Beste | Das Bestes | Die Beste | Das Best |
+| 3 | Wir sprechen über das Projekt in der ______. | Frist | Erfahrung | Besprechung | Entscheidung |
+| 4 | Er hat viel ______ in diesem Bereich. | Ziel | Erfolg | Entscheidung | Erfahrung |
+| 5 | ______ ist sehr wichtig im Beruf. | Die Teamarbeit | Das Teamarbeit | Der Teamarbeit | Die Teilarbeit |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | b) Die **Frist** für das Projekt ist am Freitag. |
+| 2 | a) **Das Beste** an meinem Job ist die flexible Arbeitszeit. |
+| 3 | c) Wir sprechen über das Projekt in der **Besprechung**. |
+| 4 | d) Er hat viel **Erfahrung** in diesem Bereich. |
+| 5 | a) **Die Teamarbeit** ist sehr wichtig im Beruf. |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["die Aufgabe|Aufgabe", "das Projekt|Projekt", "die Frist|Frist", "die Besprechung|Besprechung", "der Erfolg|Erfolg"]'>
+
+## التمرين 7: املأ الفراغ بمفردات العمل 🖊️
+
+**أكمل الجمل بالكلمة المناسبة (مع أداة التعريف):**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich habe morgen eine wichtige ______. | ______________ |
+| 2 | Wir arbeiten an einem großen ______. | ______________ |
+| 3 | Die ______ für den Bericht ist am Freitag. | ______________ |
+| 4 | Morgen habe ich eine ______ mit meinem Chef. | ______________ |
+| 5 | Der ______ des Projekts macht uns alle glücklich. | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | die Aufgabe |
+| 2 | das Projekt |
+| 3 | die Frist |
+| 4 | die Besprechung |
+| 5 | der Erfolg |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "D", "A", "E", "B"]'>
+
+## التمرين 8: طابق الكلمة الألمانية مع معناها 🔗
+
+**صل كل كلمة ألمانية بمعناها الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. die Entscheidung | a. النجاح | |
+| 2. das Ziel | b. الاجتماع | |
+| 3. der Erfolg | c. القرار | |
+| 4. die Teamarbeit | d. الهدف | |
+| 5. die Besprechung | e. العمل الجماعي | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | c (القرار) |
+| 2 | d (الهدف) |
+| 3 | a (النجاح) |
+| 4 | e (العمل الجماعي) |
+| 5 | b (الاجتماع) |
+
 ---
 
 ## 📚 القواعد المرتبطة

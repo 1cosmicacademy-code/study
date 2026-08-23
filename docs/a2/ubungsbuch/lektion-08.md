@@ -153,6 +153,92 @@
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "D", "A", "C", "D"]'>
+
+## التمرين 6: sollen — اختر التصريف الصحيح 🎯
+
+**اختر الشكل الصحيح من الفعل "sollen" في المضارع:**
+
+| # | الجملة | a) | b) | c) | d) |
+|---|--------|----|----|----|----|
+| 1 | Du ______ die Schutzbrille anziehen. | soll | sollst | sollt | sollen |
+| 2 | Wir ______ den Notausgang kennen. | sollst | soll | sollt | sollen |
+| 3 | Ihr ______ die Vorschriften lesen. | sollt | sollst | sollen | soll |
+| 4 | Ich ______ jeden Tag einen Helm tragen. | sollst | sollt | soll | sollen |
+| 5 | Die Arbeiter ______ vorsichtig sein. | soll | sollt | sollst | sollen |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | b) Du **sollst** die Schutzbrille anziehen. |
+| 2 | d) Wir **sollen** den Notausgang kennen. |
+| 3 | a) Ihr **sollt** die Vorschriften lesen. |
+| 4 | c) Ich **soll** jeden Tag einen Helm tragen. |
+| 5 | d) Die Arbeiter **sollen** vorsichtig sein. |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Helm", "Feueralarm", "Notausgang", "Feuerlöscher", "Verletzung"]'>
+
+## التمرين 7: املأ الفراغ بمفردات السلامة 🖊️
+
+**أكمل الجمل بالكلمة المناسبة:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Auf der Baustelle muss man einen ______ tragen. | ______________ |
+| 2 | Im Brandfall drückt man sofort auf den ______. | ______________ |
+| 3 | Im Notfall geht man schnell zum ______. | ______________ |
+| 4 | Der Techniker löscht das kleine Feuer mit dem ______. | ______________ |
+| 5 | Nach dem Unfall hatte der Arbeiter eine schwere ______. | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | Helm |
+| 2 | Feueralarm |
+| 3 | Notausgang |
+| 4 | Feuerlöscher |
+| 5 | Verletzung |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "C", "D", "A", "E"]'>
+
+## التمرين 8: طابق كلمة السلامة مع معناها 🔗
+
+**صل كل كلمة ألمانية من عالم السلامة بمعناها الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. die Schutzbrille | a. الإصابة | |
+| 2. der Feuerlöscher | b. النظارات الواقية | |
+| 3. die Warnweste | c. طفاية الحريق | |
+| 4. die Verletzung | d. سترة السلامة العاكسة | |
+| 5. die Vorschrift | e. القاعدة / التعليمات | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | b (النظارات الواقية) |
+| 2 | c (طفاية الحريق) |
+| 3 | d (سترة السلامة العاكسة) |
+| 4 | a (الإصابة) |
+| 5 | e (القاعدة / التعليمات) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

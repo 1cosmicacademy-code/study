@@ -157,6 +157,92 @@
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "C", "D", "B", "C"]'>
+
+## التمرين 6: اختر تعبير الافتراض الصحيح 🎯
+
+**اختر التعبير الصحيح حسب درجة الافتراض (Vermutung):**
+
+| # | الجملة | a) | b) | c) | d) |
+|---|--------|----|----|----|----|
+| 1 | Er ______ viel Geld gespart haben. (غالباً) | könnte | wird | müsste | darf |
+| 2 | Die Bank ______ geschlossen sein. (ربما) | wird | müsste | könnte | darf |
+| 3 | Sie ______ ein neues Auto kaufen. (لابد أن) | könnte | wird | darf | müsste |
+| 4 | Das ist ______ so. (تأكيد 100%) | vielleicht | bestimmt | wohl | möglich |
+| 5 | Er ______ morgen zur Bank gehen. (غالباً) | könnte | müsste | wird | darf |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | b) Er **wird** viel Geld gespart haben. (werden = غالباً / sehr wahrscheinlich) |
+| 2 | c) Die Bank **könnte** geschlossen sein. (könnten = ربما / vielleicht) |
+| 3 | d) Sie **müsste** ein neues Auto kaufen. (müsste = لابد أن) |
+| 4 | b) Das ist **bestimmt** so. (تأكيد كامل / Sicherheit) |
+| 5 | c) Er **wird** morgen zur Bank gehen. (werden = غالباً) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["der Automat|Automat", "der Zinssatz|Zinssatz", "die Rechnung|Rechnung", "die Ausgabe|Ausgabe", "die Spardose|Spardose"]'>
+
+## التمرين 7: املأ الفراغ بمفردات المال 🖊️
+
+**أكمل الجمل بالكلمة المناسبة:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Der ______ an der Wand gibt rund um die Uhr Geld. (الصراف الآلي) | ______________ |
+| 2 | Der ______ bei der Bank ist im Moment niedrig. (سعر الفائدة) | ______________ |
+| 3 | Die ______ für den Strom ist schon gekommen. (الفاتورة) | ______________ |
+| 4 | Die ______ für die Miete ist jeden Monat hoch. (المصروف) | ______________ |
+| 5 | Kinder sparen oft mit einer ______. (حصالة النقود) | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | der Automat |
+| 2 | der Zinssatz |
+| 3 | die Rechnung |
+| 4 | die Ausgabe |
+| 5 | die Spardose |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["D", "E", "B", "C", "A"]'>
+
+## التمرين 8: طابق الكلمة الألمانية مع معناها 🔗
+
+**صل كل كلمة ألمانية بمعناها الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. das Bargeld | a. الدخل | |
+| 2. die Überweisung | b. الحساب | |
+| 3. das Konto | c. القرض | |
+| 4. der Kredit | d. النقد / المال النقدي | |
+| 5. die Einnahme | e. التحويل البنكي | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | d (النقد / المال النقدي) |
+| 2 | e (التحويل البنكي) |
+| 3 | b (الحساب) |
+| 4 | c (القرض) |
+| 5 | a (الدخل) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">

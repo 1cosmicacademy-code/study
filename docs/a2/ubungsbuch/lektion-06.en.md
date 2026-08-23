@@ -194,11 +194,97 @@ I get up at 6:30 AM. I leave the house at 7:15 AM. First I walk to the bus stop,
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "C", "B", "A"]'>
+
+## Exercise 6: Wechselpräpositionen — Choose the Correct Form 🎯
+
+**Choose the correct preposition with its article (movement = Accusative / location = Dative):**
+
+| # | Sentence | a) | b) | c) | d) |
+|---|----------|----|----|----|----|
+| 1 | Ich steige ______ Bus ein. (movement) | in dem | in den | an dem | auf den |
+| 2 | Ich bin ______ Bus. (location) | im | in den | in das | an den |
+| 3 | Das Bild hängt ______ Wand. (location) | an die | an das | an der | in der |
+| 4 | Der Hund kriecht ______ Stuhl. (movement) | unter dem | unter den | unter der | unter |
+| 5 | Wir gehen ______ Park. (movement) | in den | in dem | im | am |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | b) Ich steige **in den** Bus ein. (Accusative — movement) |
+| 2 | a) Ich bin **im** Bus. (Dative — location) |
+| 3 | c) Das Bild hängt **an der** Wand. (Dative — location) |
+| 4 | b) Der Hund kriecht **unter den** Stuhl. (Accusative — movement) |
+| 5 | a) Wir gehen **in den** Park. (Accusative — movement) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["U-Bahn", "Fahrkarte|Fahrschein", "Bahnhof|Hauptbahnhof", "zu Fuß|zu Fuss", "Fahrrad"]'>
+
+## Exercise 7: Fill in the Transport Vocabulary 🖊️
+
+**Complete the sentences with the correct word:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Ich fahre jeden Tag mit der ______ ins Büro. | ______________ |
+| 2 | Die ______ kostet 3 Euro für eine Fahrt. | ______________ |
+| 3 | Am ______ kaufe ich einen neuen Fahrplan. | ______________ |
+| 4 | Ich gehe ______ zur Schule, das dauert nur fünf Minuten. | ______________ |
+| 5 | Mein Auto ist kaputt, deshalb fahre ich heute mit dem ______. | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | U-Bahn (subway — I take it to the office every day.) |
+| 2 | Fahrkarte / Fahrschein (ticket — costs 3 euros per ride.) |
+| 3 | Bahnhof / Hauptbahnhof (train station — where I buy a new timetable.) |
+| 4 | zu Fuß (on foot — takes only five minutes.) |
+| 5 | Fahrrad (bicycle — my car is broken.) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "E", "D", "A", "C"]'>
+
+## Exercise 8: Match Transport Word to Meaning 🔗
+
+**Match each German transport word to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. die Straßenbahn | a. motorcycle | |
+| 2. das Fahrrad | b. tram / light rail | |
+| 3. der Roller | c. train | |
+| 4. das Motorrad | d. scooter | |
+| 5. der Zug | e. bicycle | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | b (tram / light rail) |
+| 2 | e (bicycle) |
+| 3 | d (scooter) |
+| 4 | a (motorcycle) |
+| 5 | c (train) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">
 
-<a href="/grammatik/wechselpraepositionen/" class="grammar-btn">🔤 Two-Way Prepositions (Wechselpräpositionen) in German</a>
+<a href="/grammatik/wechselprapositionen/" class="grammar-btn">🔤 Two-Way Prepositions (Wechselpräpositionen) in German</a>
 <a href="/grammatik/lokale-praepositionen/" class="grammar-btn">🔤 Local prepositions</a>
 <a href="/grammatik/prapositionen/" class="grammar-btn">🔤 Prepositions (Präpositionen)</a>
 

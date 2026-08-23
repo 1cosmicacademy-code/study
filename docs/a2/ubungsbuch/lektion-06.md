@@ -196,11 +196,97 @@ Ich stehe um 6:30 Uhr auf. Um 7:15 Uhr verlasse ich das Haus. Ich gehe zuerst zu
 
 ---
 
+## Übungen / تمارين تفاعلية
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "C", "B", "A"]'>
+
+## التمرين 6: Wechselpräpositionen — اختر الشكل الصحيح 🎯
+
+**اختر حرف الجر مع أداة التعريف الصحيحة (حركة = Akkusativ / سكون = Dativ):**
+
+| # | الجملة | a) | b) | c) | d) |
+|---|--------|----|----|----|----|
+| 1 | Ich steige ______ Bus ein. (حركة) | in dem | in den | an dem | auf den |
+| 2 | Ich bin ______ Bus. (سكون) | im | in den | in das | an den |
+| 3 | Das Bild hängt ______ Wand. (سكون) | an die | an das | an der | in der |
+| 4 | Der Hund kriecht ______ Stuhl. (حركة) | unter dem | unter den | unter der | unter |
+| 5 | Wir gehen ______ Park. (حركة) | in den | in dem | im | am |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة الصحيحة |
+|--------|----------------|
+| 1 | b) Ich steige **in den** Bus ein. (Akkusativ — حركة) |
+| 2 | a) Ich bin **im** Bus. (Dativ — سكون) |
+| 3 | c) Das Bild hängt **an der** Wand. (Dativ — سكون) |
+| 4 | b) Der Hund kriecht **unter den** Stuhl. (Akkusativ — حركة) |
+| 5 | a) Wir gehen **in den** Park. (Akkusativ — حركة) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["U-Bahn", "Fahrkarte|Fahrschein", "Bahnhof|Hauptbahnhof", "zu Fuß|zu Fuss", "Fahrrad"]'>
+
+## التمرين 7: املأ الفراغ بمفردات المواصلات 🖊️
+
+**أكمل الجمل بالكلمة المناسبة:**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich fahre jeden Tag mit der ______ ins Büro. | ______________ |
+| 2 | Die ______ kostet 3 Euro für eine Fahrt. | ______________ |
+| 3 | Am ______ kaufe ich einen neuen Fahrplan. | ______________ |
+| 4 | Ich gehe ______ zur Schule, das dauert nur fünf Minuten. | ______________ |
+| 5 | Mein Auto ist kaputt, deshalb fahre ich heute mit dem ______. | ______________ |
+
+</div>
+
+✅ **الحل:**
+
+| الجملة | الإجابة |
+|--------|---------|
+| 1 | U-Bahn |
+| 2 | Fahrkarte / Fahrschein |
+| 3 | Bahnhof / Hauptbahnhof |
+| 4 | zu Fuß |
+| 5 | Fahrrad |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "E", "D", "A", "C"]'>
+
+## التمرين 8: طابق وسيلة النقل مع معناها 🔗
+
+**صل كل وسيلة نقل بمعناها الصحيح:**
+
+| Deutsch | العربية | ربط |
+|---------|--------|:---:|
+| 1. die Straßenbahn | a. الدراجة النارية | |
+| 2. das Fahrrad | b. الترام / القطار الخفيف | |
+| 3. der Roller | c. القطار | |
+| 4. das Motorrad | d. السكوتر | |
+| 5. der Zug | e. الدراجة الهوائية | |
+
+</div>
+
+✅ **الحل:**
+
+| الكلمة | المعنى |
+|--------|--------|
+| 1 | b (الترام / القطار الخفيف) |
+| 2 | e (الدراجة الهوائية) |
+| 3 | d (السكوتر) |
+| 4 | a (الدراجة النارية) |
+| 5 | c (القطار) |
+
+---
+
 ## 📚 القواعد المرتبطة
 
 <div class="grammar-links">
 
-<a href="/grammatik/wechselpraepositionen/" class="grammar-btn">🇩🇪 🔤 Wechselprapositionen (Wechselprapositionen)</a>
+<a href="/grammatik/wechselprapositionen/" class="grammar-btn">🇩🇪 🔤 Wechselprapositionen (Wechselprapositionen)</a>
 <a href="/grammatik/lokale-praepositionen/" class="grammar-btn">🇩🇪 🔤 حروف الجر المكانية (wo?, wohin?, woher?) (حروف الجر المكانية (wo?, wohin?, woher?))</a>
 <a href="/grammatik/prapositionen/" class="grammar-btn">🇩🇪 🔤 الزمانية والمكانية في اللغة الألمانية (الزمانية والمكانية في اللغة الألمانية)</a>
 

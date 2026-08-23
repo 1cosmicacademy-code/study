@@ -159,6 +159,92 @@
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "C", "D", "B"]'>
+
+## Exercise 6: Choose the Correct Preposition 🎯
+
+**Choose the correct local preposition (in, auf, unter, neben, zwischen, vor, hinter):**
+
+| # | Sentence | a) | b) | c) | d) |
+|---|----------|----|----|----|----|
+| 1 | Die Lampe steht ______ dem Tisch. | unter | auf | vor | hinter |
+| 2 | Der Hund schläft ______ dem Bett. | unter | auf | neben | vor |
+| 3 | Das Sofa steht ______ dem Tisch und dem Schrank. | neben | vor | zwischen | hinter |
+| 4 | Die Garage ist ______ dem Haus. | vor | auf | in | hinter |
+| 5 | Der Schreibtisch ist ______ dem Fenster. | hinter | vor | unter | zwischen |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | b) Die Lampe steht **auf** dem Tisch. (The lamp is on the table.) |
+| 2 | a) Der Hund schläft **unter** dem Bett. (The dog sleeps under the bed.) |
+| 3 | c) Das Sofa steht **zwischen** dem Tisch und dem Schrank. (The sofa is between the table and the cabinet.) |
+| 4 | d) Die Garage ist **hinter** dem Haus. (The garage is behind the house.) |
+| 5 | b) Der Schreibtisch ist **vor** dem Fenster. (The desk is in front of the window.) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["die Küche|Küche", "die Miete|Miete", "der Nachbar|Nachbar", "der Balkon|Balkon", "die Wohnung|Wohnung"]'>
+
+## Exercise 7: Fill in the Housing Vocabulary 🖊️
+
+**Complete the sentences with the correct word (including the definite article):**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Im ______ koche ich das Abendessen. | ______________ |
+| 2 | Die ______ für unsere Wohnung kostet 900 Euro. | ______________ |
+| 3 | Mein ______ Herr Braun grüßt mich jeden Morgen. | ______________ |
+| 4 | Im Sommer trinke ich Kaffee auf dem ______. | ______________ |
+| 5 | Wir wohnen seit einem Jahr in dieser ______. | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | die Küche (kitchen) |
+| 2 | die Miete (rent) |
+| 3 | der Nachbar (neighbor) |
+| 4 | der Balkon (balcony) |
+| 5 | die Wohnung (apartment) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["B", "A", "D", "E", "C"]'>
+
+## Exercise 8: Match German Word to Meaning 🔗
+
+**Match each German word to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. die Küche | a. bedroom | |
+| 2. das Schlafzimmer | b. kitchen | |
+| 3. der Balkon | c. garden | |
+| 4. das Wohnzimmer | d. balcony | |
+| 5. der Garten | e. living room | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | b (kitchen) |
+| 2 | a (bedroom) |
+| 3 | d (balcony) |
+| 4 | e (living room) |
+| 5 | c (garden) |
+
+---
+
 ## Lesson Vocabulary 📖
 
 | Deutsch | English |

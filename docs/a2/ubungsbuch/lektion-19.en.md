@@ -170,6 +170,92 @@
 
 ---
 
+## Übungen / Additional Interactive Exercises
+
+<div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "C", "B", "D"]'>
+
+## Exercise 6: Choose the Correct Auxiliary in Perfekt 🎯
+
+**Choose the correct auxiliary verb (sein or haben) in the Perfekt tense:**
+
+| # | Sentence | a) | b) | c) | d) |
+|---|----------|----|----|----|----|
+| 1 | Ich ______ nach Spanien geflogen. (fliegen) | habe | bin | war | werde |
+| 2 | Wir ______ mit dem Zug gefahren. (fahren) | sind | haben | waren | werden |
+| 3 | Sie ______ ein Hotelzimmer gebucht. (buchen) | ist | wird | hat | hatte |
+| 4 | Er ______ seinen Koffer gepackt. (packen) | ist | hat | war | wird |
+| 5 | Meine Eltern ______ uns in Berlin besucht. (besuchen) | sind | waren | werden | haben |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Correct Answer |
+|----------|----------------|
+| 1 | b) Ich **bin** nach Spanien geflogen. (verb of movement → sein) |
+| 2 | a) Wir **sind** mit dem Zug gefahren. (verb of movement → sein) |
+| 3 | c) Sie **hat** ein Hotelzimmer gebucht. (regular verb → haben) |
+| 4 | b) Er **hat** seinen Koffer gepackt. (regular verb → haben) |
+| 5 | d) Meine Eltern **haben** uns in Berlin besucht. (verb with object → haben) |
+
+---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["der Flughafen|Flughafen", "der Koffer|Koffer", "die Bushaltestelle|Bushaltestelle", "der Fahrplan|Fahrplan", "die Reise|Reise"]'>
+
+## Exercise 7: Fill in the Blank with Travel Vocabulary 🖊️
+
+**Complete the sentences with the correct word:**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Das Flugzeug startet und landet auf dem ______. (airport) | ______________ |
+| 2 | Ich packe meine Kleidung in den ______. (suitcase) | ______________ |
+| 3 | An der ______ steigt man in den Bus ein. (bus stop) | ______________ |
+| 4 | Auf dem ______ stehen die Abfahrtszeiten. (timetable) | ______________ |
+| 5 | Die ______ nach Berlin dauert ungefähr zwei Stunden. (journey / trip) | ______________ |
+
+</div>
+
+✅ **Solution:**
+
+| Sentence | Answer |
+|----------|--------|
+| 1 | der Flughafen (airport) |
+| 2 | der Koffer (suitcase) |
+| 3 | die Bushaltestelle (bus stop) |
+| 4 | der Fahrplan (timetable) |
+| 5 | die Reise (journey / trip) |
+
+---
+
+<div class="exercise" data-type="match" markdown="1" data-answers='["C", "E", "A", "B", "D"]'>
+
+## Exercise 8: Match German Word to Meaning 🔗
+
+**Match each German word to its correct meaning:**
+
+| Deutsch | Meaning | Match |
+|---------|---------|:-----:|
+| 1. der Urlaub | a. sight / attraction | |
+| 2. die Unterkunft | b. departure | |
+| 3. die Sehenswürdigkeit | c. vacation / holiday | |
+| 4. die Abfahrt | d. excursion / day trip | |
+| 5. der Ausflug | e. accommodation | |
+
+</div>
+
+✅ **Solution:**
+
+| Word | Meaning |
+|------|---------|
+| 1 | c (vacation / holiday) |
+| 2 | e (accommodation) |
+| 3 | a (sight / attraction) |
+| 4 | b (departure) |
+| 5 | d (excursion / day trip) |
+
+---
+
 ## 📚 Related Grammar
 
 <div class="grammar-links">
