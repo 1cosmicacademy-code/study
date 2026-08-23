@@ -7,7 +7,8 @@
 ## 📺 Instructional Video
 An instructional video explaining this grammar topic with practical examples.
 
-<div class="video-container" data-video-id=""></div>
+<div class="video-container" data-video-id="BLPXtJgflfc"></div>
+<!-- video-curator-rationale: English lesson dedicated to aber vs. sondern, the core distinction of this page; 10:06, 16,998 views, trusted channel Deutsch für Euch; A2 label noted — no B1-labeled English video on this exact topic exists | Score=22097 | تاريخ 2026-08-23 -->
 
 ## 💡 Basic Structure
 

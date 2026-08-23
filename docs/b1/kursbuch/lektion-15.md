@@ -220,7 +220,7 @@ Wir haben den Mietvertrag unterschrieben und ziehen nächsten Monat ein. Ich fre
 
 <div class="grammar-links">
 
-<a href="/grammatik/temporalkonnektoren/" class="grammar-btn">🇩🇪 🔤 أدوات الربط الزمنية (Temporalkonnektoren)</a>
+<a href="/grammatik/temporal-konnektoren/" class="grammar-btn">🇩🇪 🔤 أدوات الربط الزمنية (Temporalkonnektoren)</a>
 
 <a href="/grammatik/nebensatze/" class="grammar-btn">🇩🇪 🔤 الجمل الثانوية (Nebensätze)</a>
 

@@ -13,14 +13,14 @@
   },
   "adjektive-als-nomen": {
     "en": {
-      "title": "Learn German | Adjektivendungen | Nominativ | Grammatik | A1",
+      "title": "A2 - Lesson 38 | Adjektive als Nomen | Adjectives as nouns | German for beginners",
       "channel": "Learn German",
       "id": "H5XQGE87doc"
     },
     "ar": {
-      "title": "Adjektiv als Nomen بكل بساطة! الألمانية بلا تعقيد ✅",
-      "channel": "Learn German with Abdallah",
-      "id": "opT0642ogIk"
+      "title": "B1 learn German_Adjektiv als Nomen كيف تحول الصفة لاسم بالألماني #learngerman #german #تعلم_الماني",
+      "channel": "Learn German with Alfa تعلم الالمانية مع الفا",
+      "id": "3ph3azF5GBM"
     }
   },
   "adverbien": {
@@ -330,9 +330,9 @@
       "id": "9iR3puB9ay0"
     },
     "ar": {
-      "title": "متى تنتهي الاسماء بحرف \"n\" في اللغة ؟الالمانية |n-Deklination",
-      "channel": "Learn German with Abdallah",
-      "id": "7dCuh5F25co"
+      "title": "ثواني ألمانية مع إلهان - تصريف N مع الأسماء المذكرة",
+      "channel": "ثواني ألمانية مع إلهان",
+      "id": "FZ_Jq0NYe2U"
     }
   },
   "nebensatze": {
@@ -837,6 +837,61 @@
       "title": "23-Zusammengestze Verben أفعال مركبة",
       "channel": "Deutsch für Araber",
       "id": "Aev41gNHbkY"
+    }
+  },
+  "adversative-konnektoren": {
+    "en": {
+      "title": "Learn German | aber vs. sondern - more than one \"but\"? (A2) | Grammar || Deutsch Für Euch 115",
+      "channel": "Deutsch für Euch",
+      "id": "BLPXtJgflfc"
+    },
+    "ar": {
+      "title": "خطوات بسيطة جدا للتمييز بين | sondern / aber ---- nicht nur ----, sondern auch | A2/B1/B2",
+      "channel": "الألمانية فرصة _ Deutsch ist eine Chance",
+      "id": "ULMEZg4SmNM"
+    }
+  },
+  "konjunktiv-1": {
+    "en": {
+      "title": "Konjunktiv 1 Explained Like Never Before",
+      "channel": "Learn German with Herr Antrim",
+      "id": "G9_UU6KOuHY"
+    },
+    "ar": {
+      "title": "دروس و قواعد اللغة الألمانية الدرس 32 Konjunktiv 1",
+      "channel": "HalloGrammatik",
+      "id": "uey1KwNzvK0"
+    }
+  },
+  "konsekutivsaetze": {
+    "en": {
+      "title": "B1 - Lektion 6 | Sodass | So.... dass |so that | so.....that | Learn German with Yogeeta",
+      "channel": "Learn German with Yogeeta..",
+      "id": "WeJJC7eO66c"
+    }
+  },
+  "passiv-ersatzformen": {
+    "en": {
+      "title": "B2 Lesson 8 | Passiversatz | Passive substitutes | Learn German B2",
+      "channel": "Learn German",
+      "id": "-ZAGeuSb6-U"
+    },
+    "ar": {
+      "title": "026 - Learn German B2 - Passiv-Ersatz بدائـــل المبني للمجهول",
+      "channel": "Shehata Deutsch الالمانية مع مستر شحاته",
+      "id": "cr9qakqYEhA"
+    }
+  },
+  "relativsaetze-mit-praepositionen": {
+    "en": {
+      "title": "German relative clauses WITH PREPOSITIONS | Akkusativ & Dativ",
+      "channel": "YourGermanTeacher",
+      "id": "apc6LqSQU-4"
+    },
+    "ar": {
+      "title": "الجمل الموصولة مع حروف الجر… أسهل مما تتخيل! 🇩🇪 | B2",
+      "channel": "Deutsch mit Mira",
+      "id": "mR2Xb6H2k80"
     }
   }
 }

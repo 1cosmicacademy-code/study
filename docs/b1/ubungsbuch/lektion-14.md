@@ -123,7 +123,7 @@
 
 <a href="/grammatik/als-wenn/" class="grammar-btn">🇩🇪 🔤 als / wenn — المقارنة في الماضي والحاضر</a>
 
-<a href="/grammatik/temporalkonnektoren/" class="grammar-btn">🇩🇪 🔤 أدوات الربط الزمنية</a>
+<a href="/grammatik/temporal-konnektoren/" class="grammar-btn">🇩🇪 🔤 أدوات الربط الزمنية</a>
 
 <a href="../" class="back-btn">🔙 العودة إلى B1</a>
 

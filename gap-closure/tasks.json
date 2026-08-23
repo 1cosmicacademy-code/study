@@ -32,7 +32,7 @@
       "V": "التحقق النهائي والإغلاق",
       "DEFERRED": "بنود مؤجلة بقرار صريح (خارج النسب)"
     },
-    "last_updated": "2026-08-23 02:58"
+    "last_updated": "2026-08-23 04:18"
   },
   "tasks": [
     {
@@ -1644,8 +1644,9 @@
       "files": [],
       "defect": "6 مواضيع قواعد مفقودة ×لغتين + تنفيذ قرار temporal-konnektoren + ربط K17/je…desto المتبادل",
       "owner_agent": "grammar-expander-1",
-      "status": "in_progress",
-      "verify_cmd": null
+      "status": "verified",
+      "verify_cmd": null,
+      "verified": true
     },
     {
       "id": "p2-b-topics-2",
@@ -1653,8 +1654,9 @@
       "files": [],
       "defect": "6 مواضيع قواعد مفقودة ×لغتين + Redemittel روابط متقاطعة فقط (الكانوني P2-D)",
       "owner_agent": "grammar-expander-2",
-      "status": "in_progress",
-      "verify_cmd": null
+      "status": "verified",
+      "verify_cmd": null,
+      "verified": true
     },
     {
       "id": "p2-c-partial-1",
@@ -1662,8 +1664,9 @@
       "files": [],
       "defect": "5 مواضيع جزئية (halb/Viertel، Indefinitpronomen، nachdem/Plusquamperfekt، ohne/statt…zu، Partizip II صفة)",
       "owner_agent": "partial-topics-writer",
-      "status": "in_progress",
-      "verify_cmd": null
+      "status": "verified",
+      "verify_cmd": null,
+      "verified": true
     },
     {
       "id": "p2-c-partial-2",
@@ -1671,8 +1674,9 @@
       "files": [],
       "defect": "4 مواضيع جزئية (seitdem وبقية القائمة)",
       "owner_agent": "partial-topics-writer",
-      "status": "in_progress",
-      "verify_cmd": null
+      "status": "verified",
+      "verify_cmd": null,
+      "verified": true
     },
     {
       "id": "p2-d-references",
@@ -1698,8 +1702,9 @@
       "files": [],
       "defect": "اختبارات A1 المرحلية 4 (بعد وحدات 5/10/15/20) docs/a1/tests/test-05..20 ×2 لغة",
       "owner_agent": "test-writer-1",
-      "status": "in_progress",
-      "verify_cmd": null
+      "status": "verified",
+      "verify_cmd": null,
+      "verified": true
     },
     {
       "id": "p2-e-tests-a2",
@@ -1707,8 +1712,9 @@
       "files": [],
       "defect": "اختبارات A2 المرحلية 4 ×2 لغة",
       "owner_agent": "test-writer-1",
-      "status": "in_progress",
-      "verify_cmd": null
+      "status": "verified",
+      "verify_cmd": null,
+      "verified": true
     },
     {
       "id": "p2-e-tests-b1",
@@ -1716,8 +1722,9 @@
       "files": [],
       "defect": "اختبارات B1 المرحلية 4 ×2 لغة",
       "owner_agent": "test-writer-2",
-      "status": "in_progress",
-      "verify_cmd": null
+      "status": "verified",
+      "verify_cmd": null,
+      "verified": true
     },
     {
       "id": "p2-e-alles-klar",
@@ -1725,8 +1732,9 @@
       "files": [],
       "defect": "Alles klar? ذاتية التقييم لكل مستوى ×2 لغة",
       "owner_agent": "test-writer-2",
-      "status": "in_progress",
-      "verify_cmd": null
+      "status": "verified",
+      "verify_cmd": null,
+      "verified": true
     },
     {
       "id": "p2-f-rebalance",

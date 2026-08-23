@@ -123,7 +123,7 @@
 
 <a href="/grammatik/als-wenn/" class="grammar-btn">🔤 als / wenn — Past and Present Comparison</a>
 
-<a href="/grammatik/temporalkonnektoren/" class="grammar-btn">🔤 Temporal Connectors (Temporalkonnektoren)</a>
+<a href="/grammatik/temporal-konnektoren/" class="grammar-btn">🔤 Temporal Connectors (Temporalkonnektoren)</a>
 
 <a href="../" class="back-btn">🔙 Back to B1</a>
 

@@ -124,7 +124,7 @@
 
 <div class="grammar-links">
 
-<a href="/grammatik/temporalkonnektoren/" class="grammar-btn">🔤 Temporal Connectors (Temporalkonnektoren)</a>
+<a href="/grammatik/temporal-konnektoren/" class="grammar-btn">🔤 Temporal Connectors (Temporalkonnektoren)</a>
 
 <a href="/grammatik/nebensatze/" class="grammar-btn">🔤 Subordinate Clauses (Nebensätze)</a>
 
