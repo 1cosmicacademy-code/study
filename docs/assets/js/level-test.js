@@ -1,5 +1,5 @@
 /**
- * Level Assessment (Einstufungstest) — v2.0
+ * Level Assessment (Einstufungstest) — v2.2
  * =========================================
  *
  * نظام فحص المستوى التفاعلي المستوحى من DW:
@@ -9,6 +9,7 @@
  *   - شريط تقدم + عداد الأسئلة
  *   - 4 أنواع: اختيار، نص، ترتيب كلمات، مطابقة
  *   - Dashboard شامل بنقاط القوة والضعف والتوصيات
+ *   - v2.2: 90 سؤالاً (5×3 لكل قسم) · مصفوفة إتقان موضوعية · خطة مراجعة مرتبة بالأولوية
  */
 
 (function () {
@@ -37,12 +38,16 @@
 
   function l10n() {
     var en = isEnglishPage();
+    // نصوص المقدمة ديناميكية حسب عدد الأسئلة المستخرَج فعلياً (v2.2)
+    // تقدير المدة: ~20 ثانية للسؤال الواحد
+    var qTotal = QUESTIONS.length;
+    var qMinutes = Math.max(5, Math.round(qTotal * 20 / 60));
     return {
       introTitle:    en ? '📝 Level Assessment (Einstufungstest)' : '📝 فحص المستوى (Einstufungstest)',
-      introDesc:     en ? 'Answer <strong>42 questions</strong> to discover your German level. After completing the test, you will receive a detailed report with your estimated level, strengths, weaknesses, and personalised recommendations linked to lessons and grammar topics.'
-                        : 'أجب عن <strong>42 سؤالاً</strong> لتعرف مستواك في اللغة الألمانية. بعد إكمال الاختبار، ستحصل على تقرير مفصل بمستواك التقديري، نقاط قوتك وضعفك، وتوصيات مخصصة مع روابط للدروس والقواعد.',
-      introDuration: en ? '⏱ Duration: about 15 minutes' : '⏱ المدة: حوالي 15 دقيقة',
-      introQCount:   en ? '📊 42 questions · 6 sections' : '📊 42 سؤالاً · 6 أقسام',
+      introDesc:     en ? 'Answer <strong>' + qTotal + ' questions</strong> to discover your German level. After completing the test, you will receive a detailed report with your estimated level, a topic-by-topic mastery matrix, and a prioritised study plan linked to lessons and grammar topics.'
+                        : 'أجب عن <strong>' + qTotal + ' سؤالاً</strong> لتعرف مستواك في اللغة الألمانية. بعد إكمال الاختبار، ستحصل على تقرير مفصل بمستواك التقديري، ومصفوفة إتقان موضوعاً بموضوع، وخطة دراسة مرتبة بالأولوية مع روابط للدروس والقواعد.',
+      introDuration: en ? '⏱ Duration: about ' + qMinutes + ' minutes' : '⏱ المدة: حوالي ' + qMinutes + ' دقيقة',
+      introQCount:   en ? '📊 ' + qTotal + ' questions · 6 sections' : '📊 ' + qTotal + ' سؤالاً · 6 أقسام',
       startBtn:      en ? '▶️ Start Assessment' : '▶️ بدء الاختبار',
       nextBtn:       en ? '▶️ Next' : '▶️ التالي',
       finishBtn:     en ? '🏁 Finish & See Results' : '🏁 إنهاء وعرض النتائج',
@@ -67,7 +72,6 @@
       levelA2:         en ? 'A2 — Elementary' : 'A2 — متوسط',
       levelB1:         en ? 'B1 — Intermediate' : 'B1 — متوسط متقدم',
       perLevel:        en ? 'Performance by Level' : 'الأداء حسب المستوى',
-      weaknesses:      en ? '📘 Weaknesses — Topics to Review' : '📘 نقاط الضعف — تحتاج مراجعة',
       strengths:       en ? '🟢 Strengths — What You Know Well' : '🟢 نقاط القوة — ما تجيده',
       recommendation:  en ? '💡 Recommendation' : '💡 التوصية',
       studyLesson:     en ? '📕 Study Lesson' : '📕 ادرس الدرس',
@@ -75,12 +79,19 @@
       doExercises:     en ? '📝 Do Exercises' : '📝 حل التمارين',
       noWeakness:      en ? '🌟 No major weaknesses found!' : '🌟 لا توجد نقاط ضعف ملحوظة!',
       recommendStart:  en ? 'Start from' : 'ابدأ من',
-      recommendReview: en ? 'Review these topics before moving on' : 'راجع هذه المواضيع قبل الانتقال',
       recommendGreat:  en ? 'You are ready for the next level! 🎉' : 'أنت جاهز للمستوى التالي! 🎉',
       allCorrect:      en ? '🎉 All correct! Excellent work!' : '🎉 كل الإجابات صحيحة! عمل ممتاز!',
       correctLabel:    en ? '✅ Correct' : '✅ صحيح',
       wrongLabel:      en ? '❌ Wrong' : '❌ خطأ',
-      totalScore:      en ? 'Total Score' : 'النتيجة الإجمالية'
+      totalScore:      en ? 'Total Score' : 'النتيجة الإجمالية',
+
+      // v2.2 — مصفوفة الإتقان وخطة المراجعة
+      masteryTitle:  en ? '🔍 Topic-by-Topic Mastery' : '🔍 إتقانك موضوعاً بموضوع',
+      masteryStrong: en ? 'Strong' : 'قوي',
+      masteryMedium: en ? 'Medium' : 'متوسط',
+      masteryWeak:   en ? 'Needs Work' : 'يحتاج تركيزاً',
+      planTitle:     en ? '🎯 Your Study Plan — Weakest First' : '🎯 خطتك الدراسية — الأضعف أولاً',
+      planIntro:     en ? 'Follow these steps in order to close your gaps:' : 'اتبع هذه الخطوات بالترتيب لتسدّ فجواتك:'
     };
   }
 
@@ -124,12 +135,12 @@
 
   // ── استيراد الأسئلة من بنك الأسئلة الذكي ──
   //
-  // كل اختبار يستخرج 42 سؤالاً عشوائياً من ~200 سؤال
-  // التوزيع: 3 A1 + 2 A2 + 2 B1 لكل قسم (7 × 6 = 42)
+  // كل اختبار يستخرج 90 سؤالاً عشوائياً من بنك يضم ~274 سؤالاً
+  // التوزيع: 5 A1 + 5 A2 + 5 B1 لكل قسم (15 × 6 = 90) — حوالي 30 دقيقة
   // البنك في question-bank.js (يُحمّل قبل هذا الملف)
 
   var QUESTIONS = (window.QuestionBank && window.QuestionBank.selectQuestions)
-    ? window.QuestionBank.selectQuestions(42)
+    ? window.QuestionBank.selectQuestions(90, { A1: 5, A2: 5, B1: 5 })
     : (console.error('QuestionBank not loaded! Make sure question-bank.js is loaded before level-test.js'), []);
 
   // ── بيانات الأقسام ──
@@ -976,8 +987,6 @@
 
     var total = results.length;
     var correctCount = results.filter(function (r) { return r.correct; }).length;
-    var wrongAnswers = results.filter(function (r) { return !r.correct; });
-    var correctAnswers = results.filter(function (r) { return r.correct; });
 
     // حسب المستوى
     var scoresByLevel = {};
@@ -995,13 +1004,11 @@
     }
 
     var levelResult = determineLevel(scoresByLevel);
-    var recommendations = generateRecommendations(wrongAnswers, results);
 
     return {
       results: results,
       scoresByLevel: scoresByLevel,
       levelResult: levelResult,
-      recommendations: recommendations,
       correctCount: correctCount,
       total: total,
       pct: Math.round((correctCount / total) * 100)
@@ -1041,57 +1048,75 @@
     };
   }
 
-  function generateRecommendations(wrongAnswers, allResults) {
-    if (wrongAnswers.length === 0) {
-      return { grammarTopics: [], lessonTopics: [], isEmpty: true };
-    }
+  // ── v2.2: مصفوفة الإتقان ──
+  // تجمع النتائج بوسم القاعدة الكنسي إن وُجد وإلا باسم الدرس، وتصنف كل موضوع:
+  //   قوي ≥80٪ | متوسط 60–79٪ | يحتاج تركيزاً <60٪
+  // تحل محل generateRecommendations السابقة التي كانت تعدّ الأخطاء فقط
+  // دون حساب نسبة إتقان، فكانت تُظهر موضوعاً «ضعيفاً» وإن أصاب المتعلم معظم أسئلته.
+  function buildTopicMastery(results) {
+    var map = {};
 
-    var grammarMap = {};
-    var lessonMap = {};
-
-    for (var i = 0; i < wrongAnswers.length; i++) {
-      var r = wrongAnswers[i];
+    for (var i = 0; i < results.length; i++) {
+      var r = results[i];
       var qd = r.question;
+      var key = qd.grammar || qd.lesson;
 
-      if (qd.grammar) {
-        var key = qd.grammar + '||' + qd.grammarLink;
-        if (!grammarMap[key]) {
-          grammarMap[key] = { grammar: qd.grammar, link: qd.grammarLink, count: 0, total: 0, lessons: {} };
-        }
-        grammarMap[key].count++;
-
-        if (!grammarMap[key].lessons[qd.lesson]) {
-          grammarMap[key].lessons[qd.lesson] = { lesson: qd.lesson, lessonLink: qd.lessonLink, exerciseLink: qd.exerciseLink };
-        }
+      if (!map[key]) {
+        map[key] = {
+          label: key,
+          grammar: qd.grammar || null,
+          grammarLink: qd.grammarLink || null,
+          lessonSeen: {},
+          lessonList: [],
+          correct: 0,
+          total: 0
+        };
       }
 
-      if (!qd.grammar) {
-        var lKey = qd.lesson + '||' + qd.lessonLink;
-        if (!lessonMap[lKey]) {
-          lessonMap[lKey] = { lesson: qd.lesson, lessonLink: qd.lessonLink, exerciseLink: qd.exerciseLink, count: 0 };
-        }
-        lessonMap[lKey].count++;
+      var t = map[key];
+      t.total++;
+      if (r.correct) t.correct++;
+
+      // نحتفظ برابط أول درس/تمارين ظهر فيها الموضوع (بدون تكرار)
+      if (qd.lesson && !t.lessonSeen[qd.lesson]) {
+        t.lessonSeen[qd.lesson] = true;
+        t.lessonList.push({ lesson: qd.lesson, lessonLink: qd.lessonLink, exerciseLink: qd.exerciseLink });
       }
     }
 
-    for (var g in grammarMap) {
-      var grammarName = grammarMap[g].grammar;
-      grammarMap[g].total = allResults.filter(function (r) {
-        return r.question.grammar === grammarName;
-      }).length;
+    var topics = [];
+    for (var k in map) {
+      if (!map.hasOwnProperty(k)) continue;
+      var topic = map[k];
+      topic.pct = Math.round((topic.correct / topic.total) * 100);
+      topic.status = topic.pct >= 80 ? 'strong' : (topic.pct >= 60 ? 'medium' : 'weak');
+      topics.push(topic);
     }
+    return topics;
+  }
 
-    var grammarTopics = Object.keys(grammarMap).map(function (k) { return grammarMap[k]; });
-    grammarTopics.sort(function (a, b) { return b.count - a.count; });
+  function masteryStatusLabel(status, txt) {
+    if (status === 'strong') return txt.masteryStrong;
+    if (status === 'medium') return txt.masteryMedium;
+    return txt.masteryWeak;
+  }
 
-    var lessonTopics = Object.keys(lessonMap).map(function (k) { return lessonMap[k]; });
-    lessonTopics.sort(function (a, b) { return b.count - a.count; });
-
-    return {
-      grammarTopics: grammarTopics,
-      lessonTopics: lessonTopics,
-      isEmpty: false
-    };
+  /**
+   * ترتيب مواضيع خطة المراجعة — ⭐ نقطة مساهمة المستخدم.
+   *
+   * المنطق الأساسي الحالي:
+   *   1) النسبة الأدنى أولاً (pct تصاعدي) — الأضعف في الصدارة
+   *   2) عند تساوي النسبة: الأكثر اختباراً أولاً (total تنازلي — أدلة أوثق)
+   *
+   * بدائل ممكنة عند التعديل: وزن المستوى (ضعف A1 قبل ضعف B1؟)،
+   * تقديم المواضيع ذات رابط قاعدة (قابلة للإصلاح السريع)، أو عدد الأخطاء الخام.
+   */
+  function sortStudyPlan(topics) {
+    topics.sort(function (a, b) {
+      if (a.pct !== b.pct) return a.pct - b.pct;
+      return b.total - a.total;
+    });
+    return topics;
   }
 
   function getStrengths(results) {
@@ -1188,60 +1213,73 @@
 
     html += '</div></div>';
 
-    // ── 3. نقاط الضعف ──
-    html += '<div class="level-d2-section">';
-    html += '<h4 class="level-d2-section-title">📘 ' + escapeHtml(txt.weaknesses) + '</h4>';
+    // ── 3. مصفوفة الإتقان حسب الموضوع (v2.2) ──
+    var topics = buildTopicMastery(data.results);
 
-    var hasWeakness = false;
-    if (data.recommendations.grammarTopics.length > 0) {
-      hasWeakness = true;
+    html += '<div class="level-d2-section">';
+    html += '<h4 class="level-d2-section-title">🔍 ' + escapeHtml(txt.masteryTitle) + '</h4>';
+    html += '<div class="level-matrix-grid">';
+
+    for (var ti = 0; ti < topics.length; ti++) {
+      var tp = topics[ti];
+      html +=
+        '<div class="level-matrix-item">' +
+          '<div class="level-matrix-head">' +
+            '<span class="level-matrix-name"><bdi>' + escapeHtml(tp.label) + '</bdi></span>' +
+            '<span class="level-matrix-badge level-matrix-' + tp.status + '">' +
+              escapeHtml(masteryStatusLabel(tp.status, txt)) +
+            '</span>' +
+          '</div>' +
+          '<div class="level-d2-bar-track">' +
+            '<div class="level-d2-bar-fill level-matrix-fill-' + tp.status + '" style="width:' + tp.pct + '%"></div>' +
+          '</div>' +
+          '<div class="level-matrix-count">' + tp.correct + '/' + tp.total + ' (' + tp.pct + '%)</div>' +
+        '</div>';
+    }
+
+    html += '</div></div>';
+
+    // ── 4. خطة المراجعة — الأضعف أولاً (v2.2) ──
+    var planTopics = sortStudyPlan(topics.filter(function (t) { return t.status !== 'strong'; }));
+
+    html += '<div class="level-d2-section">';
+    html += '<h4 class="level-d2-section-title">🎯 ' + escapeHtml(txt.planTitle) + '</h4>';
+
+    if (planTopics.length > 0) {
+      html += '<p class="level-plan-intro">' + escapeHtml(txt.planIntro) + '</p>';
       html += '<div class="level-d2-card-list">';
-      for (var gi = 0; gi < data.recommendations.grammarTopics.length; gi++) {
-        var gt = data.recommendations.grammarTopics[gi];
-        var wrongPct = gt.total > 0 ? Math.round((gt.count / gt.total) * 100) : 0;
-        html += '<div class="level-d2-card">';
+
+      for (var pi = 0; pi < planTopics.length; pi++) {
+        var pt = planTopics[pi];
+        html += '<div class="level-d2-card level-plan-card level-plan-' + pt.status + '">';
         html += '<div class="level-d2-card-header">';
-        html += '❌ <strong>' + escapeHtml(gt.grammar) + '</strong>';
-        html += ' <span class="level-d2-card-stat">' + gt.count + '/' + gt.total + ' (' + wrongPct + '%)</span>';
+        html += '<span class="level-plan-step">' + (pi + 1) + '</span> ';
+        html += '<span class="level-matrix-badge level-matrix-' + pt.status + '">' + escapeHtml(masteryStatusLabel(pt.status, txt)) + '</span> ';
+        html += '<strong><bdi>' + escapeHtml(pt.label) + '</bdi></strong>';
+        html += ' <span class="level-d2-card-stat">' + pt.correct + '/' + pt.total + ' (' + pt.pct + '%)</span>';
         html += '</div><div class="level-d2-card-links">';
-        if (gt.link) {
-          html += '<a href="' + gt.link + '" target="_blank" rel="noopener" class="level-link level-grammar-link">📘 ' + escapeHtml(txt.reviewGrammar) + '</a>';
+        if (pt.grammar && pt.grammarLink) {
+          // إصلاح: نصوص l10n تتضمن الإيموجي أصلاً (📘/📕/📝) — حذف البادئة المكررة
+          html += '<a href="' + pt.grammarLink + '" target="_blank" rel="noopener" class="level-link level-grammar-link">' + escapeHtml(txt.reviewGrammar) + ': ' + escapeHtml(pt.grammar) + '</a>';
         }
-        var seenLessons = {};
-        for (var lk in gt.lessons) {
-          var lessonInfo = gt.lessons[lk];
-          if (!seenLessons[lessonInfo.lesson]) {
-            seenLessons[lessonInfo.lesson] = true;
-            html += '<a href="' + lessonInfo.lessonLink + '" target="_blank" rel="noopener" class="level-link level-lesson-link">📕 ' + escapeHtml(txt.studyLesson) + ': ' + escapeHtml(lessonInfo.lesson) + '</a>';
-            html += '<a href="' + lessonInfo.exerciseLink + '" target="_blank" rel="noopener" class="level-link level-exercise-link">📝 ' + escapeHtml(txt.doExercises) + '</a>';
+        for (var pli = 0; pli < pt.lessonList.length; pli++) {
+          var pl = pt.lessonList[pli];
+          if (pl.lessonLink) {
+            html += '<a href="' + pl.lessonLink + '" target="_blank" rel="noopener" class="level-link level-lesson-link">' + escapeHtml(txt.studyLesson) + ': ' + escapeHtml(pl.lesson) + '</a>';
+          }
+          if (pl.exerciseLink) {
+            html += '<a href="' + pl.exerciseLink + '" target="_blank" rel="noopener" class="level-link level-exercise-link">' + escapeHtml(txt.doExercises) + '</a>';
           }
         }
         html += '</div></div>';
       }
       html += '</div>';
-    }
-
-    if (data.recommendations.lessonTopics.length > 0) {
-      hasWeakness = true;
-      html += '<div class="level-d2-card-list">';
-      for (var li2 = 0; li2 < data.recommendations.lessonTopics.length; li2++) {
-        var lt = data.recommendations.lessonTopics[li2];
-        html += '<div class="level-d2-card">';
-        html += '<div class="level-d2-card-header">❌ <strong>' + escapeHtml(lt.lesson) + '</strong> <span class="level-d2-card-stat">(' + lt.count + (en ? ' errors' : ' أخطاء') + ')</span></div>';
-        html += '<div class="level-d2-card-links">';
-        html += '<a href="' + lt.lessonLink + '" target="_blank" rel="noopener" class="level-link level-lesson-link">📕 ' + escapeHtml(txt.studyLesson) + '</a>';
-        html += '<a href="' + lt.exerciseLink + '" target="_blank" rel="noopener" class="level-link level-exercise-link">📝 ' + escapeHtml(txt.doExercises) + '</a>';
-        html += '</div></div>';
-      }
-      html += '</div>';
-    }
-
-    if (!hasWeakness) {
+    } else {
       html += '<p class="level-d2-empty">' + escapeHtml(txt.noWeakness) + '</p>';
     }
     html += '</div>';
 
-    // ── 4. نقاط القوة ──
+    // ── 5. نقاط القوة ──
     var strengths = getStrengths(data.results);
     html += '<div class="level-d2-section">';
     html += '<h4 class="level-d2-section-title">🟢 ' + escapeHtml(txt.strengths) + '</h4>';
@@ -1258,7 +1296,7 @@
     }
     html += '</div>';
 
-    // ── 5. التوصية ──
+    // ── 6. التوصية ──
     html += '<div class="level-d2-section">';
     html += '<h4 class="level-d2-section-title">💡 ' + escapeHtml(txt.recommendation) + '</h4>';
     html += '<div class="level-d2-recommend">';
@@ -1278,53 +1316,11 @@
       html += '<a href="../a2/kursbuch/lektion-01/" class="level-recommendation-btn">📕 ' + (en ? 'Continue with A2+' : 'استمر مع A2+') + '</a>';
     }
 
-    // عرض نقاط الضعف ضمن التوصية (مع روابط)
-    if (data.recommendations.grammarTopics.length > 0) {
-      html += '<div class="level-d2-weak-in-recommend">';
-      html += '<p class="level-recommendation-note">' + escapeHtml(txt.recommendReview) + '</p>';
-      html += '<div class="level-d2-card-list">';
-      for (var recGi = 0; recGi < data.recommendations.grammarTopics.length; recGi++) {
-        var recGt = data.recommendations.grammarTopics[recGi];
-        var recWrongPct = recGt.total > 0 ? Math.round((recGt.count / recGt.total) * 100) : 0;
-        html += '<div class="level-d2-card">';
-        html += '<div class="level-d2-card-header">';
-        html += '❌ <strong>' + escapeHtml(recGt.grammar) + '</strong>';
-        html += ' <span class="level-d2-card-stat">' + recGt.count + '/' + recGt.total + ' (' + recWrongPct + '%)</span>';
-        html += '</div><div class="level-d2-card-links">';
-        if (recGt.link) {
-          html += '<a href="' + recGt.link + '" target="_blank" rel="noopener" class="level-link level-grammar-link">📘 ' + escapeHtml(txt.reviewGrammar) + '</a>';
-        }
-        var recSeen = {};
-        for (var recLk in recGt.lessons) {
-          var recLessonInfo = recGt.lessons[recLk];
-          if (!recSeen[recLessonInfo.lesson]) {
-            recSeen[recLessonInfo.lesson] = true;
-            html += '<a href="' + recLessonInfo.lessonLink + '" target="_blank" rel="noopener" class="level-link level-lesson-link">📕 ' + escapeHtml(txt.studyLesson) + ': ' + escapeHtml(recLessonInfo.lesson) + '</a>';
-            html += '<a href="' + recLessonInfo.exerciseLink + '" target="_blank" rel="noopener" class="level-link level-exercise-link">📝 ' + escapeHtml(txt.doExercises) + '</a>';
-          }
-        }
-        html += '</div></div>';
-      }
-      html += '</div></div>';
-    } else if (data.recommendations.lessonTopics.length > 0) {
-      html += '<div class="level-d2-weak-in-recommend">';
-      html += '<p class="level-recommendation-note">' + escapeHtml(txt.recommendReview) + '</p>';
-      html += '<div class="level-d2-card-list">';
-      for (var recLi = 0; recLi < data.recommendations.lessonTopics.length; recLi++) {
-        var recLt = data.recommendations.lessonTopics[recLi];
-        html += '<div class="level-d2-card">';
-        html += '<div class="level-d2-card-header">❌ <strong>' + escapeHtml(recLt.lesson) + '</strong> <span class="level-d2-card-stat">(' + recLt.count + (en ? ' errors' : ' أخطاء') + ')</span></div>';
-        html += '<div class="level-d2-card-links">';
-        html += '<a href="' + recLt.lessonLink + '" target="_blank" rel="noopener" class="level-link level-lesson-link">📕 ' + escapeHtml(txt.studyLesson) + '</a>';
-        html += '<a href="' + recLt.exerciseLink + '" target="_blank" rel="noopener" class="level-link level-exercise-link">📝 ' + escapeHtml(txt.doExercises) + '</a>';
-        html += '</div></div>';
-      }
-      html += '</div></div>';
-    }
-
+    // v2.2: حُذفت بطاقات الضعف المدمجة هنا — خطة المراجعة أعلاه تغطيها
+    // بترتيب أولوية أدق (نسبة إتقان بدل عدّ أخطاء خام)
     html += '</div></div>';
 
-    // ── 6. أزرار ──
+    // ── 7. أزرار ──
     html += '<div class="level-d2-actions">';
     html += '<button class="level-retry-btn">' + escapeHtml(txt.retake) + '</button>';
     html += '</div>';
