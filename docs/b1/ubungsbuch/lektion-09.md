@@ -8,9 +8,9 @@
 
 ## التمرين 1: مفردات التطوع 🤝
 
-**اختر الإجابة الصحيحة:**
-
 <div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","A","B","B"]'>
+
+**اختر الإجابة الصحيحة:**
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -26,17 +26,17 @@
 
 ## التمرين 2: Infinitiv mit "zu" 🔗
 
-**أكمل الجمل بالتصريف المبسَّط مع "zu":**
-
 <div class="exercise" markdown="1" data-type="text" data-answers='["zu engagieren","zu helfen","kennenzulernen","zu organisieren","anzufangen"]'>
+
+**أكمل الجمل بالتصريف المبسَّط مع "zu":**
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
-| 1 | Ich möchte mich _______. (freiwillig) | zu engagieren |
-| 2 | Er plant, in einer Tafel _______. (helfen) | zu helfen |
-| 3 | Sie versucht, neue Menschen _______. (kennenlernen) | kennenzulernen |
-| 4 | Wir haben beschlossen, ein Projekt _______. (organisieren) | zu organisieren |
-| 5 | Er will morgen _______. (anfangen) | anzufangen |
+| 1 | Ich möchte mich _______. (freiwillig) | ______________ |
+| 2 | Er plant, in einer Tafel _______. (helfen) | ______________ |
+| 3 | Sie versucht, neue Menschen _______. (kennenlernen) | ______________ |
+| 4 | Wir haben beschlossen, ein Projekt _______. (organisieren) | ______________ |
+| 5 | Er will morgen _______. (anfangen) | ______________ |
 
 </div>
 
@@ -59,29 +59,49 @@
 
 ## التمرين 4: حوار عن العمل التطوعي 💬
 
-**أكمل الحوار:**
+<div class="exercise" data-type="text" markdown="1" data-answers='["freiwillig|ehrenamtlich","Ehrenamt","Erfahrung","dankbar","mich engagieren|engagieren"]'>
 
-| engagieren | Ehrenamt | Erfahrung | dankbar | helfen | Gemeinschaft |
+**أكمل الحوار بالكلمات المناسبة من الصندوق:**
 
-**Anna:** Hey Tom! Was machst du am Wochenende?
-**Tom:** Ich arbeite _______ in einer Tafel.
-**Anna:** Wirklich? Das ist ein _______!
-**Tom:** Ja, ich helfe da seit sechs Monaten. Ich habe viel _______ gesammelt.
-**Anna:** Wie findest du das?
-**Tom:** Es ist toll! Die Gäste sind immer sehr _______. Man merkt, wie wichtig _______ in der _______ ist.
-**Anna:** Das klingt super! Vielleicht möchte ich auch _______.
+> engagieren — Ehrenamt — Erfahrung — dankbar — helfen — Gemeinschaft
+
+أسطر ثابتة من الحوار:
+
+> **Anna:** Hey Tom! Was machst du am Wochenende?
+>
+> **Tom:** Ja, ich helfe da seit sechs Monaten.
+>
+> **Tom:** Es ist toll! Man merkt, wie wichtig Hilfe in der Gemeinschaft ist.
+>
+> **Anna:** Wie findest du das?
+
+| # | المتحدث والجملة | الإجابة |
+|---|------------------|---------|
+| 1 | **Tom:** Ich arbeite _______ in einer Tafel. | ______________ |
+| 2 | **Anna:** Wirklich? Das ist ein _______! | ______________ |
+| 3 | **Tom:** Ich habe viel _______ gesammelt. | ______________ |
+| 4 | **Tom:** Die Gäste sind immer sehr _______. | ______________ |
+| 5 | **Anna:** Das klingt super! Vielleicht möchte ich auch _______. | ______________ |
+
+</div>
 
 ---
 
 ## التمرين 5: اكتب عن تجربة تطوعية ✍️
 
-**اكتب فقرة من 8-10 جمل عن عمل تطوعي قمت به أو تريد القيام به. استخدم الأسئلة كمساعدة:**
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ja, ich habe in einer Tafel geholfen|Nein, noch nicht", "Ich habe Mahlzeiten an Bedürftige verteilt|Essen verteilt", "Die Erfahrung war toll|Sie war sehr schön", "Ich habe gelernt, wie wichtig Hilfe ist|Ich habe viel gelernt", "Fangt einfach an|Probiert es selbst"]'>
 
-1. Hast du schon einmal Freiwilligenarbeit gemacht؟ (هل عملت تطوعياً من قبل؟)
-2. Was hast du gemacht؟ (ماذا فعلت؟)
-3. Wie war die Erfahrung؟ (كيف كانت التجربة؟)
-4. Was hast du gelernt؟ (ماذا تعلمت؟)
-5. Was empfiehlst du anderen؟ (ماذا تنصح الآخرين؟)
+**اكتب فقرة عن عمل تطوعي قمت به أو تريد القيام به — أجب عن كل سؤال بجملة كاملة:**
+
+| # | السؤال الدليل | جملتك |
+|---|----------------|--------|
+| 1 | Hast du schon einmal Freiwilligenarbeit gemacht؟ (هل عملت تطوعياً من قبل؟) | ______________ |
+| 2 | Was hast du gemacht؟ (ماذا فعلت؟) | ______________ |
+| 3 | Wie war die Erfahrung؟ (كيف كانت التجربة؟) | ______________ |
+| 4 | Was hast du gelernt؟ (ماذا تعلمت؟) | ______________ |
+| 5 | Was empfiehlst du anderen؟ (ماذا تنصح الآخرين؟) | ______________ |
+
+</div>
 
 ---
 

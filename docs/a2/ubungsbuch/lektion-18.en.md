@@ -9,70 +9,111 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["das Konto|Konto", "Bargeld|das Bargeld", "die Rechnung|Rechnung", "der Kredit|Kredit", "die Spardose|Spardose", "die Überweisung|Überweisung"]'>
+
 ## Exercise 1: Money Vocabulary — Fill in the Blank 🖊️
 
-**Choose the right word for each sentence:**
+**Choose the right word for each sentence from the box:**
 
-| die Spardose (piggy bank) | die Überweisung (transfer) | der Kredit (loan) | das Konto (account) | das Bargeld (cash) | die Rechnung (bill) |
-|---------------------------|----------------------------|-------------------|---------------------|--------------------|---------------------|
+> die Spardose (piggy bank) — die Überweisung (transfer) — der Kredit (loan) — das Konto (account) — das Bargeld (cash) — die Rechnung (bill)
 
-1. I want to withdraw money from my _______________.
-2. Do you pay by card or with _______________?
-3. The _______________ for electricity has already arrived.
-4. For a house you need a _______________ from the bank.
-5. Children often save with a _______________.
-6. The _______________ of money to another account takes one day.
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | I want to withdraw money from my _______________. | ______________ |
+| 2 | Do you pay by card or with _______________? | ______________ |
+| 3 | The _______________ for electricity has already arrived. | ______________ |
+| 4 | For a house you need a _______________ from the bank. | ______________ |
+| 5 | Children often save with a _______________. | ______________ |
+| 6 | The _______________ of money to another account takes one day. | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Der Supermarkt wird geöffnet sein.|Der Supermarkt wird geöffnet sein|wird geöffnet sein", "Die Bank wird geschlossen sein.|Die Bank wird geschlossen sein|wird geschlossen sein", "Er wird viel Geld gespart haben.|Er wird viel Geld gespart haben|wird viel Geld gespart haben", "Die Rechnung wird schon bezahlt sein.|Die Rechnung wird schon bezahlt sein|wird schon bezahlt sein", "Sie wird ein neues Auto kaufen.|Sie wird ein neues Auto kaufen|wird ein neues Auto kaufen"]'>
 
 ## Exercise 2: Expressing Assumptions (Vermutungen) 🔗
 
 **Transform the sentences into assumptions using werden/könnten:**
 
-| Original sentence | with werden (probably) | with könnten (maybe) |
-|-------------------|----------------------|---------------------|
-| 1. The supermarket is open. | The supermarket **wird geöffnet sein**. | The supermarket **könnte geöffnet sein**. |
-| 2. The bank is closed. | | |
-| 3. He has saved a lot of money. | | |
-| 4. The bill has already been paid. | | |
-| 5. She is buying a new car. | | |
+**A. Assumption with werden (probably):**
+
+| # | Original sentence | Assumption |
+|---|-------------------|------------|
+| 1 | The supermarket is open. | ______________ |
+| 2 | The bank is closed. | ______________ |
+| 3 | He has saved a lot of money. | ______________ |
+| 4 | The bill has already been paid. | ______________ |
+| 5 | She is buying a new car. | ______________ |
+
+</div>
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Der Supermarkt könnte geöffnet sein.|Der Supermarkt könnte geöffnet sein|könnte geöffnet sein", "Die Bank könnte geschlossen sein.|Die Bank könnte geschlossen sein|könnte geschlossen sein", "Er könnte viel Geld gespart haben.|Er könnte viel Geld gespart haben|könnte viel Geld gespart haben", "Die Rechnung könnte schon bezahlt sein.|Die Rechnung könnte schon bezahlt sein|könnte schon bezahlt sein", "Sie könnte ein neues Auto kaufen.|Sie könnte ein neues Auto kaufen|könnte ein neues Auto kaufen"]'>
+
+**B. Assumption with könnte (maybe):**
+
+| # | Original sentence | Assumption |
+|---|-------------------|------------|
+| 1 | The supermarket is open. | ______________ |
+| 2 | The bank is closed. | ______________ |
+| 3 | He has saved a lot of money. | ______________ |
+| 4 | The bill has already been paid. | ______________ |
+| 5 | She is buying a new car. | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["tun|machen", "Konto|das Konto", "Ausweis|Personalausweis", "Adresse|Anschrift|Firma|Telefonnummer", "Zahlen|Sparen|Überweisen|Einzahlen", "einzahlen|sparen|überweisen"]'>
 
 ## Exercise 3: At the Bank Dialogue 💬
 
 **Complete the dialogue between a bank employee and a customer:**
 
-**Bankangestellter:** Guten Tag! Was kann ich für Sie __________________?
-**Kunde:** Ich möchte ein __________________ eröffnen.
-**Bankangestellter:** Gern. Haben Sie Ihren __________________ mitgebracht?
-**Kunde:** Ja, hier bitte.
-**Bankangestellter:** Und was ist Ihre __________________?
-**Kunde:** Ich arbeite als Ingenieur bei der Firma Müller GmbH.
-**Bankangestellter:** __________________ Sie monatlich?
-**Kunde:** Ja, ich möchte 500 Euro pro Monat __________________.
+| # | Dialogue | Missing word |
+|---|----------|--------------|
+| 1 | **Bankangestellter:** Guten Tag! Was kann ich für Sie __________________? | ______________ |
+| 2 | **Kunde:** Ich möchte ein __________________ eröffnen. | ______________ |
+| 3 | **Bankangestellter:** Gern. Haben Sie Ihren __________________ mitgebracht? | ______________ |
+| 4 | **Kunde:** Ja, hier bitte.<br>**Bankangestellter:** Und was ist Ihre __________________? | ______________ |
+| 5 | **Kunde:** Ich arbeite als Ingenieur bei der Firma Müller GmbH.<br>**Bankangestellter:** __________________ Sie monatlich? | ______________ |
+| 6 | **Kunde:** Ja, ich möchte 500 Euro pro Monat __________________. | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Anna bezahlt 73 Euro zusammen.|Anna bezahlt 73 Euro zusammen|Anna pays 73 euros in total|73 Euro|73 euros", "Tim hat 225 Euro.|Tim hat 225 Euro|Tim has 225 euros after 3 weeks|225 Euro|225 euros", "Lisa muss noch 499 Euro zahlen.|Lisa muss noch 499 Euro zahlen|Lisa still has to pay 499 euros|499 Euro|499 euros", "Das sind 25 Prozent Rabatt.|Das sind 25 Prozent|25 Prozent|25%|25 %"]'>
 
 ## Exercise 4: Money Math 🧮
 
 **Solve the following problems and write the answer in a complete sentence:**
 
-1. **Anna buys a dress for 45 euros and a bag for 28 euros. How much does she pay in total?**
-2. **Tim has saved 150 euros. He gets 25 euros pocket money per week. How much money does he have after 3 weeks?**
-3. **A phone costs 599 euros. Lisa pays a 100 euro deposit. How much does she still have to pay?**
-4. **The price is reduced from 80 euros to 60 euros. What percentage is that?**
+| # | Problem | Answer |
+|---|---------|--------|
+| 1 | **Anna buys a dress for 45 euros and a bag for 28 euros. How much does she pay in total?** | ______________ |
+| 2 | **Tim has saved 150 euros. He gets 25 euros pocket money per week. How much money does he have after 3 weeks?** | ______________ |
+| 3 | **A phone costs 599 euros. Lisa pays a 100 euro deposit. How much does she still have to pay?** | ______________ |
+| 4 | **The price is reduced from 80 euros to 60 euros. What percentage is that?** | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ich bekomme 50 Euro Taschengeld pro Monat.|Ich bekomme 50 Euro Taschengeld pro Monat|50 Euro pro Monat|50 Euro", "Mein Geld gebe ich hauptsächlich für Kleidung, Essen und Freizeit aus.|Mein Geld gebe ich hauptsächlich für Kleidung, Essen und Freizeit aus|Kleidung, Essen und Freizeit", "Ja, ich spare jeden Monat ungefähr 50 Euro.|Ja, ich spare jeden Monat ungefähr 50 Euro|Ja, für einen neuen Laptop|für einen neuen Laptop", "Ich finde, dass Handys und Elektronik viel zu teuer sind.|Ich finde, dass Handys und Elektronik viel zu teuer sind|Handys und Elektronik|Handys"]'>
 
 ## Exercise 5: Write About Saving Money 📝
 
 **Answer the following questions in complete sentences (3-5 sentences each):**
 
-1. **Wie viel Taschengeld bekommst du pro Woche oder Monat?** (How much pocket money do you get per week or month?)
-2. **Wofür gibst du dein Geld aus?** (What do you spend your money on?)
-3. **Sparst du Geld? Wenn ja, wofür?** (Do you save money? If yes, for what?)
-4. **Was ist deiner Meinung nach zu teuer?** (What is too expensive in your opinion?)
+| # | Question | Your answer |
+|---|----------|-------------|
+| 1 | **Wie viel Taschengeld bekommst du pro Woche oder Monat?** (How much pocket money do you get per week or month?) | ______________ |
+| 2 | **Wofür gibst du dein Geld aus?** (What do you spend your money on?) | ______________ |
+| 3 | **Sparst du Geld? Wenn ja, wofür?** (Do you save money? If yes, for what?) | ______________ |
+| 4 | **Was ist deiner Meinung nach zu teuer?** (What is too expensive in your opinion?) | ______________ |
+
+</div>
 
 ---
 

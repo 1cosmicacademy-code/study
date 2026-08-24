@@ -8,9 +8,9 @@
 
 ## Exercise 1: Symptoms and Diagnosis 🏥
 
-**Choose the correct answer:**
-
 <div class="exercise" markdown="1" data-type="choice" data-answers='["B","C","B","C","A"]'>
+
+**Choose the correct answer:**
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -26,18 +26,18 @@
 
 ## Exercise 2: dass or ob? 🔗
 
-**Complete the sentences with "dass" or "ob":**
-
 <div class="exercise" markdown="1" data-type="text" data-answers='["dass","ob","dass","ob","dass","ob"]'>
+
+**Complete the sentences with "dass" or "ob":**
 
 | # | Sentence | Answer |
 |---|----------|--------|
-| 1 | Der Arzt sagt, _______ ich mich ausruhen soll. | dass |
-| 2 | Ich frage mich, _______ das Medikament hilft. | ob |
-| 3 | Ich glaube, _______ sie morgen besser ist. | dass |
-| 4 | Er fragt, _______ der Arzt frei hat. | ob |
-| 5 | Wir wissen, _______ die Grippe ansteckend ist. | dass |
-| 6 | Wir sind unsicher, _______ die Untersuchung nötig ist. | ob |
+| 1 | Der Arzt sagt, _______ ich mich ausruhen soll. | ______________ |
+| 2 | Ich frage mich, _______ das Medikament hilft. | ______________ |
+| 3 | Ich glaube, _______ sie morgen besser ist. | ______________ |
+| 4 | Er fragt, _______ der Arzt frei hat. | ______________ |
+| 5 | Wir wissen, _______ die Grippe ansteckend ist. | ______________ |
+| 6 | Wir sind unsicher, _______ die Untersuchung nötig ist. | ______________ |
 
 </div>
 
@@ -60,32 +60,53 @@
 
 ## Exercise 4: Doctor's Visit Dialogue 💬
 
-**Complete the dialogue:**
+<div class="exercise" data-type="text" markdown="1" data-answers='["Arzt","Symptome","Untersuchung","Grippe","Rezept","Apotheke","ausruhen"]'>
 
-| Arzt | Symptome | Grippe | Rezept | Apotheke | Untersuchung | ausruhen |
+**Complete the dialogue with the appropriate words from the box:**
 
-**Arzt:** Guten Tag! Was fehlt Ihnen?
-**Patient:** Guten Tag, _______! Ich fühle mich nicht gut.
-**Arzt:** Erzählen Sie mir Ihre _______.
-**Patient:** Ich habe Kopfschmerzen und fühle mich sehr müde.
-**Arzt:** Haben Sie auch Fieber?
-**Patient:** Ja, seit gestern Abend.
-**Arzt:** Ich mache zuerst eine _______. (He examines the patient.)
-**Arzt:** Sie haben eine _______. Keine Sorge!
-**Patient:** Was soll ich tun?
-**Arzt:** Ich gebe Ihnen ein _______. Gehen Sie zur _______ und holen Sie das Medikament ab. Dann _______ Sie sich zu Hause aus.
+> Arzt — Symptome — Grippe — Rezept — Apotheke — Untersuchung — ausruhen
+
+Fixed lines from the dialogue:
+
+> **Arzt:** Guten Tag! Was fehlt Ihnen?
+>
+> **Patient:** Ich habe Kopfschmerzen und fühle mich sehr müde.
+>
+> **Arzt:** Haben Sie auch Fieber?
+>
+> **Patient:** Ja, seit gestern Abend.
+>
+> **Patient:** Was soll ich tun?
+
+| # | Speaker & Sentence | Answer |
+|---|---------------------|--------|
+| 1 | **Patient:** Guten Tag, _______! Ich fühle mich nicht gut. | ______________ |
+| 2 | **Arzt:** Erzählen Sie mir Ihre _______. | ______________ |
+| 3 | **Arzt:** Ich mache zuerst eine _______. (He examines the patient.) | ______________ |
+| 4 | **Arzt:** Sie haben eine _______. Keine Sorge! | ______________ |
+| 5 | **Arzt:** Ich gebe Ihnen ein _______. | ______________ |
+| 6 | **Arzt:** Gehen Sie zur _______ und holen Sie das Medikament ab. | ______________ |
+| 7 | **Arzt:** Dann _______ Sie sich zu Hause aus. | ______________ |
+
+</div>
 
 ---
 
 ## Exercise 5: Write About a Sickness Experience ✍️
 
-**Write a paragraph of 8-10 sentences about the last time you were sick. Use the questions as guidance:**
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ich hatte Fieber und Kopfschmerzen|Fieber und Kopfschmerzen", "Ich bin nach zwei Tagen zum Arzt gegangen|nach zwei Tagen", "Der Arzt sagte, dass ich die Grippe habe|dass ich die Grippe habe", "Er hat mir ein Rezept verschrieben|ein Rezept", "Es hat ungefähr eine Woche gedauert|ungefähr eine Woche"]'>
 
-1. Was hattest du für Symptome? (What symptoms did you have?)
-2. Wann bist du zum Arzt gegangen? (When did you go to the doctor?)
-3. Was hat der Arzt gesagt? (What did the doctor say?)
-4. Was hat er verschrieben? (What did he prescribe?)
-5. Wie lange hat es gedauert, bis du besser wurdist? (How long did it take to recover?)
+**Write a paragraph about the last time you were sick — answer each guiding question with a full sentence:**
+
+| # | Guiding Question | Your Sentence |
+|---|-------------------|---------------|
+| 1 | Was hattest du für Symptome? (What symptoms did you have?) | ______________ |
+| 2 | Wann bist du zum Arzt gegangen? (When did you go to the doctor?) | ______________ |
+| 3 | Was hat der Arzt gesagt? (What did the doctor say?) | ______________ |
+| 4 | Was hat er verschrieben? (What did he prescribe?) | ______________ |
+| 5 | Wie lange hat es gedauert, bis du besser wurdist? (How long did it take to recover?) | ______________ |
+
+</div>
 
 ---
 

@@ -5,50 +5,65 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["ج", "د", "ب", "أ", "و", "ز", "ه", "ح", "ط", "ي"]'>
+
 ## التمرين 1: مفردات السيارة والسفر (Car/Travel Vocabulary) 🖊️
 
-**أ. صل الكلمة الألمانية بالمعنى العربي:**
+**أ. صل الكلمة الألمانية بحرف المعنى العربي المناسب لها من الصندوق:**
 
-| الكلمة | المعنى |
-|--------|--------|
-| 1. das Auto | أ. الطريق السريع |
-| 2. der Fahrer | ب. محطة البنزين |
-| 3. die Tankstelle | ج. السيارة |
-| 4. die Autobahn | د. السائق |
-| 5. der Verkehr | ه. خريطة الطريق |
-| 6. die Straße | و. المرور / حركة السير |
-| 7. die Landkarte | ز. الشارع / الطريق |
-| 8. die Reise | ح. الرحلة |
-| 9. das Benzin | ط. البنزين |
-| 10. die Panne | ي. العطل / الانهيار |
+> أ. الطريق السريع — ب. محطة البنزين — ج. السيارة — د. السائق — ه. خريطة الطريق — و. المرور / حركة السير — ز. الشارع / الطريق — ح. الرحلة — ط. البنزين — ي. العطل / الانهيار
+
+| # | الكلمة | حرف المعنى |
+|---|--------|------------|
+| 1 | das Auto | ______________ |
+| 2 | der Fahrer | ______________ |
+| 3 | die Tankstelle | ______________ |
+| 4 | die Autobahn | ______________ |
+| 5 | der Verkehr | ______________ |
+| 6 | die Straße | ______________ |
+| 7 | die Landkarte | ______________ |
+| 8 | die Reise | ______________ |
+| 9 | das Benzin | ______________ |
+| 10 | die Panne | ______________ |
+
+</div>
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["Dieses", "Diese", "Diese", "Dieser", "Diese", "Diese", "Dieser", "Dieses"]'>
+
 ## التمرين 2: Demonstrativpronomen (dieser/diese/dieses) 📖
 
+**أ. اختر الشكل الصحيح من "dieser/diese/dieses":**
+
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | _________ (Dieser / Diese / Dieses) Auto ist sehr schnell. | ______________ |
+| 2 | _________ (Dieser / Diese / Dieses) Straße führt nach München. | ______________ |
+| 3 | _________ (Dieser / Diese / Dieses) Tankstelle ist geöffnet. | ______________ |
+| 4 | _________ (Dieser / Diese / Dieses) Fahrer fährt sehr vorsichtig. | ______________ |
+| 5 | _________ (Dieser / Diese / Dieses) Reise war wunderbar. | ______________ |
+| 6 | _________ (Dieser / Diese / Dieses) Landkarte ist alt. | ______________ |
+| 7 | _________ (Dieser / Diese / Dieses) Verkehr ist schrecklich! | ______________ |
+| 8 | _________ (Dieser / Diese / Dieses) Benzin ist zu teuer. | ______________ |
+
 **القاعدة:**
+
 | الحالة | مذكر (der) | مؤنث (die) | محايد (das) | جمع (die) |
 |--------|------------|------------|------------|----------|
 | Nominativ | dies**er** | dies**e** | dies**es** | dies**e** |
 | Akkusativ | dies**en** | dies**e** | dies**es** | dies**e** |
 | Dativ | dies**em** | dies**er** | dies**em** | dies**en** |
 
-**أ. اختر الشكل الصحيح من "dieser/diese/dieses":**
-
-1. _________ (Dieser / Diese / Dieses) Auto ist sehr schnell.
-2. _________ (Dieser / Diese / Dieses) Straße führt nach München.
-3. _________ (Dieser / Diese / Dieses) Tankstelle ist geöffnet.
-4. _________ (Dieser / Diese / Dieses) Fahrer fährt sehr vorsichtig.
-5. _________ (Dieser / Diese / Dieses) Reise war wunderbar.
-6. _________ (Dieser / Diese / Dieses) Landkarte ist alt.
-7. _________ (Dieser / Diese / Dieses) Verkehr ist schrecklich!
-8. _________ (Dieser / Diese / Dieses) Benzin ist zu teuer.
+</div>
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["Auto waschen|Wir müssen das Auto waschen|das Auto waschen", "Tank füllen|Wir müssen den Tank füllen|den Tank füllen", "eine Landkarte kaufen|Landkarte kaufen|eine Landkarte", "den Koffer packen|Koffer packen|den Koffer", "ein Hotel buchen|Hotel buchen|ein Hotel"]'>
+
 ## التمرين 3: التحضير للرحلة (Travel Preparation) ✍️
 
-**أ. اقرأ قائمة التحضير للرحلة ثم أجب عن الأسئلة:**
+**أ. اقرأ قائمة التحضير للرحلة ثم أجب عن الأسئلة بجملة كاملة:**
 
 > **Unsere Reisevorbereitung:**
 > - Auto waschen
@@ -59,42 +74,57 @@
 > - Hotel buchen
 > - Geld wechseln
 
-**الأسئلة:**
-1. Was müssen wir mit dem Auto machen?
-2. Was müssen wir an der Tankstelle machen?
-3. Was müssen wir kaufen?
-4. Was müssen wir packen?
-5. Was müssen wir buchen?
+| # | السؤال | الإجابة |
+|---|--------|---------|
+| 1 | Was müssen wir mit dem Auto machen? | ______________ |
+| 2 | Was müssen wir an der Tankstelle machen? | ______________ |
+| 3 | Was müssen wir kaufen? | ______________ |
+| 4 | Was müssen wir packen? | ______________ |
+| 5 | Was müssen wir buchen? | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Zeit", "vor", "Reise", "See", "Kilometer", "Morgen|Vormittag", "Perfekt|prima|super|toll|gut", "Landkarte|Karte", "Essen"]'>
 
 ## التمرين 4: حوار تخطيط رحلة (Trip Planning Dialogue) 🗣️
 
-**أ. أكمل الحوار بين شخصين يخططان لرحلة بالسيارة:**
+**أ. أكمل الفراغات في الحوار بين شخصين يخططان لرحلة بالسيارة:**
 
-**Paul:** Hallo Lisa! Hast du am Wochenende _________ (وقت)?
-**Lisa:** Ja, ich habe frei. Was hast du _________ (في بالك)?
-**Paul:** Ich möchte eine _________ (رحلة) mit dem Auto machen.
-**Lisa:** Super! Wohin _________ (إلى أين) möchtest du fahren?
-**Paul**: Wie wäre es mit dem _________ (بحيرة) am Stadtrand?
-**Lisa:** Gute Idee! _________ (كم) weit ist das von hier?
-**Paul:** Ungefähr 100 _________ (كيلومتر). Das dauert etwa 1,5 Stunden.
-**Lisa:** Das ist nicht weit. Sollen wir am _________ (صباح) um 9 Uhr losfahren?
-**Paul:** Ja, _________ (ممتاز)! Ich habe schon eine _________ (خريطة) vorbereitet.
-**Lisa:** Perfekt! Ich bringe _________ (طعام) und Getränke mit.
+| # | الحوار | الكلمة الناقصة |
+|---|--------|----------------|
+| 1 | **Paul:** Hallo Lisa! Hast du am Wochenende _________ (وقت)? | ______________ |
+| 2 | **Lisa:** Ja, ich habe frei. Was hast du _________ (في بالك)? | ______________ |
+| 3 | **Paul:** Ich möchte eine _________ (رحلة) mit dem Auto machen. | ______________ |
+| 4 | **Lisa:** Super! **Wohin** (إلى أين) möchtest du fahren?<br>**Paul:** Wie wäre es mit dem _________ (بحيرة) am Stadtrand? | ______________ |
+| 5 | **Lisa:** Gute Idee! **Wie weit** (كم) ist das von hier?<br>**Paul:** Ungefähr 100 _________ (كيلومتر). Das dauert etwa 1,5 Stunden. | ______________ |
+| 6 | **Lisa:** Das ist nicht weit. Sollen wir am _________ (صباح) um 9 Uhr losfahren? | ______________ |
+| 7 | **Paul:** Ja, _________ (ممتاز)! | ______________ |
+| 8 | **Paul:** Ich habe schon eine _________ (خريطة) vorbereitet. | ______________ |
+| 9 | **Lisa:** Perfekt! Ich bringe _________ (طعام) und Getränke mit. | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ich bin ans Meer gefahren.|Ich bin nach München gefahren.|ans Meer", "Mein Vater war der Fahrer.|Ich war der Fahrer.", "Die Fahrt hat drei Stunden gedauert.|drei Stunden", "Ja, wir hatten einen Stau.|Nein, es gab keine Probleme.|Nein, es gab keine Probleme", "Das Ziel war wunderschön.|Das Ziel war schön."]'>
 
 ## التمرين 5: كتابة عن رحلة بالسيارة (Write about a Car Trip) ✍️
 
 **أ. اكتب 8-10 جمل عن رحلة قمت بها بالسيارة (أو رحلة تود القيام بها). استخدم: das Auto, der Fahrer, die Autobahn, die Reise, fahren, tanken, die Landkarte, der Stau, das Ziel**
 
-**أسئلة مساعدة:**
-- Wohin bist du gefahren?
-- Wer war der Fahrer?
-- Wie lange hat die Fahrt gedauert?
-- Gab es Probleme? (Stau, Panne)
-- Wie war das Ziel?
+**أجب عن كل سؤال دليل بجملة كاملة:**
+
+| # | السؤال الدليل | جملتك |
+|---|---------------|--------|
+| 1 | Wohin bist du gefahren? | ______________ |
+| 2 | Wer war der Fahrer? | ______________ |
+| 3 | Wie lange hat die Fahrt gedauert? | ______________ |
+| 4 | Gab es Probleme? (Stau, Panne) | ______________ |
+| 5 | Wie war das Ziel? | ______________ |
+
+</div>
 
 **ب. اكتب 6-8 جمل عن مزايا وعيوب السفر بالسيارة مقارنة بالسفر بالقطار أو الطائرة:**
 

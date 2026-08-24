@@ -6,28 +6,58 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["c", "d", "b", "a", "f", "e"]'>
+
 ## التمرين 1: مفردات الرياضة — صِل الكلمة بالجملة 🖊️
 
-**صِل بين الرياضة والجملة المناسبة:**
+**صِل بين الرياضة وحرف الجملة المناسبة من الصندوق:**
 
-| الرياضة | الجملة |
-|----------|--------|
-| 1. Fußball | a. Man fährt auf einem Brett im Wasser. |
-| 2. Schwimmen | b. Man läuft auf Schnee mit zwei Brettern. |
-| 3. Skifahren | c. Man trifft sich in einem Verein und schießt Tore. |
-| 4. Surfen | d. Man bewegt sich im Wasser mit Armen und Beinen. |
-| 5. Joggen | e. Man hebt Gewichte im Fitnessstudio. |
-| 6. Krafttraining | f. Man läuft im Park oder im Wald. |
+> a. Man fährt auf einem Brett im Wasser. — b. Man läuft auf Schnee mit zwei Brettern. — c. Man trifft sich in einem Verein und schießt Tore. — d. Man bewegt sich im Wasser mit Armen und Beinen. — e. Man hebt Gewichte im Fitnessstudio. — f. Man läuft im Park oder im Wald.
+
+| # | الرياضة | حرف الجملة |
+|---|---------|------------|
+| 1 | Fußball | ______________ |
+| 2 | Schwimmen | ______________ |
+| 3 | Skifahren | ______________ |
+| 4 | Surfen | ______________ |
+| 5 | Joggen | ______________ |
+| 6 | Krafttraining | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Obst", "Obst", "Gemüse", "Milchprodukte", "Milchprodukte", "Fleisch/Fisch|Fleisch", "Fleisch/Fisch|Fisch", "Getreideprodukte", "Getreideprodukte", "Getreideprodukte", "Gemüse", "Gemüse", "Milchprodukte", "Milchprodukte", "Obst"]'>
 
 ## التمرين 2: مفردات التغذية — صنّف الأطعمة 🔗
 
-**صنّف الأطعمة التالية إلى مجموعات: (Obst — Gemüse — Milchprodukte — Fleisch/Fisch — Getreideprodukte)**
+**صنّف الأطعمة التالية إلى المجموعات المذكورة في الصندوق:**
 
-*der Apfel, die Banane, die Tomate, der Käse, der Joghurt, das Hähnchen, der Lachs, das Brot, die Nudeln, der Reis, die Karotte, der Spinat, die Milch, das Ei, die Orange*
+> **المجموعات:** Obst — Gemüse — Milchprodukte — Fleisch/Fisch — Getreideprodukte
+
+| # | الطعام | المجموعة |
+|---|--------|----------|
+| 1 | der Apfel | ______________ |
+| 2 | die Banane | ______________ |
+| 3 | die Tomate | ______________ |
+| 4 | der Käse | ______________ |
+| 5 | der Joghurt | ______________ |
+| 6 | das Hähnchen | ______________ |
+| 7 | der Lachs | ______________ |
+| 8 | das Brot | ______________ |
+| 9 | die Nudeln | ______________ |
+| 10 | der Reis | ______________ |
+| 11 | die Karotte | ______________ |
+| 12 | der Spinat | ______________ |
+| 13 | die Milch | ______________ |
+| 14 | das Ei | ______________ |
+| 15 | die Orange | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Koche das Wasser!|Koche das Wasser", "Füge die Nudeln hinzu!|Füge die Nudeln hinzu", "Koche 10 Minuten!|Koche 10 Minuten", "Gib die Eier in die Pfanne!|Gib die Eier in die Pfanne", "Würze mit Salz und Pfeffer!|Würze mit Salz und Pfeffer", "Streue Käse darüber!|Streue Käse darüber"]'>
 
 ## التمرين 3: كتابة وصفة باستخدام Imperativ ✍️
 
@@ -35,51 +65,69 @@
 
 *Zutaten: 200g Nudeln, 2 Eier, Salz, Pfeffer, Käse*
 
-| Schritt | du-Form | Sie-Form |
-|---------|---------|----------|
-| 1. Wasser kochen | **Koche** das Wasser! | **Kochen** Sie das Wasser! |
-| 2. Nudeln hinzufügen | | |
-| 3. 10 Minuten kochen | | |
-| 4. Eier in die Pfanne geben | | |
-| 5. Mit Salz und Pfeffer würzen | | |
-| 6. Käse darüberstreuen | | |
+**أ. صيغة du:**
+
+| # | الخطوة | الأمر مع du |
+|---|--------|-------------|
+| 1 | Wasser kochen | ______________ |
+| 2 | Nudeln hinzufügen | ______________ |
+| 3 | 10 Minuten kochen | ______________ |
+| 4 | Eier in die Pfanne geben | ______________ |
+| 5 | Mit Salz und Pfeffer würzen | ______________ |
+| 6 | Käse darüberstreuen | ______________ |
+
+</div>
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Kochen Sie das Wasser!|Kochen Sie das Wasser", "Fügen Sie die Nudeln hinzu!|Fügen Sie die Nudeln hinzu", "Kochen Sie 10 Minuten!|Kochen Sie 10 Minuten", "Geben Sie die Eier in die Pfanne!|Geben Sie die Eier in die Pfanne", "Würzen Sie mit Salz und Pfeffer!|Würzen Sie mit Salz und Pfeffer", "Streuen Sie Käse darüber!|Streuen Sie Käse darüber"]'>
+
+**ب. صيغة Sie:**
+
+| # | الخطوة | الأمر مع Sie |
+|---|--------|--------------|
+| 1 | Wasser kochen | ______________ |
+| 2 | Nudeln hinzufügen | ______________ |
+| 3 | 10 Minuten kochen | ______________ |
+| 4 | Eier in die Pfanne geben | ______________ |
+| 5 | Mit Salz und Pfeffer würzen | ______________ |
+| 6 | Käse darüberstreuen | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["haben", "Kopfschmerzen|Bauchschmerzen|Magenschmerzen|Halsschmerzen", "essen", "koche|esse", "essen", "machen"]'>
 
 ## التمرين 4: حوار عن الأكل الصحي 💬
 
 **أكمل الحوار بين طبيب ومريض:**
 
-**Arzt:** Guten Tag, Herr Müller. Was __________________ Sie?
-**Patient:** Guten Tag, Herr Doktor. Ich habe oft __________________ und fühle mich müde.
-**Arzt:** __________________ Sie genug?
-**Patient:** Ich __________________ nicht so viel. Ich habe wenig Zeit.
-**Arzt:** __________________ Sie mehr Obst und Gemüse! Und __________________ Sie regelmäßig Sport!
+| # | الحوار | الكلمة الناقصة |
+|---|--------|----------------|
+| 1 | **Arzt:** Guten Tag, Herr Müller. Was __________________ Sie? | ______________ |
+| 2 | **Patient:** Guten Tag, Herr Doktor. Ich habe oft __________________ und fühle mich müde. | ______________ |
+| 3 | **Arzt:** __________________ Sie genug? | ______________ |
+| 4 | **Patient:** Ich __________________ nicht so viel. Ich habe wenig Zeit. | ______________ |
+| 5 | **Arzt:** __________________ Sie mehr Obst und Gemüse! | ______________ |
+| 6 | **Arzt:** Und __________________ Sie regelmäßig Sport! | ______________ |
+
+</div>
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ich mache gern Fußball.|Ich spiele gern Fußball.|Fußball", "Ich mache dreimal pro Woche Sport.|dreimal pro Woche", "Ich esse am liebsten Pizza mit Käse und Tomaten.|Pizza mit Käse und Tomaten|Pizza", "Mein Lieblingsgetränk ist Wasser mit Zitrone.|Wasser mit Zitrone|Wasser"]'>
+
 ## التمرين 5: اكتب عن رياضتك وطعامك المفضل 📝
 
-**أجب عن الأسئلة التالية بجمل كاملة (3-5 جمل لكل سؤال):**
+**أجب عن الأسئلة التالية بجمل كاملة:**
 
-1. **Welche Sportart machst du gern?** (ما الرياضة التي تحب ممارستها؟)
-2. **Wie oft machst du Sport?** (كم مرة تمارس الرياضة؟)
-3. **Was isst du am liebsten?** (ما هو طعامك المفضل؟)
-4. **Was ist dein Lieblingsgetränk?** (ما هو مشروبك المفضل؟)
+| # | السؤال | إجابتك |
+|---|--------|---------|
+| 1 | **Welche Sportart machst du gern?** (ما الرياضة التي تحب ممارستها؟) | ______________ |
+| 2 | **Wie oft machst du Sport?** (كم مرة تمارس الرياضة؟) | ______________ |
+| 3 | **Was isst du am liebsten?** (ما هو طعامك المفضل؟) | ______________ |
+| 4 | **Was ist dein Lieblingsgetränk?** (ما هو مشروبك المفضل؟) | ______________ |
 
-✅ **مثال للحل:**
-
-1. **Welche Sportart machst du gern?**
-   Ich mache gern Fußball. Ich spiele seit fünf Jahren im Verein. Fußball macht mir viel Spaß, weil ich mich dabei gut bewegen kann.
-
-2. **Wie oft machst du Sport?**
-   Ich mache dreimal pro Woche Sport. Am Montag, Mittwoch und Freitag gehe ich ins Fitnessstudio. Am Wochenende spiele ich manchmal Tennis mit Freunden.
-
-3. **Was isst du am liebsten?**
-   Ich esse am liebsten Pizza mit Käse und Tomaten. Aber ich mag auch gesundes Essen wie Salat und Obst. Ich versuche, jeden Tag einen Apfel zu essen.
-
-4. **Was ist dein Lieblingsgetränk?**
-   Mein Lieblingsgetränk ist Wasser mit Zitrone. Ich trinke auch gern Tee, besonders am Abend. Cola und Limonade trinke ich nicht so gern, weil sie zu viel Zucker haben.
+</div>
 
 ---
 

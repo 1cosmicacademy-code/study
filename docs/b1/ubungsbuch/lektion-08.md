@@ -8,9 +8,9 @@
 
 ## التمرين 1: الأعراض والتشخيص 🏥
 
-**اختر الإجابة الصحيحة:**
-
 <div class="exercise" markdown="1" data-type="choice" data-answers='["B","C","B","C","A"]'>
+
+**اختر الإجابة الصحيحة:**
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -26,18 +26,18 @@
 
 ## التمرين 2: dass أو ob؟ 🔗
 
-**أكمل الجمل بـ "dass" أو "ob":**
-
 <div class="exercise" markdown="1" data-type="text" data-answers='["ob","dass","ob","dass","ob","dass"]'>
+
+**أكمل الجمل بـ "dass" أو "ob":**
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
-| 1 | Ich weiß nicht, _______ das Medikament hilft. | ob |
-| 2 | Der Arzt sagt, _______ ich mich ausruhen soll. | dass |
-| 3 | Er fragt, _______ der Arzt frei hat. | ob |
-| 4 | Ich glaube, _______ sie morgen besser ist. | dass |
-| 5 | Wir sind unsicher, _______ die Untersuchung nötig ist. | ob |
-| 6 | Sie weiß, _______ die Grippe ansteckend ist. | dass |
+| 1 | Ich weiß nicht, _______ das Medikament hilft. | ______________ |
+| 2 | Der Arzt sagt, _______ ich mich ausruhen soll. | ______________ |
+| 3 | Er fragt, _______ der Arzt frei hat. | ______________ |
+| 4 | Ich glaube, _______ sie morgen besser ist. | ______________ |
+| 5 | Wir sind unsicher, _______ die Untersuchung nötig ist. | ______________ |
+| 6 | Sie weiß, _______ die Grippe ansteckend ist. | ______________ |
 
 </div>
 
@@ -60,32 +60,53 @@
 
 ## التمرين 4: حوار عند الطبيب 💬
 
-**أكمل الحوار:**
+<div class="exercise" data-type="text" markdown="1" data-answers='["Arzt","Symptome","Untersuchung","Grippe","Rezept","Apotheke","ausruhen"]'>
 
-| Arzt | Symptome | Grippe | Rezept | Apotheke | Untersuchung | ausruhen |
+**أكمل الحوار بالكلمات المناسبة من الصندوق:**
 
-**Arzt:** Guten Tag! Was fehlt Ihnen?
-**Patient:** Guten Tag, _______! Ich fühle mich nicht gut.
-**Arzt:** Erzählen Sie mir Ihre _______.
-**Patient:** Ich habe Kopfschmerzen und fühle mich sehr müde.
-**Arzt:** Haben Sie auch Fieber?
-**Patient:** Ja, seit gestern Abend.
-**Arzt:** Ich mache zuerst eine _______. (Er untersucht den Patienten.)
-**Arzt:** Sie haben eine _______. Keine Sorge!
-**Patient:** Was soll ich tun?
-**Arzt:** Ich gebe Ihnen ein _______. Gehen Sie zur _______ und holen Sie das Medikament ab. Dann _______ Sie sich zu Hause aus.
+> Arzt — Symptome — Grippe — Rezept — Apotheke — Untersuchung — ausruhen
+
+أسطر ثابتة من الحوار:
+
+> **Arzt:** Guten Tag! Was fehlt Ihnen?
+>
+> **Patient:** Ich habe Kopfschmerzen und fühle mich sehr müde.
+>
+> **Arzt:** Haben Sie auch Fieber?
+>
+> **Patient:** Ja, seit gestern Abend.
+>
+> **Patient:** Was soll ich tun?
+
+| # | المتحدث والجملة | الإجابة |
+|---|------------------|---------|
+| 1 | **Patient:** Guten Tag, _______! Ich fühle mich nicht gut. | ______________ |
+| 2 | **Arzt:** Erzählen Sie mir Ihre _______. | ______________ |
+| 3 | **Arzt:** Ich mache zuerst eine _______. (Er untersucht den Patienten.) | ______________ |
+| 4 | **Arzt:** Sie haben eine _______. Keine Sorge! | ______________ |
+| 5 | **Arzt:** Ich gebe Ihnen ein _______. | ______________ |
+| 6 | **Arzt:** Gehen Sie zur _______ und holen Sie das Medikament ab. | ______________ |
+| 7 | **Arzt:** Dann _______ Sie sich zu Hause aus. | ______________ |
+
+</div>
 
 ---
 
 ## التمرين 5: اكتب عن تجربة مرضية ✍️
 
-**اكتب فقرة من 8-10 جمل عن آخر مرة مرضت فيها. استخدم الأسئلة كمساعدة:**
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ich hatte Fieber und Kopfschmerzen|Fieber und Kopfschmerzen", "Ich bin nach zwei Tagen zum Arzt gegangen|nach zwei Tagen", "Der Arzt sagte, dass ich die Grippe habe|dass ich die Grippe habe", "Er hat mir ein Rezept verschrieben|ein Rezept", "Es hat ungefähr eine Woche gedauert|ungefähr eine Woche"]'>
 
-1. Was hattest du für Symptome؟ (ما هي الأعراض التي شعرت بها؟)
-2. Wann bist du zum Arzt gegangen؟ (متى ذهبت للطبيب؟)
-3. Was hat der Arzt gesagt؟ (ماذا قال الطبيب؟)
-4. Was hat er verschrieben؟ (ماذا وصف لك؟)
-5. Wie lange hat es gedauert, bis du besser wurdist؟ (كم استغرق الشفاء؟)
+**اكتب فقرة عن آخر مرة مرضت فيها — أجب عن كل سؤال بجملة كاملة:**
+
+| # | السؤال الدليل | جملتك |
+|---|----------------|--------|
+| 1 | Was hattest du für Symptome؟ (ما هي الأعراض التي شعرت بها؟) | ______________ |
+| 2 | Wann bist du zum Arzt gegangen؟ (متى ذهبت للطبيب؟) | ______________ |
+| 3 | Was hat der Arzt gesagt؟ (ماذا قال الطبيب؟) | ______________ |
+| 4 | Was hat er verschrieben؟ (ماذا وصف لك؟) | ______________ |
+| 5 | Wie lange hat es gedauert, bis du besser wurdist؟ (كم استغرق الشفاء؟) | ______________ |
+
+</div>
 
 ---
 

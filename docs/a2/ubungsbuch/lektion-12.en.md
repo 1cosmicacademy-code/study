@@ -5,24 +5,30 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["Mathematik|Mathe", "Deutsch", "Englisch", "Geschichte", "Biologie", "Sport", "Kunst", "Musik", "Erdkunde", "Physik"]'>
+
 ## Exercise 1: School Subjects 🖊️
 
-**A. Match the school subject to the appropriate description:**
+**A. Read the description and write the correct school subject:**
 
-| Subject | Description |
-|---------|-------------|
-| 1. Mathematik | a. We learn about past times and events. |
-| 2. Deutsch | b. We read books and write texts. |
-| 3. Englisch | c. We calculate and work with numbers. |
-| 4. Geschichte | d. We learn the English language and culture. |
-| 5. Biologie | e. We learn about animals, plants and the human body. |
-| 6. Sport | f. We do gymnastics, run and play games. |
-| 7. Kunst | g. We paint pictures and do creative projects. |
-| 8. Musik | h. We sing songs and play instruments. |
-| 9. Erdkunde | i. We learn about countries, continents and maps. |
-| 10. Physik | j. We experiment and learn about natural laws. |
+| # | Description | Answer |
+|---|-------------|--------|
+| 1 | Wir rechnen und arbeiten mit Zahlen. (We calculate and work with numbers.) | ______________ |
+| 2 | Wir lesen Bücher und schreiben Texte. (We read books and write texts.) | ______________ |
+| 3 | Wir lernen die englische Sprache und Kultur. (We learn the English language and culture.) | ______________ |
+| 4 | Wir lernen über frühere Zeiten und Ereignisse. (We learn about past times and events.) | ______________ |
+| 5 | Wir lernen über Tiere, Pflanzen und den menschlichen Körper. (We learn about animals, plants and the human body.) | ______________ |
+| 6 | Wir turnen, laufen und spielen Spiele. (We do gymnastics, run and play games.) | ______________ |
+| 7 | Wir malen Bilder und machen kreative Projekte. (We paint pictures and do creative projects.) | ______________ |
+| 8 | Wir singen Lieder und spielen Instrumente. (We sing songs and play instruments.) | ______________ |
+| 9 | Wir lernen über Länder, Kontinente und Karten. (We learn about countries, continents and maps.) | ______________ |
+| 10 | Wir experimentieren und lernen über Naturgesetze. (We experiment and learn about natural laws.) | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Man sieht ein Klassenzimmer.|Man sieht ein Klassenzimmer|Ein Klassenzimmer", "Sie sind im Klassenzimmer.|Sie sind im Klassenzimmer|Im Klassenzimmer", "Sechs.|Sechs|Es sind sechs Personen.", "Er erklärt die Grammatik an der Tafel.|Er schreibt deutsche Wörter an die Tafel.", "Er meldet sich.|Ein Schüler hebt die Hand.", "Bücher und Hefte.|Bücher und Hefte liegen auf den Tischen."]'>
 
 ## Exercise 2: Picture Description (Bildbeschreibung) ✍️
 
@@ -31,33 +37,42 @@
 > *(Imagine: A classroom with a teacher and students, German words on the board, one student raising their hand)*
 
 **Questions:**
-1. What do you see in the picture?
-2. Where are the people?
-3. How many people are in the picture?
-4. What is the teacher doing?
-5. What is a student doing?
-6. What is on the desks?
+
+| # | Question | Answer (in German) |
+|---|----------|--------------------|
+| 1 | Was sieht man auf dem Bild? (What do you see in the picture?) | ______________ |
+| 2 | Wo sind die Personen? (Where are the people?) | ______________ |
+| 3 | Wie viele Personen sind auf dem Bild? (How many people are in the picture?) | ______________ |
+| 4 | Was macht der Lehrer / die Lehrerin? (What is the teacher doing?) | ______________ |
+| 5 | Was macht ein Schüler / eine Schülerin? (What is a student doing?) | ______________ |
+| 6 | Was liegt auf den Tischen? (What is on the desks?) | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Lisa|Max|Anna|Ali", "Welche Fächer", "Mathe|Englisch|Deutsch", "Deutsch|Mathe|Englisch", "Heft|Buch", "morgen", "natürlich|gerne", "Bücher"]'>
 
 ## Exercise 3: School Dialogue 🗣️
 
 **A. Complete the dialogue between a student and a teacher:**
 
 **Schüler:** Guten Morgen, Herr Müller!
-**Lehrer:** Guten Morgen, _______! Setz dich bitte.
-**Schüler:** Danke. _______ haben wir heute?
-**Lehrer:** In der ersten Stunde haben wir _______ und in der zweiten Stunde _______.
-**Schüler:** Ich habe mein _______ vergessen. Tut mir leid.
-**Lehrer:** Das ist nicht schlimm, aber bring es _______ mit.
-**Schüler:** Ja, _______. Versprochen!
-**Lehrer:** Gut. Öffnet bitte die _______ auf Seite 45.
+
+| # | Dialogue | Missing word |
+|---|----------|--------------|
+| 1 | **Lehrer:** Guten Morgen, _______ ! Setz dich bitte. | ______________ |
+| 2 | **Schüler:** Danke. _______ haben wir heute? | ______________ |
+| 3 | **Lehrer:** In der ersten Stunde haben wir _______ … | ______________ |
+| 4 | **Lehrer:** … und in der zweiten Stunde _______ . | ______________ |
+| 5 | **Schüler:** Ich habe mein _______ vergessen. Tut mir leid. | ______________ |
+| 6 | **Lehrer:** Das ist nicht schlimm, aber bring es _______ mit. | ______________ |
+| 7 | **Schüler:** Ja, _______ . Versprochen! | ______________ |
+| 8 | **Lehrer:** Gut. Öffnet bitte die _______ auf Seite 45. | ______________ |
+
+</div>
 
 ---
-
-## Exercise 4: School Schedule ✍️
-
-**A. Read the school schedule and answer the questions:**
 
 | Time | Monday | Tuesday | Wednesday | Thursday | Friday |
 |------|--------|---------|-----------|----------|--------|
@@ -66,27 +81,56 @@
 | 9:50-10:35 | English | PE | Biology | Music | German |
 | 10:40-11:25 | History | Art | English | Biology | — |
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["Am Montag, am Mittwoch und am Donnerstag.|Montag, Mittwoch und Donnerstag|Am Montag, Mittwoch und Donnerstag", "Deutsch, Mathe, Biologie und Englisch.|Deutsch, Mathe, Biologie, Englisch|Deutsch, Mathe, Biologie und Englisch", "Vier.|Vier|vier Stunden", "Am Dienstag und am Freitag.|Dienstag und Freitag|Am Dienstag und Freitag", "Biologie"]'>
+
+## Exercise 4: School Schedule ✍️
+
+**A. Read the school schedule and answer the questions:**
+
 **Questions:**
-1. When does the student have Math?
-2. What subjects does he have on Wednesday?
-3. How many hours of English does he have per week?
-4. On which days does he have PE (Sports)?
-5. What subject does he have on Thursday in the fourth period?
+
+| # | Question | Answer (in German) |
+|---|----------|--------------------|
+| 1 | Wann hat der Schüler Mathe? (When does the student have Math?) | ______________ |
+| 2 | Welche Fächer hat er am Mittwoch? (What subjects does he have on Wednesday?) | ______________ |
+| 3 | Wie viele Stunden Englisch hat er in der Woche? (How many hours of English per week?) | ______________ |
+| 4 | An welchen Tagen hat er Sport? (On which days does he have PE?) | ______________ |
+| 5 | Welches Fach hat er am Donnerstag in der vierten Stunde? (What subject on Thursday in the fourth period?) | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Die Schule beginnt um acht Uhr.|Sie beginnt um 8 Uhr.|Um acht Uhr.", "Ich habe Mathe, Deutsch und Englisch.|Mathe, Deutsch und Englisch", "Ich esse und spiele mit meinen Freunden.|Ich esse mein Frühstück.", "Die Schule endet um halb eins.|Sie endet um halb eins.|Um 13 Uhr.", "Ich mache meine Hausaufgaben.|Ich spiele Fußball."]'>
 
 ## Exercise 5: Write about Your School Day ✍️
 
 **A. Write 8-10 sentences about a typical school day. Use: zuerst, dann, danach, später, am Nachmittag, nach der Schule**
 
-**Guiding questions:**
-- When does school start?
-- What subjects do you have?
-- What do you do during break?
-- When does school end?
-- What do you do after school?
+**Guiding questions — answer each with a complete German sentence:**
+
+| # | Guide question | Your sentence |
+|---|----------------|---------------|
+| 1 | Wann beginnt die Schule? (When does school start?) | ______________ |
+| 2 | Welche Fächer hast du? (What subjects do you have?) | ______________ |
+| 3 | Was machst du in der Pause? (What do you do during break?) | ______________ |
+| 4 | Wann endet die Schule? (When does school end?) | ______________ |
+| 5 | Was machst du nach der Schule? (What do you do after school?) | ______________ |
+
+</div>
 
 **B. Write 4-6 sentences about your favorite subject and why you like it:**
+
+**Guiding questions — answer each with a complete German sentence:**
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Mein Lieblingsfach ist Sport.|Mein Lieblingsfach ist Englisch.", "Weil es interessant ist.|Weil der Lehrer sehr nett ist."]'>
+
+| # | Guide question | Your sentence |
+|---|----------------|---------------|
+| 1 | Was ist dein Lieblingsfach? (What is your favorite subject?) | ______________ |
+| 2 | Warum magst du dieses Fach? (Why do you like this subject?) | ______________ |
+
+</div>
 
 ---
 

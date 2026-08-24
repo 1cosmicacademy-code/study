@@ -65,41 +65,41 @@
 
 ---
 
+<div class="exercise" markdown="1" data-type="text" data-answers='["Nein, ich habe nichts vor.|Nichts Besonderes.|Nein, nichts", "Ja, gern. Ich komme mit.|Ja, ich komme mit|Gern", "Ja, das passt gut.|Ja, passt|Passt gut", "Ja, gern. Ich habe Hunger.|Gern, ich habe Hunger|Ja, gern", "Abgemacht!|Abgemacht|Bis dann!"]'>
+
 ## Exercise 4: Dialogue — Free Time 🎯
 
-**Complete the dialogue between Lisa and Tom:**
+**Complete the dialogue between Lisa and Tom (answer in German):**
 
-**Lisa:** Hi Tom, do you have plans for the weekend?
+> ✍️ Write a short, appropriate reply for Tom in each box (several versions are accepted).
 
-**Tom:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+| # | Lisa says | Tom's reply |
+|---|-----------|-------------|
+| 1 | Hi Tom, do you have plans for the weekend? | ______________ |
+| 2 | I'd like to go to the cinema. Will you come along? | ______________ |
+| 3 | The movie starts at 7 PM. Is that okay for you? | ______________ |
+| 4 | Great! Should we grab something to eat beforehand? | ______________ |
+| 5 | Good, then let's meet at 5:30 PM at the station. | ______________ |
 
-**Lisa:** I'd like to go to the cinema. Will you come along?
-
-**Tom:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Lisa:** The movie starts at 7 PM. Is that okay for you?
-
-**Tom:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Lisa:** Great! Should we grab something to eat beforehand?
-
-**Tom:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Lisa:** Good, then let's meet at 5:30 PM at the station.
-
-**Tom:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+</div>
 
 ---
 
+<div class="exercise" markdown="1" data-type="text" data-answers='["Ich spiele gern Fußball.|Ich lese gern.|Ich höre gern Musik.", "Meine Hobbys sind Fußball und Lesen.|Mein Hobby ist Fotografieren.", "Ja, ich spiele Tennis.|Ja, ich spiele Fußball.|Nein, ich mache keinen Sport.", "Ja, ich treffe mich oft mit Freunden.|Ja, am Wochenende.", "Ich lese lieber.|Ich sehe lieber fern."]'>
+
 ## Exercise 5: Write About Your Hobbies ✍️
 
-**Write a paragraph (40-60 words) about your hobbies and free time. Use the questions as a guide:**
+**Answer the questions briefly in German, then use your answers to write a paragraph (40-60 words) on paper:**
 
-- What do you like to do in your free time?
-- What hobbies do you have?
-- Do you play sports? Which ones?
-- Do you meet friends?
-- Do you like watching TV or do you prefer reading?
+| # | Question | Your answer |
+|---|----------|-------------|
+| 1 | What do you like to do in your free time? | ______________ |
+| 2 | What hobbies do you have? | ______________ |
+| 3 | Do you play sports? Which ones? | ______________ |
+| 4 | Do you meet friends? | ______________ |
+| 5 | Do you like watching TV or do you prefer reading? | ______________ |
+
+</div>
 
 ---
 

@@ -5,94 +5,106 @@
 
 ---
 
+> die Firma — das Gehalt — der Chef — die Bewerbung — der Termin — die Aufgabe — die Kollegen — die Abteilung
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["die Firma|Firma", "der Chef|Chef", "das Gehalt|Gehalt", "die Bewerbung|Bewerbung", "der Termin|Termin", "die Kollegen|Kollegen", "die Abteilung|Abteilung", "die Aufgabe|Aufgabe"]'>
+
 ## Exercise 1: Job Vocabulary 🖊️
 
 **Fill in the blanks with the correct word from the box:**
 
-| die Firma | das Gehalt | der Chef | die Bewerbung | der Termin | die Aufgabe | die Kollegen | die Abteilung |
-|-----------|------------|----------|---------------|------------|-------------|--------------|---------------|
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | I work at a large ______. | ______________ |
+| 2 | My ______ is very friendly and helpful. | ______________ |
+| 3 | The ______ is good, but I would like to earn more. | ______________ |
+| 4 | My ______ was successful — I got the job! | ______________ |
+| 5 | I have a ______ at 2 PM with the client. | ______________ |
+| 6 | My ______ are nice; we often eat together. | ______________ |
+| 7 | The marketing ______ is looking for new employees. | ______________ |
+| 8 | My first ______ is the market analysis. | ______________ |
 
-1. I work at a large \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.
-2. My \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is very friendly and helpful.
-3. The \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is good, but I'd like to earn more.
-4. My \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ was successful — I got the job!
-5. I have a \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ at 2 PM with the client.
-6. My \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ are nice; we often eat together.
-7. The marketing \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is looking for new employees.
-8. My first \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the market analysis.
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["war", "hatte", "waren", "hattest", "waren", "wart", "hatte", "hatte"]'>
 
 ## Exercise 2: Präteritum — sein and haben 🔗
 
-**Use the correct simple past form of sein or haben:**
+**Complete the sentences with the correct simple past form of sein or haben:**
 
-1. I \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ at the office yesterday. (sein)
-2. My boss \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ no time. (haben)
-3. We \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ a great team. (sein)
-4. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ you (sg.) have a different job before? (haben)
-5. My colleagues \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ all very nice. (sein)
-6. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ you (pl.) satisfied with the project? (sein)
-7. I used to \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ a long commute. (haben)
-8. The company \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ only ten employees back then. (haben)
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Ich ______ gestern im Büro. (sein) | ______________ |
+| 2 | Mein Chef ______ keine Zeit. (haben) | ______________ |
+| 3 | Wir ______ ein tolles Team. (sein) | ______________ |
+| 4 | ______ du früher einen anderen Job? (haben) | ______________ |
+| 5 | Meine Kollegen ______ alle sehr nett. (sein) | ______________ |
+| 6 | ______ ihr mit dem Projekt zufrieden? (sein) | ______________ |
+| 7 | Früher ______ ich einen langen Arbeitsweg. (haben) | ______________ |
+| 8 | Die Firma ______ damals nur zehn Angestellte. (haben) | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["d", "c", "a", "e", "f", "b"]'>
 
 ## Exercise 3: Match Question & Answer (Job Interview) 🔗
 
-**Match each job interview question to the correct answer:**
+**Match each job interview question to the correct answer — type only the letter (a-f):**
 
-| Question | Answer |
-|----------|--------|
-| 1. Why did you apply to us? | a. Yes, I had a lot of contact with customers. |
-| 2. What were your tasks in your last job? | b. Thank you for the interview. Goodbye! |
-| 3. Do you have sales experience? | c. I was responsible for customer service. |
-| 4. What is your biggest goal? | d. I am interested in the work in your team. |
-| 5. Do you have any questions? | e. I want to develop myself long-term. |
-| 6. Thank you for the interview! | f. Yes, how many employees are in the department? |
+| # | Question | Answer |
+|---|----------|--------|
+| 1 | Warum haben Sie sich bei uns beworben? | ______________ |
+| 2 | Was waren Ihre Aufgaben im letzten Job? | ______________ |
+| 3 | Haben Sie Erfahrung im Vertrieb? | ______________ |
+| 4 | Was ist Ihr größtes Ziel? | ______________ |
+| 5 | Haben Sie noch Fragen? | ______________ |
+| 6 | Vielen Dank für das Gespräch! | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Vielen Dank!|Vielen Dank|Danke schön!|Danke schön", "Ich habe zwei Jahre als IT-Support gearbeitet.|Ich habe zwei Jahre als IT-Support gearbeitet|Ich war als IT-Support tätig.", "Ich möchte mich weiterentwickeln.|Ich möchte mich weiterentwickeln|Ich möchte neue Aufgaben übernehmen.", "Ich bin kreativ, logisch und lerne schnell.|Ich bin kreativ, logisch und lerne schnell|Ich bin teamfähig und lerne schnell.", "Ja, wie viele Mitarbeiter hat die Abteilung?|Ja, wie viele Mitarbeiter hat die Abteilung|Ja, wie groß ist das Team?", "Vielen Dank! Auf Wiedersehen!|Vielen Dank! Auf Wiedersehen|Danke schön! Auf Wiederhören!"]'>
 
 ## Exercise 4: Dialogue — Job Interview 🎯
 
 **Complete the job interview dialogue between Herr Braun (HR manager) and Julia:**
 
-**Herr Braun:** Good morning, Ms. Schneider. Please take a seat.
+> ✍️ Write the reply of Julia to each line of Herr Braun (in German).
 
-**Julia:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+| # | Herr Braun says | Your reply (Julia) |
+|---|-----------------|--------------------|
+| 1 | Good morning, Ms. Schneider. Please take a seat. | ______________ |
+| 2 | Tell me a bit about your previous experience. | ______________ |
+| 3 | And why do you want to change jobs? | ______________ |
+| 4 | What are your strengths? | ______________ |
+| 5 | Do you have any questions for me? | ______________ |
+| 6 | Good, then you will hear from us next week. | ______________ |
 
-**Herr Braun:** Tell me a bit about your previous experience.
-
-**Julia:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Herr Braun:** And why do you want to change jobs?
-
-**Julia:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Herr Braun:** What are your strengths?
-
-**Julia:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Herr Braun:** Do you have any questions for me?
-
-**Julia:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Herr Braun:** Good, then you'll hear from us next week.
-
-**Julia:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+</div>
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["Mein Traumberuf ist Softwareentwickler.|Mein Traumberuf ist Softwareentwickler|Softwareentwickler", "Ich möchte gern in einem internationalen Unternehmen arbeiten.|In einem internationalen Unternehmen|Ich möchte in einem internationalen Unternehmen arbeiten", "Die Entwicklung neuer Programme und die Zusammenarbeit mit dem Team.|die Entwicklung neuer Programme|Entwicklung neuer Programme und Teamarbeit", "Ich bin kreativ, logisch und lerne schnell.|kreativ und logisch|Ich bin kreativ, logisch und lerne schnell", "Weil ich meine Leidenschaft für Technologie nutzen kann.|Ich kann meine Leidenschaft für Technologie nutzen.", "Früher hatte ich einen Job als IT-Support.|Ich hatte einen Job als IT-Support|Früher hatte ich einen Job als IT-Support"]'>
+
 ## Exercise 5: Write About Your Dream Job ✍️
 
-**Write a paragraph (50-70 words) about your dream job. Use the questions as a guide:**
+**Answer each guide question with a complete sentence, then use your answers to build a paragraph (50-70 words) about your dream job:**
 
-- What is your dream profession?
-- Where would you like to work?
-- What tasks would you like to have?
-- What qualities do you have?
-- Why is this job perfect for you?
-- What was your path so far?
+| # | Guide question | Your sentence |
+|---|----------------|---------------|
+| 1 | Was ist dein Traumberuf? | ______________ |
+| 2 | Wo möchtest du arbeiten? | ______________ |
+| 3 | Welche Aufgaben hattest du gern? | ______________ |
+| 4 | Welche Eigenschaften hast du? | ______________ |
+| 5 | Warum ist dieser Job perfekt für dich? | ______________ |
+| 6 | Wie war dein bisheriger Weg? | ______________ |
+
+</div>
 
 ---
 

@@ -63,44 +63,40 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["Suchen Sie eine neue Stelle?|Suchen Sie eine neue Stelle|Wie kann ich Ihnen helfen?|Wie kann ich Ihnen helfen", "Was haben Sie studiert?|Was haben Sie studiert|Und was haben Sie beruflich gemacht?", "Was sind Ihre Stärken?|Was sind Ihre Stärken|Welche Eigenschaften haben Sie?|Welche Eigenschaften haben Sie", "Haben Sie Erfahrung in der Projektarbeit?|Haben Sie Erfahrung in der Projektarbeit|Haben Sie viel Erfahrung?", "Vielen Dank! Auf Wiederhören!|Vielen Dank! Auf Wiederhören|Danke schön! Auf Wiedersehen!|Danke schön! Auf Wiedersehen"]'>
+
 ## التمرين 4: أكمل الحوار (مقابلة عمل) 🎯
 
 **أكمل حوار مقابلة العمل بين Susanne و Frau Dr. Weber:**
 
-**Frau Dr. Weber:** Guten Tag, Frau Schmidt. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+> ✍️ اكتب الجملة الناقصة للمتحدث في كل موضع (عدة صيغ مقبولة).
 
-**Susanne:** Guten Tag, Frau Dr. Weber. Ja, ich bin auf der Suche nach einer neuen Stelle.
+| # | السياق | أكمل ما قاله المتحدث |
+|---|--------|---------------------|
+| 1 | تبدأ Frau Dr. Weber الحديث: Guten Tag, Frau Schmidt. … | ______________ |
+| 2 | سؤال Weber الذي تليه إجابة Susanne: Ich habe Wirtschaftswissenschaften studiert und fünf Jahre als Managerin gearbeitet. | ______________ |
+| 3 | سؤال Weber الذي تليه إجابة Susanne: Ich bin organisiert, teamfähig und lerne schnell. | ______________ |
+| 4 | سؤال Weber الذي تليه إجابة Susanne: Ja, ich habe viel Erfahrung in der Projektarbeit. Das macht mir Spaß. | ______________ |
+| 5 | ردّ Susanne على جملة Weber: Gut, dann melden wir uns nächste Woche. | ______________ |
 
-**Frau Dr. Weber:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Susanne:** Ich habe Wirtschaftswissenschaften studiert und fünf Jahre als Managerin gearbeitet.
-
-**Frau Dr. Weber:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Susanne:** Ich bin organisiert, teamfähig und lerne schnell.
-
-**Frau Dr. Weber:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Susanne:** Ja, ich habe viel Erfahrung in der Projektarbeit. Das macht mir Spaß.
-
-**Frau Dr. Weber:** Gut, dann melden wir uns nächste Woche.
-
-**Susanne:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+</div>
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["Von Beruf bin ich Architekt.|Ich bin Architekt|Von Beruf bin ich Architektin", "Für meinen Beruf braucht man Geduld und Organisation.|Man braucht Geduld und Organisation|Geduld und Organisation", "Ich arbeite gern kreativ und im Team.|Ich arbeite gern im Team|Ich arbeite lieber im Team", "Zurzeit lerne ich Deutsch.|Zurzeit lerne ich Deutsch|Ich lerne gerade Deutsch"]'>
+
 ## التمرين 5: اكتب عن مهنتك ✍️
 
-**اكتب فقرة (40-60 كلمة) تصف فيها مهنتك أو المهنة التي تريدها. استخدم الأسئلة كدليل:**
+**أجب عن كل سؤال بجملة كاملة، ثم استخدم إجاباتك لتكوين فقرة (40-60 كلمة) تصف فيها مهنتك أو المهنة التي تريدها:**
 
-- Was bist du von Beruf? / Was möchtest du werden?
-- Welche Eigenschaften braucht man für diesen Beruf?
-- Arbeitest du gern allein oder im Team?
-- Was lernst du gerade?
+| # | السؤال الدليل | جملتك |
+|---|---------------|--------|
+| 1 | Was bist du von Beruf? / Was möchtest du werden? | ______________ |
+| 2 | Welche Eigenschaften braucht man für diesen Beruf? | ______________ |
+| 3 | Arbeitest du gern allein oder im Team? | ______________ |
+| 4 | Was lernst du gerade? | ______________ |
 
-✅ **مثال للحل:**
-
-> Von Beruf bin ich Architekt. Ich arbeite gern kreativ und im Team. Für meinen Beruf braucht man Geduld und Organisation. Zurzeit lerne ich Deutsch, um in Deutschland zu arbeiten. Mein Ziel ist ein guter Job in einem internationalen Team.
+</div>
 
 ---
 

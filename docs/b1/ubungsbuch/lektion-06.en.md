@@ -8,9 +8,9 @@
 
 ## Exercise 1: Types of Insurance 🛡️
 
-**Choose the correct answer:**
-
 <div class="exercise" data-type="choice" data-answers='["A","C","B","B","C"]' markdown="1">
+
+**Choose the correct answer:**
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -26,19 +26,19 @@
 
 ## Exercise 2: Genitive — Whose? 🔗
 
+<div class="exercise" data-type="text" data-answers='["meines Autos","des Kunden","unserer Wohnung","der Firma","der Kinder"]' markdown="1">
+
 **Complete the sentences with Genitive (whose?):**
 
 **Example:** Die Versicherung _______ (mein Auto) → Die Versicherung **meines Autos**
 
-<div class="exercise" data-type="text" data-answers='["meines Autos","des Kunden","unserer Wohnung","der Firma","der Kinder"]' markdown="1">
-
 | # | Sentence | Answer |
 |---|----------|--------|
-| 1 | Die Versicherung _______ kostet 500 Euro im Jahr. (mein Auto) | meines Autos |
-| 2 | Der Vertrag _______ läuft drei Jahre. (der Kunde) | des Kunden |
-| 3 | Wir haben den Schaden _______ gemeldet. (unsere Wohnung) | unserer Wohnung |
-| 4 | Die Police _______ ist sehr gut. (die Firma) | der Firma |
-| 5 | Die Prämie _______ ist gestiegen. (die Kinder) | der Kinder |
+| 1 | Die Versicherung _______ kostet 500 Euro im Jahr. (mein Auto) | ______________ |
+| 2 | Der Vertrag _______ läuft drei Jahre. (der Kunde) | ______________ |
+| 3 | Wir haben den Schaden _______ gemeldet. (unsere Wohnung) | ______________ |
+| 4 | Die Police _______ ist sehr gut. (die Firma) | ______________ |
+| 5 | Die Prämie _______ ist gestiegen. (die Kinder) | ______________ |
 
 </div>
 
@@ -61,30 +61,42 @@
 
 ## Exercise 4: Dialogue at the Insurance Company 💬
 
-**Complete the dialogue with the appropriate words:**
+<div class="exercise" data-type="text" markdown="1" data-answers='["Versicherung","Hausratversicherung|Versicherung","Hausratversicherung","vergleichen","Prämie","Prämie","Schaden","Schaden"]'>
 
-| Versicherung | Vertrag | Schaden | Prämie | Police | melden | vergleichen |
+**Complete the dialogue with the appropriate words from the box:**
 
-**Kunde:** Guten Tag! Ich möchte eine neue _______ abschließen.
-**Mitarbeiter:** Sehr gerne! Was für eine _______ suchen Sie?
-**Kunde:** Ich brauche eine _______ für meine Wohnung.
-**Mitarbeiter:** Verstehen Sie. Möchten Sie _______ mit anderen Anbietern?
-**Kunde:** Ja, natürlich! Was kostet die _______ pro Monat?
-**Mitarbeiter:** Die _______ beträgt 25 Euro im Monat.
-**Kunde:** Was muss ich tun, wenn ein _______ in meiner Wohnung passiert?
-**Mitarbeiter:** Dann müssen Sie den _______ sofort uns melden.
+> Versicherung — Vertrag — Schaden — Prämie — Police — melden — vergleichen
+
+| # | Speaker & Sentence | Answer |
+|---|---------------------|--------|
+| 1 | **Kunde:** Guten Tag! Ich möchte eine neue _______ abschließen. | ______________ |
+| 2 | **Mitarbeiter:** Sehr gerne! Was für eine _______ suchen Sie? | ______________ |
+| 3 | **Kunde:** Ich brauche eine _______ für meine Wohnung. | ______________ |
+| 4 | **Mitarbeiter:** Verstehen Sie. Möchten Sie _______ mit anderen Anbietern? | ______________ |
+| 5 | **Kunde:** Ja, natürlich! Was kostet die _______ pro Monat? | ______________ |
+| 6 | **Mitarbeiter:** Die _______ beträgt 25 Euro im Monat. | ______________ |
+| 7 | **Kunde:** Was muss ich tun, wenn ein _______ in meiner Wohnung passiert? | ______________ |
+| 8 | **Mitarbeiter:** Dann müssen Sie den _______ sofort uns melden. | ______________ |
+
+</div>
 
 ---
 
 ## Exercise 5: Write About Your Insurance ✍️
 
-**Write a paragraph of 8-10 sentences about your insurance. Use the questions as guidance:**
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ich habe eine Krankenversicherung und eine Haftpflichtversicherung|Krankenversicherung und Haftpflichtversicherung", "Die Prämie kostet 120 Euro pro Monat|Die Prämie ist 120 Euro pro Monat|120 Euro pro Monat", "Ja, ich habe schon einen Schaden gemeldet|Nein, ich habe noch keinen Schaden gemeldet", "Die wichtigste Versicherung für mich ist die Krankenversicherung|die Krankenversicherung", "Ja, ich habe meine Versicherungen online verglichen|Ja, ich habe verglichen"]'>
 
-1. Welche Versicherungen hast du? (What insurance do you have?)
-2. Was kostet die Prämie pro Monat? (What's the monthly premium?)
-3. Hast du schon einmal einen Schaden gemeldet? (Have you ever reported damage?)
-4. Was ist die wichtigste Versicherung für dich? (What's the most important insurance for you?)
-5. Hast du deine Versicherungen verglichen? (Have you compared your insurances?)
+**Write a paragraph about your insurance — answer each guiding question with a full sentence:**
+
+| # | Guiding Question | Your Sentence |
+|---|-------------------|---------------|
+| 1 | Welche Versicherungen hast du? (What insurance do you have?) | ______________ |
+| 2 | Was kostet die Prämie pro Monat? (How much is the monthly premium?) | ______________ |
+| 3 | Hast du schon einmal einen Schaden gemeldet? (Have you ever reported damage?) | ______________ |
+| 4 | Was ist die wichtigste Versicherung für dich? (Which insurance is most important for you?) | ______________ |
+| 5 | Hast du deine Versicherungen verglichen? (Have you compared your insurances?) | ______________ |
+
+</div>
 
 ---
 

@@ -9,79 +9,97 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["die Kindheit|Kindheit", "der Wunsch|Wunsch", "die Erinnerung|Erinnerung", "das Ziel|Ziel", "die Hoffnung|Hoffnung", "der Traum|Traum"]'>
+
 ## Exercise 1: Memory and Wish Vocabulary — Fill in the Blank 🖊️
 
-**Choose the right word for each sentence:**
+**Choose the right word for each sentence from the box:**
 
-| die Erinnerung (memory) | der Wunsch (wish) | das Ziel (goal) | die Hoffnung (hope) | die Kindheit (childhood) | der Traum (dream) |
-|-------------------------|-------------------|-----------------|---------------------|-------------------------|-------------------|
+> die Erinnerung (memory) — der Wunsch (wish) — das Ziel (goal) — die Hoffnung (hope) — die Kindheit (childhood) — der Traum (dream)
 
-1. Back in my __________________, I played a lot with my friends.
-2. My biggest __________________ is a trip around the world.
-3. I have a nice __________________ of my first day of school.
-4. My __________________ for next year is to learn German.
-5. The __________________ that everything will be okay gives me strength.
-6. His __________________ is to have his own house one day.
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Back in my __________________, I played a lot with my friends. | ______________ |
+| 2 | My biggest __________________ is a trip around the world. | ______________ |
+| 3 | I have a nice __________________ of my first day of school. | ______________ |
+| 4 | My __________________ for next year is to learn German. | ______________ |
+| 5 | The __________________ that everything will be okay gives me strength. | ______________ |
+| 6 | His __________________ is to have his own house one day. | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Als ich klein war, habe ich viel mit meinem Opa gespielt.|Als ich klein war, habe ich viel mit meinem Opa gespielt", "Als wir im Urlaub waren, hat es jeden Tag geregnet.|Als wir im Urlaub waren, hat es jeden Tag geregnet", "Als ich nach Hause kam, kochte meine Mutter Abendessen.|Als ich nach Hause kam, kochte meine Mutter Abendessen", "Als sie die Nachricht hörte, freute sie sich sehr.|Als sie die Nachricht hörte, freute sie sich sehr", "Als wir uns zum ersten Mal trafen, waren wir beide sehr nervös.|Als wir uns zum ersten Mal trafen, waren wir beide sehr nervös"]'>
 
 ## Exercise 2: Subordinate Clauses with "als" 🔗
 
-**Connect the sentences using "als":**
+**Connect the two sentences into one sentence using "als":**
 
-1. I was small. I played a lot with my grandpa.
-   → Als ich ____________, ____________ ich viel mit meinem Opa ____________.
+| # | The two sentences | Combined sentence |
+|---|-------------------|-------------------|
+| 1 | I was small.<br>I played a lot with my grandpa. | ______________ |
+| 2 | We were on vacation.<br>It rained every day. | ______________ |
+| 3 | I came home.<br>My mother was cooking dinner. | ______________ |
+| 4 | She heard the news.<br>She was very happy. | ______________ |
+| 5 | We met for the first time.<br>We were both very nervous. | ______________ |
 
-2. We were on vacation. It rained every day.
-   → Als wir ____________, ____________ es jeden Tag ____________.
-
-3. I came home. My mother was cooking dinner.
-   → Als ich ____________, ____________ meine Mutter Abendessen.
-
-4. She heard the news. She was very happy.
-   → Als sie ____________, ____________ sie sich sehr.
-
-5. We met for the first time. We were both very nervous.
-   → Als wir ____________, ____________ wir beide sehr nervös.
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ich würde gern ein Auto haben.|Ich würde gern ein Auto haben|Ich würde gerne ein Auto haben", "Sie würde gern in Berlin wohnen.|Sie würde gern in Berlin wohnen|Sie würde gerne in Berlin wohnen", "Wir würden gern eine Weltreise machen.|Wir würden gern eine Weltreise machen|Wir würden gerne eine Weltreise machen", "Er würde gern perfekt Deutsch sprechen.|Er würde gern perfekt Deutsch sprechen|Er würde gerne perfekt Deutsch sprechen", "Ihr würdet gern mehr Zeit haben.|Ihr würdet gern mehr Zeit haben|Ihr würdet gerne mehr Zeit haben", "Ich würde gern fliegen.|Ich würde gern fliegen|Ich würde gerne fliegen"]'>
 
 ## Exercise 3: Expressing Wishes (würde + Infinitive) ✍️
 
-**Transform the sentences into wishes using würde + Infinitive:**
+**Transform the sentences into wishes using würde + Infinitive (write the complete sentence):**
 
-| Original sentence | Wish (würde) |
-|------------------|--------------|
-| 1. I have a car. | I __________________ a car __________________. |
-| 2. She lives in Berlin. | She __________________ in Berlin __________________. |
-| 3. We take a world trip. | We __________________ a world trip __________________. |
-| 4. He speaks perfect German. | He __________________ perfect German __________________. |
-| 5. You (plural) have more time. | You __________________ more time __________________. |
-| 6. I can fly. | I __________________ __________________ __________________. |
+| # | Original sentence | Wish |
+|---|-------------------|------|
+| 1 | I have a car. | ______________ |
+| 2 | She lives in Berlin. | ______________ |
+| 3 | We take a world trip. | ______________ |
+| 4 | He speaks perfect German. | ______________ |
+| 5 | You (plural) have more time. | ______________ |
+| 6 | I can fly. | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["als wir Kinder waren", "spielten", "erinnerst", "war", "machst du heute gern|machst du", "würde gern ans Meer fahren|würde gerne ans Meer fahren"]'>
 
 ## Exercise 4: Sharing Memories Dialogue 💬
 
 **Complete the dialogue between two friends talking about memories and wishes:**
 
-**Tobias:** Weißt du noch, als wir __________________ (sein) Kinder __________________ (sein)?
-**Mia:** Ja, wir __________________ (spielen) jeden Tag zusammen im Park.
-**Tobias:** __________________ (erinnern) du dich an unseren Lehrer Herrn Schmidt?
-**Mia:** Ja, er __________________ (sein) sehr nett, aber auch streng.
-**Tobias:** Was __________________ (machen) du heute gern, wenn du frei __________________ (haben)?
-**Mia:** Ich __________________ (würde) gern ans Meer __________________ (fahren).
+| # | Dialogue | Answer |
+|---|----------|--------|
+| 1 | **Tobias:** Weißt du noch, __________________? (wir / Kinder sein) | ______________ |
+| 2 | **Mia:** Ja, wir __________________ (spielen) jeden Tag zusammen im Park. | ______________ |
+| 3 | **Tobias:** __________________ (erinnern) du dich an unseren Lehrer Herrn Schmidt? | ______________ |
+| 4 | **Mia:** Ja, er __________________ (sein) sehr nett, aber auch streng. | ______________ |
+| 5 | **Tobias:** Was __________________ (du / heute gern machen), wenn du frei hast? | ______________ |
+| 6 | **Mia:** Ich __________________ (gern / ans Meer fahren). | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Als ich klein war, habe ich sehr gern mit meinem Bruder gespielt.|Als ich klein war, habe ich sehr gern mit meinem Bruder gespielt|mit meinem Bruder gespielt", "Eine schöne Erinnerung an meine Schulzeit ist der Ausflug ins Schullandheim.|Eine schöne Erinnerung an meine Schulzeit ist der Ausflug ins Schullandheim|der Ausflug ins Schullandheim", "Wenn ich könnte, würde ich früher mit dem Deutschlernen anfangen.|Wenn ich könnte, würde ich früher mit dem Deutschlernen anfangen|früher mit dem Deutschlernen anfangen", "Mein größter Wunsch für die Zukunft ist es, eines Tages in Deutschland zu leben.|Mein größter Wunsch für die Zukunft ist es, eines Tages in Deutschland zu leben|eines Tages in Deutschland zu leben"]'>
 
 ## Exercise 5: Write About Your Memories and Wishes 📝
 
 **Answer the following questions in complete sentences (3-5 sentences each):**
 
-1. **Was hast du in deiner Kindheit gern gemacht?** (What did you like to do in your childhood?)
-2. **Welche schöne Erinnerung hast du an deine Schulzeit?** (What nice memory do you have of your school days?)
-3. **Was würdest du heute anders machen, wenn du könntest?** (What would you do differently today if you could?)
-4. **Welche Wünsche oder Träume hast du für die Zukunft?** (What wishes or dreams do you have for the future?)
+| # | Question | Your answer |
+|---|----------|-------------|
+| 1 | **Was hast du in deiner Kindheit gern gemacht?** (What did you like to do in your childhood?) | ______________ |
+| 2 | **Welche schöne Erinnerung hast du an deine Schulzeit?** (What nice memory do you have of your school days?) | ______________ |
+| 3 | **Was würdest du heute anders machen, wenn du könntest?** (What would you do differently today if you could?) | ______________ |
+| 4 | **Welche Wünsche oder Träume hast du für die Zukunft?** (What wishes or dreams do you have for the future?) | ______________ |
+
+</div>
 
 ---
 

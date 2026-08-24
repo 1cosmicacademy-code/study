@@ -5,98 +5,103 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["die Küche|Küche", "das Schlafzimmer|Schlafzimmer", "die Miete|Miete", "der Nachbar|Nachbar", "der Balkon|Balkon", "die Wohnung|Wohnung", "das Wohnzimmer|Wohnzimmer", "der Garten|Garten"]'>
+
 ## التمرين 1: مفردات السكن 🖊️
 
 **املأ الفراغات بالكلمة المناسبة من الصندوق:**
 
-| das Wohnzimmer | der Balkon | die Miete | der Nachbar | die Wohnung | das Schlafzimmer | der Garten | die Küche |
-|----------------|------------|----------|-------------|-------------|------------------|------------|-----------|
+> das Wohnzimmer — der Balkon — die Miete — der Nachbar — die Wohnung — das Schlafzimmer — der Garten — die Küche
 
-1. Wir essen immer in der \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.
-2. Im \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ steht mein Bett.
-3. Die \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ ist 800 Euro warm.
-4. Unser \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ ist sehr laut.
-5. Auf dem \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ sitze ich gern in der Sonne.
-6. Die \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ hat drei Zimmer und ist hell.
-7. Im \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ sehen wir fern.
-8. Im \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ spielen die Kinder.
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Wir essen immer in der ______. | ______________ |
+| 2 | Im ______ steht mein Bett. | ______________ |
+| 3 | Die ______ ist 800 Euro warm. | ______________ |
+| 4 | Unser ______ ist sehr laut. | ______________ |
+| 5 | Auf dem ______ sitze ich gern in der Sonne. | ______________ |
+| 6 | Die ______ hat drei Zimmer und ist hell. | ______________ |
+| 7 | Im ______ sehen wir fern. | ______________ |
+| 8 | Im ______ spielen die Kinder. | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Wenn ich Zeit habe, gehe ich spazieren.|Wenn ich Zeit habe, gehe ich spazieren", "Wenn meine Nachbarin laut ist, kann ich nicht schlafen.|Wenn meine Nachbarin laut ist, kann ich nicht schlafen", "Wenn es regnet, bleiben wir zu Hause.|Wenn es regnet, bleiben wir zu Hause", "Wenn ich Urlaub habe, reise ich gern.|Wenn ich Urlaub habe, reise ich gern", "Wenn man im Zentrum wohnt, ist es teurer.|Wenn man im Zentrum wohnt, ist es teurer"]'>
 
 ## التمرين 2: جمل wenn 🔗
 
-**اربط الجملتين باستخدام "wenn":**
+**اربط الجملتين باستخدام "wenn" واكتب الجملة المركبة كاملة (مع الفاصلة):**
 
-1. Ich habe Zeit. Ich gehe spazieren.
-   → \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+| # | الجملتان | الجملة المركبة |
+|---|----------|----------------|
+| 1 | Ich habe Zeit. + Ich gehe spazieren. | ______________ |
+| 2 | Meine Nachbarin ist laut. + Ich kann nicht schlafen. | ______________ |
+| 3 | Es regnet. + Wir bleiben zu Hause. | ______________ |
+| 4 | Ich habe Urlaub. + Ich reise gern. | ______________ |
+| 5 | Man wohnt im Zentrum. + Es ist teurer. | ______________ |
 
-2. Meine Nachbarin ist laut. Ich kann nicht schlafen.
-   → \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-3. Es regnet. Wir bleiben zu Hause.
-   → \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-4. Ich habe Urlaub. Ich reise gern.
-   → \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-5. Man wohnt im Zentrum. Es ist teurer.
-   → \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["auf", "auf", "unter", "vor", "neben", "hinter", "zwischen"]'>
 
 ## التمرين 3: حروف الجر المكانية ✍️
 
 **اختر حرف الجر الصحيح (in, auf, unter, neben, zwischen, vor, hinter):**
 
-1. Die Lampe steht \_\_\_\_\_\_\_\_\_\_\_ dem Tisch. (على)
-2. Das Buch liegt \_\_\_\_\_\_\_\_\_\_\_ dem Regal. (في / على)
-3. Der Hund schläft \_\_\_\_\_\_\_\_\_\_\_ dem Bett. (تحت)
-4. Der Schreibtisch ist \_\_\_\_\_\_\_\_\_\_\_ dem Fenster. (أمام)
-5. Das Badezimmer ist \_\_\_\_\_\_\_\_\_\_\_ dem Schlafzimmer. (بجانب)
-6. Die Garage ist \_\_\_\_\_\_\_\_\_\_\_ dem Haus. (خلف)
-7. Das Sofa steht \_\_\_\_\_\_\_\_\_\_\_ dem Tisch und dem Schrank. (بين)
+| # | الجملة | حرف الجر |
+|---|--------|----------|
+| 1 | Die Lampe steht ______ dem Tisch. (على) | ______________ |
+| 2 | Das Buch liegt ______ dem Regal. (في / على) | ______________ |
+| 3 | Der Hund schläft ______ dem Bett. (تحت) | ______________ |
+| 4 | Der Schreibtisch ist ______ dem Fenster. (أمام) | ______________ |
+| 5 | Das Badezimmer ist ______ dem Schlafzimmer. (بجانب) | ______________ |
+| 6 | Die Garage ist ______ dem Haus. (خلف) | ______________ |
+| 7 | Das Sofa steht ______ dem Tisch und dem Schrank. (بين) | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Guten Tag! Herzlich willkommen im Haus!|Herzlich willkommen!", "Kein Problem. Wenn du Hilfe brauchst, sag einfach Bescheid.|Sag einfach Bescheid", "Gerne! Übrigens gilt ab 22 Uhr Ruhe im Haus.", "Ja, genau. Die meisten Nachbarn halten sich daran.|Ja, genau.", "Bis bald!|Auf Wiederhören!"]'>
 
 ## التمرين 4: حوار — الجيران 🎯
 
-**أكمل الحوار بين Anna (مستأجرة جديدة) و Frau Klein (جارتها):**
+**أكمل الحوار: اكتب ردّ Frau Klein على كل جملة من جمل Anna:**
 
-**Anna:** Guten Tag, ich bin Anna. Ich wohne seit heute in der Wohnung nebenan.
+| # | قالت Anna | ردّك أنت (Frau Klein) |
+|---|-----------|---------------------|
+| 1 | Guten Tag, ich bin Anna. Ich wohne seit heute in der Wohnung nebenan. | ______________ |
+| 2 | Ja, ich bin gerade eingezogen. Es ist noch etwas chaotisch. | ______________ |
+| 3 | Das ist sehr nett! Wenn ich Hilfe brauche, melde ich mich. | ______________ |
+| 4 | Ab 22 Uhr ist Ruhe, oder? Das ist gut zu wissen. | ______________ |
+| 5 | Danke für die Informationen! Bis bald! | ______________ |
 
-**Frau Klein:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Anna:** Ja, ich bin gerade eingezogen. Es ist noch etwas chaotisch.
-
-**Frau Klein:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Anna:** Das ist sehr nett! Wenn ich Hilfe brauche, melde ich mich.
-
-**Frau Klein:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Anna:** Ab 22 Uhr ist Ruhe, oder? Das ist gut zu wissen.
-
-**Frau Klein:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Anna:** Danke für die Informationen! Bis bald!
-
-**Frau Klein:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+</div>
 
 ---
 
-## التمرين 5: صف شقتك ✍️
+<div class="exercise" data-type="text" markdown="1" data-answers='["Küche|die Küche", "Bad|Badezimmer|das Bad", "Schlafzimmer|das Schlafzimmer", "Balkon|der Balkon", "Miete|die Miete", "ruhig|leise"]'>
 
-**اكتب فقرة (50-70 كلمة) تصف فيها شقتك أو منزلك. استخدم الأسئلة كدليل:**
+## التمرين 5: أكمل وصف الشقة ✍️
 
-- Wohnst du in einer Wohnung oder in einem Haus?
-- Wie viele Zimmer gibt es?
-- Was gibt es in deiner Wohnung? (Balkon, Garten, …)
-- Wie ist die Lage? (Zentrum, Vorort, ruhig, …)
-- Wie sind deine Nachbarn?
+**أكمل كل جملة بكلمة واحدة من صندوق الكلمات (اكتب الكلمة فقط، دون أداة التعريف):**
 
-✅ **مثال للحل:**
+> **Wortschatz:** die Küche · das Bad · das Schlafzimmer · der Balkon · die Miete · ruhig
 
-> Ich wohne in einer kleinen Wohnung im Zentrum. Die Wohnung hat drei Zimmer: ein Wohnzimmer, ein Schlafzimmer und eine Küche. Es gibt auch einen kleinen Balkon. Die Nachbarn sind freundlich und hilfsbereit. Wenn ich Hilfe brauche, klopfe ich einfach an die Tür. Leider ist die Miete etwas hoch, aber die Lage ist perfekt.
+| # | الجملة | الكلمة |
+|---|--------|--------|
+| 1 | Wir kochen in der ______. | ______________ |
+| 2 | Wir duschen im ______. | ______________ |
+| 3 | Wir schlafen im ______. | ______________ |
+| 4 | Vom ______ aus sehen wir den Garten. | ______________ |
+| 5 | Die ______ kostet 650 Euro im Monat. | ______________ |
+| 6 | Unsere Nachbarn sind sehr ______ (nicht laut). | ______________ |
+
+</div>
 
 ---
 

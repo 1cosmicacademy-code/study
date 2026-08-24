@@ -8,9 +8,9 @@
 
 ## التمرين 1: مقارنة المنتجات 🛒
 
-**اختر الإجابة الصحيحة:**
-
 <div class="exercise" markdown="1" data-type="choice" data-answers='["B","A","B","A","C"]'>
+
+**اختر الإجابة الصحيحة:**
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -26,17 +26,17 @@
 
 ## التمرين 2: أكمل الجمل بالصفات المناسبة 📝
 
-**استخدم الصيغة المناسبة (Grundstufe، Vergleichsstufe، أو Superlativ):**
-
 <div class="exercise" markdown="1" data-type="text" data-answers='["billiger","bessere","teuerste","schlechteste","größere"]'>
+
+**استخدم الصيغة المناسبة (Grundstufe، Vergleichsstufe، أو Superlativ):**
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
-| 1 | Das Internet ist _______ als der Laden. (billig) | billiger |
-| 2 | Die Qualität hier ist _______ als dort. (gut) | bessere |
-| 3 | Das Kaufhaus ist das _______ in der Stadt. (teuer) | teuerste |
-| 4 | Das war die _______ Erfahrung meines Lebens. (schlecht) | schlechteste |
-| 5 | Ich brauche ein _______Auto für die Familie. (groß) | größere |
+| 1 | Das Internet ist _______ als der Laden. (billig) | ______________ |
+| 2 | Die Qualität hier ist _______ als dort. (gut) | ______________ |
+| 3 | Das Kaufhaus ist das _______ in der Stadt. (teuer) | ______________ |
+| 4 | Das war die _______ Erfahrung meines Lebens. (schlecht) | ______________ |
+| 5 | Ich brauche ein _______ Auto für die Familie. (groß) | ______________ |
 
 </div>
 
@@ -59,30 +59,48 @@
 
 ## التمرين 4: محادثة تسوق 💬
 
-**أكمل الحوار:**
+<div class="exercise" data-type="text" markdown="1" data-answers='["Angebote","vergleichen","billiger","Qualität","kaufen","Preis","Preis"]'>
 
-| vergleichen | Angebote | Qualität | Preis | billiger | teurer | kaufen |
+**أكمل الحوار بالكلمات المناسبة من الصندوق:**
 
-**Kunde:** Guten Tag! Ich suche ein neues Handy.
-**Verkäufer:** Wir haben viele _______! Möchten Sie es _______ mit anderen Geschäften?
-**Kunde:** Ja! Was kostet dieses Handy?
-**Verkäufer:** Es kostet 499 Euro. Aber im Internet ist es oft _______.
-**Kunde:** Stimmt. Aber ich möchte die _______ sehen, bevor ich es _______.
-**Verkäufer:** Das verstehe ich. Qualität ist wichtiger als _______!
-**Kunde:** Genau! Ich kaufe es hier, weil der _______ fair ist.
+> vergleichen — Angebote — Qualität — Preis — billiger — teurer — kaufen
+
+أسطر ثابتة من الحوار:
+
+> **Kunde:** Guten Tag! Ich suche ein neues Handy.
+>
+> **Kunde:** Ja! Was kostet dieses Handy?
+
+| # | المتحدث والجملة | الإجابة |
+|---|------------------|---------|
+| 1 | **Verkäufer:** Wir haben viele _______! | ______________ |
+| 2 | **Verkäufer:** Möchten Sie es _______ mit anderen Geschäften? | ______________ |
+| 3 | **Verkäufer:** Es kostet 499 Euro. Aber im Internet ist es oft _______. | ______________ |
+| 4 | **Kunde:** Stimmt. Aber ich möchte die _______ sehen, … | ______________ |
+| 5 | **Kunde:** … bevor ich es _______. | ______________ |
+| 6 | **Verkäufer:** Das verstehe ich. Qualität ist wichtiger als _______! | ______________ |
+| 7 | **Kunde:** Genau! Ich kaufe es hier, weil der _______ fair ist. | ______________ |
+
+</div>
 
 ---
 
 ## التمرين 5: اكتب عن تجربة تسوق ✍️
 
-**اكتب فقرة من 8-10 جمل عن آخر عملية شراء لك. استخدم الأسئلة كمساعدة:**
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ich habe ein neues Handy gekauft|ein neues Handy", "Ich habe es in einem Geschäft gekauft|Ich habe es online gekauft|in einem Geschäft", "Es hat 300 Euro gekostet|300 Euro", "Es war nicht billig, aber die Qualität war gut|Es war etwas teuer|etwas teuer", "Ja, ich habe die Preise im Internet verglichen|Ja, ich habe verglichen", "Ja, ich bin sehr zufrieden|Ja, ich bin zufrieden mit dem Kauf"]'>
 
-1. Was hast du gekauft؟ (ماذا اشتريت؟)
-2. Wo hast du es gekauft؟ (أين اشتريته؟)
-3. Was hat es gekostet؟ (كم كلف؟)
-4. War es billig oder teuer؟ (هل كان رخيصاً أم غالياً؟)
-5. Hast du verglichen؟ (هل قارنت؟)
-6. Bist du zufrieden؟ (هل أنت راضٍ؟)
+**اكتب فقرة عن آخر عملية شراء لك — أجب عن كل سؤال بجملة كاملة:**
+
+| # | السؤال الدليل | جملتك |
+|---|----------------|--------|
+| 1 | Was hast du gekauft؟ (ماذا اشتريت؟) | ______________ |
+| 2 | Wo hast du es gekauft؟ (أين اشتريته؟) | ______________ |
+| 3 | Was hat es gekostet؟ (كم كلف؟) | ______________ |
+| 4 | War es billig oder teuer؟ (هل كان رخيصاً أم غالياً؟) | ______________ |
+| 5 | Hast du verglichen؟ (هل قارنت؟) | ______________ |
+| 6 | Bist du zufrieden؟ (هل أنت راضٍ؟) | ______________ |
+
+</div>
 
 ---
 

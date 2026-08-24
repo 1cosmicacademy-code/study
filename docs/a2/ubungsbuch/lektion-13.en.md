@@ -5,24 +5,30 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["die Aufgabe|Aufgabe", "das Projekt|Projekt", "die Frist|Frist", "die Besprechung|Besprechung", "die Teamarbeit|Teamarbeit", "der Kollege|Kollege", "die Erfahrung|Erfahrung", "die Entscheidung|Entscheidung", "das Ziel|Ziel", "der Erfolg|Erfolg"]'>
+
 ## Exercise 1: Work Vocabulary 🖊️
 
-**A. Match the German word with the English meaning:**
+**A. Read the meaning and write the correct German word (with the definite article):**
 
-| Word | Meaning |
-|------|---------|
-| 1. die Aufgabe | a. project |
-| 2. das Projekt | b. deadline |
-| 3. die Frist | c. task |
-| 4. die Besprechung | d. teamwork |
-| 5. die Teamarbeit | e. meeting |
-| 6. der Kollege | f. experience |
-| 7. die Erfahrung | g. colleague |
-| 8. die Entscheidung | h. decision |
-| 9. das Ziel | i. goal |
-| 10. der Erfolg | j. success |
+| # | English Meaning | Answer |
+|---|-----------------|--------|
+| 1 | task | ______________ |
+| 2 | project | ______________ |
+| 3 | deadline | ______________ |
+| 4 | meeting | ______________ |
+| 5 | teamwork | ______________ |
+| 6 | colleague | ______________ |
+| 7 | experience | ______________ |
+| 8 | decision | ______________ |
+| 9 | goal | ______________ |
+| 10 | success | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Interessante|das Interessante", "Schwere|das Schwere", "Einfache|das Einfache", "Richtige|das Richtige", "Falsche|das Falsche", "Mögliche|das Mögliche", "Schöne|das Schöne", "Praktische|das Praktische"]'>
 
 ## Exercise 2: Adjectives as Nouns 📖
 
@@ -35,60 +41,105 @@
 
 **A. Transform the following adjectives into nouns:**
 
-1. interessant → das _________
-2. schwer → das _________
-3. einfach → das _________
-4. richtig → das _________
-5. falsch → das _________
-6. möglich → das _________
-7. schön → das _________
-8. praktisch → das _________
+| # | Adjective | Noun |
+|---|-----------|------|
+| 1 | interessant → das _________ | ______________ |
+| 2 | schwer → das _________ | ______________ |
+| 3 | einfach → das _________ | ______________ |
+| 4 | richtig → das _________ | ______________ |
+| 5 | falsch → das _________ | ______________ |
+| 6 | möglich → das _________ | ______________ |
+| 7 | schön → das _________ | ______________ |
+| 8 | praktisch → das _________ | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ich muss die Aufgabe heute machen.|Ich muss die Aufgabe heute machen|Heute muss ich die Aufgabe machen.", "Das Projekt ist sehr interessant.|Das Projekt ist sehr interessant", "Mein Kollege hilft mir immer.|Mein Kollege hilft mir immer", "Die Besprechung beginnt um 10 Uhr.|Die Besprechung beginnt um 10 Uhr", "Die Frist ist am Montag.|Die Frist ist am Montag", "Wir haben einen wichtigen Termin.|Wir haben einen wichtigen Termin", "Sie arbeitet selbstständig zu Hause.|Sie arbeitet selbstständig zu Hause|Zu Hause arbeitet sie selbstständig.", "Diese Entscheidung ist richtig.|Diese Entscheidung ist richtig"]'>
 
 ## Exercise 3: Sentence Building 🔗
 
 **A. Rearrange the words to form correct sentences:**
 
-1. muss / ich / die Aufgabe / heute / machen
-2. Projekt / das / ist / sehr / interessant
-3. Kollege / mein / hilft / mir / immer
-4. Besprechung / die / beginnt / um 10 Uhr
-5. Frist / die / ist / am Montag
-6. haben / wir / Termin / einen / wichtigen
-7. arbeitet / sie / selbstständig / zu Hause
-8. Entscheidung / diese / ist / richtig
+| # | Words | Correct sentence |
+|---|-------|------------------|
+| 1 | muss / ich / die Aufgabe / heute / machen | ______________ |
+| 2 | Projekt / das / ist / sehr / interessant | ______________ |
+| 3 | Kollege / mein / hilft / mir / immer | ______________ |
+| 4 | Besprechung / die / beginnt / um 10 Uhr | ______________ |
+| 5 | Frist / die / ist / am Montag | ______________ |
+| 6 | haben / wir / Termin / einen / wichtigen | ______________ |
+| 7 | arbeitet / sie / selbstständig / zu Hause | ______________ |
+| 8 | Entscheidung / diese / ist / richtig | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["begonnen|angefangen", "Zeit", "Frist", "Druck", "früher", "zusammen|gemeinsam", "teilen|aufteilen", "leichter|einfacher"]'>
 
 ## Exercise 4: Project Planning Dialogue 🗣️
 
 **A. Complete the dialogue between two colleagues planning a project:**
 
-**Anna:** Hallo Paul! Hast du heute schon _________ (started) mit dem Projekt?
-**Paul:** Hallo Anna! Nein, noch nicht. Ich habe noch _________ (time) bis Freitag.
-**Anna:** Aber die _________ (deadline) ist schon nächste Woche!
-**Paul:** Ja, ich weiß. Aber ich arbeite am besten unter _________ (pressure).
-**Anna:** Ich arbeite lieber _________ (early). So habe ich weniger Stress.
-**Paul:** Vielleicht hast du recht. Sollen wir _________ (together) arbeiten?
-**Anna:** Gute Idee! Dann können wir uns _________ (divide) die Aufgaben.
-**Paul:** Ja, das macht die Arbeit _________ (easier).
+| # | Dialogue | Missing word |
+|---|----------|--------------|
+| 1 | **Anna:** Hallo Paul! Hast du heute schon _________ (started) mit dem Projekt? | ______________ |
+| 2 | **Paul:** Hallo Anna! Nein, noch nicht. Ich habe noch _________ (time) bis Freitag. | ______________ |
+| 3 | **Anna:** Aber die _________ (deadline) ist schon nächste Woche! | ______________ |
+| 4 | **Paul:** Ja, ich weiß. Aber ich arbeite am besten unter _________ (pressure). | ______________ |
+| 5 | **Anna:** Ich arbeite lieber _________ (early). So habe ich weniger Stress. | ______________ |
+| 6 | **Paul:** Vielleicht hast du recht. Sollen wir _________ (together) arbeiten? | ______________ |
+| 7 | **Anna:** Gute Idee! Dann können wir uns _________ (divide) die Aufgaben. | ______________ |
+| 8 | **Paul:** Ja, das macht die Arbeit _________ (easier). | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ich arbeite lieber im Team.|Ich arbeite lieber im Team.|Ich arbeite lieber selbstständig.", "Ich schreibe alle Aufgaben auf einen Zettel.|Ich plane meine Aufgaben am Sonntag.", "Ich arbeite lieber früh.|Ich arbeite lieber unter Druck.", "Für mich sind Erfolg und Teamarbeit wichtig.|Teamarbeit ist für mich wichtig."]'>
 
 ## Exercise 5: Write about Your Working Style ✍️
 
 **A. Write 8-10 sentences about your working style. Use: selbstständig, im Team, die Aufgabe, das Projekt, die Erfahrung, der Erfolg, die Frist**
 
-**Guiding questions:**
-- Do you prefer working independently or in a team?
-- How do you plan your tasks?
-- Do you prefer to work early or under pressure?
-- What is important to you at work? (goals, success, teamwork)
+**Guiding questions — answer each with a complete German sentence:**
+
+| # | Guide question | Your sentence |
+|---|----------------|---------------|
+| 1 | Arbeitest du lieber selbstständig oder im Team? (Do you prefer working independently or in a team?) | ______________ |
+| 2 | Wie planst du deine Aufgaben? (How do you plan your tasks?) | ______________ |
+| 3 | Arbeitest du lieber früh oder unter Druck? (Do you prefer to work early or under pressure?) | ______________ |
+| 4 | Was ist für dich wichtig bei der Arbeit? (What is important to you at work?) | ______________ |
+
+</div>
 
 **B. Write 4-6 sentences about a project you did (or would like to do) and how you planned it:**
 
+**Guiding questions — answer each with a complete German sentence:**
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ich habe an einem Schulprojekt gearbeitet.|Ich habe ein Video für die Schule gemacht.", "Zuerst habe ich eine Frist gesetzt, dann habe ich angefangen.|Ich habe zuerst einen Plan geschrieben."]'>
+
+| # | Guide question | Your sentence |
+|---|----------------|---------------|
+| 1 | An welchem Projekt hast du gearbeitet? (On what project did you work?) | ______________ |
+| 2 | Wie hast du es geplant? (How did you plan it?) | ______________ |
+
+</div>
+
 **C. Write a paragraph about the advantages and disadvantages of independent work:**
+
+**Guiding questions — answer each with a complete German sentence:**
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ein Vorteil ist die freie Zeiteinteilung.|Man kann frei arbeiten.", "Man entscheidet alles allein.|Man hat viel Stress."]'>
+
+| # | Guide question | Your sentence |
+|---|----------------|---------------|
+| 1 | Was ist ein Vorteil der selbstständigen Arbeit? (What is one advantage?) | ______________ |
+| 2 | Was ist ein Nachteil? (What is one disadvantage?) | ______________ |
+
+</div>
 
 ---
 

@@ -5,100 +5,106 @@
 
 ---
 
+> die Firma — das Gehalt — der Chef — die Bewerbung — der Termin — die Aufgabe — die Kollegen — die Abteilung
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["die Firma|Firma", "der Chef|Chef", "das Gehalt|Gehalt", "die Bewerbung|Bewerbung", "der Termin|Termin", "die Kollegen|Kollegen", "die Abteilung|Abteilung", "die Aufgabe|Aufgabe"]'>
+
 ## التمرين 1: مفردات الوظيفة 🖊️
 
 **املأ الفراغات بالكلمة المناسبة من الصندوق:**
 
-| die Firma | das Gehalt | der Chef | die Bewerbung | der Termin | die Aufgabe | die Kollegen | die Abteilung |
-|-----------|------------|----------|---------------|------------|-------------|--------------|---------------|
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich arbeite in einer großen ______. | ______________ |
+| 2 | Mein ______ ist sehr freundlich und hilfsbereit. | ______________ |
+| 3 | Das ______ ist gut, aber ich möchte mehr verdienen. | ______________ |
+| 4 | Meine ______ war erfolgreich — ich habe den Job bekommen! | ______________ |
+| 5 | Um 14 Uhr habe ich einen ______ mit dem Kunden. | ______________ |
+| 6 | Meine ______ sind nett, wir essen oft zusammen. | ______________ |
+| 7 | Die Marketing-______ sucht neue Mitarbeiter. | ______________ |
+| 8 | Meine erste ______ ist die Marktanalyse. | ______________ |
 
-1. Ich arbeite in einer großen \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.
-2. Mein \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ ist sehr freundlich und hilfsbereit.
-3. Das \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ ist gut, aber ich möchte mehr verdienen.
-4. Meine \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ war erfolgreich — ich habe den Job bekommen!
-5. Um 14 Uhr habe ich einen \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ mit dem Kunden.
-6. Meine \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ sind nett, wir essen oft zusammen.
-7. Die Marketing-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ sucht neue Mitarbeiter.
-8. Meine erste \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ ist die Marktanalyse.
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["war", "hatte", "waren", "hattest", "waren", "wart", "hatte", "hatte"]'>
 
 ## التمرين 2: Präteritum — sein und haben 🔗
 
-**صرف الفعلين sein و haben في الماضي:**
-
 **أكمل الجمل بالشكل الصحيح من sein أو haben في Präteritum:**
 
-1. Ich \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ gestern im Büro. (sein)
-2. Mein Chef \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ keine Zeit. (haben)
-3. Wir \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ ein tolles Team. (sein)
-4. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ du früher einen anderen Job? (haben)
-5. Meine Kollegen \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ alle sehr nett. (sein)
-6. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ ihr mit dem Projekt zufrieden? (sein)
-7. Früher \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ ich einen langen Arbeitsweg. (haben)
-8. Die Firma \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ damals nur zehn Angestellte. (haben)
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich ______ gestern im Büro. (sein) | ______________ |
+| 2 | Mein Chef ______ keine Zeit. (haben) | ______________ |
+| 3 | Wir ______ ein tolles Team. (sein) | ______________ |
+| 4 | ______ du früher einen anderen Job? (haben) | ______________ |
+| 5 | Meine Kollegen ______ alle sehr nett. (sein) | ______________ |
+| 6 | ______ ihr mit dem Projekt zufrieden? (sein) | ______________ |
+| 7 | Früher ______ ich einen langen Arbeitsweg. (haben) | ______________ |
+| 8 | Die Firma ______ damals nur zehn Angestellte. (haben) | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["d", "c", "a", "e", "f", "b"]'>
 
 ## التمرين 3: طابق السؤال مع الإجابة (مقابلة عمل) 🔗
 
-**صل كل سؤال من مقابلة العمل بالإجابة المناسبة:**
+**صل كل سؤال من مقابلة العمل بالإجابة المناسبة (اكتب الحرف فقط):**
 
-| السؤال | الإجابة |
-|--------|---------|
-| 1. Warum haben Sie sich bei uns beworben? | a. Ja, ich hatte viel Kontakt mit Kunden. |
-| 2. Was waren Ihre Aufgaben im letzten Job? | b. Danke für das Gespräch. Auf Wiedersehen! |
-| 3. Haben Sie Erfahrung im Vertrieb? | c. Ich war für die Kundenbetreuung zuständig. |
-| 4. Was ist Ihr größtes Ziel? | d. Mich interessiert die Arbeit in Ihrem Team. |
-| 5. Haben Sie noch Fragen? | e. Ich möchte mich langfristig weiterentwickeln. |
-| 6. Vielen Dank für das Gespräch! | f. Ja, wie viele Mitarbeiter hat die Abteilung? |
+| # | السؤال | الإجابة |
+|---|--------|---------|
+| 1 | Warum haben Sie sich bei uns beworben? | ______________ |
+| 2 | Was waren Ihre Aufgaben im letzten Job? | ______________ |
+| 3 | Haben Sie Erfahrung im Vertrieb? | ______________ |
+| 4 | Was ist Ihr größtes Ziel? | ______________ |
+| 5 | Haben Sie noch Fragen? | ______________ |
+| 6 | Vielen Dank für das Gespräch! | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Vielen Dank!|Vielen Dank|Danke schön!|Danke schön", "Ich habe zwei Jahre als IT-Support gearbeitet.|Ich habe zwei Jahre als IT-Support gearbeitet|Ich war als IT-Support tätig.", "Ich möchte mich weiterentwickeln.|Ich möchte mich weiterentwickeln|Ich möchte neue Aufgaben übernehmen.", "Ich bin kreativ, logisch und lerne schnell.|Ich bin kreativ, logisch und lerne schnell|Ich bin teamfähig und lerne schnell.", "Ja, wie viele Mitarbeiter hat die Abteilung?|Ja, wie viele Mitarbeiter hat die Abteilung|Ja, wie groß ist das Team?", "Vielen Dank! Auf Wiedersehen!|Vielen Dank! Auf Wiedersehen|Danke schön! Auf Wiederhören!"]'>
 
 ## التمرين 4: حوار — مقابلة عمل 🎯
 
 **أكمل حوار مقابلة العمل بين Herr Braun (مدير الموارد البشرية) و Julia:**
 
-**Herr Braun:** Guten Morgen, Frau Schneider. Nehmen Sie bitte Platz.
+> ✍️ اكتب ردّ Julia على كل جملة من جمل Herr Braun.
 
-**Julia:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+| # | قال Herr Braun | ردّ Julia |
+|---|----------------|-----------|
+| 1 | Guten Morgen, Frau Schneider. Nehmen Sie bitte Platz. | ______________ |
+| 2 | Erzählen Sie mir etwas über Ihre bisherige Erfahrung. | ______________ |
+| 3 | Und warum möchten Sie den Job wechseln? | ______________ |
+| 4 | Was sind Ihre Stärken? | ______________ |
+| 5 | Haben Sie noch Fragen an mich? | ______________ |
+| 6 | Gut, dann hören Sie von uns in der nächsten Woche. | ______________ |
 
-**Herr Braun:** Erzählen Sie mir etwas über Ihre bisherige Erfahrung.
-
-**Julia:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Herr Braun:** Und warum möchten Sie den Job wechseln?
-
-**Julia:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Herr Braun:** Was sind Ihre Stärken?
-
-**Julia:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Herr Braun:** Haben Sie noch Fragen an mich?
-
-**Julia:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Herr Braun:** Gut, dann hören Sie von uns in der nächsten Woche.
-
-**Julia:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+</div>
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["Mein Traumberuf ist Softwareentwickler.|Mein Traumberuf ist Softwareentwickler|Softwareentwickler", "Ich möchte gern in einem internationalen Unternehmen arbeiten.|In einem internationalen Unternehmen|Ich möchte in einem internationalen Unternehmen arbeiten", "Die Entwicklung neuer Programme und die Zusammenarbeit mit dem Team.|die Entwicklung neuer Programme|Entwicklung neuer Programme und Teamarbeit", "Ich bin kreativ, logisch und lerne schnell.|kreativ und logisch|Ich bin kreativ, logisch und lerne schnell", "Weil ich meine Leidenschaft für Technologie nutzen kann.|Ich kann meine Leidenschaft für Technologie nutzen.", "Früher hatte ich einen Job als IT-Support.|Ich hatte einen Job als IT-Support|Früher hatte ich einen Job als IT-Support"]'>
+
 ## التمرين 5: اكتب عن وظيفة أحلامك ✍️
 
-**اكتب فقرة (50-70 كلمة) عن وظيفة أحلامك. استخدم الأسئلة كدليل:**
+**أجب عن كل سؤال بجملة كاملة، ثم استخدم إجاباتك لتكوين فقرة (50-70 كلمة) عن وظيفة أحلامك:**
 
-- Was ist dein Traumberuf?
-- Wo möchtest du arbeiten?
-- Welche Aufgaben hattest du gern?
-- Welche Eigenschaften hast du?
-- Warum ist dieser Job perfekt für dich?
-- Wie war dein bisheriger Weg?
+| # | السؤال الدليل | جملتك |
+|---|---------------|--------|
+| 1 | Was ist dein Traumberuf? | ______________ |
+| 2 | Wo möchtest du arbeiten? | ______________ |
+| 3 | Welche Aufgaben hattest du gern? | ______________ |
+| 4 | Welche Eigenschaften hast du? | ______________ |
+| 5 | Warum ist dieser Job perfekt für dich? | ______________ |
+| 6 | Wie war dein bisheriger Weg? | ______________ |
 
-✅ **مثال للحل:**
-
-> Mein Traumberuf ist Softwareentwickler. Ich möchte gern in einem internationalen Unternehmen arbeiten. Meine Aufgaben wären die Entwicklung neuer Programme und die Zusammenarbeit mit dem Team. Ich bin kreativ, logisch und lerne schnell. Früher hatte ich einen Job als IT-Support, aber jetzt möchte ich mich weiterentwickeln. Dieser Job ist perfekt, weil ich meine Leidenschaft für Technologie nutzen kann.
+</div>
 
 ---
 

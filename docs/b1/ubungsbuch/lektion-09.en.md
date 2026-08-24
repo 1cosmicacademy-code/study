@@ -8,9 +8,9 @@
 
 ## Exercise 1: Volunteering Vocabulary 🤝
 
-**Choose the correct answer:**
-
 <div class="exercise" markdown="1" data-type="choice" data-answers='["A","B","A","B","B"]'>
+
+**Choose the correct answer:**
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -26,17 +26,17 @@
 
 ## Exercise 2: Infinitiv mit "zu" 🔗
 
-**Complete the sentences with infinitive + "zu":**
-
 <div class="exercise" markdown="1" data-type="text" data-answers='["zu engagieren","zu helfen","kennenzulernen","zu organisieren","anzufangen"]'>
+
+**Complete the sentences with infinitive + "zu":**
 
 | # | Sentence | Answer |
 |---|----------|--------|
-| 1 | Ich möchte mich _______. (freiwillig) | zu engagieren |
-| 2 | Er plant, in einer Tafel _______. (helfen) | zu helfen |
-| 3 | Sie versucht, neue Menschen _______. (kennenlernen) | kennenzulernen |
-| 4 | Wir haben beschlossen, ein Projekt _______. (organisieren) | zu organisieren |
-| 5 | Er will morgen _______. (anfangen) | anzufangen |
+| 1 | Ich möchte mich _______. (freiwillig) | ______________ |
+| 2 | Er plant, in einer Tafel _______. (helfen) | ______________ |
+| 3 | Sie versucht, neue Menschen _______. (kennenlernen) | ______________ |
+| 4 | Wir haben beschlossen, ein Projekt _______. (organisieren) | ______________ |
+| 5 | Er will morgen _______. (anfangen) | ______________ |
 
 </div>
 
@@ -59,29 +59,49 @@
 
 ## Exercise 4: Volunteering Dialogue 💬
 
-**Complete the dialogue:**
+<div class="exercise" data-type="text" markdown="1" data-answers='["freiwillig|ehrenamtlich","Ehrenamt","Erfahrung","dankbar","mich engagieren|engagieren"]'>
 
-| engagieren | Ehrenamt | Erfahrung | dankbar | helfen | Gemeinschaft |
+**Complete the dialogue with the appropriate words from the box:**
 
-**Anna:** Hey Tom! Was machst du am Wochenende?
-**Tom:** Ich arbeite _______ in einer Tafel.
-**Anna:** Wirklich? Das ist ein _______!
-**Tom:** Ja, ich helfe da seit sechs Monaten. Ich habe viel _______ gesammelt.
-**Anna:** Wie findest du das?
-**Tom:** Es ist toll! Die Gäste sind immer sehr _______. Man merkt, wie wichtig _______ in der _______ ist.
-**Anna:** Das klingt super! Vielleicht möchte ich auch _______.
+> engagieren — Ehrenamt — Erfahrung — dankbar — helfen — Gemeinschaft
+
+Fixed lines from the dialogue:
+
+> **Anna:** Hey Tom! Was machst du am Wochenende?
+>
+> **Tom:** Ja, ich helfe da seit sechs Monaten.
+>
+> **Tom:** Es ist toll! Man merkt, wie wichtig Hilfe in der Gemeinschaft ist.
+>
+> **Anna:** Wie findest du das?
+
+| # | Speaker & Sentence | Answer |
+|---|---------------------|--------|
+| 1 | **Tom:** Ich arbeite _______ in einer Tafel. | ______________ |
+| 2 | **Anna:** Wirklich? Das ist ein _______! | ______________ |
+| 3 | **Tom:** Ich habe viel _______ gesammelt. | ______________ |
+| 4 | **Tom:** Die Gäste sind immer sehr _______. | ______________ |
+| 5 | **Anna:** Das klingt super! Vielleicht möchte ich auch _______. | ______________ |
+
+</div>
 
 ---
 
 ## Exercise 5: Write About a Volunteering Experience ✍️
 
-**Write a paragraph of 8-10 sentences about voluntary work you've done or would like to do. Use the questions as guidance:**
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ja, ich habe in einer Tafel geholfen|Nein, noch nicht", "Ich habe Mahlzeiten an Bedürftige verteilt|Essen verteilt", "Die Erfahrung war toll|Sie war sehr schön", "Ich habe gelernt, wie wichtig Hilfe ist|Ich habe viel gelernt", "Fangt einfach an|Probiert es selbst"]'>
 
-1. Hast du schon einmal Freiwilligenarbeit gemacht? (Have you done voluntary work before?)
-2. Was hast du gemacht? (What did you do?)
-3. Wie war die Erfahrung? (How was the experience?)
-4. Was hast du gelernt? (What did you learn?)
-5. Was empfiehlst du anderen? (What do you recommend to others?)
+**Write a paragraph about voluntary work you have done or would like to do — answer each guiding question with a full sentence:**
+
+| # | Guiding Question | Your Sentence |
+|---|-------------------|---------------|
+| 1 | Hast du schon einmal Freiwilligenarbeit gemacht? (Have you done voluntary work before?) | ______________ |
+| 2 | Was hast du gemacht? (What did you do?) | ______________ |
+| 3 | Wie war die Erfahrung? (How was the experience?) | ______________ |
+| 4 | Was hast du gelernt? (What did you learn?) | ______________ |
+| 5 | Was empfiehlst du anderen? (What do you recommend to others?) | ______________ |
+
+</div>
 
 ---
 

@@ -63,40 +63,40 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["Suchen Sie eine neue Stelle?|Suchen Sie eine neue Stelle|Wie kann ich Ihnen helfen?|Wie kann ich Ihnen helfen", "Was haben Sie studiert?|Was haben Sie studiert|Und was haben Sie beruflich gemacht?", "Was sind Ihre Stärken?|Was sind Ihre Stärken|Welche Eigenschaften haben Sie?|Welche Eigenschaften haben Sie", "Haben Sie Erfahrung in der Projektarbeit?|Haben Sie Erfahrung in der Projektarbeit|Haben Sie viel Erfahrung?", "Vielen Dank! Auf Wiederhören!|Vielen Dank! Auf Wiederhören|Danke schön! Auf Wiedersehen!|Danke schön! Auf Wiedersehen"]'>
+
 ## Exercise 4: Complete the Dialogue (Job Interview) 🎯
 
 **Complete the job interview dialogue between Susanne and Frau Dr. Weber:**
 
-**Frau Dr. Weber:** Good day, Ms. Schmidt. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+> ✍️ Write the missing line of the speaker in each position (in German; several phrasings accepted).
 
-**Susanne:** Good day, Frau Dr. Weber. Yes, I am looking for a new position.
+| # | Context | Complete what the speaker says |
+|---|---------|-------------------------------|
+| 1 | Frau Dr. Weber opens: Good day, Ms. Schmidt. … | ______________ |
+| 2 | Question by Weber followed by the reply of Susanne: I studied economics and worked as a manager for five years. | ______________ |
+| 3 | Question by Weber followed by the reply of Susanne: I am organized, a team player, and I learn quickly. | ______________ |
+| 4 | Question by Weber followed by the reply of Susanne: Yes, I have a lot of experience in project work. I enjoy that. | ______________ |
+| 5 | Reply of Susanne to the line of Weber: Good, then we will get back to you next week. | ______________ |
 
-**Frau Dr. Weber:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Susanne:** I studied economics and worked as a manager for five years.
-
-**Frau Dr. Weber:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Susanne:** I am organized, a team player, and I learn quickly.
-
-**Frau Dr. Weber:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Susanne:** Yes, I have a lot of experience in project work. I enjoy that.
-
-**Frau Dr. Weber:** Good, then we'll get back to you next week.
-
-**Susanne:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+</div>
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["Von Beruf bin ich Architekt.|Ich bin Architekt|Von Beruf bin ich Architektin", "Für meinen Beruf braucht man Geduld und Organisation.|Man braucht Geduld und Organisation|Geduld und Organisation", "Ich arbeite gern kreativ und im Team.|Ich arbeite gern im Team|Ich arbeite lieber im Team", "Zurzeit lerne ich Deutsch.|Zurzeit lerne ich Deutsch|Ich lerne gerade Deutsch"]'>
+
 ## Exercise 5: Write About Your Job ✍️
 
-**Write a paragraph (40-60 words) describing your profession or the profession you want. Use the questions as a guide:**
+**Answer each guide question with a complete sentence, then use your answers to build a paragraph (40-60 words) describing your profession or the profession you want:**
 
-- What is your profession? / What would you like to become?
-- What qualities do you need for this profession?
-- Do you like working alone or in a team?
-- What are you currently learning?
+| # | Guide question | Your sentence |
+|---|----------------|---------------|
+| 1 | What is your profession? / What would you like to become? | ______________ |
+| 2 | What qualities do you need for this profession? | ______________ |
+| 3 | Do you like working alone or in a team? | ______________ |
+| 4 | What are you currently learning? | ______________ |
+
+</div>
 
 ---
 

@@ -8,9 +8,9 @@
 
 ## Exercise 1: Comparing Products 🛒
 
-**Choose the correct answer:**
-
 <div class="exercise" markdown="1" data-type="choice" data-answers='["B","A","B","A","C"]'>
+
+**Choose the correct answer:**
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -26,17 +26,17 @@
 
 ## Exercise 2: Complete Sentences with Adjective Forms 📝
 
-**Use the correct form (base, comparative, or superlative):**
-
 <div class="exercise" markdown="1" data-type="text" data-answers='["billiger","bessere","teuerste","schlechteste","größere"]'>
+
+**Use the correct form (base, comparative, or superlative):**
 
 | # | Sentence | Answer |
 |---|----------|--------|
-| 1 | Das Internet ist oft _______ als der Laden. (billig) | billiger |
-| 2 | Die Qualität hier ist _______ als dort. (gut) | bessere |
-| 3 | Das Kaufhaus ist das _______ in der Stadt. (teuer) | teuerste |
-| 4 | Das war die _______ Erfahrung meines Lebens. (schlecht) | schlechteste |
-| 5 | Ich brauche ein _______ Auto für die Familie. (groß) | größere |
+| 1 | Das Internet ist oft _______ als der Laden. (billig) | ______________ |
+| 2 | Die Qualität hier ist _______ als dort. (gut) | ______________ |
+| 3 | Das Kaufhaus ist das _______ in der Stadt. (teuer) | ______________ |
+| 4 | Das war die _______ Erfahrung meines Lebens. (schlecht) | ______________ |
+| 5 | Ich brauche ein _______ Auto für die Familie. (groß) | ______________ |
 
 </div>
 
@@ -59,30 +59,48 @@
 
 ## Exercise 4: Shopping Dialogue 💬
 
-**Complete the dialogue:**
+<div class="exercise" data-type="text" markdown="1" data-answers='["Angebote","vergleichen","billiger","Qualität","kaufen","Preis","Preis"]'>
 
-| vergleichen | Angebote | Qualität | Preis | billiger | teurer | kaufen |
+**Complete the dialogue with the appropriate words from the box:**
 
-**Kunde:** Guten Tag! Ich suche ein neues Handy.
-**Verkäufer:** Wir haben viele _______! Möchten Sie es _______ mit anderen Geschäften?
-**Kunde:** Ja! Was kostet dieses Handy?
-**Verkäufer:** Es kostet 499 Euro. Aber im Internet ist es oft _______.
-**Kunde:** Stimmt. Aber ich möchte die _______ sehen, bevor ich es _______.
-**Verkäufer:** Das verstehe ich. Qualität ist wichtiger als _______!
-**Kunde:** Genau! Ich kaufe es hier, weil der _______ fair ist.
+> vergleichen — Angebote — Qualität — Preis — billiger — teurer — kaufen
+
+Fixed lines from the dialogue:
+
+> **Kunde:** Guten Tag! Ich suche ein neues Handy.
+>
+> **Kunde:** Ja! Was kostet dieses Handy?
+
+| # | Speaker & Sentence | Answer |
+|---|---------------------|--------|
+| 1 | **Verkäufer:** Wir haben viele _______! | ______________ |
+| 2 | **Verkäufer:** Möchten Sie es _______ mit anderen Geschäften? | ______________ |
+| 3 | **Verkäufer:** Es kostet 499 Euro. Aber im Internet ist es oft _______. | ______________ |
+| 4 | **Kunde:** Stimmt. Aber ich möchte die _______ sehen, … | ______________ |
+| 5 | **Kunde:** … bevor ich es _______. | ______________ |
+| 6 | **Verkäufer:** Das verstehe ich. Qualität ist wichtiger als _______! | ______________ |
+| 7 | **Kunde:** Genau! Ich kaufe es hier, weil der _______ fair ist. | ______________ |
+
+</div>
 
 ---
 
 ## Exercise 5: Write About a Shopping Experience ✍️
 
-**Write a paragraph of 8-10 sentences about your last purchase. Use the questions as guidance:**
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ich habe ein neues Handy gekauft|ein neues Handy", "Ich habe es in einem Geschäft gekauft|Ich habe es online gekauft|in einem Geschäft", "Es hat 300 Euro gekostet|300 Euro", "Es war nicht billig, aber die Qualität war gut|Es war etwas teuer|etwas teuer", "Ja, ich habe die Preise im Internet verglichen|Ja, ich habe verglichen", "Ja, ich bin sehr zufrieden|Ja, ich bin zufrieden mit dem Kauf"]'>
 
-1. Was hast du gekauft? (What did you buy?)
-2. Wo hast du es gekauft? (Where did you buy it?)
-3. Was hat es gekostet? (How much did it cost?)
-4. War es billig oder teuer? (Was it cheap or expensive?)
-5. Hast du verglichen? (Did you compare?)
-6. Bist du zufrieden? (Are you satisfied?)
+**Write a paragraph about your last purchase — answer each guiding question with a full sentence:**
+
+| # | Guiding Question | Your Sentence |
+|---|-------------------|---------------|
+| 1 | Was hast du gekauft? (What did you buy?) | ______________ |
+| 2 | Wo hast du es gekauft? (Where did you buy it?) | ______________ |
+| 3 | Was hat es gekostet? (How much did it cost?) | ______________ |
+| 4 | War es billig oder teuer? (Was it cheap or expensive?) | ______________ |
+| 5 | Hast du verglichen? (Did you compare?) | ______________ |
+| 6 | Bist du zufrieden? (Are you satisfied?) | ______________ |
+
+</div>
 
 ---
 

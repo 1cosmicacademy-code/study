@@ -6,127 +6,163 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["größer", "kleiner", "schneller", "langsamer", "jünger", "älter", "stärker", "schwächer", "wärmer", "kälter", "besser", "mehr", "lieber", "höher", "näher", "am größten", "am kleinsten", "am schnellsten", "am langsamsten", "am jüngsten", "am ältesten", "am stärksten", "am schwächsten", "am wärmsten", "am kältesten", "am besten", "am meisten", "am liebsten", "am höchsten", "am nächsten"]'>
+
 ## التمرين 1: مفردات الصفات 🖊️
 
-**اكتب معنى الصفة وأمامها درجات المقارنة:**
+**اكتب في خانة الإجابة الصورة المطلوبة لكل صفة (الصفوف 1-15: صيغة Komparativ، الصفوف 16-30: صيغة Superlativ مع am). استعن بعمود المعنى:**
 
-| الصفة (Positiv) | Komparativ | Superlativ (am …-sten) | المعنى بالعربية |
-|----------------|-----------|----------------------|----------------|
-| 1. groß | | | |
-| 2. klein | | | |
-| 3. schnell | | | |
-| 4. langsam | | | |
-| 5. jung | | | |
-| 6. alt | | | |
-| 7. stark | | | |
-| 8. schwach | | | |
-| 9. warm | | | |
-| 10. kalt | | | |
-| 11. gut | | | |
-| 12. viel | | | |
-| 13. gern | | | |
-| 14. hoch | | | |
-| 15. nah | | | |
+| # | الصفة (Positiv) | المعنى بالعربية | المطلوب | الإجابة |
+|---|-----------------|-----------------|---------|---------|
+| 1 | groß | كبير | Komparativ | ______________ |
+| 2 | klein | صغير | Komparativ | ______________ |
+| 3 | schnell | سريع | Komparativ | ______________ |
+| 4 | langsam | بطيء | Komparativ | ______________ |
+| 5 | jung | شاب | Komparativ | ______________ |
+| 6 | alt | عجوز / قديم | Komparativ | ______________ |
+| 7 | stark | قوي | Komparativ | ______________ |
+| 8 | schwach | ضعيف | Komparativ | ______________ |
+| 9 | warm | دافئ | Komparativ | ______________ |
+| 10 | kalt | بارد | Komparativ | ______________ |
+| 11 | gut | جيد | Komparativ | ______________ |
+| 12 | viel | كثير | Komparativ | ______________ |
+| 13 | gern | بكل سرور | Komparativ | ______________ |
+| 14 | hoch | عالٍ | Komparativ | ______________ |
+| 15 | nah | قريب | Komparativ | ______________ |
+| 16 | groß | كبير | Superlativ (am …) | ______________ |
+| 17 | klein | صغير | Superlativ (am …) | ______________ |
+| 18 | schnell | سريع | Superlativ (am …) | ______________ |
+| 19 | langsam | بطيء | Superlativ (am …) | ______________ |
+| 20 | jung | شاب | Superlativ (am …) | ______________ |
+| 21 | alt | عجوز / قديم | Superlativ (am …) | ______________ |
+| 22 | stark | قوي | Superlativ (am …) | ______________ |
+| 23 | schwach | ضعيف | Superlativ (am …) | ______________ |
+| 24 | warm | دافئ | Superlativ (am …) | ______________ |
+| 25 | kalt | بارد | Superlativ (am …) | ______________ |
+| 26 | gut | جيد | Superlativ (am …) | ______________ |
+| 27 | viel | كثير | Superlativ (am …) | ______________ |
+| 28 | gern | بكل سرور | Superlativ (am …) | ______________ |
+| 29 | hoch | عالٍ | Superlativ (am …) | ______________ |
+| 30 | nah | قريب | Superlativ (am …) | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["schneller", "größer", "jünger", "kälter", "schwerer", "schneller", "wärmer", "interessanter", "stärker", "heißer", "bequemer", "freundlicher", "teurer", "kleiner", "langsamer"]'>
 
 ## التمرين 2: Komparativ — تكوين صيغة "أكثر" 🔗
 
 **حوّل الصفة بين القوسين إلى Komparativ (صيغة التفضيل النسبي):**
 
 **مثال:**
-- Der Bus ist (schnell) ___________ als das Fahrrad. → Der Bus ist **schneller** als das Fahrrad.
+- Der Bus ist (schnell) ______ als das Fahrrad. → Der Bus ist **schneller** als das Fahrrad.
 
-**الجمل:**
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ein Auto ist (schnell) ______ als ein Fahrrad. | ______________ |
+| 2 | Dieses Haus ist (groß) ______ als jenes Haus. | ______________ |
+| 3 | Mein Bruder ist (jung) ______ als ich. | ______________ |
+| 4 | Der Winter ist (kalt) ______ als der Herbst. | ______________ |
+| 5 | Deutsch ist (schwer) ______ als Englisch. | ______________ |
+| 6 | Sie läuft (schnell) ______ als er. | ______________ |
+| 7 | Heute ist das Wetter (warm) ______ als gestern. | ______________ |
+| 8 | Dieses Buch ist (interessant) ______ als der Film. | ______________ |
+| 9 | Der Löwe ist (stark) ______ als der Fuchs. | ______________ |
+| 10 | Mein Kaffee ist (heiß) ______ als deiner. | ______________ |
+| 11 | Die U-Bahn ist (bequem) ______ als der Bus. | ______________ |
+| 12 | Der neue Chef ist (freundlich) ______ als der alte. | ______________ |
+| 13 | Dieses Restaurant ist (teuer) ______ als das andere. | ______________ |
+| 14 | Meine Wohnung ist (klein) ______ als seine Wohnung. | ______________ |
+| 15 | Der Zug ist (langsam) ______ als das Flugzeug. | ______________ |
 
-1. Ein Auto ist (schnell) ___________ als ein Fahrrad.
-2. Dieses Haus ist (groß) ___________ als jenes Haus.
-3. Mein Bruder ist (jung) ___________ als ich.
-4. Der Winter ist (kalt) ___________ als der Herbst.
-5. Deutsch ist (schwer) ___________ als Englisch.
-6. Sie läuft (schnell) ___________ als er.
-7. Heute ist das Wetter (warm) ___________ als gestern.
-8. Dieses Buch ist (interessant) ___________ als der Film.
-9. Der Löwe ist (stark) ___________ als der Fuchs.
-10. Mein Kaffee ist (heiß) ___________ als deiner.
-11. Die U-Bahn ist (bequem) ___________ als der Bus.
-12. Der neue Chef ist (freundlich) ___________ als der alte.
-13. Dieses Restaurant ist (teuer) ___________ als das andere.
-14. Meine Wohnung ist (klein) ___________ als seine Wohnung.
-15. Der Zug ist (langsam) ___________ als das Flugzeug.
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["am schnellsten", "am wärmsten", "am schwersten", "am besten", "am kältesten", "am schnellsten", "am besten", "am höchsten", "am effizientesten", "am interessantesten", "der größte", "die jüngste", "der beste", "das teuerste", "die älteste"]'>
 
 ## التمرين 3: Superlativ — تكوين صيغة "الأكثر" 🔗
 
 **حوّل الصفة بين القوسين إلى Superlativ (صيغة التفضيل المطلق):**
 
 **مثال (مع "am"):**
-- Dieser Tag ist (schön) ___________ → Dieser Tag ist **am schönsten**.
+- Dieser Tag ist (schön) ______ → Dieser Tag ist **am schönsten**.
 
 **مثال (مع der/die/das):**
-- Das ist der (schnell) ___________ Weg. → Das ist der **schnellste** Weg.
+- Das ist der (schnell) ______ Weg. → Das ist der **schnellste** Weg.
 
-**الجمل:**
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | أ) Dieses Auto fährt (schnell) ______. | ______________ |
+| 2 | أ) Im Sommer ist es (warm) ______. | ______________ |
+| 3 | أ) Diese Übung ist (schwer) ______. | ______________ |
+| 4 | أ) Er singt (gut) ______. | ______________ |
+| 5 | أ) Im Januar ist es (kalt) ______. | ______________ |
+| 6 | أ) Welches Tier läuft (schnell) ______؟ | ______________ |
+| 7 | أ) Diese Stadt gefällt mir (gut) ______. | ______________ |
+| 8 | أ) Der Mount Everest ist (hoch) ______. | ______________ |
+| 9 | أ) Sie arbeitet (effizient) ______. | ______________ |
+| 10 | أ) Welcher Film ist (interessant) ______؟ | ______________ |
+| 11 | ب) Das ist der (groß) ______ See in Deutschland. | ______________ |
+| 12 | ب) Sie ist die (jung) ______ Mitarbeiterin in der Firma. | ______________ |
+| 13 | ب) Er ist der (gut) ______ Spieler im Team. | ______________ |
+| 14 | ب) Das ist das (teuer) ______ Hotel der Stadt. | ______________ |
+| 15 | ب) Die (alt) ______ Frau im Dorf ist 98 Jahre alt. | ______________ |
 
-أ) مع "am":
-
-1. Dieses Auto fährt (schnell) ___________.
-2. Im Sommer ist es (warm) ___________.
-3. Diese Übung ist (schwer) ___________.
-4. Er singt (gut) ___________.
-5. Im Januar ist es (kalt) ___________.
-6. Welches Tier läuft (schnell) ___________?
-7. Diese Stadt gefällt mir (gut) ___________.
-8. Der Mount Everest ist (hoch) ___________.
-9. Sie arbeitet (effizient) ___________.
-10. Welcher Film ist (interessant) ___________?
-
-ب) مع der/die/das + صفة + -e/-ste:
-
-11. Das ist der (groß) ___________ See in Deutschland.
-12. Sie ist die (jung) ___________ Mitarbeiterin in der Firma.
-13. Er ist der (gut) ___________ Spieler im Team.
-14. Das ist das (teuer) ___________ Hotel der Stadt.
-15. Die (alt) ___________ Frau im Dorf ist 98 Jahre alt.
+</div>
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["München ist kleiner als Berlin, aber Berlin ist am größten.|München ist kleiner als Berlin, aber Berlin ist am größten", "Italien ist älter als Deutschland, aber Frankreich ist am ältesten.|Italien ist älter als Deutschland, aber Frankreich ist am ältesten", "Ein Fahrrad ist billiger als ein Auto, aber ein Haus ist am teuersten.|Ein Fahrrad ist billiger als ein Auto, aber ein Haus ist am teuersten", "Tee ist besser als Kaffee, aber Wasser ist am besten.|Tee ist besser als Kaffee, aber Wasser ist am besten", "Zwei Kinder sind mehr als ein Kind, aber zehn Kinder sind am meisten.|Zwei Kinder sind mehr als ein Kind, aber zehn Kinder sind am meisten", "Ein Hügel ist niedriger als ein Berg, aber ein Berg ist höher als ein Turm.|Ein Hügel ist niedriger als ein Turm, aber ein Berg ist am höchsten", "Musik ist interessanter als Sport, aber Bücher sind am interessantesten.|Musik ist interessanter als Sport, aber Bücher sind am interessantesten", "Die Schule ist näher als der Supermarkt, aber der Supermarkt ist näher als der Bahnhof.|Der Supermarkt ist näher als die Schule, aber die Schule ist näher als der Bahnhof", "Der Frühling ist wärmer als der Winter, aber der Sommer ist am wärmsten.|Der Frühling ist wärmer als der Winter, aber der Sommer ist am wärmsten", "Sport ist leichter als Deutsch, aber Mathematik ist am schwersten.|Deutsch ist schwerer als Sport, aber Mathematik ist am schwersten"]'>
+
 ## التمرين 4: جمل المقارنة — Komparativ و Superlativ ✍️
 
-**اكتب جملة كاملة للمقارنة بين العناصر المعطاة باستخدام Komparativ أو Superlativ:**
+**اكتب جملة كاملة للمقارنة بين العناصر المعطاة باستخدام Komparativ أو Superlativ (إليك مثالاً للحل كنموذج، واكتب جملتك بصيغتك الخاصة):**
 
 **مثال:**
 - schnell: Auto / Fahrrad / Zug → Das Auto ist schneller als das Fahrrad, aber der Zug ist am schnellsten.
 
-**الجمل للمقارنة (اكتب جملاً كاملة):**
+| # | الصفة والعناصر | جملتك |
+|---|----------------|-------|
+| 1 | groß: München / Berlin / Hamburg | ______________ |
+| 2 | alt: Deutschland / Frankreich / Italien | ______________ |
+| 3 | teuer: ein Auto / ein Fahrrad / ein Haus | ______________ |
+| 4 | gut: Kaffee / Tee / Wasser | ______________ |
+| 5 | viel: ein Kind / zwei Kinder / zehn Kinder | ______________ |
+| 6 | hoch: ein Berg / ein Hügel / ein Turm | ______________ |
+| 7 | interessant: Sport / Musik / Bücher | ______________ |
+| 8 | nah: der Supermarkt / die Schule / der Bahnhof | ______________ |
+| 9 | warm: der Sommer / der Frühling / der Winter | ______________ |
+| 10 | schwer: Mathematik / Deutsch / Sport | ______________ |
 
-1. groß: München / Berlin / Hamburg →
-2. alt: Deutschland / Frankreich / Italien →
-3. teuer: ein Auto / ein Fahrrad / ein Haus →
-4. gut: Kaffee / Tee / Wasser →
-5. viel: ein Kind / zwei Kinder / zehn Kinder →
-6. hoch: ein Berg / ein Hügel / ein Turm →
-7. interessant: Sport / Musik / Bücher →
-8. nah: der Supermarkt / die Schule / der Bahnhof →
-9. warm: der Sommer / der Frühling / der Winter →
-10. schwer: Mathematik / Deutsch / Sport →
+</div>
 
 ---
 
+> **المجموعة 1 – المواصلات:** das Auto — der Bus — der Zug — das Fahrrad — das Flugzeug
+>
+> **المجموعة 2 – المدن:** Berlin — München — Hamburg — Köln — Frankfurt
+>
+> **المجموعة 3 – الطعام:** Pizza — Salat — Eis — Obst — Schokolade
+>
+> **المجموعة 4 – الحيوانات:** der Löwe — die Katze — der Hund — das Pferd — der Elefant
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Das Auto ist schneller als der Bus.|Das Auto ist teurer als der Bus.", "Berlin ist größer als München.|München ist schöner als Berlin.", "Salat ist gesünder als Pizza.|Pizza ist leckerer als Salat.", "Der Löwe ist stärker als die Katze.|Der Löwe ist größer als die Katze.", "Das Flugzeug ist schneller als der Zug.|Der Zug ist billiger als das Flugzeug."]'>
+
 ## التمرين 5: قارن بين شيئين ✍️
 
-**اختر اثنين من كل مجموعة وقارن بينهما باستخدام Komparativ. اكتب 5 جمل مقارنة كاملة:**
+**اختر عنصرين من أي مجموعة في الأعلى وقارن بينهما باستخدام Komparativ في جملة كاملة (إليك أمثلة للحل كنموذج). اكتب 5 جمل مقارنة على ورقتك:**
 
-**مجموعات للاختيار منها:**
+| # | زوج مقترح للمقارنة | جملتك |
+|---|--------------------|-------|
+| 1 | das Auto / der Bus | ______________ |
+| 2 | Berlin / München | ______________ |
+| 3 | Pizza / Salat | ______________ |
+| 4 | der Löwe / die Katze | ______________ |
+| 5 | der Zug / das Flugzeug | ______________ |
 
-| المجموعة 1: المواصلات | المجموعة 2: المدن | المجموعة 3: الطعام | المجموعة 4: الحيوانات |
-|---------------------|-----------------|------------------|---------------------|
-| das Auto | Berlin | Pizza | der Löwe |
-| der Bus | München | Salat | die Katze |
-| der Zug | Hamburg | Eis | der Hund |
-| das Fahrrad | Köln | Obst | das Pferd |
-| das Flugzeug | Frankfurt | Schokolade | der Elefant |
+</div>
 
 ---
 
