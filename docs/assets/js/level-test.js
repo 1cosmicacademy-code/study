@@ -55,6 +55,8 @@
       yourAnswer:      en ? 'Your answer:' : 'إجابتك:',
       explanation:     en ? 'Explanation:' : 'الشرح:',
       retake:          en ? '🔄 Retake Test' : '🔄 إعادة الاختبار',
+      studyNowTitle:   en ? '📚 What should you study now?' : '📚 ماذا تدرس الآن؟',
+      choicesLabel:    en ? 'Choices' : 'الخيارات',
 
       // Dashboard translations (same as v1)
       dashboardTitle:  en ? '🏆 Your Results' : '🏆 نتيجتك',
@@ -307,6 +309,8 @@
       renderChoiceOptions(qd, answerArea);
     } else if (qd.type === 'order') {
       renderOrderOptions(qd, answerArea);
+    } else if (qd.type === 'match') {
+      renderMatchOptions(qd, answerArea);
     } else {
       renderTextInput(qd, answerArea);
     }
@@ -663,6 +667,120 @@
     showFeedback(qd, value, correct, feedbackArea, navArea);
   }
 
+  // ── نوع المطابقة ──
+
+  // إضافة v1.1: نوع match المعلن في ترويسة بنك الأسئلة سابقاً دون تنفيذ.
+  // نموذج البيانات: qd.matchLeft (عناصر ألمانية ثابتة) + qd.matchRightAr / qd.matchRightEn
+  // qd.answer مصفوفة أحرف مثل ['B','A','C'] تشير لموضع العنصر الصحيح في قائمة الخيارات.
+  function getMatchRight(qd) {
+    return isEnglishPage() ? (qd.matchRightEn || qd.matchRightAr) : (qd.matchRightAr || qd.matchRightEn);
+  }
+
+  function renderMatchOptions(qd, area) {
+    var en = isEnglishPage();
+    var txt = l10n();
+    var rightItems = getMatchRight(qd);
+
+    if (!userAnswers[currentStep]) {
+      userAnswers[currentStep] = { answer: [], matchState: [], checked: false };
+    }
+    var ua = userAnswers[currentStep];
+    if (!ua.matchState) ua.matchState = [];
+
+    var html = '<div class="level-match-area">';
+
+    // صندوق الخيارات المرجعية (A، B، C…)
+    html += '<div dir="auto" class="level-match-pool">';
+    html += '<div class="level-order-label">' + escapeHtml(txt.choicesLabel) + ':</div>';
+    for (var ri = 0; ri < rightItems.length; ri++) {
+      html += '<div class="level-match-choice"><span class="level-opt-label">' + OPTION_LABELS[ri] + '.</span> <bdi>' + escapeHtml(rightItems[ri]) + '</bdi></div>';
+    }
+    html += '</div>';
+
+    // صفوف المطابقة: عنصر ثابت ← قائمة منسدلة
+    html += '<div class="level-match-rows">';
+    for (var i = 0; i < qd.matchLeft.length; i++) {
+      var sel = ua.matchState[i] || '';
+      var selClass = sel ? ' level-match-row-selected' : '';
+      var mark = '';
+      if (answeredCurrent && ua.checked) {
+        mark = (sel === qd.answer[i])
+          ? ' <span class="level-match-mark-ok">✅</span>'
+          : ' <span class="level-match-mark-no">❌</span>';
+      }
+      html +=
+        '<div class="level-match-row' + selClass + '">' +
+          '<span class="level-match-left" dir="ltr">' + escapeHtml(qd.matchLeft[i]) + '</span>' +
+          '<span class="level-match-arrow">→</span>' +
+          '<select class="level-match-select" data-idx="' + i + '"' + (answeredCurrent ? ' disabled' : '') + '>' +
+            '<option value="">—</option>';
+      for (var oi = 0; oi < rightItems.length; oi++) {
+        html += '<option value="' + OPTION_LABELS[oi] + '"' + (sel === OPTION_LABELS[oi] ? ' selected' : '') + '>' + OPTION_LABELS[oi] + '</option>';
+      }
+      html += '</select>' + mark + '</div>';
+    }
+    html += '</div>';
+
+    if (!answeredCurrent) {
+      html += '<div class="level-order-actions">' +
+        '<button class="level-order-reset-btn">' + escapeHtml(txt.resetBtn) + '</button>' +
+        '<button class="level-order-check-btn">' + escapeHtml(txt.checkBtn) + '</button>' +
+      '</div>';
+    }
+
+    html += '</div>';
+    area.innerHTML = html;
+
+    if (!answeredCurrent) {
+      attachMatchListeners(qd, area);
+    }
+  }
+
+  function attachMatchListeners(qd, area) {
+    area.querySelectorAll('.level-match-select').forEach(function (sel) {
+      sel.addEventListener('change', function () {
+        if (!userAnswers[currentStep]) return;
+        if (!userAnswers[currentStep].matchState) userAnswers[currentStep].matchState = [];
+        var idx = parseInt(this.getAttribute('data-idx'), 10);
+        userAnswers[currentStep].matchState[idx] = this.value;
+        renderMatchOptions(qd, area);
+      });
+    });
+
+    var resetBtn = area.querySelector('.level-order-reset-btn');
+    if (resetBtn) {
+      resetBtn.addEventListener('click', function () {
+        userAnswers[currentStep] = { answer: [], matchState: [], checked: false };
+        renderMatchOptions(qd, area);
+      });
+    }
+
+    var checkBtn = area.querySelector('.level-order-check-btn');
+    if (checkBtn) {
+      checkBtn.addEventListener('click', function () {
+        var ua = userAnswers[currentStep];
+        var state = (ua && ua.matchState) || [];
+        // يجب اختيار خيار لكل صف قبل التحقق
+        if (state.length !== qd.matchLeft.length) return;
+        for (var i = 0; i < state.length; i++) { if (!state[i]) return; }
+
+        ua.answer = state.slice();
+        ua.checked = true;
+
+        var correct = arraysEqual(state, qd.answer);
+        ua.correct = correct;
+        answeredCurrent = true;
+
+        var feedbackArea = container.querySelector('.level-feedback-area');
+        var navArea = container.querySelector('.level-nav-area');
+        showFeedback(qd, state, correct, feedbackArea, navArea);
+
+        // إعادة العرض معطلاً مع علامات ✅/❌ لكل صف
+        renderMatchOptions(qd, area);
+      });
+    }
+  }
+
   // ── التغذية الراجعة ──
 
   function showFeedback(qd, userAnswer, correct, feedbackArea, navArea) {
@@ -678,6 +796,17 @@
         var correctWords = qd.answer.join(' ');
         correctDisplay = '<span class="level-feedback-answer">' + escapeHtml(txt.correctIs) + ' <strong>"' + escapeHtml(correctWords) + '"</strong></span>';
       }
+    } else if (qd.type === 'match') {
+      // المطابقة: نعرض التصحيح كأزواج مقروءة بدل سلسلة أحرف بلا معنى
+      var mRight = getMatchRight(qd);
+      var mPairs = [];
+      for (var mi = 0; mi < qd.answer.length; mi++) {
+        var mIdx = OPTION_LABELS.indexOf(qd.answer[mi]);
+        mPairs.push(escapeHtml(qd.matchLeft[mi]) + ' = ' + escapeHtml(mIdx >= 0 ? mRight[mIdx] : '?'));
+      }
+      if (!correct) {
+        correctDisplay = '<span class="level-feedback-answer">' + escapeHtml(txt.correctIs) + ' <strong>' + mPairs.join(' · ') + '</strong></span>';
+      }
     } else if (qd.type === 'choice' && !correct) {
       correctDisplay = '<span class="level-feedback-answer">' + escapeHtml(txt.correctIs) + ' <strong>"' + escapeHtml(qd.options[OPTION_LABELS.indexOf(qd.answer)]) + '"</strong></span>';
     } else if (qd.type === 'text' && !correct) {
@@ -685,10 +814,43 @@
     }
 
     var userDisplay = '';
-    if (typeof userAnswer === 'string') {
+    if (qd.type === 'match' && Array.isArray(userAnswer)) {
+      // إجابة المستخدم في المطابقة = مصفوفة أحرف؛ نعرضها كأزواج «العنصر = اختيارك»
+      var uRight = getMatchRight(qd);
+      var uPairs = [];
+      for (var ui = 0; ui < userAnswer.length; ui++) {
+        var uIdx = OPTION_LABELS.indexOf(userAnswer[ui]);
+        uPairs.push(escapeHtml(qd.matchLeft[ui]) + ' = ' + escapeHtml(uIdx >= 0 ? uRight[uIdx] : '—'));
+      }
+      userDisplay = escapeHtml(txt.yourAnswer) + ' <strong>' + uPairs.join(' · ') + '</strong>';
+    } else if (typeof userAnswer === 'string') {
       userDisplay = escapeHtml(txt.yourAnswer) + ' "' + escapeHtml(userAnswer) + '"';
     } else if (Array.isArray(userAnswer)) {
       userDisplay = escapeHtml(txt.yourAnswer) + ' "' + escapeHtml(userAnswer.join(' ')) + '"';
+    }
+
+    // إضافة v1.1: بطاقة «ماذا تدرس الآن؟» — عند الخطأ يوجَّه المتعلم فوراً للدرس/القاعدة/التمارين
+    // بدل انتظار لوحة النتائج النهائية. الروابط بتبويب جديد حفاظاً على تقدم الاختبار.
+    var studyBlock = '';
+    if (!correct && (qd.lessonLink || qd.grammarLink || qd.exerciseLink)) {
+      var studyLinks = '';
+      // ملاحظة: مفاتيح l10n تتضمن الإيموجي أصلاً (📕/📘/📝) فلا نضيف واحداً قبلها
+      if (qd.lessonLink) {
+        studyLinks += '<a href="' + qd.lessonLink + '" target="_blank" rel="noopener" class="level-link level-lesson-link">' + escapeHtml(txt.studyLesson) + (qd.lesson ? ': ' + escapeHtml(qd.lesson) : '') + '</a>';
+      }
+      if (qd.grammarLink && qd.grammar) {
+        studyLinks += '<a href="' + qd.grammarLink + '" target="_blank" rel="noopener" class="level-link level-grammar-link">' + escapeHtml(txt.reviewGrammar) + ': ' + escapeHtml(qd.grammar) + '</a>';
+      }
+      if (qd.exerciseLink) {
+        studyLinks += '<a href="' + qd.exerciseLink + '" target="_blank" rel="noopener" class="level-link level-exercise-link">' + escapeHtml(txt.doExercises) + '</a>';
+      }
+      if (studyLinks) {
+        studyBlock =
+          '<div class="level-study-box">' +
+            '<div class="level-study-title">' + escapeHtml(txt.studyNowTitle) + '</div>' +
+            '<div class="level-study-links">' + studyLinks + '</div>' +
+          '</div>';
+      }
     }
 
     feedbackArea.style.display = 'block';
@@ -702,6 +864,7 @@
         (userDisplay ? '<div class="level-feedback-user">' + userDisplay + '</div>' : '') +
         (correctDisplay ? '<div class="level-feedback-answer">' + correctDisplay + '</div>' : '') +
         '<div dir="auto" class="level-feedback-explain">' + escapeHtml(feedbackText) + '</div>' +
+        studyBlock +
       '</div>';
 
     // زر التالي
@@ -1042,15 +1205,15 @@
         html += ' <span class="level-d2-card-stat">' + gt.count + '/' + gt.total + ' (' + wrongPct + '%)</span>';
         html += '</div><div class="level-d2-card-links">';
         if (gt.link) {
-          html += '<a href="' + gt.link + '" class="level-link level-grammar-link">📘 ' + escapeHtml(txt.reviewGrammar) + '</a>';
+          html += '<a href="' + gt.link + '" target="_blank" rel="noopener" class="level-link level-grammar-link">📘 ' + escapeHtml(txt.reviewGrammar) + '</a>';
         }
         var seenLessons = {};
         for (var lk in gt.lessons) {
           var lessonInfo = gt.lessons[lk];
           if (!seenLessons[lessonInfo.lesson]) {
             seenLessons[lessonInfo.lesson] = true;
-            html += '<a href="' + lessonInfo.lessonLink + '" class="level-link level-lesson-link">📕 ' + escapeHtml(txt.studyLesson) + ': ' + escapeHtml(lessonInfo.lesson) + '</a>';
-            html += '<a href="' + lessonInfo.exerciseLink + '" class="level-link level-exercise-link">📝 ' + escapeHtml(txt.doExercises) + '</a>';
+            html += '<a href="' + lessonInfo.lessonLink + '" target="_blank" rel="noopener" class="level-link level-lesson-link">📕 ' + escapeHtml(txt.studyLesson) + ': ' + escapeHtml(lessonInfo.lesson) + '</a>';
+            html += '<a href="' + lessonInfo.exerciseLink + '" target="_blank" rel="noopener" class="level-link level-exercise-link">📝 ' + escapeHtml(txt.doExercises) + '</a>';
           }
         }
         html += '</div></div>';
@@ -1066,8 +1229,8 @@
         html += '<div class="level-d2-card">';
         html += '<div class="level-d2-card-header">❌ <strong>' + escapeHtml(lt.lesson) + '</strong> <span class="level-d2-card-stat">(' + lt.count + (en ? ' errors' : ' أخطاء') + ')</span></div>';
         html += '<div class="level-d2-card-links">';
-        html += '<a href="' + lt.lessonLink + '" class="level-link level-lesson-link">📕 ' + escapeHtml(txt.studyLesson) + '</a>';
-        html += '<a href="' + lt.exerciseLink + '" class="level-link level-exercise-link">📝 ' + escapeHtml(txt.doExercises) + '</a>';
+        html += '<a href="' + lt.lessonLink + '" target="_blank" rel="noopener" class="level-link level-lesson-link">📕 ' + escapeHtml(txt.studyLesson) + '</a>';
+        html += '<a href="' + lt.exerciseLink + '" target="_blank" rel="noopener" class="level-link level-exercise-link">📝 ' + escapeHtml(txt.doExercises) + '</a>';
         html += '</div></div>';
       }
       html += '</div>';
@@ -1129,15 +1292,15 @@
         html += ' <span class="level-d2-card-stat">' + recGt.count + '/' + recGt.total + ' (' + recWrongPct + '%)</span>';
         html += '</div><div class="level-d2-card-links">';
         if (recGt.link) {
-          html += '<a href="' + recGt.link + '" class="level-link level-grammar-link">📘 ' + escapeHtml(txt.reviewGrammar) + '</a>';
+          html += '<a href="' + recGt.link + '" target="_blank" rel="noopener" class="level-link level-grammar-link">📘 ' + escapeHtml(txt.reviewGrammar) + '</a>';
         }
         var recSeen = {};
         for (var recLk in recGt.lessons) {
           var recLessonInfo = recGt.lessons[recLk];
           if (!recSeen[recLessonInfo.lesson]) {
             recSeen[recLessonInfo.lesson] = true;
-            html += '<a href="' + recLessonInfo.lessonLink + '" class="level-link level-lesson-link">📕 ' + escapeHtml(txt.studyLesson) + ': ' + escapeHtml(recLessonInfo.lesson) + '</a>';
-            html += '<a href="' + recLessonInfo.exerciseLink + '" class="level-link level-exercise-link">📝 ' + escapeHtml(txt.doExercises) + '</a>';
+            html += '<a href="' + recLessonInfo.lessonLink + '" target="_blank" rel="noopener" class="level-link level-lesson-link">📕 ' + escapeHtml(txt.studyLesson) + ': ' + escapeHtml(recLessonInfo.lesson) + '</a>';
+            html += '<a href="' + recLessonInfo.exerciseLink + '" target="_blank" rel="noopener" class="level-link level-exercise-link">📝 ' + escapeHtml(txt.doExercises) + '</a>';
           }
         }
         html += '</div></div>';
@@ -1152,8 +1315,8 @@
         html += '<div class="level-d2-card">';
         html += '<div class="level-d2-card-header">❌ <strong>' + escapeHtml(recLt.lesson) + '</strong> <span class="level-d2-card-stat">(' + recLt.count + (en ? ' errors' : ' أخطاء') + ')</span></div>';
         html += '<div class="level-d2-card-links">';
-        html += '<a href="' + recLt.lessonLink + '" class="level-link level-lesson-link">📕 ' + escapeHtml(txt.studyLesson) + '</a>';
-        html += '<a href="' + recLt.exerciseLink + '" class="level-link level-exercise-link">📝 ' + escapeHtml(txt.doExercises) + '</a>';
+        html += '<a href="' + recLt.lessonLink + '" target="_blank" rel="noopener" class="level-link level-lesson-link">📕 ' + escapeHtml(txt.studyLesson) + '</a>';
+        html += '<a href="' + recLt.exerciseLink + '" target="_blank" rel="noopener" class="level-link level-exercise-link">📝 ' + escapeHtml(txt.doExercises) + '</a>';
         html += '</div></div>';
       }
       html += '</div></div>';

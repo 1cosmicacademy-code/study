@@ -1,10 +1,13 @@
 /**
- * Question Bank for Einstufungstest (Level Assessment) — v1.0
+ * Question Bank for Einstufungstest (Level Assessment) — v1.1
  * ==========================================================
  *
- * بنك أسئلة ديناميكي يحتوي على ~200 سؤال موزعة على 6 أقسام و 3 مستويات.
+ * بنك أسئلة ديناميكي يحتوي على ~214 سؤالاً موزعة على 6 أقسام و 3 مستويات.
  * في كل مرة يُعاد فيها الاختبار، تُستخرج 42 سؤالاً عشوائياً من البنك
  * مع ضمان توزيع متوازن حسب (القسم + المستوى).
+ *
+ * أنواع الأسئلة: choice (اختيار) · order (ترتيب كلمات) ·
+ *                text (أكمل الفراغ كتابةً) · match (مطابقة بقوائم منسدلة)
  *
  * Usage:
  *   var selected = QuestionBank.selectQuestions(42);
@@ -709,7 +712,8 @@
       sceneEn: 'Learning plural forms of nouns.',
       stemAr: 'الجمع الصحيح لكلمة "Buch" هو:',
       stemEn: 'The correct plural of "Buch" is:',
-      options: ['Bücher', 'Bücher', 'Buchs'],
+      // إصلاح: كان الخياران الأول والثاني متطابقين ('Bücher' مرتين) فتُحاسب الإجابة الصحيحة كخطأ
+      options: ['Bücher', 'Bucher', 'Buchs'],
       answer: 'A',
       feedbackAr: 'das Buch → die Bücher. بعض الأسماء المحايدة تأخذ Umlaut + -er في الجمع.',
       feedbackEn: 'das Buch → die Bücher. Some neuter nouns form the plural with Umlaut + -er.',
@@ -3434,6 +3438,244 @@
       grammar: null, grammarLink: null,
       lesson: 'B1 Lektion 6', lessonLink: '../b1/kursbuch/lektion-06/',
       exerciseLink: '../b1/ubungsbuch/lektion-06/'
+    },
+
+    // ═══════════════════════════════════════════════════════════
+    // إضافات v1.1 — تنويع أنواع الأسئلة (نصية + مطابقة)
+    // كل الروابط أدناه تم التحقق منها في docs/grammatik/ و docs/*/kursbuch/
+    // ═══════════════════════════════════════════════════════════
+
+    // Q201 — نص A1 (مفردات العائلة)
+    {
+      section: 1, q: 31, type: 'text', level: 'A1',
+      sceneEmoji: '🧑‍👩‍👧',
+      sceneAr: 'في درس العائلة تتدرب على كلمات الأقارب.',
+      sceneEn: 'Family lesson: practicing relative words.',
+      stemAr: 'أكمل الجملة بكلمة واحدة: Die Mutter meines Vaters ist meine ______.',
+      stemEn: 'Complete with one word: Die Mutter meines Vaters ist meine ______.',
+      answer: 'Oma',
+      acceptedAnswers: ['Großmutter', 'Grossmutter'],
+      feedbackAr: '"والدة أبي" = الجدة = die Oma (والصيغة الرسمية: die Großmutter).',
+      feedbackEn: '"My father\'s mother" = grandmother = die Oma (formal: die Großmutter).',
+      grammar: null, grammarLink: null,
+      lesson: 'A1 Lektion 4', lessonLink: '../a1/kursbuch/lektion-04/',
+      exerciseLink: '../a1/ubungsbuch/lektion-04/'
+    },
+    // Q202 — نص A1 (تصريف الفعل)
+    {
+      section: 2, q: 32, type: 'text', level: 'A1',
+      sceneEmoji: '✍️',
+      sceneAr: 'تمرن على تصريف الأفعال في المضارع.',
+      sceneEn: 'Practicing verb conjugation in present tense.',
+      stemAr: 'أكمل بالتصريف الصحيح: Er ______ (kommen) aus Syrien.',
+      stemEn: 'Conjugate correctly: Er ______ (kommen) aus Syrien.',
+      answer: 'kommt',
+      feedbackAr: 'مع الضمير er تأخذ kommen النهاية -t: er kommt (هو يأتي).',
+      feedbackEn: 'With er, kommen takes the -t ending: er kommt (he comes).',
+      grammar: 'Verbkonjugation', grammarLink: '../grammatik/verbkonjugation/',
+      lesson: 'A1 Lektion 1', lessonLink: '../a1/kursbuch/lektion-01/',
+      exerciseLink: '../a1/ubungsbuch/lektion-01/'
+    },
+    // Q203 — نص A1 (الجمع)
+    {
+      section: 2, q: 33, type: 'text', level: 'A1',
+      sceneEmoji: '📚',
+      sceneAr: 'تمرن على صيغ الجمع للأسماء.',
+      sceneEn: 'Practicing noun plurals.',
+      stemAr: 'اكتب الجمع: das Land → die ______',
+      stemEn: 'Write the plural: das Land → die ______',
+      answer: 'Länder',
+      acceptedAnswers: ['Laender'],
+      feedbackAr: 'جمع das Land هو die Länder (Land ← Länder بتغيير Umlaut وإضافة -er) — نفس قاعدة Buch ← Bücher.',
+      feedbackEn: 'The plural of das Land is die Länder (umlaut + -er) — same rule as Buch ← Bücher.',
+      grammar: 'Plural', grammarLink: '../grammatik/plural/',
+      lesson: 'A1 Lektion 3', lessonLink: '../a1/kursbuch/lektion-03/',
+      exerciseLink: '../a1/ubungsbuch/lektion-03/'
+    },
+    // Q204 — نص A2 (Konjunktiv II للطلب المؤدب)
+    {
+      section: 2, q: 34, type: 'text', level: 'A2',
+      sceneEmoji: '🪟',
+      sceneAr: 'في مكتب بريد تريد طلب شيء بأدب.',
+      sceneEn: 'At the post office you want to make a polite request.',
+      stemAr: 'اطلب بلطف بصيغة Sie: ______ Sie bitte das Fenster öffnen? (können)',
+      stemEn: 'Polite request with Sie: ______ Sie bitte das Fenster öffnen? (können)',
+      answer: 'Könnten',
+      acceptedAnswers: ['Koennten'],
+      feedbackAr: 'الطلب المؤدب يستخدم Konjunktiv II: Könnten Sie...? (هل يمكنك بلطف أن...؟) — ألطف من Können Sie?',
+      feedbackEn: 'Polite requests use Konjunktiv II: Könnten Sie...? — softer than Können Sie?.',
+      grammar: 'Konjunktiv II', grammarLink: '../grammatik/konjunktiv-2/',
+      lesson: 'A2 Lektion 7', lessonLink: '../a2/kursbuch/lektion-07/',
+      exerciseLink: '../a2/ubungsbuch/lektion-07/'
+    },
+    // Q205 — نص A2 (Präteritum للأفعال المساعدة/الناقصة)
+    {
+      section: 2, q: 35, type: 'text', level: 'A2',
+      sceneEmoji: '🏢',
+      sceneAr: 'تحكي عن يوم عمل طويل بالماضي.',
+      sceneEn: 'Narrating a long workday in the past.',
+      stemAr: 'أكمل بالماضي (Präteritum): Ich ______ gestern lange arbeiten. (müssen)',
+      stemEn: 'Complete in Präteritum: Ich ______ gestern lange arbeiten. (müssen)',
+      answer: 'musste',
+      feedbackAr: 'الماضي البسيط لمüssen: ich musste (كان عليّ). الأفعال الناقصة تُصرَّف في Präteritum دون haben.',
+      feedbackEn: 'Präteritum of müssen: ich musste (I had to). Modal verbs use Präteritum without haben.',
+      grammar: 'Präteritum Modalverben', grammarLink: '../grammatik/prateritum-modalverben/',
+      lesson: 'A2 Lektion 5', lessonLink: '../a2/kursbuch/lektion-05/',
+      exerciseLink: '../a2/ubungsbuch/lektion-05/'
+    },
+    // Q206 — نص A2 (حرف جر اتجاهي Akkusativ)
+    {
+      section: 2, q: 36, type: 'text', level: 'A2',
+      sceneEmoji: '🐈',
+      sceneAr: 'تصف حركة شيء نحو مكان (wohin? → Akkusativ).',
+      sceneEn: 'Describing movement toward a place (wohin? → accusative).',
+      stemAr: 'أكمل بحرف الجر الصحيح (auf / an / in): Die Katze springt ______ den Tisch.',
+      stemEn: 'Complete with the right preposition (auf / an / in): Die Katze springt ______ den Tisch.',
+      answer: 'auf',
+      feedbackAr: 'الحركة إلى سطح شيء: springt auf den Tisch (يقفز فوق الطاولة) — سطح = auf + Akkusativ مع wohin.',
+      feedbackEn: 'Movement onto a surface: springt auf den Tisch — surfaces take auf + accusative with wohin.',
+      grammar: null, grammarLink: null,
+      lesson: 'A2 Lektion 6', lessonLink: '../a2/kursbuch/lektion-06/',
+      exerciseLink: '../a2/ubungsbuch/lektion-06/'
+    },
+    // Q207 — نص B1 (المبني للمجهول)
+    {
+      section: 2, q: 37, type: 'text', level: 'B1',
+      sceneEmoji: '🔧',
+      sceneAr: 'في الورشة تقرأ جدول الصيانة الدورية.',
+      sceneEn: 'In the workshop you read the maintenance schedule.',
+      stemAr: 'أكمل بالمبني للمجهول: Das Auto ______ jeden Tag repariert. (werden)',
+      stemEn: 'Complete in passive voice: Das Auto ______ jeden Tag repariert. (werden)',
+      answer: 'wird',
+      feedbackAr: 'Passiv Präsens = werden + Partizip II: Das Auto wird repariert (السيارة تُصلَح). das Auto → wird.',
+      feedbackEn: 'Present passive = werden + participle II: Das Auto wird repariert (the car is being repaired). das Auto → wird.',
+      grammar: 'Passiv', grammarLink: '../grammatik/passiv/',
+      lesson: 'B1 Lektion 2', lessonLink: '../b1/kursbuch/lektion-02/',
+      exerciseLink: '../b1/ubungsbuch/lektion-02/'
+    },
+    // Q208 — نص B1 (ضمير الوصل Genitiv)
+    {
+      section: 3, q: 38, type: 'text', level: 'B1',
+      sceneEmoji: '👔',
+      sceneAr: 'توصف سيارت مديرك لزميل جديد.',
+      sceneEn: 'Describing your boss\'s car to a new colleague.',
+      stemAr: 'أكمل بضمير الوصل: Der Mann, ______ Auto dort steht, ist mein Chef.',
+      stemEn: 'Complete with the relative pronoun: Der Mann, ______ Auto dort steht, ist mein Chef.',
+      answer: 'dessen',
+      feedbackAr: 'der Mann مذكر → dessen للأشياء/الأشخاص المملوكة له (Genitiv): dessen Auto = سيارته.',
+      feedbackEn: 'der Mann is masculine → dessen for what he owns (genitive): dessen Auto = his car.',
+      grammar: 'Relativsätze', grammarLink: '../grammatik/relativsatze/',
+      lesson: 'B1 Lektion 1', lessonLink: '../b1/kursbuch/lektion-01/',
+      exerciseLink: '../b1/ubungsbuch/lektion-01/'
+    },
+
+    // Q209 — مطابقة A1 (أيام الأسبوع)
+    {
+      section: 1, q: 39, type: 'match', level: 'A1',
+      sceneEmoji: '📅',
+      sceneAr: 'ترتب موعدك الأسبوعي وتحتاج أيام الأسبوع.',
+      sceneEn: 'Organizing your weekly schedule: days of the week.',
+      stemAr: 'طابق كل يوم ألماني مع معناه العربي:',
+      stemEn: 'Match each German day with its English meaning:',
+      matchLeft: ['der Montag', 'der Mittwoch', 'der Samstag'],
+      matchRightAr: ['السبت', 'الاثنين', 'الثلاثاء'],
+      matchRightEn: ['Saturday', 'Monday', 'Tuesday'],
+      answer: ['B', 'C', 'A'],
+      feedbackAr: 'Montag = الاثنين · Mittwoch = الثلاثاء (منتصف الأسبوع) · Samstag = السبت.',
+      feedbackEn: 'Montag = Monday · Mittwoch = Wednesday (midweek) · Samstag = Saturday.',
+      grammar: null, grammarLink: null,
+      lesson: 'A1 Lektion 5', lessonLink: '../a1/kursbuch/lektion-05/',
+      exerciseLink: '../a1/ubungsbuch/lektion-05/'
+    },
+    // Q210 — مطابقة A1 (تحيات التواصل)
+    {
+      section: 4, q: 40, type: 'match', level: 'A1',
+      sceneEmoji: '👋',
+      sceneAr: 'في أول يوم تعلم تعرف التحيات الأساسية.',
+      sceneEn: 'First day of learning: basic greetings.',
+      stemAr: 'طابق كل تعبير ألماني مع معناه:',
+      stemEn: 'Match each German expression with its meaning:',
+      matchLeft: ['Guten Abend!', 'Danke schön!', 'Bis morgen!'],
+      matchRightAr: ['إلى الغد', 'تحية المساء', 'شكراً جزيلاً'],
+      matchRightEn: ['See you tomorrow', 'Good evening', 'Thank you very much'],
+      answer: ['B', 'C', 'A'],
+      feedbackAr: 'Guten Abend = تحية المساء · Danke schön = شكراً جزيلاً · Bis morgen = إلى الغد (لقاء الغد).',
+      feedbackEn: 'Guten Abend = good evening · Danke schön = thank you very much · Bis morgen = see you tomorrow.',
+      grammar: null, grammarLink: null,
+      lesson: 'A1 Lektion 1', lessonLink: '../a1/kursbuch/lektion-01/',
+      exerciseLink: '../a1/ubungsbuch/lektion-01/'
+    },
+    // Q211 — مطابقة A2 (المهن)
+    {
+      section: 1, q: 41, type: 'match', level: 'A2',
+      sceneEmoji: '👩‍⚕️',
+      sceneAr: 'في محادثة عمل تسأل الزوار عن مهنهم.',
+      sceneEn: 'At a networking event you ask about professions.',
+      stemAr: 'طابق كل مهنة ألمانية مع معناها:',
+      stemEn: 'Match each German profession with its meaning:',
+      matchLeft: ['der Koch', 'die Krankenschwester', 'der Rechtsanwalt'],
+      matchRightAr: ['الممرضة', 'المحامي', 'الطاهي'],
+      matchRightEn: ['nurse', 'lawyer', 'cook'],
+      answer: ['C', 'A', 'B'],
+      feedbackAr: 'der Koch = الطاهي · die Krankenschwester = الممرضة · der Rechtsanwalt = المحامي (Recht = قانون).',
+      feedbackEn: 'der Koch = cook · die Krankenschwester = nurse · der Rechtsanwalt = lawyer.',
+      grammar: null, grammarLink: null,
+      lesson: 'A2 Lektion 5', lessonLink: '../a2/kursbuch/lektion-05/',
+      exerciseLink: '../a2/ubungsbuch/lektion-05/'
+    },
+    // Q212 — مطابقة A2 (قراءة الوقت)
+    {
+      section: 1, q: 42, type: 'match', level: 'A2',
+      sceneEmoji: '🕐',
+      sceneAr: 'محطة القطار: تقرأ مواعيد القطار بالنظام الألماني.',
+      sceneEn: 'Train station: reading times the German way.',
+      stemAr: 'طابق كل تعبير وقت ألماني مع معناه (انتبه: halb يعني النصف الأول من الساعة التالية!):',
+      stemEn: 'Match each German time expression with its meaning (careful: halb points to the NEXT hour!):',
+      matchLeft: ['halb acht', 'Viertel vor vier', 'zehn nach eins'],
+      matchRightAr: ['الرابعة إلا ربعاً', 'السابعة والنصف', 'الواحدة وعشر دقائق'],
+      matchRightEn: ['quarter to four', 'half past seven', 'ten past one'],
+      answer: ['B', 'A', 'C'],
+      feedbackAr: 'halb acht = 7:30 (نصف الساعة الثامنة!) · Viertel vor vier = 3:45 · zehn nach eins = 1:10.',
+      feedbackEn: 'halb acht = 7:30 (half TO eight!) · Viertel vor vier = quarter to four · zehn nach eins = ten past one.',
+      grammar: null, grammarLink: null,
+      lesson: 'A1 Lektion 5', lessonLink: '../a1/kursbuch/lektion-05/',
+      exerciseLink: '../a1/ubungsbuch/lektion-05/'
+    },
+    // Q213 — مطابقة B1 (تركيبات اسم+فعل)
+    {
+      section: 1, q: 43, type: 'match', level: 'B1',
+      sceneEmoji: '💼',
+      sceneAr: 'في اجتماع العمل تستخدم تركيبات شائعة في اللغة المهنية.',
+      sceneEn: 'In a business meeting you use common professional collocations.',
+      stemAr: 'طابق كل تركيب (Nomen-Verb) مع معناه:',
+      stemEn: 'Match each noun-verb collocation with its meaning:',
+      matchLeft: ['eine Entscheidung treffen', 'den Überblick behalten', 'Rücksicht nehmen'],
+      matchRightAr: ['يراعي الآخرين', 'يحافظ على نظرة شاملة', 'يتخذ قراراً'],
+      matchRightEn: ['be considerate of others', 'keep an overview', 'make a decision'],
+      answer: ['C', 'A', 'B'],
+      feedbackAr: 'eine Entscheidung treffen = يتخذ قراراً · den Überblick behalten = يحافظ على الرؤية الشاملة · Rücksicht nehmen = يراعي/يحترم الآخرين.',
+      feedbackEn: 'eine Entscheidung treffen = make a decision · den Überblick behalten = keep an overview · Rücksicht nehmen = be considerate.',
+      grammar: null, grammarLink: null,
+      lesson: 'B1 Lektion 2', lessonLink: '../b1/kursbuch/lektion-02/',
+      exerciseLink: '../b1/ubungsbuch/lektion-02/'
+    },
+    // Q214 — مطابقة B1 (روابط الجمل)
+    {
+      section: 2, q: 44, type: 'match', level: 'B1',
+      sceneEmoji: '🔗',
+      sceneAr: 'في كتابة مقالة تحتاج روابط الجمل الصحيحة.',
+      sceneEn: 'Writing an essay: choosing the right connectors.',
+      stemAr: 'طابق كل رابط ألماني مع وظيفته:',
+      stemEn: 'Match each German connector with its function:',
+      matchLeft: ['trotzdem', 'obwohl', 'deshalb'],
+      matchRightAr: ['على الرغم من أنّ', 'لهذا السبب', 'رغم ذلك'],
+      matchRightEn: ['although / despite the fact that', 'for that reason', 'nevertheless'],
+      answer: ['C', 'A', 'B'],
+      feedbackAr: 'trotzdem = رغم ذلك (ظرف) · obwohl = على الرغم من أنّ (أداة ربط تجعل الفعل آخر الجملة) · deshalb = لهذا السبب.',
+      feedbackEn: 'trotzdem = nevertheless (adverb) · obwohl = although (sends verb to the end) · deshalb = therefore.',
+      grammar: 'Konnektoren', grammarLink: '../grammatik/adversative-konnektoren/',
+      lesson: 'B1 Lektion 11', lessonLink: '../b1/kursbuch/lektion-11/',
+      exerciseLink: '../b1/ubungsbuch/lektion-11/'
     }
   ];
 
