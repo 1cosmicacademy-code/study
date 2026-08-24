@@ -2026,3 +2026,157 @@
     width: 100%;
   }
 }
+
+/* ═══════════════════════════════════════════════════════════
+   إضافات v1.1 — بطاقة «ماذا تدرس الآن؟» + نوع المطابقة
+   ═══════════════════════════════════════════════════════════ */
+
+/* ── بطاقة التوجيه الفوري عند الخطأ ── */
+.level-study-box {
+  margin-top: 14px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: rgba(59, 130, 246, 0.07);
+  border: 1px dashed rgba(59, 130, 246, 0.4);
+}
+
+.level-study-title {
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: #1D4ED8;
+  margin-bottom: 10px;
+}
+
+.level-study-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.level-study-links .level-link {
+  font-size: 0.8rem;
+}
+
+/* ── نوع المطابقة (match) ── */
+.level-match-area {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.level-match-pool {
+  background: rgba(148, 163, 184, 0.08);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 10px;
+  padding: 12px 16px;
+}
+
+.level-match-choice {
+  padding: 4px 0;
+  font-size: 0.95rem;
+}
+
+.level-match-choice .level-opt-label {
+  font-weight: 700;
+  color: #64748B;
+  margin-inline-end: 6px;
+}
+
+.level-match-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.level-match-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  background: rgba(148, 163, 184, 0.06);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.level-match-row-selected {
+  border-color: rgba(59, 130, 246, 0.45);
+  background: rgba(59, 130, 246, 0.06);
+}
+
+.level-match-left {
+  font-weight: 600;
+  font-size: 0.95rem;
+  min-width: 40%;
+}
+
+.level-match-arrow {
+  color: #94A3B8;
+  flex-shrink: 0;
+}
+
+.level-match-select {
+  font-family: inherit;
+  font-size: 0.95rem;
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.5);
+  background: var(--md-default-bg-color, #fff);
+  color: var(--md-default-fg-color, #1e293b);
+  cursor: pointer;
+  min-width: 72px;
+}
+
+.level-match-select:focus-visible {
+  outline: 2px solid rgba(59, 130, 246, 0.55);
+  outline-offset: 2px;
+}
+
+.level-match-select:disabled {
+  opacity: 0.85;
+  cursor: default;
+}
+
+.level-match-mark-ok,
+.level-match-mark-no {
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+/* ── الوضع الداكن ── */
+[data-md-color-scheme="slate"] .level-study-box {
+  background: rgba(96, 165, 250, 0.09);
+  border-color: rgba(96, 165, 250, 0.35);
+}
+
+[data-md-color-scheme="slate"] .level-study-title {
+  color: #93C5FD;
+}
+
+[data-md-color-scheme="slate"] .level-match-pool {
+  background: rgba(30, 41, 59, 0.6);
+  border-color: rgba(148, 163, 184, 0.2);
+}
+
+[data-md-color-scheme="slate"] .level-match-choice .level-opt-label {
+  color: #94A3B8;
+}
+
+[data-md-color-scheme="slate"] .level-match-row {
+  background: rgba(30, 41, 59, 0.5);
+  border-color: rgba(148, 163, 184, 0.18);
+}
+
+[data-md-color-scheme="slate"] .level-match-row-selected {
+  border-color: rgba(96, 165, 250, 0.45);
+  background: rgba(30, 58, 138, 0.35);
+}
+
+[data-md-color-scheme="slate"] .level-match-arrow {
+  color: #64748B;
+}
+
+[data-md-color-scheme="slate"] .level-match-select {
+  background: #1E293B;
+  color: #E2E8F0;
+  border-color: rgba(148, 163, 184, 0.35);
+}
