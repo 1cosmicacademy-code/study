@@ -22,14 +22,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. A — **العمل التطوعي** — "das Ehrenamt" هو العمل التطوعي في ألمانيا
-    2. B — **die Tafel** — الطاولة هي المنظمة التي توزع الطعام
-    3. A — **المساعدة بين الجيران** — "die Nachbarschaftshilfe" تعني مساعدة الجيران
-    4. B — **يساعد الآخرين بدون أجر** — الشخص المتطوع يساعد بدون مقابل مادي
-    5. B — **التبرع** — "die Spende" هي المال أو الشيء المُتبرَّم به
-
 ---
 
 ## التمرين 2: Infinitiv mit "zu" 🔗
@@ -48,14 +40,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. **zu engagieren** — أود أن أتطوع (Engagement + zu)
-    2. **zu helfen** — يخطط للمساعدة في الطاولة (helfen + zu)
-    3. **kennenzulernen** — تحاول تعرف أشخاصاً جدد (kennenlernen — فعل منفصل)
-    4. **zu organisieren** — قررنا تنظيم مشروع (organisieren + zu)
-    5. **anzufangen** — يريد البدء غداً (anfangen — فعل منفصل: an + zu + fangen)
-
 ---
 
 ## التمرين 3: وصل النشاط بالمنظمة 🔗
@@ -70,13 +54,6 @@
 | 4 | النشاطات الرياضية والثقافية | د. das Pflegeheim |
 
 </div>
-
-??? success "✅ الحل"
-
-    1. **ب** — توزيع الطعام على الفقراء = die Tafel
-    2. **د** — رعاية المسنين = das Pflegeheim
-    3. **ج** — المساعدة المجتمعية = das Sozialprojekt
-    4. **أ** — النشاطات الرياضية والثقافية = der Verein
 
 ---
 
@@ -94,16 +71,6 @@
 **Tom:** Es ist toll! Die Gäste sind immer sehr _______. Man merkt, wie wichtig _______ in der _______ ist.
 **Anna:** Das klingt super! Vielleicht möchte ich auch _______.
 
-??? success "✅ الحل"
-
-    1. **freiwillig** — أعمل طوعياً في إحدى الطاولات
-    2. **Ehrenamt** — هذا عمل تطوعي!
-    3. **Erfahrung** — جمعت خبرة كثيرة
-    4. **dankbar** — الضيوف دائماً ممتنون
-    5. **Hilfe** — ترى كيف مهم المساعدة
-    6. **Gemeinschaft** — في المجتمع
-    7. **mich engagieren** — ربما أود أن أتطوع أيضاً
-
 ---
 
 ## التمرين 5: اكتب عن تجربة تطوعية ✍️
@@ -115,10 +82,6 @@
 3. Wie war die Erfahrung؟ (كيف كانت التجربة؟)
 4. Was hast du gelernt؟ (ماذا تعلمت؟)
 5. Was empfiehlst du anderen؟ (ماذا تنصح الآخرين؟)
-
-**نموذج إجابة:**
-
-Letztes Jahr habe ich mich freiwillig in einer Tafel engagiert. Jeden Samstag habe ich Lebensmittel sortiert und an die Gäste verteilt. Am Anfang war es schwer, weil ich nicht wusste, wie ich anfangen soll. Aber mit der Zeit habe ich viel Erfahrung gesammelt. Die Gäste waren immer sehr dankbar. Einige haben mir ihre Geschichten erzählt. Ich habe verstanden, wie wichtig Hilfe in der Gemeinschaft ist. Man braucht keine besonderen Fähigkeiten — man muss nur motiviert sein und helfen wollen. Ich empfehle jedem, sich zu engagieren. Es bringt Freude und man lernt viel über sich selbst und die Gesellschaft.
 
 ---
 

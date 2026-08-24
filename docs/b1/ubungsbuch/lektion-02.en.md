@@ -17,14 +17,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. **A** — The place where you work: Arbeitsplatz is where you work
-    2. **C** — You introduce yourself and answer questions: at a job interview you present yourself
-    3. **B** — To end the job or fire someone: kündigen means to terminate employment
-    4. **B** — Working from home: Homeoffice is remote work
-    5. **C** — The end of the workday: Feierabend means end of work
-
 ## Exercise 2: Fill in the Blanks (Passiv)
 
 <div class="exercise" data-type="text" data-answers='["geleitet","eingestellt","unterschrieben","organisiert","geschrieben"]' markdown="1">
@@ -39,14 +31,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. **geleitet** — Passive of leiten: The project is managed by my team
-    2. **eingestellt** — Passive of einstellen: New employees are hired every month
-    3. **unterschrieben** — Passive of unterschreiben: The contract was signed by both parties
-    4. **organisiert** — Passive of organisieren: The meeting was organized on Friday
-    5. **geschrieben** — Passive of schreiben: The report is written by the department
-
 ## Exercise 3: Match
 
 <div class="exercise" data-type="match" data-answers='["C","A","D","B"]' markdown="1">
@@ -59,13 +43,6 @@
 | 4 | das Homeoffice | d. end of workday |
 
 </div>
-
-??? success "✅ Answer"
-
-    1. **c** — die Aufgabe = task
-    2. **a** — das Gehalt = salary
-    3. **d** — der Feierabend = end of workday
-    4. **b** — das Homeoffice = remote work
 
 ## Exercise 4: Convert to Passive
 
@@ -80,14 +57,6 @@
 | 5 | Das Gehalt _______ jeden Monat überwiesen. | wird |
 
 </div>
-
-??? success "✅ Answer"
-
-    1. **wurde** — Passive in past: The presentation was prepared
-    2. **ist** — Passive in past perfect: The email was written
-    3. **werden** — Passive in present: New computers are bought
-    4. **wurde** — Passive in past: The project was completed
-    5. **wird** — Passive in present: The salary is transferred every month
 
 ---
 

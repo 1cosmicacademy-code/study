@@ -33,10 +33,6 @@
 | 19. das Kino | s. the cinema |
 | 20. das Museum | t. the museum |
 
-??? success "✅ Solution"
-
-    1-d, 2-a, 3-f, 4-b, 5-c, 6-e, 7-g, 8-h, 9-i, 10-j, 11-k, 12-l, 13-m, 14-n, 15-o, 16-p, 17-q, 18-r, 19-s, 20-t
-
 ---
 
 ## Exercise 2: Präteritum of Modal Verbs 🔗
@@ -67,37 +63,6 @@
 | 14 | Du darfst heute ausgehen. | |
 | 15 | Er kann gut kochen. | |
 
-??? success "✅ Solution"
-
-    | # | Präteritum |
-    |---|-----------|
-    | 1 | Ich **konnte** gut singen. |
-    | 2 | Du **musstest** pünktlich sein. |
-    | 3 | Er **durfte** heute nicht kommen. |
-    | 4 | Wir **wollten** ins Kino gehen. |
-    | 5 | Ihr **solltet** die Hausaufgaben machen. |
-    | 6 | Sie **konnten** hier parken. |
-    | 7 | Ich **mochte** Schokolade. |
-    | 8 | Du **wolltest** Arzt werden. |
-    | 9 | Er **musste** viel arbeiten. |
-    | 10 | Wir **durften** nicht rauchen. |
-    | 11 | Ihr **konntet** mich besuchen. |
-    | 12 | Sie **sollten** den Brief schreiben. |
-    | 13 | Ich **wollte** ein Auto kaufen. |
-    | 14 | Du **durftest** heute ausgehen. |
-    | 15 | Er **konnte** gut kochen. |
-
-    **Modal Verb Conjugation Table in Präteritum:**
-
-    | Verb | ich | du | er/sie/es | wir | ihr | sie/Sie |
-    |------|-----|-----|-----------|-----|-----|---------|
-    | können | konnte | konntest | konnte | konnten | konntet | konnten |
-    | müssen | musste | musstest | musste | mussten | musstet | mussten |
-    | dürfen | durfte | durftest | durfte | durften | durftet | durften |
-    | sollen | sollte | solltest | sollte | sollten | solltet | sollten |
-    | wollen | wollte | wolltest | wollte | wollten | wolltet | wollten |
-    | mögen | mochte | mochtest | mochte | mochten | mochtet | mochten |
-
 ---
 
 ## Exercise 3: Fill in Directions 🔗
@@ -118,26 +83,6 @@
 12. Translate the whole text into English (already done above).
 13. Identify all two-way prepositions (Wechselpräpositionen) in the text.
 14. Which modal verbs in Präteritum could appear in this direction description? (e.g., "You had to…", "He could…")
-
-??? success "✅ Solution"
-
-    1. straight ahead
-    2. to
-    3. next
-    4. intersection (so: "up to the next intersection")
-    5. traffic light
-    6. left
-    7. past
-    8. roundabout
-    9. first (or "second" / "third" — depending on the route)
-    10. left (or "right" — depending on direction)
-    11. cross
-
-    **Grammar Notes:**
-    - "vorbei" = "past" (going by something)
-    - "entlang" = "along" (can come before or after the noun)
-    - "bis zu" = "up to" (used with distant places)
-    - "überqueren" = "to cross" (inseparable prefix verb)
 
 ---
 
@@ -167,23 +112,6 @@
 
 **Person B:** You're welcome! Have fun at the museum!
 
-??? success "✅ Solution"
-
-    1. Excuse me
-    2. How do I get
-    3. far
-    4. on foot
-    5. straight ahead
-    6. traffic light / intersection
-    7. left / right (either works depending on location)
-    8. opposite / next to
-    9. straight ahead
-    10. left / right (same direction as above)
-    11. opposite / next to
-    12. subway station
-    13. next to / opposite
-    14. Thank you very much
-
 ---
 
 ## Exercise 5: Describe a City Route ✍️
@@ -193,34 +121,6 @@
 - **Modal verbs in Präteritum** (konnte, musste, wollte, sollte)
 - **Direction words** (left, right, straight ahead)
 - **Places in the city** (church, train station, museum, traffic light, intersection)
-
-**Model Answer:**
-
-**My Way Through Berlin**
-
-Last week I wanted to go from the main train station to the Brandenburg Gate. I had to use the city map because I didn't know the way.
-
-First, I walked straight ahead out of the station. After 200 meters I came to a big intersection with a traffic light. There I had to turn left. I walked past the church and then over the bridge. After the bridge I saw a big square — the Pariser Platz. I could already see the Brandenburg Gate!
-
-I still had to cross the street, but there was no pedestrian crossing. So I went to the next traffic light. Finally, I was at the Brandenburg Gate. It was very impressive! I could see many tourists and wanted to take a photo. Unfortunately, I wasn't allowed to use flash photography.
-
-The walk only took 20 minutes. I should walk through the city more often — it's fun!
-
-??? success "✅ Solution"
-
-    *(The model above serves as a sample — students should write their own description.)*
-
-    **Useful Sequence Words for Describing Routes:**
-
-    | Word | Meaning |
-    |------|---------|
-    | zuerst | first / firstly |
-    | dann | then |
-    | danach | after that |
-    | schließlich | finally |
-    | nach + Dativ | after (something) |
-    | vor + Dativ | before (something) |
-    | endlich | at last |
 
 ---
 
@@ -242,16 +142,6 @@ The walk only took 20 minutes. I should walk through the city more often — it'
 
 </div>
 
-??? success "✅ Solution"
-
-    | Sentence | Correct Answer |
-    |----------|----------------|
-    | 1 | b) Ich **konnte** gut singen. (I could sing well.) |
-    | 2 | a) Du **musstest** pünktlich sein. (You had to be on time.) |
-    | 3 | c) Er **durfte** heute nicht kommen. (He was not allowed to come today.) |
-    | 4 | b) Wir **wollten** ins Kino gehen. (We wanted to go to the cinema.) |
-    | 5 | b) Ihr **solltet** die Hausaufgaben machen. (You were supposed to do the homework.) |
-
 ---
 
 <div class="exercise" data-type="text" markdown="1" data-answers='["Ampel", "Kreuzung", "Bahnhof", "Haltestelle", "Museum"]'>
@@ -270,16 +160,6 @@ The walk only took 20 minutes. I should walk through the city more often — it'
 
 </div>
 
-??? success "✅ Solution"
-
-    | Sentence | Answer |
-    |----------|--------|
-    | 1 | die Ampel (traffic light) |
-    | 2 | die Kreuzung (intersection) |
-    | 3 | der Bahnhof (train station) |
-    | 4 | die Haltestelle (bus/tram stop) |
-    | 5 | das Museum (museum) |
-
 ---
 
 <div class="exercise" data-type="match" markdown="1" data-answers='["B", "D", "E", "C", "A"]'>
@@ -297,16 +177,6 @@ The walk only took 20 minutes. I should walk through the city more often — it'
 | 5. die Apotheke | e. pedestrian crossing (zebra) | |
 
 </div>
-
-??? success "✅ Solution"
-
-    | Word | Meaning |
-    |------|---------|
-    | 1 | b (bridge) |
-    | 2 | d (traffic light) |
-    | 3 | e (pedestrian crossing / zebra crossing) |
-    | 4 | c (town hall / city hall) |
-    | 5 | a (pharmacy) |
 
 ---
 

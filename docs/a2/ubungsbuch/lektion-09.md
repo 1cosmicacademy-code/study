@@ -28,30 +28,6 @@
 | 14. hoch | | | |
 | 15. nah | | | |
 
-??? success "✅ الحل"
-
-    | الصفة (Positiv) | Komparativ | Superlativ | المعنى بالعربية |
-    |----------------|-----------|-----------|----------------|
-    | 1. groß | größer | am größten | كبير |
-    | 2. klein | kleiner | am kleinsten | صغير |
-    | 3. schnell | schneller | am schnellsten | سريع |
-    | 4. langsam | langsamer | am langsamsten | بطيء |
-    | 5. jung | jünger | am jüngsten | شاب / صغير السن |
-    | 6. alt | älter | am ältesten | كبير السن / قديم |
-    | 7. stark | stärker | am stärksten | قوي |
-    | 8. schwach | schwächer | am schwächsten | ضعيف |
-    | 9. warm | wärmer | am wärmsten | دافئ |
-    | 10. kalt | kälter | am kältesten | بارد |
-    | 11. gut | besser | am besten | جيد |
-    | 12. viel | mehr | am meisten | كثير |
-    | 13. gern | lieber | am liebsten | بكل سرور / يحب |
-    | 14. hoch | höher | am höchsten | عالٍ |
-    | 15. nah | näher | am nächsten | قريب |
-
-    **ملاحظات مهمة:**
-    - الصفات التي تنتهي بـ -d, -t, -s, -ss, -ß, -z, -tz تضيف **-e** قبل -sten: am kältesten, am süßesten, am interessantesten
-    - الأفعال الشاذة: gut → besser → am besten, viel → mehr → am meisten, gern → lieber → am liebsten
-
 ---
 
 ## التمرين 2: Komparativ — تكوين صيغة "أكثر" 🔗
@@ -78,15 +54,6 @@
 13. Dieses Restaurant ist (teuer) ___________ als das andere.
 14. Meine Wohnung ist (klein) ___________ als seine Wohnung.
 15. Der Zug ist (langsam) ___________ als das Flugzeug.
-
-??? success "✅ الحل"
-
-    1. schneller, 2. größer, 3. jünger, 4. kälter, 5. schwerer, 6. schneller, 7. wärmer, 8. interessanter, 9. stärker, 10. heißer, 11. bequemer, 12. freundlicher, 13. teurer, 14. kleiner, 15. langsamer
-
-    **ملاحظة حول "als":** بعد Komparativ نستخدم "als" (من — للمقارنة)، وليس "wie".
-    - Richtig: "Er ist größer **als** ich."
-    - Falsch: "Er ist größer **wie** ich."
-    - "Wie" يُستخدم مع المساواة: "Er ist so groß **wie** ich."
 
 ---
 
@@ -123,19 +90,6 @@
 14. Das ist das (teuer) ___________ Hotel der Stadt.
 15. Die (alt) ___________ Frau im Dorf ist 98 Jahre alt.
 
-??? success "✅ الحل"
-
-    أ) مع "am":
-    1. am schnellsten, 2. am wärmsten, 3. am schwersten, 4. am besten, 5. am kältesten, 6. am schnellsten, 7. am besten, 8. am höchsten, 9. am effizientesten, 10. am interessantesten
-
-    ب) مع der/die/das:
-    11. größte, 12. jüngste, 13. beste, 14. teuerste, 15. älteste
-
-    **قاعدة:**
-    - مع "am": am + Adjektiv + **-sten** (am schnellsten)
-    - مع der/die/das + Nomen: der/die/das + Adjektiv + **-ste** (der schnellste Zug)
-    - الاستثناءات: gut → beste-, viel → meiste-, nah → nächst-, hoch → höchst-
-
 ---
 
 ## التمرين 4: جمل المقارنة — Komparativ و Superlativ ✍️
@@ -158,21 +112,6 @@
 9. warm: der Sommer / der Frühling / der Winter →
 10. schwer: Mathematik / Deutsch / Sport →
 
-??? success "✅ الحل"
-
-    1. München ist groß, aber Berlin ist größer als München. Hamburg ist am größten.
-    2. Deutschland ist alt, Frankreich ist älter als Deutschland. Italien ist am ältesten.
-    3. Ein Fahrrad ist teuer, aber ein Auto ist teurer als ein Fahrrad. Ein Haus ist am teuersten.
-    4. Wasser ist gut, aber Tee ist besser als Wasser. Kaffee ist am besten. (أو العكس حسب الذوق!)
-    5. Ein Kind ist viel, aber zwei Kinder sind mehr als ein Kind. Zehn Kinder sind am meisten.
-    6. Ein Hügel ist hoch, aber ein Turm ist höher als ein Hügel. Ein Berg ist am höchsten.
-    7. Sport ist interessant, aber Musik ist interessanter als Sport. Bücher sind am interessantesten. (حسب الذوق)
-    8. Der Supermarkt ist nah, aber die Schule ist näher als der Supermarkt. Der Bahnhof ist am nächsten.
-    9. Der Frühling ist warm, aber der Sommer ist wärmer als der Frühling. Der Winter ist am kältesten / Der Sommer ist am wärmsten.
-    10. Sport ist schwer, aber Deutsch ist schwerer als Sport. Mathematik ist am schwersten.
-
-    *ملاحظة: في الجمل التي تعتمد على الذوق الشخصي، عدة إجابات صحيحة.*
-
 ---
 
 ## التمرين 5: قارن بين شيئين ✍️
@@ -188,27 +127,6 @@
 | der Zug | Hamburg | Eis | der Hund |
 | das Fahrrad | Köln | Obst | das Pferd |
 | das Flugzeug | Frankfurt | Schokolade | der Elefant |
-
-**نموذج إجابة (5 جمل مقارنة كاملة):**
-
-1. **Das Auto ist schneller als das Fahrrad, aber das Flugzeug ist am schnellsten.**
-   (السيارة أسرع من الدراجة، لكن الطائرة هي الأسرع.)
-
-2. **München ist größer als Köln, aber Berlin ist am größten.**
-   (ميونخ أكبر من كولونيا، لكن برلين هي الأكبر.)
-
-3. **Schokolade ist süßer als Obst, aber Eis ist am süßesten.**
-   (الشوكولاتة أحلى من الفواكه، لكن الآيس كريم هو الأحلى.)
-
-4. **Der Elefant ist stärker als das Pferd, aber der Löwe ist am stärksten? Nein, der Elefant ist am stärksten.**
-   (الفيل أقوى من الحصان، لكن الأسد هو الأقوى؟ لا، الفيل هو الأقوى.)
-
-5. **Der Zug ist bequemer als der Bus, aber das Auto ist am bequemsten.**
-   (القطار أكثر راحة من الحافلة، لكن السيارة هي الأكثر راحة.)
-
-??? success "✅ الحل"
-
-    *(النموذج أعلاه — يمكن للطالب اختيار مقارناته الخاصة. المهم استخدام Komparativ مع "als" وSuperlativ مع "am …-sten".)*
 
 ---
 
@@ -230,16 +148,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    | الجملة | الإجابة الصحيحة |
-    |--------|----------------|
-    | 1 | c) Ein Auto ist **schneller** als ein Fahrrad. |
-    | 2 | a) Mein Bruder ist **jünger** als ich. |
-    | 3 | b) Der Winter ist **kälter** als der Herbst. |
-    | 4 | a) Der Löwe ist **stärker** als der Fuchs. |
-    | 5 | b) Dieses Restaurant ist **teurer** als das andere. |
-
 ---
 
 <div class="exercise" data-type="text" markdown="1" data-answers='["am schnellsten", "am wärmsten", "am besten", "am kältesten", "am höchsten"]'>
@@ -258,16 +166,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    | الجملة | الإجابة |
-    |--------|---------|
-    | 1 | am schnellsten |
-    | 2 | am wärmsten |
-    | 3 | am besten |
-    | 4 | am kältesten |
-    | 5 | am höchsten |
-
 ---
 
 <div class="exercise" data-type="match" markdown="1" data-answers='["B", "A", "D", "E", "C"]'>
@@ -285,16 +183,6 @@
 | 5. schwach | e. قريب | |
 
 </div>
-
-??? success "✅ الحل"
-
-    | الكلمة | المعنى |
-    |--------|--------|
-    | 1 | b (بطيء) |
-    | 2 | a (بارد) |
-    | 3 | d (دافئ) |
-    | 4 | e (قريب) |
-    | 5 | c (ضعيف) |
 
 ---
 

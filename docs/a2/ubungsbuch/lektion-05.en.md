@@ -21,19 +21,6 @@
 7. The marketing \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is looking for new employees.
 8. My first \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the market analysis.
 
-??? success "✅ Solution"
-
-    | Sentence | Answer |
-    |----------|--------|
-    | 1 | Firma (company) |
-    | 2 | Chef (boss) |
-    | 3 | Gehalt (salary) |
-    | 4 | Bewerbung (application) |
-    | 5 | Termin (appointment) |
-    | 6 | Kollegen (colleagues) |
-    | 7 | Abteilung (department) |
-    | 8 | Aufgabe (task) |
-
 ---
 
 ## Exercise 2: Präteritum — sein and haben 🔗
@@ -49,19 +36,6 @@
 7. I used to \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ a long commute. (haben)
 8. The company \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ only ten employees back then. (haben)
 
-??? success "✅ Solution"
-
-    | Sentence | Answer |
-    |----------|--------|
-    | 1 | **war** (I was at the office yesterday.) |
-    | 2 | **hatte** (My boss had no time.) |
-    | 3 | **waren** (We were a great team.) |
-    | 4 | **Hattest** (Did you have a different job before?) |
-    | 5 | **waren** (My colleagues were all very nice.) |
-    | 6 | **Wart** (Were you satisfied with the project?) |
-    | 7 | **hatte** (I used to have a long commute.) |
-    | 8 | **hatte** (The company had only ten employees back then.) |
-
 ---
 
 ## Exercise 3: Match Question & Answer (Job Interview) 🔗
@@ -76,17 +50,6 @@
 | 4. What is your biggest goal? | d. I am interested in the work in your team. |
 | 5. Do you have any questions? | e. I want to develop myself long-term. |
 | 6. Thank you for the interview! | f. Yes, how many employees are in the department? |
-
-??? success "✅ Solution"
-
-    | Question | Answer |
-    |----------|--------|
-    | 1 | d (I am interested in the work in your team.) |
-    | 2 | c (I was responsible for customer service.) |
-    | 3 | a (Yes, I had a lot of contact with customers.) |
-    | 4 | e (I want to develop myself long-term.) |
-    | 5 | f (Yes, how many employees are in the department?) |
-    | 6 | b (Thank you for the interview. Goodbye!) |
 
 ---
 
@@ -118,32 +81,6 @@
 
 **Julia:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-??? success "✅ Solution"
-
-    **Herr Braun:** Good morning, Ms. Schneider. Please take a seat.
-
-    **Julia:** Good morning, Herr Braun. Thank you very much.
-
-    **Herr Braun:** Tell me a bit about your previous experience.
-
-    **Julia:** I worked in a marketing agency for three years. My tasks were client consulting and campaign planning.
-
-    **Herr Braun:** And why do you want to change jobs?
-
-    **Julia:** I am looking for a new challenge. Your company has a very good reputation in the industry.
-
-    **Herr Braun:** What are your strengths?
-
-    **Julia:** I am organized, creative, and enjoy working in a team. I also had a lot of success in customer acquisition.
-
-    **Herr Braun:** Do you have any questions for me?
-
-    **Julia:** Yes, what further training opportunities does the company offer?
-
-    **Herr Braun:** Good, then you'll hear from us next week.
-
-    **Julia:** Thank you very much for the interview. I look forward to hearing from you. Goodbye!
-
 ---
 
 ## Exercise 5: Write About Your Dream Job ✍️
@@ -156,10 +93,6 @@
 - What qualities do you have?
 - Why is this job perfect for you?
 - What was your path so far?
-
-✅ **Sample Solution:**
-
-> My dream job is to be a software developer. I would like to work in an international company. My tasks would be developing new programs and collaborating with the team. I am creative, logical, and learn quickly. Before, I had a job in IT support, but now I want to develop further. This job is perfect because I can use my passion for technology.
 
 ---
 
@@ -181,16 +114,6 @@
 
 </div>
 
-??? success "✅ Solution"
-
-    | Sentence | Correct Answer |
-    |----------|----------------|
-    | 1 | a) Ich **war** gestern im Büro. (I was at the office yesterday.) |
-    | 2 | b) Wir **hatten** letzte Woche sehr viel Arbeit. (We had a lot of work last week.) |
-    | 3 | b) Du **warst** früher in Berlin, oder? (You used to live in Berlin, right?) |
-    | 4 | c) Meine Kollegen **waren** alle sehr nett. (My colleagues were all very nice.) |
-    | 5 | d) Das Gehalt **war** letztes Jahr höher. (The salary was higher last year.) |
-
 ---
 
 <div class="exercise" data-type="text" markdown="1" data-answers='["war", "waren", "war", "hatten", "warst"]'>
@@ -209,16 +132,6 @@
 
 </div>
 
-??? success "✅ Solution"
-
-    | Sentence | Answer |
-    |----------|--------|
-    | 1 | war (Earlier I worked in a small company.) |
-    | 2 | waren (My parents were in Turkey last year.) |
-    | 3 | war (My first day at work was really exciting.) |
-    | 4 | hatten (Luckily we had enough time for the project.) |
-    | 5 | warst (How long were you unemployed?) |
-
 ---
 
 <div class="exercise" data-type="match" markdown="1" data-answers='["B", "D", "E", "A", "C"]'>
@@ -236,16 +149,6 @@
 | 5. die Stärke | e. department | |
 
 </div>
-
-??? success "✅ Solution"
-
-    | Word | Meaning |
-    |------|---------|
-    | 1 | b (application) |
-    | 2 | d (salary) |
-    | 3 | e (department) |
-    | 4 | a (appointment) |
-    | 5 | c (strength) |
 
 ---
 

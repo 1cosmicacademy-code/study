@@ -33,10 +33,6 @@
 | 19. das Kino | ق. السينما |
 | 20. das Museum | ر. المتحف |
 
-??? success "✅ الحل"
-
-    1-د، 2-أ، 3-و، 4-ب، 5-ج، 6-هـ، 7-ز، 8-ح، 9-ط، 10-ي، 11-ك، 12-ل، 13-م، 14-ن، 15-س، 16-ع، 17-ف، 18-ص، 19-ق، 20-ر
-
 ---
 
 ## التمرين 2: Präteritum للأفعال الناقصة (Modalverben) 🔗
@@ -67,37 +63,6 @@
 | 14 | Du darfst heute ausgehen. | |
 | 15 | Er kann gut kochen. | |
 
-??? success "✅ الحل"
-
-    | # | Präteritum |
-    |---|-----------|
-    | 1 | Ich **konnte** gut singen. |
-    | 2 | Du **musstest** pünktlich sein. |
-    | 3 | Er **durfte** heute nicht kommen. |
-    | 4 | Wir **wollten** ins Kino gehen. |
-    | 5 | Ihr **solltet** die Hausaufgaben machen. |
-    | 6 | Sie **konnten** hier parken. |
-    | 7 | Ich **mochte** Schokolade. |
-    | 8 | Du **wolltest** Arzt werden. |
-    | 9 | Er **musste** viel arbeiten. |
-    | 10 | Wir **durften** nicht rauchen. |
-    | 11 | Ihr **konntet** mich besuchen. |
-    | 12 | Sie **sollten** den Brief schreiben. |
-    | 13 | Ich **wollte** ein Auto kaufen. |
-    | 14 | Du **durftest** heute ausgehen. |
-    | 15 | Er **konnte** gut kochen. |
-
-    **جدول تصريف Modalverben في Präteritum:**
-
-    | الفعل | ich | du | er/sie/es | wir | ihr | sie/Sie |
-    |-------|-----|-----|-----------|-----|-----|---------|
-    | können | konnte | konntest | konnte | konnten | konntet | konnten |
-    | müssen | musste | musstest | musste | mussten | musstet | mussten |
-    | dürfen | durfte | durftest | durfte | durften | durftet | durften |
-    | sollen | sollte | solltest | sollte | sollten | solltet | sollten |
-    | wollen | wollte | wolltest | wollte | wollten | wolltet | wollten |
-    | mögen | mochte | mochtest | mochte | mochten | mochtet | mochten |
-
 ---
 
 ## التمرين 3: أكمل وصف الطريق 🔗
@@ -118,30 +83,6 @@
 12. Übersetzen Sie den ganzen Text ins Arabische.
 13. Markieren Sie alle Wechselpräpositionen im Text.
 14. Welche Modalverben im Präteritum könnten in dieser Wegbeschreibung vorkommen? (مثلاً: "Sie mussten…", "Er konnte…")
-
-??? success "✅ الحل"
-
-    1. geradeaus
-    2. zur (zu der)
-    3. nächsten
-    4. Kreuzung (أو "bis zur nächsten Kreuzung")
-    5. Ampel
-    6. links
-    7. vorbei
-    8. Kreisverkehr
-    9. erste (أو "zweite" / "dritte" — حسب المسار)
-    10. linken (أو "rechten" — حسب الاتجاه)
-    11. überqueren
-
-    **الترجمة العربية للنص (12):**
-
-    "عذراً، أين محطة القطار؟"
-    "اذهب هنا بشكل مستقيم حتى التقاطع التالي. هناك ترى إشارة ضوئية. ثم انعطف يساراً. مرَّ بجانب الكنيسة. بعد 200 متر تصل إلى دوار. خذ المخرج الأول. ثم ترى محطة القطار على الجهة اليسرى. عليك فقط عبور الشارع وستكون هناك."
-
-    **ملاحظات إضافية:**
-    - "vorbei" يعني "بالمرور بجانب"
-    - "entlang" يعني "على طول" (يأتي بعد المفعول أو قبله حسب القاعدة)
-    - "bis zu" يعني "حتى" (تستخدم مع الأماكن البعيدة)
 
 ---
 
@@ -171,23 +112,6 @@
 
 **Person B:** Bitte sehr! Viel Spaß im Museum!
 
-??? success "✅ الحل"
-
-    1. Entschuldigung
-    2. Wie komme ich
-    3. weit
-    4. zu Fuß
-    5. geradeaus
-    6. Ampel / Kreuzung
-    7. links / rechts (أي منهما صحيح حسب الموقع)
-    8. gegenüber / neben
-    9. geradeaus
-    10. links / rechts (نفس الاتجاه السابق)
-    11. gegenüber / neben
-    12. U-Bahn-Station
-    13. neben / gegenüber
-    14. Vielen Dank
-
 ---
 
 ## التمرين 5: صف مساراً في المدينة ✍️
@@ -197,44 +121,6 @@
 - **Modalverben im Präteritum** (konnte, musste, wollte, sollte)
 - **Richtungsangaben** (links, rechts, geradeaus)
 - **Orte in der Stadt** (Kirche, Bahnhof, Museum, Ampel, Kreuzung)
-
-**نموذج إجابة:**
-
-**Mein Weg durch Berlin**
-
-Letzte Woche wollte ich vom Hauptbahnhof zum Brandenburger Tor gehen. Ich musste den Stadtplan benutzen, weil ich den Weg nicht kannte.
-
-Zuerst ging ich geradeaus aus dem Bahnhof. Nach 200 Metern kam ich zu einer großen Kreuzung mit einer Ampel. Dort musste ich links abbiegen. Ich ging an der Kirche vorbei und dann über die Brücke. Nach der Brücke sah ich einen großen Platz — der Pariser Platz. Ich konnte das Brandenburger Tor schon sehen!
-
-Ich musste noch die Straße überqueren, aber es war kein Zebrastreifen da. Also ging ich zur nächsten Ampel. Endlich war ich am Brandenburger Tor. Es war sehr beeindruckend! Ich konnte viele Touristen sehen und wollte ein Foto machen. Leider durfte ich nicht mit Blitz fotografieren.
-
-Der Weg dauerte nur 20 Minuten. Ich sollte öfter durch die Stadt laufen — es macht Spaß!
-
-✅ **نموذج الحل:**
-*(النموذج أعلاه — يمكن للطالب كتابة وصفه الخاص)*
-
-**ملاحظات مهمة للكتابة:**
-
-| الكلمة | الوظيفة |
-|--------|---------|
-| zuerst | أولاً |
-| dann | ثم |
-| danach | بعد ذلك |
-| schließlich | أخيراً |
-| nach + Dativ | بعد (شيء) |
-| vor + Dativ | قبل (شيء) |
-
-**الترجمة العربية لنموذج الإجابة:**
-
-**طريقي عبر برلين**
-
-الأسبوع الماضي أردت الذهاب من المحطة الرئيسية إلى بوابة براندنبورغ. كان علي استخدام خريطة المدينة لأنني لم أكن أعرف الطريق.
-
-أولاً، مشيت بشكل مستقيم خارج المحطة. بعد 200 متر وصلت إلى تقاطع كبير مع إشارة ضوئية. هناك كان علي الانعطاف يساراً. مررت بجانب الكنيسة ثم عبرت الجسر. بعد الجسر رأيت ساحة كبيرة — ساحة باريس. كنت أستطيع رؤية بوابة براندنبورغ بالفعل!
-
-كان علي عبور الشارع، لكن لم يكن هناك ممر مشاة. لذا ذهبت إلى الإشارة الضوئية التالية. أخيراً، كنت عند بوابة براندنبورغ. كانت مثيرة للإعجاب جداً! استطعت رؤية الكثير من السياح وأردت التقاط صورة. للأسف، لم يكن مسموحاً لي التصوير مع الفلاش.
-
-استغرق الطريق 20 دقيقة فقط. يجب أن أمشي عبر المدينة أكثر — إنه ممتع!
 
 ---
 
@@ -256,16 +142,6 @@ Der Weg dauerte nur 20 Minuten. Ich sollte öfter durch die Stadt laufen — es 
 
 </div>
 
-??? success "✅ الحل"
-
-    | الجملة | الإجابة الصحيحة |
-    |--------|----------------|
-    | 1 | b) Ich **konnte** gut singen. |
-    | 2 | a) Du **musstest** pünktlich sein. |
-    | 3 | c) Er **durfte** heute nicht kommen. |
-    | 4 | b) Wir **wollten** ins Kino gehen. |
-    | 5 | b) Ihr **solltet** die Hausaufgaben machen. |
-
 ---
 
 <div class="exercise" data-type="text" markdown="1" data-answers='["Ampel", "Kreuzung", "Bahnhof", "Haltestelle", "Museum"]'>
@@ -284,16 +160,6 @@ Der Weg dauerte nur 20 Minuten. Ich sollte öfter durch die Stadt laufen — es 
 
 </div>
 
-??? success "✅ الحل"
-
-    | الجملة | الإجابة |
-    |--------|---------|
-    | 1 | Ampel (الإشارة الضوئية) |
-    | 2 | Kreuzung (مفترق الطرق) |
-    | 3 | Bahnhof (محطة القطار) |
-    | 4 | Haltestelle (المحطة) |
-    | 5 | Museum (المتحف) |
-
 ---
 
 <div class="exercise" data-type="match" markdown="1" data-answers='["B", "D", "E", "C", "A"]'>
@@ -311,16 +177,6 @@ Der Weg dauerte nur 20 Minuten. Ich sollte öfter durch die Stadt laufen — es 
 | 5. die Apotheke | e. ممر المشاة | |
 
 </div>
-
-??? success "✅ الحل"
-
-    | الكلمة | المعنى |
-    |--------|--------|
-    | 1 | b (الجسر) |
-    | 2 | d (الإشارة الضوئية) |
-    | 3 | e (ممر المشاة) |
-    | 4 | c (قاعة البلدية) |
-    | 5 | a (الصيدلية) |
 
 ---
 

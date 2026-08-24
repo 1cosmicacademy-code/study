@@ -23,19 +23,6 @@
 | 7. die Fahrkarte | g. Eine Karte für Bus, Bahn oder Flug. |
 | 8. das Taxi | h. Hier stehen die Abfahrtszeiten von Zügen und Bussen. |
 
-??? success "✅ الحل"
-
-    | الكلمة | التعريف |
-    |--------|---------|
-    | 1. die Reise → **c** | Eine Fahrt in ein anderes Land oder eine andere Stadt. |
-    | 2. der Flughafen → **a** | Das Flugzeug startet und landet hier. |
-    | 3. der Koffer → **f** | Ein Behälter für Kleidung auf Reisen. |
-    | 4. das Ticket → **g** | Eine Karte für Bus, Bahn oder Flug. |
-    | 5. die Bushaltestelle → **e** | Hier steigt man in den Bus ein oder aus. |
-    | 6. der Fahrplan → **h** | Hier stehen die Abfahrtszeiten von Zügen und Bussen. |
-    | 7. die Fahrkarte → **b** | Damit bezahlt man die Fahrt im Bus oder Zug. |
-    | 8. das Taxi → **d** | Damit fährt man durch die Stadt. |
-
 ---
 
 ## التمرين 2: مراجعة Perfekt — الإجازة الماضية 🔗
@@ -50,25 +37,6 @@
 6. Du **kaufst** ein Souvenir. → Du __________________ ein Souvenir __________________.
 7. Ich **liege** am Strand. → Ich __________________ am Strand __________________.
 8. Wir **sehen** viele Sehenswürdigkeiten. → Wir __________________ viele Sehenswürdigkeiten __________________.
-
-??? success "✅ الحل"
-
-    1. Ich **reise** nach Italien. → Ich **bin** nach Italien **gereist**.
-       *(sein — فعل حركة)*
-    2. Wir **fahren** mit dem Zug. → Wir **sind** mit dem Zug **gefahren**.
-       *(sein — فعل حركة)*
-    3. Sie **bucht** ein Hotelzimmer. → Sie **hat** ein Hotelzimmer **gebucht**.
-       *(haben — فعل عادي)*
-    4. Er **packt** seinen Koffer. → Er **hat** seinen Koffer **gepackt**.
-       *(haben — فعل عادي)*
-    5. Meine Eltern **besuchen** uns in Berlin. → Meine Eltern **haben** uns in Berlin **besucht**.
-       *(haben — فعل مع مفعول به)*
-    6. Du **kaufst** ein Souvenir. → Du **hast** ein Souvenir **gekauft**.
-       *(haben — فعل عادي)*
-    7. Ich **liege** am Strand. → Ich **habe** am Strand **gelegen**.
-       *(haben — فعل حالة/مكان ثابت)*
-    8. Wir **sehen** viele Sehenswürdigkeiten. → Wir **haben** viele Sehenswürdigkeiten **gesehen**.
-       *(haben — فعل مع مفعول به)*
 
 ---
 
@@ -85,27 +53,6 @@
 **Lisa:** __________________ du typisch spanisches Essen? (essen)
 **Anna:** Ja, ich __________________ viel Paella und Tapas __________________. (essen)
 
-??? success "✅ الحل"
-
-    **Lisa:** Hallo Anna! Wie **war** deine Reise?
-    **Anna:** Super! Ich **bin** nach Spanien **geflogen**.
-    **Lisa:** **Hat** dir das Wetter **gefallen**?
-    **Anna:** Ja, es **war** jeden Tag schön.
-    **Lisa:** Was **hast** du dort alles **gemacht**?
-    **Anna:** Ich **habe** am Strand **gelegen** und **habe** die Stadt **besichtigt**.
-    **Lisa:** **Hast** du typisch spanisches Essen **gegessen**?
-    **Anna:** Ja, ich **habe** viel Paella und Tapas **gegessen**.
-
-    **حوار كامل:**
-    **Lisa:** Hallo Anna! Wie war deine Reise?
-    **Anna:** Super! Ich bin nach Spanien geflogen.
-    **Lisa:** Hat dir das Wetter gefallen?
-    **Anna:** Ja, es war jeden Tag schön.
-    **Lisa:** Was hast du dort alles gemacht?
-    **Anna:** Ich habe am Strand gelegen und habe die Stadt besichtigt.
-    **Lisa:** Hast du typisch spanisches Essen gegessen?
-    **Anna:** Ja, ich habe viel Paella und Tapas gegessen.
-
 ---
 
 ## التمرين 4: وصف الاتجاهات 🗺️
@@ -118,24 +65,6 @@
 4. Die Kirche ist __________________ die Ecke.
 5. __________________ müssen Sie links abbiegen.
 6. Das Restaurant befindet sich __________________ dem Kino und der Apotheke.
-
-??? success "✅ الحل"
-
-    1. Gehen Sie hier **geradeaus**, dann sehen Sie den Bahnhof.
-       *(اذهبوا إلى الأمام مباشرة)*
-    2. Biegen Sie an der Ampel **rechts** ab.
-       *(انعطفوا يميناً عند الإشارة الضوئية)*
-    3. Das Hotel ist **gegenüber** von der Bank.
-       *(الفندق مقابل البنك)*
-    4. Die Kirche ist **um** die Ecke.
-       *(الكنيسة خلف الزاوية / على مقربة)*
-    5. **An der Kreuzung** müssen Sie links abbiegen.
-       *(عند التقاطع يجب أن تنعطف يساراً)*
-    6. Das Restaurant befindet sich **zwischen** dem Kino und der Apotheke.
-       *(المطعم يقع بين السينما والصيدلية)*
-
-    **جملة نموذجية لوصف الطريق:**
-    > "Gehen Sie hier geradeaus, dann an der Kreuzung links und danach um die Ecke. Das Museum ist gegenüber vom Bahnhof, zwischen der Buchhandlung und dem Café."
 
 ---
 
@@ -194,16 +123,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    | الجملة | الإجابة الصحيحة |
-    |--------|----------------|
-    | 1 | b) Ich **bin** nach Spanien geflogen. (فعل حركة → sein) |
-    | 2 | a) Wir **sind** mit dem Zug gefahren. (فعل حركة → sein) |
-    | 3 | c) Sie **hat** ein Hotelzimmer gebucht. (فعل عادي → haben) |
-    | 4 | b) Er **hat** seinen Koffer gepackt. (فعل عادي → haben) |
-    | 5 | d) Meine Eltern **haben** uns in Berlin besucht. (فعل مع مفعول به → haben) |
-
 ---
 
 <div class="exercise" data-type="text" markdown="1" data-answers='["der Flughafen|Flughafen", "der Koffer|Koffer", "die Bushaltestelle|Bushaltestelle", "der Fahrplan|Fahrplan", "die Reise|Reise"]'>
@@ -222,16 +141,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    | الجملة | الإجابة |
-    |--------|---------|
-    | 1 | der Flughafen |
-    | 2 | der Koffer |
-    | 3 | die Bushaltestelle |
-    | 4 | der Fahrplan |
-    | 5 | die Reise |
-
 ---
 
 <div class="exercise" data-type="match" markdown="1" data-answers='["C", "E", "A", "B", "D"]'>
@@ -249,16 +158,6 @@
 | 5. der Ausflug | e. مكان الإقامة | |
 
 </div>
-
-??? success "✅ الحل"
-
-    | الكلمة | المعنى |
-    |--------|--------|
-    | 1 | c (الإجازة) |
-    | 2 | e (مكان الإقامة) |
-    | 3 | a (المعلم السياحي) |
-    | 4 | b (المغادرة) |
-    | 5 | d (الرحلة الاستكشافية) |
 
 ---
 

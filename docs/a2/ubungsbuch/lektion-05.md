@@ -21,19 +21,6 @@
 7. Die Marketing-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ sucht neue Mitarbeiter.
 8. Meine erste \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ ist die Marktanalyse.
 
-??? success "✅ الحل"
-
-    | الجملة | الإجابة |
-    |--------|---------|
-    | 1 | Firma |
-    | 2 | Chef |
-    | 3 | Gehalt |
-    | 4 | Bewerbung |
-    | 5 | Termin |
-    | 6 | Kollegen |
-    | 7 | Abteilung |
-    | 8 | Aufgabe |
-
 ---
 
 ## التمرين 2: Präteritum — sein und haben 🔗
@@ -51,19 +38,6 @@
 7. Früher \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ ich einen langen Arbeitsweg. (haben)
 8. Die Firma \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ damals nur zehn Angestellte. (haben)
 
-??? success "✅ الحل"
-
-    | الجملة | الإجابة |
-    |--------|---------|
-    | 1 | **war** (Ich war gestern im Büro.) |
-    | 2 | **hatte** (Mein Chef hatte keine Zeit.) |
-    | 3 | **waren** (Wir waren ein tolles Team.) |
-    | 4 | **Hattest** (Hattest du früher einen anderen Job?) |
-    | 5 | **waren** (Meine Kollegen waren alle sehr nett.) |
-    | 6 | **Wart** (Wart ihr mit dem Projekt zufrieden?) |
-    | 7 | **hatte** (Früher hatte ich einen langen Arbeitsweg.) |
-    | 8 | **hatte** (Die Firma hatte damals nur zehn Angestellte.) |
-
 ---
 
 ## التمرين 3: طابق السؤال مع الإجابة (مقابلة عمل) 🔗
@@ -78,17 +52,6 @@
 | 4. Was ist Ihr größtes Ziel? | d. Mich interessiert die Arbeit in Ihrem Team. |
 | 5. Haben Sie noch Fragen? | e. Ich möchte mich langfristig weiterentwickeln. |
 | 6. Vielen Dank für das Gespräch! | f. Ja, wie viele Mitarbeiter hat die Abteilung? |
-
-??? success "✅ الحل"
-
-    | السؤال | الإجابة |
-    |--------|---------|
-    | 1 | d (Mich interessiert die Arbeit in Ihrem Team.) |
-    | 2 | c (Ich war für die Kundenbetreuung zuständig.) |
-    | 3 | a (Ja, ich hatte viel Kontakt mit Kunden.) |
-    | 4 | e (Ich möchte mich langfristig weiterentwickeln.) |
-    | 5 | f (Ja, wie viele Mitarbeiter hat die Abteilung?) |
-    | 6 | b (Danke für das Gespräch. Auf Wiedersehen!) |
 
 ---
 
@@ -119,32 +82,6 @@
 **Herr Braun:** Gut, dann hören Sie von uns in der nächsten Woche.
 
 **Julia:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-??? success "✅ الحل"
-
-    **Herr Braun:** Guten Morgen, Frau Schneider. Nehmen Sie bitte Platz.
-
-    **Julia:** Guten Morgen, Herr Braun. Vielen Dank.
-
-    **Herr Braun:** Erzählen Sie mir etwas über Ihre bisherige Erfahrung.
-
-    **Julia:** Ich war drei Jahre in einer Marketingagentur tätig. Meine Aufgaben waren die Kundenberatung und die Planung von Kampagnen.
-
-    **Herr Braun:** Und warum möchten Sie den Job wechseln?
-
-    **Julia:** Ich suche eine neue Herausforderung. Ihre Firma hat einen sehr guten Ruf in der Branche.
-
-    **Herr Braun:** Was sind Ihre Stärken?
-
-    **Julia:** Ich bin organisiert, kreativ und arbeite gern im Team. Außerdem hatte ich viel Erfolg bei der Kundengewinnung.
-
-    **Herr Braun:** Haben Sie noch Fragen an mich?
-
-    **Julia:** Ja, welche Weiterbildungsmöglichkeiten bietet die Firma an?
-
-    **Herr Braun:** Gut, dann hören Sie von uns in der nächsten Woche.
-
-    **Julia:** Vielen Dank für das Gespräch. Ich freue mich auf Ihre Rückmeldung. Auf Wiedersehen!
 
 ---
 
@@ -183,16 +120,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    | الجملة | الإجابة الصحيحة |
-    |--------|----------------|
-    | 1 | a) Ich **war** gestern im Büro. |
-    | 2 | b) Wir **hatten** letzte Woche sehr viel Arbeit. |
-    | 3 | b) Du **warst** früher in Berlin, oder? |
-    | 4 | c) Meine Kollegen **waren** alle sehr nett. |
-    | 5 | d) Das Gehalt **war** letztes Jahr höher. |
-
 ---
 
 <div class="exercise" data-type="text" markdown="1" data-answers='["war", "waren", "war", "hatten", "warst"]'>
@@ -211,16 +138,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    | الجملة | الإجابة |
-    |--------|---------|
-    | 1 | war |
-    | 2 | waren |
-    | 3 | war |
-    | 4 | hatten |
-    | 5 | warst |
-
 ---
 
 <div class="exercise" data-type="match" markdown="1" data-answers='["B", "D", "E", "A", "C"]'>
@@ -238,16 +155,6 @@
 | 5. die Stärke | e. القسم | |
 
 </div>
-
-??? success "✅ الحل"
-
-    | الكلمة | المعنى |
-    |--------|--------|
-    | 1 | b (طلب التوظيف) |
-    | 2 | d (الراتب) |
-    | 3 | e (القسم) |
-    | 4 | a (الموعد) |
-    | 5 | c (نقطة القوة) |
 
 ---
 

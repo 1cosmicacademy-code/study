@@ -17,14 +17,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. **C** — The big headline of a news story: Schlagzeile is the main headline
-    2. **A** — He writes and reports about events: a journalist writes and reports events
-    3. **B** — Where the information comes from: Quelle is the source
-    4. **C** — To make something publicly accessible: veröffentlichen means to publish
-    5. **B** — An individual report or text: Artikel is an individual article
-
 ## Exercise 2: Fill in the Blanks (Relative Clauses)
 
 <div class="exercise" data-type="text" data-answers='["der","die","das","den","die"]' markdown="1">
@@ -39,14 +31,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. **der** — masculine relative pronoun in Nominative: the journalist who wrote the report
-    2. **die** — feminine relative pronoun in Nominative: the newspaper that I read
-    3. **das** — neuter relative pronoun in Nominative: the book that I recommend
-    4. **den** — masculine relative pronoun in Accusative: the article that I wrote
-    5. **die** — plural relative pronoun in Nominative: the sources that we use
-
 ## Exercise 3: Match
 
 <div class="exercise" data-type="match" data-answers='["B","D","A","C"]' markdown="1">
@@ -59,13 +43,6 @@
 | 4 | die Schlagzeile | d. to report |
 
 </div>
-
-??? success "✅ Answer"
-
-    1. **b** — die Überschrift = title / heading
-    2. **d** — berichten = to report
-    3. **a** — die Quelle = source of information
-    4. **c** — die Schlagzeile = headline
 
 ## Exercise 4: Fill in the Correct Relative Pronoun
 
@@ -80,14 +57,6 @@
 | 5 | Der Bericht, _______ heute erschienen ist, ist wichtig. | der |
 
 </div>
-
-??? success "✅ Answer"
-
-    1. **der** — masculine relative pronoun Nominative: the man who stands there
-    2. **die** — feminine relative pronoun Nominative: the woman who wrote the article
-    3. **das** — neuter relative pronoun Nominative: the interview that we heard
-    4. **die** — plural relative pronoun Nominative: the children who play in the park
-    5. **der** — masculine relative pronoun Nominative: the report that appeared today
 
 ---
 

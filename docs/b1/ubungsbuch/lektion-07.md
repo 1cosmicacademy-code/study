@@ -22,14 +22,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. B — **am besten** — "gut" لها أشكال خاصة: gut → besser → am besten
-    2. A — **Das ist der billigste Laden.** — Superlativ بدون "als" (يُستخدم فقط في Vergleichsstufe)
-    3. B — **billiger** — العكس من أغلى هو أرخص
-    4. A — **am schlechtesten** — الصيغة الصحيحة لـ Superlativ من "schlecht"
-    5. C — **Das Auto ist schnell als das Fahrrad.** — خطأ! يجب استخدام "schneller" في المقارنة
-
 ---
 
 ## التمرين 2: أكمل الجمل بالصفات المناسبة 📝
@@ -48,14 +40,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. **billiger** — Vergleichsstufe: الإنترنت أرخص من المتجر
-    2. **bessere** — Vergleichsstufe: الجودة هنا أفضل
-    3. **teuerste** — Superlativ: المركز التجاري هو الأغلى في المدينة
-    4. **schlechteste** — Superlativ: كانت أسوأ تجربة في حياتي
-    5. **größere** — Vergleichsstufe: أحتاج سيارة أكبر للعائلة
-
 ---
 
 ## التمرين 3: وصل المقارنة بالنتيجة 🔗
@@ -70,13 +54,6 @@
 | 4 | am schnellsten | د. أرخص من |
 
 </div>
-
-??? success "✅ الحل"
-
-    1. **د** — billiger als = أرخص من
-    2. **ب** — teurer als = أغلى من
-    3. **أ** — am größten = الأكبر
-    4. **ج** — am schnellsten = الأسرع
 
 ---
 
@@ -94,16 +71,6 @@
 **Verkäufer:** Das verstehe ich. Qualität ist wichtiger als _______!
 **Kunde:** Genau! Ich kaufe es hier, weil der _______ fair ist.
 
-??? success "✅ الحل"
-
-    1. **Angebote** — لدينا عروض كثيرة!
-    2. **vergleichen** — هل تريد مقارنته مع متاجر أخرى؟
-    3. **billiger** — في الإنترنت غالباً أرخص
-    4. **Qualität** — أرى الجودة قبل الشراء
-    5. **kaufen** — أشتريه هنا
-    6. **Preis** — الجودة أهم من السعر!
-    7. **Preis** — أشتريه هنا لأن السعر عادل
-
 ---
 
 ## التمرين 5: اكتب عن تجربة تسوق ✍️
@@ -116,10 +83,6 @@
 4. War es billig oder teuer؟ (هل كان رخيصاً أم غالياً؟)
 5. Hast du verglichen؟ (هل قارنت؟)
 6. Bist du zufrieden؟ (هل أنت راضٍ؟)
-
-**نموذج إجابة:**
-
-Letztes Wochenende habe ich einen neuen Laptop gekauft. Zuerst habe ich die Preise in drei verschiedenen Geschäften verglichen. Im Kaufhaus war der Laptop am teuersten — 899 Euro. Im Internet war er 100 Euro billiger. Aber ich wollte die Qualität sehen, bevor ich bezahle. Deshalb bin ich in ein kleines Geschäft in der Nähe gegangen. Dort hat der Verkäufer mir gut geholfen. Der Preis war 799 Euro — billiger als im Kaufhaus, aber teurer als im Internet. Am Ende habe ich ihn dort gekauft, weil ich ihn sofort mitnehmen konnte. Ich bin sehr zufrieden! Das Gerät ist schnell und die Qualität ist besser als erwartet.
 
 ---
 

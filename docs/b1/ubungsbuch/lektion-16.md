@@ -18,15 +18,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. A — `pendele`: أتنقل بالحافلة للعمل (الأفعال المُجذّرة من pendeln)
-    2. A — `Bevor`: قبل أن تنتقل، يجب أن تبحث عن شقة
-    3. B — `gefunden habe`: nachdem يتطلب Plusquamperfekt
-    4. A — `Aufenthaltstitel`: يحتاج تصريح إقامة
-    5. A — `unterschrieben hat`: بعد أن يوقع العقد
-    6. A — `Wohnungssuche`: البحث عن سكن في ميونخ مكلف
-
 ## التمرين 2: أكمل الفراغ
 
 <div class="exercise" data-type="text" markdown="1" data-answers='["Arbeitsvertrag","Fahrkarte","Bewerbungsgespräch","Genehmigung","Lebenslauf"]'>
@@ -40,14 +31,6 @@
 | 5 | Schick deinen _____________ an die Firma. | Lebenslauf |
 
 </div>
-
-??? success "✅ الحل"
-
-    1. Arbeitsvertrag — عقد العمل
-    2. Fahrkarte — تذكرة القطار
-    3. Bewerbungsgespräch — مقابلة العمل
-    4. Genehmigung — التصريح
-    5. Lebenslauf — السيرة الذاتية
 
 ## التمرين 3: وصّل المعاني
 
@@ -63,14 +46,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. ب — التنقل
-    2. أ — الانتقال
-    3. ج — التصريح
-    4. د — عقد العمل
-    5. هـ — تصريح الإقامة
-
 ## التمرين 4: رتّب الجملة
 
 <div class="exercise" data-type="text" markdown="1" data-answers='["Bevor ich umziehe, muss ich eine Wohnung suchen.","Nachdem er angekommen ist, hat er sich umgemeldet.","Sobald ich Zeit habe, rufe ich dich an."]'>
@@ -82,12 +57,6 @@
 | 3 | Sobald ich Zeit habe, rufe ich dich an. |
 
 </div>
-
-??? success "✅ الحل"
-
-    1. قبل أن أنتقل، يجب أن أبحث عن شقة.
-    2. بعد أن وصل، سجّل عنوانه الجديد.
-    3. حالما أكون متفرغاً، سأتصل بك.
 
 ---
 

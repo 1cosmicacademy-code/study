@@ -22,14 +22,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. C — **Fever, headache, and fatigue** — these are common flu symptoms
-    2. A — **At the pharmacy** — the pharmacy (die Apotheke) is where you get medicine
-    3. B — **Tablette is a pill, Spritze is an injection** — the difference is in the method of administration
-    4. C — **Go to the doctor first** — the doctor examines and prescribes the right medicine
-    5. A — **Medical examination** — "die Untersuchung" is the medical examination
-
 ---
 
 ## Exercise 2: dass or ob? 🔗
@@ -49,15 +41,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. **dass** — the doctor says that I should rest (statement)
-    2. **ob** — I wonder whether the medicine helps (question)
-    3. **dass** — I believe that she'll be better tomorrow (knowledge)
-    4. **ob** — he asks whether the doctor is available (question)
-    5. **dass** — we know that the flu is contagious (fact)
-    6. **ob** — we're unsure whether the examination is necessary (doubt)
-
 ---
 
 ## Exercise 3: Match Illness with Treatment 🔗
@@ -72,13 +55,6 @@
 | 4 | Bauchschmerzen | d. Light food and rest |
 
 </div>
-
-??? success "✅ Answer"
-
-    1. **c** — Kopfschmerzen = pain relief tablet
-    2. **a** — Erkältung = rest and lots of water
-    3. **b** — Grippe = fever medicine
-    4. **d** — Bauchschmerzen = light food and rest
 
 ---
 
@@ -99,16 +75,6 @@
 **Patient:** Was soll ich tun?
 **Arzt:** Ich gebe Ihnen ein _______. Gehen Sie zur _______ und holen Sie das Medikament ab. Dann _______ Sie sich zu Hause aus.
 
-??? success "✅ Answer"
-
-    1. **Arzt** — Hello, doctor!
-    2. **Symptome** — Tell me about your symptoms
-    3. **Untersuchung** — I'll do an examination first
-    4. **Grippe** — You have the flu. Don't worry!
-    5. **Rezept** — I'll give you a prescription
-    6. **Apotheke** — Go to the pharmacy
-    7. **ausruhen** — Then rest at home
-
 ---
 
 ## Exercise 5: Write About a Sickness Experience ✍️
@@ -120,10 +86,6 @@
 3. Was hat der Arzt gesagt? (What did the doctor say?)
 4. Was hat er verschrieben? (What did he prescribe?)
 5. Wie lange hat es gedauert, bis du besser wurdist? (How long did it take to recover?)
-
-**Sample answer:**
-
-Letzten Monat war ich sehr krank. Ich hatte Kopfschmerzen, Fieber und fühlte mich sehr müde. Ich habe mich gefragt, ob es nur eine Erkältung ist oder etwas Schlimmeres. Am nächsten Tag bin ich zum Arzt gegangen. Der Arzt hat mich untersucht und gesagt, dass ich eine Grippe habe. Er hat mir ein Rezept gegeben. Ich bin zur Apotheke gegangen und habe die Tabletten geholt. Zu Hause habe ich mich ausgeruht und viel Wasser getrunken. Nach fünf Tagen war ich wieder gesund. Ich weiß jetzt, dass man bei Grippe unbedingt zum Arzt gehen sollte und sich ausruhen muss.
 
 ---
 

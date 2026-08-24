@@ -33,10 +33,6 @@
 | 19 | die Lunge | die Lungen | |
 | 20 | der Magen | die Mägen | |
 
-??? success "✅ الحل"
-
-    1. الرأس, 2. العين, 3. الأذن, 4. الأنف, 5. الفم, 6. السن, 7. الرقبة / الحلق, 8. الكتف, 9. الذراع, 10. اليد, 11. الإصبع, 12. الظهر, 13. البطن, 14. الساق, 15. الركبة, 16. القدم, 17. إصبع القدم, 18. القلب, 19. الرئة, 20. المعدة
-
 ---
 
 ## التمرين 2: Konjunktiv II — الطلبات المهذبة 🔗
@@ -64,26 +60,6 @@
 13. "Stehen Sie auf!" →
 14. "Trinken Sie viel Tee!" →
 15. "Bleiben Sie im Bett!" →
-
-??? success "✅ الحل"
-
-    1. **Könnten Sie mir bitte die Wahrheit sagen?**
-    2. **Könnten Sie bitte das Fenster öffnen?**
-    3. **Könntest du morgen bitte früher kommen?**
-    4. **Könntest du mir bitte das Wasser geben?**
-    5. **Könnten Sie bitte den Arzt rufen?**
-    6. **Würden Sie sich bitte hier setzen?**
-    7. **Könntest du mir bitte die Medizin bringen?**
-    8. **Würden Sie bitte den Arm heben?**
-    9. **Würden Sie bitte tief einatmen?**
-    10. **Würden Sie bitte im Wartezimmer warten?**
-    11. **Könnten Sie bitte die Tür schließen?**
-    12. **Würden Sie mir bitte Ihre Zunge zeigen?**
-    13. **Würden Sie bitte aufstehen?**
-    14. **Würden Sie bitte viel Tee trinken?**
-    15. **Würden Sie bitte im Bett bleiben?**
-
-    **ملاحظة:** يمكنك أيضاً استخدام "Würden Sie bitte…" لكل الجمل، أو "Könnten Sie bitte…" — كلاهما صحيح ومهذب.
 
 ---
 
@@ -117,24 +93,6 @@
 **Arzt:** Ja, am besten sind Sie drei Tage (15) ___________. Und trinken Sie viel Tee!
 **Patient:** Danke. Auf Wiedersehen!
 
-??? success "✅ الحل"
-
-    1. einen Termin
-    2. einen Termin
-    3. Versicherungskarte
-    4. Wartezimmer
-    5. tut
-    6. Hals
-    7. weh
-    8. Husten
-    9. Fieber
-    10. untersuchen
-    11. untersuche
-    12. Zunge / Temperatur (عادة: "Ich messe Ihre Temperatur" أو "Ich untersuche Ihre Zunge")
-    13. ein Rezept
-    14. Tabletten
-    15. krankgeschrieben
-
 ---
 
 ## التمرين 4: وصف الأعراض — أكمل الجدول 🔗
@@ -153,18 +111,6 @@
 
 **استخدم الكلمات التالية:** Husten, Schnupfen, Niesen, Fieber, Kopfschmerzen, Gliederschmerzen, Übelkeit, Durchfall, Erbrechen, juckende Augen, Hautausschlag, Halsschmerzen, Schluckbeschwerden, Lichtempfindlichkeit, Schwindel
 
-??? success "✅ الحل"
-
-    | المرض (Krankheit) | الأعراض (Symptome) |
-    |-------------------|------------------|
-    | 1. Erkältung | Husten, Schnupfen, Halsschmerzen, leichtes Fieber |
-    | 2. Grippe | Hohes Fieber, Husten, Gliederschmerzen, Kopfschmerzen, Müdigkeit |
-    | 3. Migräne | Starke Kopfschmerzen, Lichtempfindlichkeit, Übelkeit, Schwindel |
-    | 4. Magenschmerzen | Übelkeit, Durchfall, Erbrechen, Bauchschmerzen |
-    | 5. Allergie | Niesen, juckende Augen, Hautausschlag, Schnupfen |
-    | 6. Rückenschmerzen | Schmerzen im unteren Rücken, Bewegungseinschränkung, Verspannungen |
-    | 7. Halsentzündung | Halsschmerzen, Fieber, Schluckbeschwerden, geröteter Hals |
-
 ---
 
 ## التمرين 5: اكتب نصائح صحية ✍️
@@ -174,29 +120,6 @@
 **مثال:**
 - **Sollte:** Man sollte jeden Tag Obst und Gemüse essen.
 - **Imperativ:** Iss jeden Tag Obst und Gemüse!
-
-**نموذج إجابة (10 نصائح صحية كاملة):**
-
-| # | نصيحة بالألمانية | الترجمة للعربية |
-|---|------------------|----------------|
-| 1 | Man sollte mindestens 2 Liter Wasser pro Tag trinken. | يجب شرب لترين من الماء يومياً على الأقل. |
-| 2 | Man sollte regelmäßig Sport machen, mindestens 30 Minuten am Tag. | يجب ممارسة الرياضة بانتظام، 30 دقيقة يومياً على الأقل. |
-| 3 | Man sollte ausreichend schlafen — 7 bis 8 Stunden pro Nacht. | يجب النوم الكافي — 7 إلى 8 ساعات كل ليلة. |
-| 4 | Man sollte sich gesund ernähren und viel Obst und Gemüse essen. | يجب تناول طعام صحي وأكل الكثير من الفواكه والخضروات. |
-| 5 | Man sollte Stress vermeiden und regelmäßig Pausen machen. | يجب تجنب التوتر وأخذ فترات راحة منتظمة. |
-| 6 | Man sollte nicht rauchen und wenig Alkohol trinken. | يجب عدم التدخين وشرب الكحول باعتدال. |
-| 7 | Man sollte sich im Herbst gegen Grippe impfen lassen. | يجب أخذ تطعيم الإنفلونزا في الخريف. |
-| 8 | Man sollte bei Krankheit zu Hause bleiben und sich ausruhen. | يجب البقاء في المنزل والراحة عند المرض. |
-| 9 | Man sollte regelmäßig zum Arzt gehen und Vorsorgeuntersuchungen machen. | يجب زيارة الطبيب بانتظام وإجراء الفحوصات الوقائية. |
-| 10 | Man sollte frische Luft und Sonnenlicht genießen — aber mit Sonnenschutz! | يجب الاستمتاع بالهواء النقي وأشعة الشمس — ولكن مع واقي الشمس! |
-
-??? success "✅ الحل"
-
-    *(النموذج أعلاه — يمكن للطالب كتابة نصائحه الخاصة باستخدام "sollte" + صيغة المصدر)*
-
-    **قاعدة:** Konjunktiv II من "sollen" → **sollte**. يتبعه الفعل في نهاية الجملة بصيغة المصدر.
-    - Richtig: "Man sollte viel **trinken**."
-    - Falsch: "Man sollte viel **trinkt**."
 
 ---
 
@@ -218,16 +141,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    | الجملة | الإجابة الصحيحة |
-    |--------|----------------|
-    | 1 | b) **Könnten** Sie bitte das Fenster öffnen? (صيغة Sie) |
-    | 2 | a) **Würdest** du mir bitte helfen? (صيغة du) |
-    | 3 | c) Man **sollte** gesünder essen. (صيغة man) |
-    | 4 | b) **Könntet** ihr bitte leiser sein? (صيغة ihr) |
-    | 5 | c) Ich **würde** gern einen Termin machen. (صيغة ich) |
-
 ---
 
 <div class="exercise" data-type="text" markdown="1" data-answers='["Tablette|Tabletten", "Rezept", "Zähne", "Fieber", "krankgeschrieben"]'>
@@ -246,16 +159,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    | الجملة | الإجابة |
-    |--------|---------|
-    | 1 | Tablette / Tabletten |
-    | 2 | Rezept |
-    | 3 | Zähne |
-    | 4 | Fieber |
-    | 5 | krankgeschrieben |
-
 ---
 
 <div class="exercise" data-type="match" markdown="1" data-answers='["C", "D", "B", "E", "A"]'>
@@ -273,16 +176,6 @@
 | 5. der Magen | e. السن | |
 
 </div>
-
-??? success "✅ الحل"
-
-    | الكلمة | المعنى |
-    |--------|--------|
-    | 1 | c (الكتف) |
-    | 2 | d (الظهر) |
-    | 3 | b (الركبة) |
-    | 4 | e (السن) |
-    | 5 | a (المعدة) |
 
 ---
 

@@ -18,14 +18,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. A — "war" = الماضي من "sein". "Ich war zehn" = كنت في العاشرة
-    2. C — "mussten" = الماضي من "müssen". "Wir mussten kommen" = كان علينا أن نأتي
-    3. B — "hatte" = الماضي من "haben". "Er hatte keine Zeit" = لم يكن لديه وقت
-    4. A — "wollte" = الماضي من "wollen". "Sie wollte gehen" = أرادت أن تذهب
-    5. A — "war" = الماضي من "sein". "Das Wetter war schlecht" = كان الطقس سيئاً
-
 ---
 
 ## التمرين 2: أكمل الفراغ — Erinnerungen
@@ -41,14 +33,6 @@
 | 5 | Das war die beste ___ meines Lebens. | Erfahrung |
 
 </div>
-
-??? success "✅ الحل"
-
-    1. Kindheit — الطفولة (Ich erinnere mich an meine Kindheit = أتذكر طفولتي)
-    2. Erlebnis — التجربة (Das war ein Erlebnis = كانت تجربة)
-    3. erinnere mich — يتذكر (Ich erinnere mich noch = أتذكر ذلك بعد)
-    4. vergessen — نسي (Ich habe vergessen = نسيتُ)
-    5. Erfahrung — الخبرة (Die beste Erfahrung = أفضل تجربة)
 
 ---
 
@@ -66,14 +50,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. ب — die Erinnerung = الذكرى / التذكرة
-    2. ج — das Abenteuer = المغامرة
-    3. أ — die Kindheit = الطفولة
-    4. د — die Herausforderung = التحدي
-    5. ه — das Erlebnis = التجربة
-
 ---
 
 ## التمرين 4: صحح الأخطاء في Präteritum — Korrektur
@@ -89,14 +65,6 @@
 | 5 | Ich musste früh aufstehen. | musste | musste | musste |
 
 </div>
-
-??? success "✅ الحل"
-
-    1. A — "war" — تصريف صحيح لـ "sein" مع "ich"
-    2. B — "hatte" — تصريف صحيح لـ "haben" مع "er"
-    3. A — "konnten" — تصريف صحيح لـ "können" مع "wir"
-    4. C — "wollte" — تصريف صحيح لـ "wollen" مع "sie"
-    5. B — "musste" — تصريف صحيح لـ "müssen" مع "ich"
 
 ---
 

@@ -22,14 +22,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. B — **Wunsch = wish, Traum = deeper dream** — Wunsch is simpler and more realistic, Traum is deeper and longer-term
-    2. A — **Future** — "die Zukunft" means the future
-    3. B — **Look ahead** — "nach vorne schauen" means to look ahead
-    4. A — **Hoffen = hope, Wünschen = wish** — Hoffen is hope for something to happen, Wünschen is wishing for something
-    5. B — **Dream job** — "der Traumjob" is the job you dream of
-
 ---
 
 ## Exercise 2: Konjunktiv II mit "wenn" 🔗
@@ -48,14 +40,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. **wäre** — if I were rich, I would travel a lot (Konjunktiv II of sein)
-    2. **hätte** — if I had more time, I would read (Konjunktiv II of haben)
-    3. **könnte** — if I could fly, I would fly around the world (Konjunktiv II of können)
-    4. **hätte** — if I had the chance, I would use it (Konjunktiv II of haben)
-    5. **solltest** — you should start studying now (Konjunktiv II of sollen — advice)
-
 ---
 
 ## Exercise 3: Match Wish with Action 🔗
@@ -70,13 +54,6 @@
 | 4 | Ich möchte mehr Geld verdienen. | d. Travel a lot |
 
 </div>
-
-??? success "✅ Answer"
-
-    1. **c** — I want to learn a new language → practice every day
-    2. **a** — I want to stay healthy → eat healthy
-    3. **b** — I want to find a new apartment → save a lot of money
-    4. **d** — I want to earn more money → travel a lot
 
 ---
 
@@ -94,18 +71,6 @@
 **Max:** Nach Japan und Südamerika. Aber zuerst muss ich meine _______ erreichen.
 **Lena:** Das stimmt. Ich _______ auch für meine Zukunft.
 
-??? success "✅ Answer"
-
-    1. **Traum** — What is your biggest dream?
-    2. **Traum** — My dream is to become a doctor
-    3. **plane** — I'm carefully planning for my future
-    4. **Zukunft** — for my future
-    5. **Wünsche** — Do you have other wishes?
-    6. **hätte** — if I had more money
-    7. **reisen** — I would travel gladly
-    8. **Ziele** — my goals
-    9. **plane** — I'm also planning for my future
-
 ---
 
 ## Exercise 5: Write About Your Wishes ✍️
@@ -117,10 +82,6 @@
 3. Was sind deine Ziele für die Zukunft? (What are your goals for the future?)
 4. Was würdest du ändern, wenn du die Chance hättest? (What would you change if you had the chance?)
 5. Wie planst du für deine Zukunft? (How do you plan for your future?)
-
-**Sample answer:**
-
-Mein größter Traum ist es, später als Lehrerin zu arbeiten. Ich möchte Kindern beibringen und ihnen helfen, ihre Ziele zu erreichen. Wenn ich mehr Zeit hätte, würde ich gern viele Sprachen lernen. Meine Ziele für die Zukunft sind klar: zuerst mein Studium abschließen, dann eine gute Stelle finden. Wenn ich die Chance hätte, würde ich ein Jahr im Ausland verbringen, um meine Sprachkenntnisse zu verbessern. Ich plane sorgfältig für meine Zukunft — jeden Tag lerne ich fleißig und bereite mich auf Prüfungen vor. Ich weiß, dass es manchmal schwer ist, aber ich möchte nie aufgeben. Mein größter Wunsch ist, dass ich später anderen Menschen helfen kann und dabei glücklich bin.
 
 ---
 

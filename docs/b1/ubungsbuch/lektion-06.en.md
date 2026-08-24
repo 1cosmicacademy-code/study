@@ -22,14 +22,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. A — **Haftpflichtversicherung** — liability insurance protects you when you cause damage to others
-    2. C — **Krankenversicherung** — health insurance covers medical treatment costs
-    3. B — **die Police** — the policy is the document that proves your insurance
-    4. B — **Den Schaden sofort melden** — you must report immediately to ensure compensation
-    5. A — **Hausratversicherung** — household insurance covers the contents of your apartment
-
 ---
 
 ## Exercise 2: Genitive — Whose? 🔗
@@ -50,14 +42,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. **meines Autos** — my car's insurance (masculine: meines Autos)
-    2. **des Kunden** — the customer's contract (masculine: des Kunden)
-    3. **unserer Wohnung** — the damage to our apartment (feminine: unserer Wohnung)
-    4. **der Firma** — the company's policy (feminine: der Firma)
-    5. **der Kinder** — the children's premium (plural: der Kinder)
-
 ---
 
 ## Exercise 3: Match Insurance Types with Descriptions 📋
@@ -72,13 +56,6 @@
 | 4 | Unfallversicherung | d. Insurance covering accidents and injuries |
 
 </div>
-
-??? success "✅ Answer"
-
-    1. **b** — Haftpflichtversicherung = liability insurance
-    2. **c** — Krankenversicherung = health insurance
-    3. **d** — Hausratversicherung = household insurance
-    4. **a** — Unfallversicherung = accident insurance
 
 ---
 
@@ -97,17 +74,6 @@
 **Kunde:** Was muss ich tun, wenn ein _______ in meiner Wohnung passiert?
 **Mitarbeiter:** Dann müssen Sie den _______ sofort uns melden.
 
-??? success "✅ Answer"
-
-    1. **Versicherung** — I'd like to sign a new insurance
-    2. **Hausratversicherung** — What kind of insurance are you looking for?
-    3. **Hausratversicherung** — I need insurance for my apartment
-    4. **vergleichen** — Would you like to compare with other providers?
-    5. **Prämie** — What's the monthly premium?
-    6. **Prämie** — The premium is 25 euros per month
-    7. **Schaden** — What do I have to do if damage occurs in my apartment?
-    8. **Schaden** — You must report the damage to us immediately
-
 ---
 
 ## Exercise 5: Write About Your Insurance ✍️
@@ -119,10 +85,6 @@
 3. Hast du schon einmal einen Schaden gemeldet? (Have you ever reported damage?)
 4. Was ist die wichtigste Versicherung für dich? (What's the most important insurance for you?)
 5. Hast du deine Versicherungen verglichen? (Have you compared your insurances?)
-
-**Sample answer:**
-
-Ich habe drei Versicherungen: eine Krankenversicherung, eine Haftpflichtversicherung und eine Hausratversicherung. Die Krankenversicherung ist gesetzlich und kostet mich nichts extra, weil mein Arbeitgeber die Prämie bezahlt. Die Haftpflichtversicherung kostet 8 Euro im Monat. Ich habe einmal einen Schaden gemeldet, als ich das Handy meines Freundes fallen gelassen habe. Die Versicherung hat den Schaden übernommen. Ich finde die Haftpflichtversicherung am wichtigsten, weil man nie weiß, was passiert. Letztes Jahr habe ich alle Versicherungen verglichen und einen günstigeren Anbieter gefunden.
 
 ---
 

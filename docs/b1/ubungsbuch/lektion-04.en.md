@@ -17,14 +17,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. **B** — A rental agreement for an apartment: Mietvertrag is a lease
-    2. **C** — To express something negative: sich beschueren means to complain
-    3. **B** — Rules for living together in a building: Hausordnung are house rules
-    4. **C** — Despite / nevertheless: obwohl means "although" — connects a contrast clause
-    5. **B** — Be quiet after 10 PM: In Germany it's customary to be quiet after 10 PM
-
 ## Exercise 2: Fill in the Blanks (Connectives)
 
 <div class="exercise" data-type="text" data-answers='["obwohl","weil","trotzdem","deshalb","denn"]' markdown="1">
@@ -39,14 +31,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. **obwohl** — although: contrast clause — even though he knows I have to work
-    2. **weil** — because: cause clause — because the weather is bad
-    3. **Trotzdem** — nevertheless: starts a new sentence — nevertheless we went for a walk
-    4. **Deshalb** — therefore: draws a conclusion — therefore he knows his rights
-    5. **denn** — because (informal alternative): because resources are limited
-
 ## Exercise 3: Match
 
 <div class="exercise" data-type="match" data-answers='["A","D","B","C"]' markdown="1">
@@ -59,13 +43,6 @@
 | 4 | die Hausordnung | d. neighborhood |
 
 </div>
-
-??? success "✅ Answer"
-
-    1. **a** — die Nachbarschaft = neighborhood
-    2. **d** — die Ruhe = quiet / peace
-    3. **b** — der Lärm = noise
-    4. **c** — die Hausordnung = house rules
 
 ## Exercise 4: Choose the Correct Connective
 
@@ -80,14 +57,6 @@
 | 5 | Ich verstehe dich, _______ du hast recht. | denn |
 
 </div>
-
-??? success "✅ Answer"
-
-    1. **weil** — because: I'm tired because I slept badly last night
-    2. **Trotzdem** — nevertheless: He was sick but went to work nevertheless
-    3. **deshalb** — therefore: Rent is expensive therefore many people look for apartments
-    4. **trotzdem** — nevertheless: It was expensive but she bought it nevertheless
-    5. **denn** — because (informal): I understand you because you are right
 
 ---
 

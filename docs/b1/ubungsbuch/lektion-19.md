@@ -18,15 +18,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. B — `hätte`: Ich hätte gerne (تمنٍّ لطيف)
-    2. A — `sollte`: ينبغي ملء الاستمارة قبل الموعد
-    3. A — `davon`: Was halten Sie davon (ما رأيك)
-    4. A — `Auskunft`: معلومات (أصل الكلمة)
-    5. A — `Sachbearbeiter`: الموظف المسؤول
-    6. A — `Bearbeitungszeit`: وقت المعالجة
-
 ## التمرين 2: أكمل الفراغ
 
 <div class="exercise" markdown="1" data-type="text" data-answers='["Antrag","Gebühren","Formular","Termin","Urkunde"]'>
@@ -41,14 +32,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. Antrag — يجب ملء طلب
-    2. Gebühren — يجب دفع رسوم للجواز
-    3. Formular — يرجى ملء هذه الاستمارة
-    4. Termin — لدي موعد في المكتب الحكومي
-    5. Urkunde — للزواج نحتاج وثيقة رسمية
-
 ## التمرين 3: استخدم صيغة لطيفة
 
 <div class="exercise" markdown="1" data-type="text" data-answers='["Ich hätte gerne eine Auskunft über meinen Antrag.","Können Sie bitte meinen Termin verschieben?","Wäre es möglich, dass ich morgen komme?"]'>
@@ -60,12 +43,6 @@
 | 3 | Wäre es möglich, dass ich morgen komme? |
 
 </div>
-
-??? success "✅ الحل"
-
-    1. أودّ استشارة عن طلبي (صيغة لطيفة)
-    2. هل يمكنك من فضلك تأجيل موعد؟ (طلب لطيف)
-    3. هل من الممكن أن آتي غداً؟ (صيغة مهذبة)
 
 ## التمرين 4: وصّل المعاني
 
@@ -80,14 +57,6 @@
 | 5 | die Gebühren | الطلب |
 
 </div>
-
-??? success "✅ الحل"
-
-    1. ب — المعلومات
-    2. ج — الجهة الحكومية
-    3. أ — الوقت/الموعد
-    4. هـ — الطلب
-    5. د — الرسوم
 
 ---
 
