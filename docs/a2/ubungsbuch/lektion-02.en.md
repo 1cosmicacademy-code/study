@@ -24,17 +24,6 @@
 
 </div>
 
-??? success "✅ Solution"
-
-    | Sentence | Answer |
-    |----------|--------|
-    | 1 | die Krankenschwester (nurse) |
-    | 2 | der Ingenieur / die Ingenieurin (engineer) |
-    | 3 | der Verkäufer (salesperson) |
-    | 4 | der Programmierer / die Programmiererin (programmer) |
-    | 5 | der Arzt (doctor) |
-    | 6 | die Lehrerin (teacher) |
-
 ---
 
 <div class="exercise" data-type="match" markdown="1" data-answers='["B", "C", "A", "E", "D"]'>
@@ -52,16 +41,6 @@
 | 5. organized | e. teacher | |
 
 </div>
-
-??? success "✅ Solution"
-
-    | Trait | Profession | Reason |
-    |-------|------------|--------|
-    | 1. creative | b. artist | Art requires creativity |
-    | 2. helpful | c. nurse / caregiver | Care work is about helping |
-    | 3. brave | a. police officer | Police work requires courage |
-    | 4. patient | e. teacher | Teaching requires patience |
-    | 5. organized | d. manager | Management requires organization |
 
 ---
 
@@ -81,17 +60,6 @@
 | 6 | Sie arbeitet mit ______ (motiviert) Menschen zusammen. | ______________ |
 
 </div>
-
-??? success "✅ Solution"
-
-    | Sentence | Answer | Rule |
-    |----------|--------|------|
-    | 1 | ein **neuer** Weg | Masculine Nominative (indefinite article) |
-    | 2 | Die **freundliche** Kollegin | Feminine Nominative (definite article) |
-    | 3 | ein **geduldiger** Lehrer | Masculine Nominative (indefinite article) |
-    | 4 | einen **interessanten** Job | Masculine Accusative (indefinite article) |
-    | 5 | Das **kleine** Unternehmen | Neuter Nominative (definite article) |
-    | 6 | mit **motivierten** Menschen | Dative (plural) |
 
 ---
 
@@ -119,28 +87,6 @@
 
 **Susanne:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-??? success "✅ Solution"
-
-    **Frau Dr. Weber:** Good day, Ms. Schmidt. So you're looking for a new challenge?
-
-    **Susanne:** Good day, Frau Dr. Weber. Yes, I am looking for a new position.
-
-    **Frau Dr. Weber:** What have you done so far?
-
-    **Susanne:** I studied economics and worked as a manager for five years.
-
-    **Frau Dr. Weber:** What qualities do you bring?
-
-    **Susanne:** I am organized, a team player, and I learn quickly.
-
-    **Frau Dr. Weber:** Do you like working in a team?
-
-    **Susanne:** Yes, I have a lot of experience in project work. I enjoy that.
-
-    **Frau Dr. Weber:** Good, then we'll get back to you next week.
-
-    **Susanne:** Thank you for the interview. Goodbye!
-
 ---
 
 ## Exercise 5: Write About Your Job ✍️
@@ -151,10 +97,6 @@
 - What qualities do you need for this profession?
 - Do you like working alone or in a team?
 - What are you currently learning?
-
-✅ **Sample Solution:**
-
-> By profession I am an architect. I like working creatively and in a team. For my profession you need patience and organization. I am currently learning German in order to work in Germany. My goal is a good job in an international team.
 
 ---
 

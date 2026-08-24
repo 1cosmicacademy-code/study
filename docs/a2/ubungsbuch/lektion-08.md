@@ -31,16 +31,6 @@
 | 17. die Schutzausrüstung | ف. معدات الحماية الشخصية |
 | 18. die Brandschutz | ص. الحماية من الحرائق |
 
-??? success "✅ الحل"
-
-    1-د، 2-ج، 3-ب، 4-أ، 5-هـ، 6-ز، 7-ح، 8-ي، 9-ط، 10-لا يوجد مقابل (انظر الملاحظة)، 11-ك، 12-م، 13-ن، 14-و، 15-ل، 16-ع، 17-ف، 18-ص
-
-    **التصويب الكامل:**
-
-    1-د (die Sicherheit = السلامة)، 2-ج (die Gefahr = الخطر)، 3-ب (der Unfall = حادث)، 4-أ (der Schutz = الحماية)، 5-هـ (die Verletzung = الإصابة)، 6-ز (der Helm = الخوذة)، 7-ح (die Schutzbrille = النظارات الواقية)، 8-ي (die Warnweste = سترة السلامة / السترة العاكسة)، 9-ط (die Schutzhandschuhe = القفازات الواقية)، 11-ك (der Notausgang = مخرج الطوارئ)، 12-م (der Feueralarm = إنذار الحريق)، 13-ن (der Feuerlöscher = طفاية الحريق)، 14-و (die Erste-Hilfe = الإسعافات الأولية)، 15-ل (das Erste-Hilfe-Set = حقيبة الإسعافات الأولية)، 16-ع (die Vorschrift = القاعدة / التعليمات)، 17-ف (die Schutzausrüstung = معدات الحماية الشخصية)، 18-ص (die Brandschutz = الحماية من الحرائق)
-
-    *ملاحظة: البند 10 (die Sicherheitsschuhe — أحذية السلامة) لا مقابل له في قائمة المعنى، والخياران «و» و«س» متماثلان (الإسعافات الأولية) — استُخدم «و» للبند 14.*
-
 ---
 
 ## التمرين 2: "sollen" — يجب أن تفعل X 🖊️
@@ -62,10 +52,6 @@
 13. Du ___________ jeden Morgen die Sicherheitsregeln lesen.
 14. Sie (sing., formal) ___________ den Erste-Hilfe-Kurs machen.
 15. Die Firma ___________ für genügend Sicherheitsausrüstung sorgen.
-
-??? success "✅ الحل"
-
-    1. soll, 2. sollst, 3. soll, 4. sollen, 5. sollt, 6. sollen, 7. Soll, 8. sollst, 9. sollen, 10. soll, 11. sollen, 12. Sollt, 13. sollst, 14. sollen, 15. soll
 
 ---
 
@@ -89,19 +75,6 @@
 9. Der Arbeiter (soll) _________ den Notausgang nicht blockieren.
 10. Man (sollte) _________ regelmäßig an Sicherheitsschulungen teilnehmen.
 
-??? success "✅ الحل"
-
-    1. **soll** (يجب فحص الآلة قبل العمل — إلزام)
-    2. **sollen** (يجب ارتداء قفازات معزولة — إلزام)
-    3. **sollte** (من الأفضل أخذ استراحة — توصية)
-    4. **solltest** (من الأفضل عدم العمل بدون نظارات — توصية)
-    5. **sollst** (يجب إبلاغ المشرف فوراً — إلزام)
-    6. **sollen** (يجب أن يكون صندوق الإسعاف في متناول اليد — إلزام)
-    7. **sollte** (ينبغي أخذ دورة سلامة — توصية)
-    8. **sollt** (يجب مراعاة علامات التحذير — إلزام)
-    9. **soll** (يجب ألا يسد مخرج الطوارئ — إلزام)
-    10. **sollte** (ينبغي المشاركة في تدريبات السلامة — توصية)
-
 ---
 
 ## التمرين 4: مطابقة علامات السلامة 🔗
@@ -121,36 +94,11 @@
 | 9. Blaues Quadrat mit "Erste Hilfe" | ط. الإسعافات الأولية |
 | 10. Rotes Quadrat — rot/weiß — "Feuerlöscher" | ي. طفاية حريق |
 
-??? success "✅ الحل"
-
-    1-ب، 2-ج، 3-د، 4-هـ، 5-ز، 6-و، 7-ح، 8-أ، 9-ط، 10-ي
-
 ---
 
 ## التمرين 5: اكتب قواعد السلامة في مكان العمل ✍️
 
 **اكتب 10 قواعد للسلامة في العمل. استخدم "sollen" أو "müssen" أو Imperativ:**
-
-**نموذج إجابة (10 قواعد سلامة كاملة):**
-
-| # | القاعدة بالألمانية | الترجمة للعربية |
-|---|-------------------|----------------|
-| 1 | Man soll auf der Baustelle immer einen Helm tragen. | يجب ارتداء الخوذة دائماً في موقع البناء. |
-| 2 | Du sollst vor Arbeitsbeginn die Maschine überprüfen. | يجب فحص الآلة قبل بدء العمل. |
-| 3 | Alle Mitarbeiter sollen den Notausgang kennen. | على جميع الموظفين معرفة مخرج الطوارئ. |
-| 4 | Man darf nicht ohne Schutzbrille arbeiten. | لا يجوز العمل بدون نظارات واقية. |
-| 5 | Nach einem Unfall sollst du sofort den Vorgesetzten informieren. | يجب إبلاغ المشرف فوراً بعد وقوع حادث. |
-| 6 | Der Arbeitsplatz soll immer sauber und ordentlich sein. | يجب أن يكون مكان العمل نظيفاً ومرتباً دائماً. |
-| 7 | Man soll regelmäßig an Sicherheitsschulungen teilnehmen. | يجب المشاركة بانتظام في تدريبات السلامة. |
-| 8 | Du sollst schwere Lasten richtig heben — mit geradem Rücken. | يجب رفع الأحمال الثقيلة بشكل صحيح — بظهر مستقيم. |
-| 9 | Chemikalien sollen immer richtig gelagert und beschriftet werden. | يجب تخزين المواد الكيميائية وتسميتها بشكل صحيح دائماً. |
-| 10 | Im Brandfall soll man den Feueralarm betätigen und das Gebäude ruhig verlassen. | في حالة الحريق، يجب الضغط على إنذار الحريق ومغادرة المبنى بهدوء. |
-
-??? success "✅ الحل"
-
-    *(النموذج أعلاه — يمكن للطالب كتابة قواعده الخاصة باستخدام "soll" / "sollte" / "müssen")*
-
-    **قاعدة اضافية:** "sollen" → إلزام (obligation)، "sollte" → توصية (recommendation)، "müssen" → ضرورة ملزمة (strong necessity). في قواعد السلامة الرسمية، استخدم "sollen" أو "müssen".
 
 ---
 
@@ -172,16 +120,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    | الجملة | الإجابة الصحيحة |
-    |--------|----------------|
-    | 1 | b) Du **sollst** die Schutzbrille anziehen. |
-    | 2 | d) Wir **sollen** den Notausgang kennen. |
-    | 3 | a) Ihr **sollt** die Vorschriften lesen. |
-    | 4 | c) Ich **soll** jeden Tag einen Helm tragen. |
-    | 5 | d) Die Arbeiter **sollen** vorsichtig sein. |
-
 ---
 
 <div class="exercise" data-type="text" markdown="1" data-answers='["Helm", "Feueralarm", "Notausgang", "Feuerlöscher", "Verletzung"]'>
@@ -200,16 +138,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    | الجملة | الإجابة |
-    |--------|---------|
-    | 1 | Helm |
-    | 2 | Feueralarm |
-    | 3 | Notausgang |
-    | 4 | Feuerlöscher |
-    | 5 | Verletzung |
-
 ---
 
 <div class="exercise" data-type="match" markdown="1" data-answers='["B", "C", "D", "A", "E"]'>
@@ -227,16 +155,6 @@
 | 5. die Vorschrift | e. القاعدة / التعليمات | |
 
 </div>
-
-??? success "✅ الحل"
-
-    | الكلمة | المعنى |
-    |--------|--------|
-    | 1 | b (النظارات الواقية) |
-    | 2 | c (طفاية الحريق) |
-    | 3 | d (سترة السلامة العاكسة) |
-    | 4 | a (الإصابة) |
-    | 5 | e (القاعدة / التعليمات) |
 
 ---
 

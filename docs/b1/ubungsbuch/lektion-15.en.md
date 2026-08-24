@@ -18,14 +18,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. C — "Bevor" = before (temporal). "Bevor ich einziehe" = Before I move in
-    2. A — "Nachdem" = after (temporal). "Nachdem ich umgezogen bin" = After I moved
-    3. B — "Seitdem" = since (temporal). "Seitdem ich hier wohne" = Since I've been living here
-    4. B — "Während" = while (temporal). "Während ich koche" = While cooking
-    5. B — "Seitdem" = since (temporal). "Seitdem wir hier wohnen" = Since we've been living here
-
 ---
 
 ## Exercise 2: Fill in the Blanks — Around Living
@@ -41,14 +33,6 @@
 | 5 | Nachdem wir eingezogen sind, möchten wir die Wände ___. | streichen |
 
 </div>
-
-??? success "✅ Answer"
-
-    1. Miete — rent
-    2. Kaution — deposit
-    3. umziehen — to move (in)
-    4. unterschrieben — signed
-    5. streichen — to paint
 
 ---
 
@@ -66,14 +50,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. a — die Wohnung = apartment
-    2. c — der Vermieter = landlord
-    3. b — der Mietvertrag = rental agreement
-    4. d — die Kaution = deposit
-    5. e — die Miete = rent
-
 ---
 
 ## Exercise 4: Error Correction — Temporal Connectors
@@ -89,14 +65,6 @@
 | 5 | Bevor wir umziehen, kündigen wir. | kündigen wir | wir kündigen | kündigen wir |
 
 </div>
-
-??? success "✅ Answer"
-
-    1. A — "muss ich unterschreiben" — verb at end of subordinate clause after "Bevor"
-    2. B — "kaufe ich Möbel" — verb at end of subordinate clause after "Nachdem"
-    3. A — "bin ich glücklicher" — verb at end of subordinate clause after "Seitdem"
-    4. C — "höre ich Radio" — verb at end of subordinate clause after "Während"
-    5. A — "kündigen wir" — verb at end of subordinate clause after "Bevor"
 
 ---
 

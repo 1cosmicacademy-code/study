@@ -18,14 +18,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. B — "wann" = when. "wann der Unterricht beginsnt" = when the lesson starts
-    2. B — "warum" = why. "warum du Deutsch lernst" = why you're learning German
-    3. B — "was" = what. "was das Wort bedeutet" = what that word means
-    4. B — "wo" = where. "wo die Bibliothek ist" = where the library is
-    5. A — "was" = what. "was Sie beruflich machen" = what you do for a living
-
 ---
 
 ## Exercise 2: Fill in the Blanks — Communication Verbs
@@ -41,14 +33,6 @@
 | 5 | Wenn du etwas nicht verstehst, ___ einfach nach. | antworten |
 
 </div>
-
-??? success "✅ Answer"
-
-    1. verstehen — to understand
-    2. erzählen — to tell / to narrate
-    3. wiederholen — to repeat
-    4. erzählen — to tell (he told / narrated)
-    5. antworten — to answer
 
 ---
 
@@ -66,14 +50,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. b — die Grammatik = grammar
-    2. a — das Gespräch = conversation
-    3. c — die Aussprache = pronunciation
-    4. d — das Verständnis = understanding
-    5. e — der Wortschatz = vocabulary
-
 ---
 
 ## Exercise 4: Error Correction — Indirect Questions
@@ -89,14 +65,6 @@
 | 5 | Weißt du, was bedeutet dieses Wort? | was dieses Wort bedeutet | was bedeutet dieses Wort | was dieses Wort |
 
 </div>
-
-??? success "✅ Answer"
-
-    1. A — "wie du heißt" — verb goes to the end of the subordinate clause
-    2. A — "wo die Toilette ist" — verb goes to the end of the subordinate clause
-    3. A — "wann der Kurs beginnt" — verb goes to the end of the subordinate clause
-    4. A — "ob er kommt" — verb goes to the end of the subordinate clause
-    5. A — "was dieses Wort bedeutet" — verb goes to the end of the subordinate clause
 
 ---
 

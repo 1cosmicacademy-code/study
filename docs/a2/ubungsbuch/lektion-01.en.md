@@ -25,16 +25,6 @@
 
 </div>
 
-??? success "✅ Solution"
-
-    | Sentence | Answer |
-    |----------|--------|
-    | 1 | heiße — komme |
-    | 2 | wohnst — wohne |
-    | 3 | lernen |
-    | 4 | ist — heißt |
-    | 5 | Stellt — stelle |
-
 ---
 
 <div class="exercise" data-type="match" markdown="1" data-answers='["C", "E", "A", "B", "D"]'>
@@ -52,16 +42,6 @@
 | 5. Bist du Student? | e. From Morocco. | |
 
 </div>
-
-??? success "✅ Solution"
-
-    | Question | Answer |
-    |----------|--------|
-    | 1 | c (My name is Ahmed.) |
-    | 2 | e (From Morocco.) |
-    | 3 | a (In Munich, on Goethestraße.) |
-    | 4 | b (Yes, gladly. My name is Lena.) |
-    | 5 | d (No, I'm a doctor.) |
 
 ---
 
@@ -89,28 +69,6 @@
 
 **Anna:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-??? success "✅ Solution"
-
-    **Herr Müller:** Good morning! Are you the new colleague?
-
-    **Anna:** Yes, exactly. I'm Anna Berger.
-
-    **Herr Müller:** I'm Hans Müller. Nice to meet you!
-
-    **Anna:** Nice to meet you too, Herr Müller.
-
-    **Herr Müller:** Where are you from, Ms. Berger?
-
-    **Anna:** I'm from Austria, from Salzburg.
-
-    **Herr Müller:** And where do you live now?
-
-    **Anna:** I now live in Frankfurt, on Mainzer Straße.
-
-    **Herr Müller:** Welcome to the team!
-
-    **Anna:** Thank you very much! I'm looking forward to working together.
-
 ---
 
 <div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "D", "C", "C"]'>
@@ -129,16 +87,6 @@
 
 </div>
 
-??? success "✅ Solution"
-
-    | Question | Correct Answer |
-    |----------|----------------|
-    | 1 | b) Ich **bin** neu hier. |
-    | 2 | a) **Wohnst** du bei deiner Familie? |
-    | 3 | d) Meine Eltern **wohnen** in einem kleinen Dorf. |
-    | 4 | c) **Seid** ihr mit dem neuen Weg zufrieden? |
-    | 5 | c) Herr Schmidt **kommt** aus der Schweiz. |
-
 ---
 
 ## Exercise 5: Write About Yourself ✍️
@@ -150,10 +98,6 @@
 - Where you live
 - Your profession (or what you study)
 - One hobby
-
-✅ **Sample Solution:**
-
-> Hello! My name is Sarah and I come from Egypt. I live in Cairo in a small apartment. By profession I am an engineer. In my free time I like to read books. This is my new path in Germany.
 
 ---
 

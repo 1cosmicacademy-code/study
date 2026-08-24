@@ -18,15 +18,6 @@
 
 </div>
 
-??? success "✅ Solution"
-
-    1. A — `wurde`: passive voice with wurde
-    2. A — `Demokratie`: in a democracy, citizens vote
-    3. A — `geben`: parties announce (present tense)
-    4. A — `müssen`: laws must be upheld (obligation)
-    5. B — `18`: right to vote from age 18
-    6. A — `Mehrheit`: majority decides who governs
-
 ## Exercise 2: Fill in the Blanks
 
 <div class="exercise" data-type="text" markdown="1" data-answers='["Wahl","Wähler","Regierung","Gesetz","abstimmen"]'>
@@ -41,14 +32,6 @@
 
 </div>
 
-??? success "✅ Solution"
-
-    1. Wahl — election
-    2. Wähler — voter
-    3. Regierung — government
-    4. Gesetz — law
-    5. abstimmen — to vote
-
 ## Exercise 3: Convert to Passive Voice
 
 <div class="exercise" data-type="text" markdown="1" data-answers='["Das Gesetz wird von der Regierung verabschiedet.","Die Bürgerinitiative wird von vielen Menschen unterstützt.","Das Wahlrecht wurde 1919 eingeführt."]'>
@@ -60,12 +43,6 @@
 | 3 | Das Wahlrecht wurde 1919 eingeführt. |
 
 </div>
-
-??? success "✅ Solution"
-
-    1. The law is passed by the government (present passive)
-    2. The citizens' initiative is supported by many people
-    3. The right to vote was introduced in 1919 (past passive)
 
 ## Exercise 4: Match
 
@@ -80,14 +57,6 @@
 | 5 | das Parlament | democracy |
 
 </div>
-
-??? success "✅ Solution"
-
-    1. d — democracy
-    2. b — majority
-    3. a — political party
-    4. c — election
-    5. e — parliament
 
 ---
 

@@ -17,14 +17,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. **B** — Frieden schließen = التصالح. sich versöhnen يعني إحلال السلام
-    2. **B** — Vertrauen und Ehrlichkeit = الثقة والصدق. هما أساس الصداقة الجيدة
-    3. **C** — Ich würde gern mehr Zeit mit dir = الصيغة الصحيحة باستخدام Konjunktiv II
-    4. **C** — Bitte um Verzeihung = طلب المسامحة. Entschuldigung هي الاعتذار
-    5. **B** — Die Loyalität = الوفاء. Treue تعني الإخلاص
-
 ## التمرين 2: أكمل الفراغ باستخدام Konjunktiv II
 
 <div class="exercise" data-type="text" data-answers='["würde","könnten","solltest","hätte","wäre"]' markdown="1">
@@ -39,14 +31,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. **würde** — Konjunktiv II من "mögen" — كنت أود أن يكون لدي أصدقاء أكثر
-    2. **könnten** — Konjunktiv II من "können" — يمكن أن نلتقي في عطلة نهاية الأسبوع
-    3. **solltest** — Konjunktiv II من "sollen" — يجب أن تتصل أكثر (نصيحة)
-    4. **hätte** — Konjunktiv II من "haben" — كنت أود علاقة أفضل
-    5. **wäre** — Konjunktiv II من "sein" — سيكون من الجميل لو كنت أقل خلافاً
-
 ## التمرين 3: وصّل المعاني
 
 <div class="exercise" data-type="match" data-answers='["B","C","A","D"]' markdown="1">
@@ -59,13 +43,6 @@
 | 4 | das Gespräch führen | د. إجراء محادثة |
 
 </div>
-
-??? success "✅ الحل"
-
-    1. **ب** — die Vertrautheit = القرب / الألفة
-    2. **ج** — der Streit = الشجار / الخلاف
-    3. **أ** — die Entschuldigung = الاعتذار
-    4. **د** — das Gespräch führen = إجراء محادثة
 
 ## التمرين 4: حوّل إلى Konjunktiv II
 
@@ -80,14 +57,6 @@
 | 5 | Es _______ (sein) besser, wenn alle zuhören würden. | wäre |
 
 </div>
-
-??? success "✅ الحل"
-
-    1. **würden** — Konjunktiv II من mögen في الجمع — كانوا يودون قضاء وقت أكثر مع العائلة
-    2. **könnte** — Konjunktiv II من können — يمكنه حل المشكلة بسهولة
-    3. **sollten** — Konjunktiv II من sollen — يجب أن يناقشوا النزاع
-    4. **hättet** — Konjunktiv II من haben في الجمع — كان يجب أن يكون لديكم صبر أكثر
-    5. **wäre** — Konjunktiv II من sein — سيكون أفضل لو استمع الجميع
 
 ---
 

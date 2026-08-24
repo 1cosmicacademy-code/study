@@ -18,15 +18,6 @@
 
 </div>
 
-??? success "✅ Solution"
-
-    1. A — `indem`: you can improve your life by learning new things
-    2. A — `Veränderung`: change in society
-    3. A — `umgewöhnt`: got used to the new climate
-    4. A — `Herausforderung`: the challenge offers many opportunities
-    5. A — `Indem`: by reading more
-    6. A — `Gewohnheiten`: change her habits (plural)
-
 ## Exercise 2: Fill in the Blanks
 
 <div class="exercise" markdown="1" data-type="text" data-answers='["verändern","anpassen","Erfahrung","Chance","Gewohnheit"]'>
@@ -41,14 +32,6 @@
 
 </div>
 
-??? success "✅ Solution"
-
-    1. verändert — the world changes constantly
-    2. anpassen — adapt to new situations
-    3. Erfahrung — experience
-    4. Chance — opportunity
-    5. Gewohnheit — habit
-
 ## Exercise 3: Complete the Sentence with "indem"
 
 <div class="exercise" markdown="1" data-type="text" data-answers='["Man kann gesünder leben, indem man Sport treibt.","Sie hat das Problem gelöst, indem sie nachgeholfen hat.","Indem man zuhört, versteht man die anderen besser."]'>
@@ -60,12 +43,6 @@
 | 3 | Indem man zuhört, versteht man die anderen besser. |
 
 </div>
-
-??? success "✅ Solution"
-
-    1. You can live healthier by exercising (indem + activity)
-    2. She solved the problem by helping (indem + helping)
-    3. By listening, you understand others better (Indem at the start)
 
 ## Exercise 4: Match
 
@@ -80,14 +57,6 @@
 | 5 | die Umwelt | experience |
 
 </div>
-
-??? success "✅ Solution"
-
-    1. b — change
-    2. e — experience
-    3. c — challenge
-    4. d — opportunity
-    5. a — environment
 
 ---
 

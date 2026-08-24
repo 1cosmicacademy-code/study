@@ -18,15 +18,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. A — `wurde`: صيغة المبني للمجهول مع wurde
-    2. A — `Demokratie`: في الديمقراطية يصوّتون المواطنين
-    3. A — `geben`: الأحزاب تعلنها (المضارع البسيط)
-    4. A — `müssen`: يجب إلزامية تطبيق القوانين
-    5. B — `18`: حق الاقتراع من سن 18
-    6. A — `Mehrheit`: الأغلبية تحدد من يحكم
-
 ## التمرين 2: أكمل الفراغ
 
 <div class="exercise" data-type="text" markdown="1" data-answers='["Wahl","Wähler","Regierung","Gesetz","abstimmen"]'>
@@ -41,14 +32,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. Wahl — الانتخابات تتم يوم الأحد
-    2. Wähler — كل ناخب له صوت
-    3. Regierung — الحكومة أقرّت القانون
-    4. Gesetz — القانون يحمي البيئة
-    5. abstimmen — يوم الانتخابات يذهب المواطنون للتصويت
-
 ## التمرين 3: حوّل إلى صيغة المبني للمجهول
 
 <div class="exercise" data-type="text" markdown="1" data-answers='["Das Gesetz wird von der Regierung verabschiedet.","Die Bürgerinitiative wird von vielen Menschen unterstützt.","Das Wahlrecht wurde 1919 eingeführt."]'>
@@ -60,12 +43,6 @@
 | 3 | Das Wahlrecht wurde 1919 eingeführt. |
 
 </div>
-
-??? success "✅ الحل"
-
-    1. يقرّ القانون من قبل الحكومة (مبني للمجهول مضارع)
-    2. تدعم المبادرة المدنية من قبل كثير من الناس
-    3. أُدخل حق الاقتراع عام 1919 (مبني للمجهول ماضٍ)
 
 ## التمرين 4: وصّل المعاني
 
@@ -80,14 +57,6 @@
 | 5 | das Parlament | الديمقراطية |
 
 </div>
-
-??? success "✅ الحل"
-
-    1. د — الديمقراطية
-    2. ب — الأغلبية
-    3. أ — الحزب السياسي
-    4. ج — الانتخابات
-    5. هـ — النيابة/البرلمان
 
 ---
 

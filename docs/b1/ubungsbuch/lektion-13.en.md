@@ -18,14 +18,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. A — "war" = Präteritum of "sein." "Ich war zehn" = I was ten
-    2. C — "mussten" = Präteritum of "müssen." "Wir mussten kommen" = We had to come
-    3. B — "hatte" = Präteritum of "haben." "Er hatte keine Zeit" = He had no time
-    4. A — "wollte" = Präteritum of "wollen." "Sie wollte gehen" = She wanted to go
-    5. A — "war" = Präteritum of "sein." "Das Wetter war schlecht" = The weather was bad
-
 ---
 
 ## Exercise 2: Fill in the Blanks — Memories
@@ -41,14 +33,6 @@
 | 5 | Das war die beste ___ meines Lebens. | Erfahrung |
 
 </div>
-
-??? success "✅ Answer"
-
-    1. Kindheit — childhood
-    2. Erlebnis — experience
-    3. erinnere mich — remember
-    4. vergessen — forgotten
-    5. Erfahrung — experience / knowledge
 
 ---
 
@@ -66,14 +50,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. b — die Erinnerung = memory
-    2. c — das Abenteuer = adventure
-    3. a — die Kindheit = childhood
-    4. d — die Herausforderung = challenge
-    5. e — das Erlebnis = experience
-
 ---
 
 ## Exercise 4: Error Correction — Präteritum
@@ -89,14 +65,6 @@
 | 5 | Ich musste früh aufstehen. | musste | musste | musste |
 
 </div>
-
-??? success "✅ Answer"
-
-    1. A — "war" — correct conjugation of "sein" with "ich"
-    2. B — "hatte" — correct conjugation of "haben" with "er"
-    3. A — "konnten" — correct conjugation of "können" with "wir"
-    4. C — "wollte" — correct conjugation of "wollen" with "sie"
-    5. B — "musste" — correct conjugation of "müssen" with "ich"
 
 ---
 

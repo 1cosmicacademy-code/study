@@ -22,14 +22,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. B — **Wunsch أمنية، Traum حلم أعمق** — Wunsch أبسط وأكثر واقعية، Traum أعمق وأطول أمداً
-    2. A — **المستقبل** — "die Zukunft" تعني المستقبل
-    3. B — **النظر إلى الأمام** — "nach vorne schauen" تعني النظر إلى الأمام والمستقبل
-    4. A — **hoffen أمل، wünschen تمني** — hoffen الأمل بالتحقق، wünschen التمني بالشيء
-    5. B — **الوظيفة الأحلام** — "der Traumjob" هي الوظيفة التي يحلم بها الشخص
-
 ---
 
 ## التمرين 2: Konjunktiv II mit "wenn" 🔗
@@ -48,14 +40,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. **wäre** — لو كنت غنياً، كنت سأسافر كثيراً (Konjunktiv II من sein)
-    2. **hätte** — لو كان لدي وقت أكثر، كنت سأقرأ (Konjunktiv II من haben)
-    3. **könnte** — لو أستطيع الطيران، كنت سأسافر حول العالم (Konjunktiv II من können)
-    4. **hätte** — لو كانت لدي الفرصة، كنت سأستخدمها (Konjunktiv II من haben)
-    5. **sollte** — يجب أن أبدأ بالدراسة الآن (Konjunktiv II من sollen — نصيحة)
-
 ---
 
 ## التمرين 3: وصل الأمنية بالفعل 🔗
@@ -70,13 +54,6 @@
 | 4 | Ich möchte mehr Geld verdienen. | د. gesund essen |
 
 </div>
-
-??? success "✅ الحل"
-
-    1. **ج** — Ich möchte eine neue Sprache lernen = أريد تعلم لغة جديدة → jeden Tag üben
-    2. **أ** — Ich möchte gesund bleiben = أريد أن أبقى صحياً → gesund essen
-    3. **ب** — Ich möchte eine neue Wohnung finden = أريد إيجاد شقة جديدة → viel Geld sparen
-    4. **d** — Ich möchte mehr Geld verdienen = أريد كسب مزيد من المال → gern reisen
 
 ---
 
@@ -94,18 +71,6 @@
 **Max:** Nach Japan und Südamerika. Aber zuerst muss ich meine _______ erreichen.
 **Lena:** Das stimmt. Ich _______ auch für meine Zukunft.
 
-??? success "✅ الحل"
-
-    1. **Traum** — ما هو حلمك الأكبر؟
-    2. **Traum** — حلمي أن أصبح طبيباً
-    3. **plane** — أخطط بعناية لمستقبلي
-    4. **Zukunft** — لمستقبلي
-    5. **Wünsche** — هل لديك أمنيات أخرى؟
-    6. **hätte** — لو كان لدي مزيد من المال
-    7. **reisen** — كنت أسافر بسعادة
-    8. **Ziele** — أهدافي
-    9. **plane** — أخطط أيضاً لمستقبلي
-
 ---
 
 ## التمرين 5: اكتب عن أمنياتك ✍️
@@ -117,10 +82,6 @@
 3. Was sind deine Ziele für die Zukunft؟ (ما هي أهدافك للمستقبل؟)
 4. Was würdest du ändern, wenn du die Chance hättest؟ (ماذا ستغير لو كانت لديك الفرصة؟)
 5. Wie planst du für deine Zukunft؟ (كيف تخطط لمستقبلك؟)
-
-**نموذج إجابة:**
-
-Mein größter Traum ist es, später als Lehrerin zu arbeiten. Ich möchte Kindern beibringen und ihnen helfen, ihre Ziele zu erreichen. Wenn ich mehr Zeit hätte, würde ich gern viele Sprachen lernen. Meine Ziele für die Zukunft sind klar: zuerst mein Studium abschließen, dann eine gute Stelle finden. Wenn ich die Chance hätte, würde ich ein Jahr im Ausland verbringen, um meine Sprachkenntnisse zu verbessern. Ich plane sorgfältig für meine Zukunft — jeden Tag lerne ich fleißig und bereite mich auf Prüfungen vor. Ich weiß, dass es manchmal schwer ist, aber ich möchte nie aufgeben. Mein größter Wunsch ist, dass ich später anderen Menschen helfen kann und dabei glücklich bin.
 
 ---
 

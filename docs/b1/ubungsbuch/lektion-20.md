@@ -18,15 +18,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. A — `indem`: يمكنك تحسين حياتك بتعلم أشياء جديدة
-    2. A — `Veränderung`: التغيير في المجتمع كبير
-    3. A — `umgewöhnt`: اعتاد على المناخ الجديد
-    4. A — `Herausforderung`: التحدي يوفّر فرصاً كثيرة
-    5. A — `Indem`: بالقراءة أكثر تصبح أذكى
-    6. A — `Gewohnheiten`: يجب تغيير عاداتها (جمع)
-
 ## التمرين 2: أكمل الفراغ
 
 <div class="exercise" markdown="1" data-type="text" data-answers='["verändern","anpassen","Erfahrung","Chance","Gewohnheit"]'>
@@ -41,14 +32,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. verändert — العالم يتغير باستمرار
-    2. anpassen — يجب التكيّف مع المواقف الجديدة
-    3. Erfahrung — جمعت الكثير من الخبرات
-    4. Chance — هذه فرصة كبيرة لنا
-    5. Gewohnheit — عادتي أن أستيقظ مبكراً
-
 ## التمرين 3: أكمل الجملة بـ "indem"
 
 <div class="exercise" markdown="1" data-type="text" data-answers='["Man kann gesünder leben, indem man Sport treibt.","Sie hat das Problem gelöst, indem sie nachgeholfen hat.","Indem man zuhört, versteht man die anderen besser."]'>
@@ -60,12 +43,6 @@
 | 3 | Indem man zuhört, versteht man die anderen besser. |
 
 </div>
-
-??? success "✅ الحل"
-
-    1. يمكنك العيش بأصحّ بممارسة الرياضة (indem + ممارسة)
-    2. حلّت المشكلة بأن ساعدت (indem + مساعدة)
-    3. بالاستماع يفهم المرء الآخرين أفضل (Indem في البداية)
 
 ## التمرين 4: وصّل المعاني
 
@@ -80,14 +57,6 @@
 | 5 | die Umwelt | الخبرة |
 
 </div>
-
-??? success "✅ الحل"
-
-    1. ب — التغيير
-    2. هـ — الخبرة
-    3. ج — التحدي
-    4. د — الفرصة
-    5. أ — البيئة
 
 ---
 

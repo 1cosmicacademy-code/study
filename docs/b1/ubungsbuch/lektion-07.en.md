@@ -22,14 +22,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. B — **am besten** — "gut" has irregular forms: gut → besser → am besten
-    2. A — **Das ist der billigste Laden.** — Superlative without "als" (used only in comparative)
-    3. B — **billiger** — the opposite of more expensive is cheaper
-    4. A — **am schlechtesten** — the correct superlative form of "schlecht"
-    5. C — **Das Auto ist schnell als das Fahrrad.** — Error! Must use "schneller" in comparison
-
 ---
 
 ## Exercise 2: Complete Sentences with Adjective Forms 📝
@@ -48,14 +40,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. **billiger** — comparative: the internet is cheaper than the store
-    2. **bessere** — comparative: the quality here is better
-    3. **teuerste** — superlative: the department store is the most expensive in town
-    4. **schlechteste** — superlative: it was the worst experience of my life
-    5. **größere** — comparative: I need a bigger car for the family
-
 ---
 
 ## Exercise 3: Match Comparison with Result 🔗
@@ -70,13 +54,6 @@
 | 4 | am schnellsten | d. cheaper than |
 
 </div>
-
-??? success "✅ Answer"
-
-    1. **d** — billiger als = cheaper than
-    2. **b** — teurer als = more expensive than
-    3. **a** — am größten = the biggest
-    4. **c** — am schnellsten = the fastest
 
 ---
 
@@ -94,16 +71,6 @@
 **Verkäufer:** Das verstehe ich. Qualität ist wichtiger als _______!
 **Kunde:** Genau! Ich kaufe es hier, weil der _______ fair ist.
 
-??? success "✅ Answer"
-
-    1. **Angebote** — We have many offers!
-    2. **vergleichen** — Would you like to compare it with other stores?
-    3. **billiger** — on the internet it's often cheaper
-    4. **Qualität** — I want to see the quality before I buy it
-    5. **kaufen** — I'll buy it here
-    6. **Preis** — Quality is more important than price!
-    7. **Preis** — I'll buy it here because the price is fair
-
 ---
 
 ## Exercise 5: Write About a Shopping Experience ✍️
@@ -116,10 +83,6 @@
 4. War es billig oder teuer? (Was it cheap or expensive?)
 5. Hast du verglichen? (Did you compare?)
 6. Bist du zufrieden? (Are you satisfied?)
-
-**Sample answer:**
-
-Letztes Wochenende habe ich einen neuen Laptop gekauft. Zuerst habe ich die Preise in drei verschiedenen Geschäften verglichen. Im Kaufhaus war der Laptop am teuersten — 899 Euro. Im Internet war er 100 Euro billiger. Aber ich wollte die Qualität sehen, bevor ich bezahle. Deshalb bin ich in ein kleines Geschäft in der Nähe gegangen. Dort hat der Verkäufer mir gut geholfen. Der Preis war 799 Euro — billiger als im Kaufhaus, aber teurer als im Internet. Am Ende habe ich ihn dort gekauft, weil ich ihn sofort mitnehmen konnte. Ich bin sehr zufrieden! Das Gerät ist schnell und die Qualität ist besser als erwartet.
 
 ---
 

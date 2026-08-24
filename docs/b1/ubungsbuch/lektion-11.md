@@ -18,14 +18,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. B — "wann" = متى. "wann der Unterricht beginnt" = متى يبدأ الدرس
-    2. B — "warum" = لماذا. "warum du Deutsch lernst" = لماذا تتعلم الألمانية
-    3. B — "was" = ماذا. "was das Wort bedeutet" = ماذا يعني هذا الكلمة
-    4. B — "wo" = أين. "wo die Bibliothek ist" = أين المكتبة
-    5. A — "was" = ماذا. "was Sie beruflich machen" = ماذا تعمل مهنياً
-
 ---
 
 ## التمرين 2: أكمل الفراغ — Kommunikationsverben
@@ -41,14 +33,6 @@
 | 5 | Wenn du etwas nicht verstehst, ___ einfach nach. | antworten |
 
 </div>
-
-??? success "✅ الحل"
-
-    1. verstehen — يفهم (Ich kann dich nicht verstehen = لا أستطيع أن أفهمك)
-    2. erzählen — يروي (Erzählen Sie mir = اروِ لي)
-    3. wiederholen — يكرر (Können Sie das wiederholen = هل يمكنك أن تكرر ذلك؟)
-    4. erzählen — يروي (Er hat erzählt = هو روى / حكى)
-    5. antworten — يجيب (Fragen Sie nach = اسأل لمزيد من التوضيح)
 
 ---
 
@@ -66,14 +50,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. ب — die Grammatik = القواعد النحوية
-    2. أ — das Gespräch = المحادثة
-    3. ج — die Aussprache = النطق
-    4. د — das Verständnis = الفهم
-    5. ه — der Wortschatz = المفردات
-
 ---
 
 ## التمرين 4: صحح الأخطاء — Korrektur
@@ -89,14 +65,6 @@
 | 5 | Weißt du, was bedeutet dieses Wort? | was dieses Wort bedeutet | was bedeutet dieses Wort | was dieses Wort |
 
 </div>
-
-??? success "✅ الحل"
-
-    1. A — "wie du heißt" — الفعل في نهاية الجملة الثانوية
-    2. A — "wo die Toilette ist" — الفعل في نهاية الجملة الثانوية
-    3. A — "wann der Kurs beginnt" — الفعل في نهاية الجملة الثانوية
-    4. A — "ob er kommt" — الفعل في نهاية الجملة الثانوية
-    5. A — "was dieses Wort bedeutet" — الفعل في نهاية الجملة الثانوية
 
 ---
 

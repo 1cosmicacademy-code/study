@@ -17,14 +17,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. **B** — To make peace: sich versöhnen means to reconcile
-    2. **B** — Trust and honesty: they are the foundation of good friendship
-    3. **C** — Ich würde gern mehr Zeit mit dir: the correct form using Konjunktiv II
-    4. **C** — Asking for forgiveness: Entschuldigung is an apology
-    5. **B** — Loyalty: Treue means faithfulness
-
 ## Exercise 2: Fill in the Blanks with Konjunktiv II
 
 <div class="exercise" data-type="text" data-answers='["würde","könnten","solltest","hätte","wäre"]' markdown="1">
@@ -39,14 +31,6 @@
 
 </div>
 
-??? success "✅ Answer"
-
-    1. **würde** — Konjunktiv II of "mögen": I would like to have more friends
-    2. **könnten** — Konjunktiv II of "können": We could meet on the weekend
-    3. **solltest** — Konjunktiv II of "sollen": You should call more often (advice)
-    4. **hätte** — Konjunktiv II of "haben": I would like a better relationship
-    5. **wäre** — Konjunktiv II of "sein": It would be nice if you argued less
-
 ## Exercise 3: Match
 
 <div class="exercise" data-type="match" data-answers='["B","C","A","D"]' markdown="1">
@@ -59,13 +43,6 @@
 | 4 | das Gespräch führen | d. to have a conversation |
 
 </div>
-
-??? success "✅ Answer"
-
-    1. **b** — die Vertrautheit = closeness / familiarity
-    2. **c** — der Streit = argument
-    3. **d** — die Entschuldigung = apology
-    4. **a** — das Gespräch führen = to have a conversation
 
 ## Exercise 4: Convert to Konjunktiv II
 
@@ -80,14 +57,6 @@
 | 5 | Es _______ (sein) besser, wenn alle zuhören würden. | wäre |
 
 </div>
-
-??? success "✅ Answer"
-
-    1. **würden** — Konjunktiv II of mögen (plural): They would like to spend more time with family
-    2. **könnte** — Konjunktiv II of können: He could solve the problem easily
-    3. **sollten** — Konjunktiv II of sollen: They should discuss the conflict
-    4. **hättet** — Konjunktiv II of haben (plural): You should have had more patience
-    5. **wäre** — Konjunktiv II of sein: It would be better if everyone listened
 
 ---
 

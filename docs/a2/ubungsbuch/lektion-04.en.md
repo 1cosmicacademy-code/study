@@ -21,19 +21,6 @@
 7. We watch TV in the \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.
 8. The children play in the \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.
 
-??? success "✅ Solution"
-
-    | Sentence | Answer |
-    |----------|--------|
-    | 1 | die Küche (kitchen) |
-    | 2 | Schlafzimmer (bedroom) |
-    | 3 | Miete (rent) |
-    | 4 | Nachbar (neighbor) |
-    | 5 | Balkon (balcony) |
-    | 6 | Wohnung (apartment) |
-    | 7 | Wohnzimmer (living room) |
-    | 8 | Garten (garden) |
-
 ---
 
 ## Exercise 2: Wenn Sentences 🔗
@@ -55,18 +42,6 @@
 5. One lives in the center. It is more expensive.
    → \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-??? success "✅ Solution"
-
-    | Connected Sentence |
-    |--------------------|
-    | 1. **Wenn** ich Zeit habe, gehe ich spazieren. |
-    | 2. **Wenn** meine Nachbarin laut ist, kann ich nicht schlafen. |
-    | 3. **Wenn** es regnet, bleiben wir zu Hause. |
-    | 4. **Wenn** ich Urlaub habe, reise ich gern. |
-    | 5. **Wenn** man im Zentrum wohnt, ist es teurer. |
-
-    **Note:** In **wenn** sentences, the verb goes to the end of the conditional clause.
-
 ---
 
 ## Exercise 3: Local Prepositions ✍️
@@ -80,18 +55,6 @@
 5. The bathroom is \_\_\_\_\_\_\_\_\_\_\_ the bedroom. (next to)
 6. The garage is \_\_\_\_\_\_\_\_\_\_\_ the house. (behind)
 7. The sofa is \_\_\_\_\_\_\_\_\_\_\_ the table and the cabinet. (between)
-
-??? success "✅ Solution"
-
-    | Sentence | Preposition |
-    |----------|-------------|
-    | 1 | **auf** (The lamp is on the table.) |
-    | 2 | **in** (The book is in the shelf.) |
-    | 3 | **unter** (The dog sleeps under the bed.) |
-    | 4 | **vor** (The desk is in front of the window.) |
-    | 5 | **neben** (The bathroom is next to the bedroom.) |
-    | 6 | **hinter** (The garage is behind the house.) |
-    | 7 | **zwischen** (between the table and the cabinet) |
 
 ---
 
@@ -119,28 +82,6 @@
 
 **Frau Klein:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-??? success "✅ Solution"
-
-    **Anna:** Hello, I'm Anna. I've been living in the apartment next door since today.
-
-    **Frau Klein:** Oh, welcome! I'm Mrs. Klein and I've lived here for ten years.
-
-    **Anna:** Yes, I just moved in. It's still a bit chaotic.
-
-    **Frau Klein:** No problem. If you need help carrying things, let me know.
-
-    **Anna:** That's very kind! If I need help, I'll let you know.
-
-    **Frau Klein:** Everyone in this building is very friendly. We help each other out.
-
-    **Anna:** Quiet time starts at 10 PM, right? That's good to know.
-
-    **Frau Klein:** Yes, exactly. But if you ever want to throw a party, just let us know in advance.
-
-    **Anna:** Thanks for the information! See you soon!
-
-    **Frau Klein:** See you soon, Ms. Anna! And welcome to the building!
-
 ---
 
 ## Exercise 5: Describe Your Apartment ✍️
@@ -152,10 +93,6 @@
 - What does your apartment have? (balcony, garden, ...)
 - What is the location like? (center, suburb, quiet, ...)
 - What are your neighbors like?
-
-✅ **Sample Solution:**
-
-> I live in a small apartment in the center. The apartment has three rooms: a living room, a bedroom, and a kitchen. There is also a small balcony. The neighbors are friendly and helpful. When I need help, I just knock on the door. Unfortunately, the rent is a bit high, but the location is perfect.
 
 ---
 
@@ -177,16 +114,6 @@
 
 </div>
 
-??? success "✅ Solution"
-
-    | Sentence | Correct Answer |
-    |----------|----------------|
-    | 1 | b) Die Lampe steht **auf** dem Tisch. (The lamp is on the table.) |
-    | 2 | a) Der Hund schläft **unter** dem Bett. (The dog sleeps under the bed.) |
-    | 3 | c) Das Sofa steht **zwischen** dem Tisch und dem Schrank. (The sofa is between the table and the cabinet.) |
-    | 4 | d) Die Garage ist **hinter** dem Haus. (The garage is behind the house.) |
-    | 5 | b) Der Schreibtisch ist **vor** dem Fenster. (The desk is in front of the window.) |
-
 ---
 
 <div class="exercise" data-type="text" markdown="1" data-answers='["die Küche|Küche", "die Miete|Miete", "der Nachbar|Nachbar", "der Balkon|Balkon", "die Wohnung|Wohnung"]'>
@@ -205,16 +132,6 @@
 
 </div>
 
-??? success "✅ Solution"
-
-    | Sentence | Answer |
-    |----------|--------|
-    | 1 | die Küche (kitchen) |
-    | 2 | die Miete (rent) |
-    | 3 | der Nachbar (neighbor) |
-    | 4 | der Balkon (balcony) |
-    | 5 | die Wohnung (apartment) |
-
 ---
 
 <div class="exercise" data-type="match" markdown="1" data-answers='["B", "A", "D", "E", "C"]'>
@@ -232,16 +149,6 @@
 | 5. der Garten | e. living room | |
 
 </div>
-
-??? success "✅ Solution"
-
-    | Word | Meaning |
-    |------|---------|
-    | 1 | b (kitchen) |
-    | 2 | a (bedroom) |
-    | 3 | d (balcony) |
-    | 4 | e (living room) |
-    | 5 | c (garden) |
 
 ---
 

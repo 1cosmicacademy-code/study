@@ -25,16 +25,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    | الجملة | الإجابة |
-    |--------|---------|
-    | 1 | heiße — komme |
-    | 2 | wohnst — wohne |
-    | 3 | lernen |
-    | 4 | ist — heißt |
-    | 5 | Stellt — stelle |
-
 ---
 
 <div class="exercise" data-type="match" markdown="1" data-answers='["C", "E", "A", "B", "D"]'>
@@ -52,16 +42,6 @@
 | 5. Bist du Student? | e. Aus Marokko. | |
 
 </div>
-
-??? success "✅ الحل"
-
-    | السؤال | الإجابة |
-    |--------|---------|
-    | 1 | c (Ich heiße Ahmed.) |
-    | 2 | e (Aus Marokko.) |
-    | 3 | a (In München, in der Goethestraße.) |
-    | 4 | b (Ja, gern. Ich heiße Lena.) |
-    | 5 | d (Nein, ich bin Ärztin.) |
 
 ---
 
@@ -89,28 +69,6 @@
 
 **Anna:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-??? success "✅ الحل"
-
-    **Herr Müller:** Guten Morgen! Sind Sie die neue Kollegin?
-
-    **Anna:** Ja, genau. Ich heiße Anna Berger.
-
-    **Herr Müller:** Ich bin Hans Müller. Freut mich!
-
-    **Anna:** Freut mich auch, Herr Müller.
-
-    **Herr Müller:** Woher kommen Sie, Frau Berger?
-
-    **Anna:** Ich komme aus Österreich, aus Salzburg.
-
-    **Herr Müller:** Und wo wohnen Sie jetzt?
-
-    **Anna:** Ich wohne jetzt in Frankfurt, in der Mainzer Straße.
-
-    **Herr Müller:** Herzlich willkommen im Team!
-
-    **Anna:** Vielen Dank! Ich freue mich auf die Zusammenarbeit.
-
 ---
 
 <div class="exercise" data-type="choice" markdown="1" data-answers='["B", "A", "D", "C", "C"]'>
@@ -128,16 +86,6 @@
 | 5 | Herr Schmidt ______ aus der Schweiz. | komme | kommst | kommt | kommen |
 
 </div>
-
-??? success "✅ الحل"
-
-    | السؤال | الإجابة الصحيحة |
-    |--------|----------------|
-    | 1 | b) Ich **bin** neu hier. |
-    | 2 | a) **Wohnst** du bei deiner Familie? |
-    | 3 | d) Meine Eltern **wohnen** in einem kleinen Dorf. |
-    | 4 | c) **Seid** ihr mit dem neuen Weg zufrieden? |
-    | 5 | c) Herr Schmidt **kommt** aus der Schweiz. |
 
 ---
 

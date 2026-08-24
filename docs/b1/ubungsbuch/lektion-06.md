@@ -22,14 +22,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. A — **Haftpflichtversicherung** — تأمين المسؤولية المدنية يحميك عند إلحاق ضرر بالآخرين
-    2. C — **Krankenversicherung** — التأمين الصحي يغطي تكاليف العلاج
-    3. B — **die Police** — البوليصة هي المستند الذي يثبت التأمين
-    4. B — **Den Schaden sofort melden** — يجب الإبلاغ فوراً لضمان التعويض
-    5. A — **Hausratversicherung** — تأمين الممتلكات المنزلية يغطي محتويات شقتك
-
 ---
 
 ## التمرين 2: Genitiv — ملكية من؟ 🔗
@@ -50,14 +42,6 @@
 
 </div>
 
-??? success "✅ الحل"
-
-    1. **meines Autos** — تأمين سيارتي (مذكر: meines Autos)
-    2. **des Kunden** — عقد العميل (مذكر: des Kunden)
-    3. **unserer Wohnung** — ضرر شققتنا (مؤنث: unserer Wohnung)
-    4. **der Firma** — بوليصة الشركة (مؤنث: der Firma)
-    5. **der Kinder** — قسط الأطفال (جمع: der Kinder)
-
 ---
 
 ## التمرين 3: وصل أنواع التأمين بوصفها 📋
@@ -72,13 +56,6 @@
 | 4 | Unfallversicherung | د. تأمين يغطي الحوادث والإصابات |
 
 </div>
-
-??? success "✅ الحل"
-
-    1. **ب** — Haftpflichtversicherung = تأمين المسؤولية المدنية
-    2. **ج** — Krankenversicherung = التأمين الصحي
-    3. **د** — Hausratversicherung = تأمين الممتلكات المنزلية
-    4. **أ** — Unfallversicherung = تأمين الحوادث
 
 ---
 
@@ -97,17 +74,6 @@
 **Kunde:** Was muss ich tun, wenn ein _______ in meiner Wohnung passiert?
 **Mitarbeiter:** Dann müssen Sie den _______ sofort uns melden.
 
-??? success "✅ الحل"
-
-    1. **Versicherung** — أريد توقيع تأمين جديد
-    2. **Hausratversicherung** — أي نوع تأمين تبحث عنه؟
-    3. **Hausratversicherung** — أحتاج تأميناً لشقتي
-    4. **vergleichen** — هل تريد مقارنتها مع مزودين آخرين؟
-    5. **Prämie** — ما تكلفة القسط الشهري؟
-    6. **Prämie** — القسط 25 يورو شهرياً
-    7. **Schaden** — ماذا يجب أن أفعل عند وقوع ضرر؟
-    8. **Schaden** — يجب الإبلاغ عن الضرر فوراً
-
 ---
 
 ## التمرين 5: اكتب عن تأمينك ✍️
@@ -119,10 +85,6 @@
 3. Hast du schon einmal einen Schaden gemeldet؟ (هل أبلغت عن ضرر من قبل؟)
 4. Was ist die wichtigste Versicherung für dich؟ (ما هو أهم تأمين لك؟)
 5. Hast du deine Versicherungen verglichen؟ (هل قارنت بين التأمينات؟)
-
-**نموذج إجابة:**
-
-Ich habe drei Versicherungen: eine Krankenversicherung, eine Haftpflichtversicherung und eine Hausratversicherung. Die Krankenversicherung ist gesetzlich und kostet mich nichts extra, weil mein Arbeitgeber die Prämie bezahlt. Die Haftpflichtversicherung kostet 8 Euro im Monat. Ich habe einmal einen Schaden gemeldet, als ich das Handy meines Freundes fallen gelassen habe. Die Versicherung hat den Schaden übernommen. Ich finde die Haftpflichtversicherung am wichtigsten, weil man nie weiß, was passiert. Letztes Jahr habe ich alle Versicherungen verglichen und einen günstigeren Anbieter gefunden.
 
 ---
 
