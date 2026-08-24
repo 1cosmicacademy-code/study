@@ -1651,25 +1651,81 @@
   color: #FFFFFF;
 }
 
-.level-recommendation-note {
+/* ── v2.2: مصفوفة الإتقان وخطة المراجعة ── */
+
+.level-matrix-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.level-matrix-item {
+  padding: 12px 14px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+}
+
+.level-matrix-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.level-matrix-name {
   font-size: 0.85rem;
-  color: #6366F1;
-  font-style: italic;
-  margin-top: 8px;
+  font-weight: 600;
+  color: #334155;
+  overflow-wrap: anywhere;
 }
 
-.level-d2-weak-in-recommend {
-  margin-top: 20px;
-  padding-top: 16px;
-  border-top: 1px solid #E2E8F0;
+.level-matrix-count {
+  margin-top: 6px;
+  font-size: 0.75rem;
+  color: #64748B;
 }
 
-.level-d2-weak-in-recommend .level-d2-card-list {
-  margin-top: 8px;
+.level-matrix-badge {
+  flex-shrink: 0;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  white-space: nowrap;
 }
 
-[data-md-color-scheme="slate"] .level-d2-weak-in-recommend {
-  border-top-color: #334155;
+.level-matrix-strong { background: #DCFCE7; color: #166534; }
+.level-matrix-medium { background: #FEF3C7; color: #92400E; }
+.level-matrix-weak   { background: #FEE2E2; color: #991B1B; }
+
+/* أعمدة المصفوفة تعيد استخدام level-d2-bar-track/fill مع تدرجات حسب الحالة */
+.level-matrix-fill-strong { background: linear-gradient(90deg, #16A34A, #22C55E); }
+.level-matrix-fill-medium { background: linear-gradient(90deg, #D97706, #F59E0B); }
+.level-matrix-fill-weak   { background: linear-gradient(90deg, #DC2626, #EF4444); }
+
+.level-plan-intro {
+  font-size: 0.9rem;
+  color: #475569;
+  margin: 0 0 12px;
+}
+
+.level-plan-card.level-plan-medium { border-inline-start: 4px solid #F59E0B; }
+.level-plan-card.level-plan-weak   { border-inline-start: 4px solid #DC2626; }
+
+.level-plan-step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: #4F46E5;
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.78rem;
 }
 
 /* ═══════════════════════════════════════════════
@@ -1910,6 +1966,29 @@
 }
 
 [data-md-color-scheme="slate"] .level-d2-empty {
+  color: #94A3B8;
+}
+
+/* ── v2.2: مصفوفة الإتقان — وضع داكن ── */
+
+[data-md-color-scheme="slate"] .level-matrix-item {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(148, 163, 184, 0.2);
+}
+
+[data-md-color-scheme="slate"] .level-matrix-name {
+  color: #CBD5E1;
+}
+
+[data-md-color-scheme="slate"] .level-matrix-count {
+  color: #94A3B8;
+}
+
+[data-md-color-scheme="slate"] .level-matrix-strong { background: rgba(34, 197, 94, 0.15); color: #86EFAC; }
+[data-md-color-scheme="slate"] .level-matrix-medium { background: rgba(245, 158, 11, 0.15); color: #FCD34D; }
+[data-md-color-scheme="slate"] .level-matrix-weak   { background: rgba(239, 68, 68, 0.15); color: #FCA5A5; }
+
+[data-md-color-scheme="slate"] .level-plan-intro {
   color: #94A3B8;
 }
 

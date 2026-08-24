@@ -1,17 +1,21 @@
 /**
- * Question Bank for Einstufungstest (Level Assessment) — v1.1
+ * Question Bank for Einstufungstest (Level Assessment) — v1.2
  * ==========================================================
  *
- * بنك أسئلة ديناميكي يحتوي على ~214 سؤالاً موزعة على 6 أقسام و 3 مستويات.
- * في كل مرة يُعاد فيها الاختبار، تُستخرج 42 سؤالاً عشوائياً من البنك
+ * بنك أسئلة ديناميكي يحتوي على ~274 سؤالاً موزعة على 6 أقسام و 3 مستويات.
+ * في كل مرة يُعاد فيها الاختبار، تُستخرج 90 سؤالاً عشوائياً من البنك
  * مع ضمان توزيع متوازن حسب (القسم + المستوى).
+ *
+ * v1.2: إضافة 60 سؤالاً لتعميق التشخيص — تركيز على Dativ، Wechselpräpositionen،
+ * Adjektivdeklination، Präteritum Modalverben، Passiv، Konnektoren، Nebensätze،
+ * Verben mit Präpositionen + تواصل B1 واستماع وقراءة بمواقف جديدة.
  *
  * أنواع الأسئلة: choice (اختيار) · order (ترتيب كلمات) ·
  *                text (أكمل الفراغ كتابةً) · match (مطابقة بقوائم منسدلة)
  *
  * Usage:
- *   var selected = QuestionBank.selectQuestions(42);
- *   // selected is an array of 42 questions
+ *   var selected = QuestionBank.selectQuestions(42);                      // التوزيع الافتراضي 3/2/2
+ *   var deep = QuestionBank.selectQuestions(90, { A1: 5, A2: 5, B1: 5 }); // توزيع مخصص لكل مستوى
  */
 
 (function () {
@@ -107,7 +111,7 @@
       answer: 'B',
       feedbackAr: 'drei (3) + vier (4) = sieben (7). الأرقام الألمانية سهلة — تعلّمها غيباً!',
       feedbackEn: 'drei (3) + vier (4) = sieben (7). German numbers are straightforward — memorise them!',
-      grammar: 'Zahlen', grammarLink: '../grammatik/zahlen/',
+      grammar: 'Zahlen', grammarLink: '../grammatik/kardinalzahlen/',
       lesson: 'Lektion 2', lessonLink: '../a1/kursbuch/lektion-02/',
       exerciseLink: '../a1/ubungsbuch/lektion-02/'
     },
@@ -139,7 +143,7 @@
       answer: 'A',
       feedbackAr: 'في ألمانيا، الأسبوع يبدأ يوم الإثنين (Montag). Montag → Dienstag → Mittwoch...',
       feedbackEn: 'In Germany, the week starts on Monday (Montag).',
-      grammar: 'Temporalangaben', grammarLink: null,
+      grammar: 'Temporalangaben', grammarLink: '../grammatik/temporal-lokal-angaben/',
       lesson: 'Lektion 3', lessonLink: '../a1/kursbuch/lektion-03/',
       exerciseLink: '../a1/ubungsbuch/lektion-03/'
     },
@@ -235,7 +239,7 @@
       answer: 'A',
       feedbackAr: 'Dezember = ديسمبر/كانون الأول. Im Dezember = في ديسمبر.',
       feedbackEn: 'Dezember = December. "Im" + month = "in" + month.',
-      grammar: 'Temporalangaben', grammarLink: null,
+      grammar: 'Temporalangaben', grammarLink: '../grammatik/temporal-lokal-angaben/',
       lesson: 'Lektion 6', lessonLink: '../a1/kursbuch/lektion-06/',
       exerciseLink: '../a1/ubungsbuch/lektion-06/'
     },
@@ -781,7 +785,7 @@
       answer: 'A',
       feedbackAr: '"Wie" + صفة = كيف/كم. Wie alt = كم عمر. Wie alt bist du? = كم عمرك؟',
       feedbackEn: '"Wie" + adjective = how. Wie alt = how old. Wie alt bist du? = How old are you?',
-      grammar: 'Fragewörter', grammarLink: '../grammatik/frageworter/',
+      grammar: 'Fragewörter', grammarLink: '../grammatik/fragen-bilden/',
       lesson: 'Lektion 2', lessonLink: '../a1/kursbuch/lektion-02/',
       exerciseLink: '../a1/ubungsbuch/lektion-02/'
     },
@@ -813,7 +817,7 @@
       answer: 'A',
       feedbackAr: 'halb elf = 10:30 (نصف 11). الألمان يقولون "halb" + الساعة القادمة. 10:30 = halb elf.',
       feedbackEn: 'halb elf = 10:30 (half of 11). Germans say "halb" + the coming hour. 10:30 = halb elf.',
-      grammar: 'Uhrzeit', grammarLink: '../grammatik/uhrzeit/',
+      grammar: 'Uhrzeit', grammarLink: '../grammatik/uhrzeit-halb-viertel/',
       lesson: 'Lektion 6', lessonLink: '../a1/kursbuch/lektion-06/',
       exerciseLink: '../a1/ubungsbuch/lektion-06/'
     },
@@ -976,7 +980,7 @@
       answer: 'A',
       feedbackAr: '"als" = عندما (للماضي لمرة واحدة). "wenn" = عندما/إذا (للحاضر/المستقبل أو المتكرر).',
       feedbackEn: '"als" = when (a single event in the past). "wenn" = when/if (present/future or repeated events).',
-      grammar: 'Temporalangaben', grammarLink: null,
+      grammar: 'Temporalangaben', grammarLink: '../grammatik/temporal-lokal-angaben/',
       lesson: 'A2 Lektion 6', lessonLink: '../a2/kursbuch/lektion-06/',
       exerciseLink: '../a2/ubungsbuch/lektion-06/'
     },
@@ -1056,7 +1060,7 @@
       answer: 'A',
       feedbackAr: 'Futur: werden + Infinitiv. ich → werde. Ich werde morgen fahren = سأسافر غداً إلى برلين.',
       feedbackEn: 'Future tense: werden + Infinitive. ich → werde. Ich werde morgen fahren = I will travel to Berlin tomorrow.',
-      grammar: 'Futur', grammarLink: '../grammatik/futur/',
+      grammar: 'Futur I', grammarLink: '../grammatik/futur-i/',
       lesson: 'A2 Lektion 9', lessonLink: '../a2/kursbuch/lektion-09/',
       exerciseLink: '../a2/ubungsbuch/lektion-09/'
     },
@@ -1072,7 +1076,7 @@
       answer: 'A',
       feedbackAr: 'der erste Mai = الأول من مايو. الأعداد الترتيبية: erste (1.), zweite (2.), dritte (3.), vierte (4.).',
       feedbackEn: 'der erste Mai = the 1st of May. Ordinal numbers: erste (1st), zweite (2nd), dritte (3rd), vierte (4th).',
-      grammar: 'Zahlen', grammarLink: '../grammatik/zahlen/',
+      grammar: 'Zahlen', grammarLink: '../grammatik/kardinalzahlen/',
       lesson: 'Lektion 6', lessonLink: '../a1/kursbuch/lektion-06/',
       exerciseLink: '../a1/ubungsbuch/lektion-06/'
     },
@@ -1123,7 +1127,7 @@
       answer: 'A',
       feedbackAr: '"wenn" + Konjunktiv 2 = جملة أمنية (if only). Wenn ich mehr Zeit hätte!',
       feedbackEn: '"wenn" + Konjunktiv 2 = wish clause. Wenn ich mehr Zeit hätte! = If only I had more time!',
-      grammar: 'Konjunktiv 2', grammarLink: '../grammatik/konjunktiv-2/',
+      grammar: 'Konjunktiv II', grammarLink: '../grammatik/konjunktiv-2/',
       lesson: 'A2 Lektion 3', lessonLink: '../a2/kursbuch/lektion-03/',
       exerciseLink: '../a2/ubungsbuch/lektion-03/'
     },
@@ -1171,7 +1175,7 @@
       answer: 'A',
       feedbackAr: 'Konjunktiv 2: "würde" + Infinitiv. Ich würde reisen = كنت سأسافر. يستخدم للتعبير عن التخيل.',
       feedbackEn: 'Konjunktiv 2: "würde" + Infinitive. Ich würde reisen = I would travel. Used for hypothetical situations.',
-      grammar: 'Konjunktiv 2', grammarLink: '../grammatik/konjunktiv-2/',
+      grammar: 'Konjunktiv II', grammarLink: '../grammatik/konjunktiv-2/',
       lesson: 'B1 Lektion 1', lessonLink: '../b1/kursbuch/lektion-01/',
       exerciseLink: '../b1/ubungsbuch/lektion-01/'
     },
@@ -1235,7 +1239,7 @@
       answer: 'A',
       feedbackAr: '"bevor" = قبل أن. Bevor ich schlafe = قبل أن أنام. "bevor" ترسل الفعل لآخر الجملة.',
       feedbackEn: '"bevor" = before. Bevor ich schlafe = before I sleep. "bevor" sends the verb to the end.',
-      grammar: 'Temporalsätze', grammarLink: null,
+      grammar: 'Temporalsätze', grammarLink: '../grammatik/temporale-nebensaatze/',
       lesson: 'B1 Lektion 5', lessonLink: '../b1/kursbuch/lektion-05/',
       exerciseLink: '../b1/ubungsbuch/lektion-05/'
     },
@@ -1251,7 +1255,7 @@
       answer: 'A',
       feedbackAr: '"Jeder" = كل شخص/الجميع (مفرد). Jeder kann Deutsch lernen = كل شخص يستطيع تعلم الألمانية.',
       feedbackEn: '"Jeder" = everyone/everybody (singular). Jeder kann Deutsch lernen = Everyone can learn German.',
-      grammar: 'Pronomen', grammarLink: null,
+      grammar: 'Indefinitpronomen', grammarLink: '../grammatik/indefinitpronomen/',
       lesson: 'B1 Lektion 6', lessonLink: '../b1/kursbuch/lektion-06/',
       exerciseLink: '../b1/ubungsbuch/lektion-06/'
     },
@@ -1664,7 +1668,7 @@
       answer: ['Ich', 'würde', 'gern', 'nach', 'Japan', 'reisen'],
       feedbackAr: 'Ich würde gern nach Japan reisen. "würde" في الموضع 2، المصدر (reisen) في آخر الجملة.',
       feedbackEn: 'I would like to travel to Japan. "würde" in position 2, infinitive (reisen) at the end.',
-      grammar: 'Konjunktiv 2', grammarLink: '../grammatik/konjunktiv-2/',
+      grammar: 'Konjunktiv II', grammarLink: '../grammatik/konjunktiv-2/',
       lesson: 'B1 Lektion 1', lessonLink: '../b1/kursbuch/lektion-01/',
       exerciseLink: '../b1/ubungsbuch/lektion-01/'
     },
@@ -1744,7 +1748,7 @@
       answer: ['Bevor', 'ich', 'schlafe', 'putze', 'ich', 'mir', 'die', 'Zähne'],
       feedbackAr: 'Bevor ich schlafe, putze ich mir die Zähne. قبل أن أنام، أنظف أسناني.',
       feedbackEn: 'Before I sleep, I brush my teeth. "bevor" sends its verb to the end.',
-      grammar: 'Temporalsätze', grammarLink: null,
+      grammar: 'Temporalsätze', grammarLink: '../grammatik/temporale-nebensaatze/',
       lesson: 'B1 Lektion 5', lessonLink: '../b1/kursbuch/lektion-05/',
       exerciseLink: '../b1/ubungsbuch/lektion-05/'
     },
@@ -1760,7 +1764,7 @@
       answer: 'A',
       feedbackAr: 'الجملة الشرطية: Wenn + الفعل في النهاية. الجملة الرئيسية: würde في البداية.',
       feedbackEn: 'Conditional clause: Wenn + verb at the end. Main clause: würde at the start.',
-      grammar: 'Konjunktiv 2', grammarLink: '../grammatik/konjunktiv-2/',
+      grammar: 'Konjunktiv II', grammarLink: '../grammatik/konjunktiv-2/',
       lesson: 'B1 Lektion 1', lessonLink: '../b1/kursbuch/lektion-01/',
       exerciseLink: '../b1/ubungsbuch/lektion-01/'
     },
@@ -2189,7 +2193,7 @@
       acceptedAnswers: ['dankbar', 'sehr dankbar'],
       feedbackAr: 'Ich wäre dankbar = أكون ممتناً/شاكراً. صيغة مهذبة لطلب شيء.',
       feedbackEn: 'Ich wäre dankbar = I would be grateful. A polite way to request something.',
-      grammar: 'Konjunktiv 2', grammarLink: '../grammatik/konjunktiv-2/',
+      grammar: 'Konjunktiv II', grammarLink: '../grammatik/konjunktiv-2/',
       lesson: 'B1 Lektion 2', lessonLink: '../b1/kursbuch/lektion-02/',
       exerciseLink: '../b1/ubungsbuch/lektion-02/'
     },
@@ -2205,7 +2209,7 @@
       answer: 'A',
       feedbackAr: 'Konjunktiv 2: würde + Infinitiv. Ich würde mitmachen = كنت سأشارك.',
       feedbackEn: 'Konjunktiv 2: würde + Infinitive. Ich würde mitmachen = I would participate.',
-      grammar: 'Konjunktiv 2', grammarLink: '../grammatik/konjunktiv-2/',
+      grammar: 'Konjunktiv II', grammarLink: '../grammatik/konjunktiv-2/',
       lesson: 'B1 Lektion 1', lessonLink: '../b1/kursbuch/lektion-01/',
       exerciseLink: '../b1/ubungsbuch/lektion-01/'
     },
@@ -3676,6 +3680,1048 @@
       grammar: 'Konnektoren', grammarLink: '../grammatik/adversative-konnektoren/',
       lesson: 'B1 Lektion 11', lessonLink: '../b1/kursbuch/lektion-11/',
       exerciseLink: '../b1/ubungsbuch/lektion-11/'
+    },
+
+    // ═══════════════════════════════════════════════════════════
+    // v1.2 — 60 سؤالاً جديداً لتعميق التشخيص
+    // التركيز: Dativ، Adjektivdeklination، Präteritum، Wechselpräpositionen،
+    // Reflexive، Passiv، Konnektoren، Zeitengebrauch + مواضيع مفردات جديدة
+    // ═══════════════════════════════════════════════════════════
+
+    // ── SECTION 2 GRAMMATIK — إضافات (+20) ──
+
+    // Q45 (v1.2 A1) — Akkusativ
+    {
+      section: 2, q: 45, type: 'choice', level: 'A1',
+      sceneEmoji: '🎬',
+      sceneAr: 'أنت وصديقك تشاهدون فيلماً في السينما.',
+      sceneEn: 'You and your friend are watching a film at the cinema.',
+      stemAr: 'أكمل: Wir sehen ___ Film.',
+      stemEn: 'Complete: Wir sehen ___ Film.',
+      options: ['einen', 'eine', 'ein'],
+      answer: 'A',
+      feedbackAr: 'der Film هنا مفعول به (Akkusativ) → den Film، ومع الأداة غير المحددة: einen Film. der→den في Akkusativ للمذكر.',
+      feedbackEn: 'der Film here is a direct object (accusative) → den Film; with indefinite article: einen Film. der becomes den in masculine accusative.',
+      grammar: 'Akkusativ', grammarLink: '../grammatik/akkusativ/',
+      lesson: 'Lektion 6', lessonLink: '../a1/kursbuch/lektion-06/',
+      exerciseLink: '../a1/ubungsbuch/lektion-06/'
+    },
+    // Q46 (v1.2 A1) — Negation
+    {
+      section: 2, q: 46, type: 'choice', level: 'A1',
+      sceneEmoji: '⏰',
+      sceneAr: 'صديقك يسألك إن كان لديك وقت لمساعدته الآن.',
+      sceneEn: 'Your friend asks if you have time to help right now.',
+      stemAr: 'أكمل: Tut mir leid, ich habe ___ Zeit.',
+      stemEn: 'Complete: Tut mir leid, ich habe ___ Zeit.',
+      options: ['keine', 'nicht', 'kein'],
+      answer: 'A',
+      feedbackAr: 'ننفي الأسماء غير المحددة بـ kein/keine. die Zeit مؤنثة في Akkusativ → keine Zeit. أما nicht فتنفي الأفعال والصفات والأسماء المحددة.',
+      feedbackEn: 'Indefinite nouns are negated with kein/keine. die Zeit is feminine accusative → keine Zeit. nicht negates verbs, adjectives and definite nouns.',
+      grammar: 'Negation', grammarLink: '../grammatik/negation/',
+      lesson: 'Lektion 7', lessonLink: '../a1/kursbuch/lektion-07/',
+      exerciseLink: '../a1/ubungsbuch/lektion-07/'
+    },
+    // Q47 (v1.2 A1) — Personalpronomen (Akkusativ)
+    {
+      section: 2, q: 47, type: 'choice', level: 'A1',
+      sceneEmoji: '👋',
+      sceneAr: 'تسأل زميلك عن ماريا التي لم تعد إلى المكتب بعد.',
+      sceneEn: 'You ask your colleague about Maria, who has not returned to the office yet.',
+      stemAr: 'Kennst du Maria? — Ja, ich kenne ___ gut.',
+      stemEn: 'Kennst du Maria? — Ja, ich kenne ___ well.',
+      options: ['sie', 'ihr', 'ihnen'],
+      answer: 'A',
+      feedbackAr: 'ضامر المفعول به المؤنث sie يبقى sie في Akkusativ: ich kenne sie = أعرفها. ihr هي صيغة Dativ، وihnen جمع الاحترام في Dativ.',
+      feedbackEn: 'The feminine object pronoun stays sie in accusative: ich kenne sie = I know her. ihr is dative; ihnen is formal plural dative.',
+      grammar: 'Personalpronomen', grammarLink: '../grammatik/personalpronomen/',
+      lesson: 'Lektion 8', lessonLink: '../a1/kursbuch/lektion-08/',
+      exerciseLink: '../a1/ubungsbuch/lektion-08/'
+    },
+    // Q48 (v1.2 A1) — Possessivartikel
+    {
+      section: 2, q: 48, type: 'choice', level: 'A1',
+      sceneEmoji: '🏡',
+      sceneAr: 'تصف صور عائلتك وتتحدث عن بيت جدتك.',
+      sceneEn: 'You show family photos and talk about your grandmother\'s house.',
+      stemAr: 'أكمل: Meine Großmutter hat ein Haus. Das ist ___ Haus.',
+      stemEn: 'Complete: Meine Großmutter hat ein Haus. That is ___ house.',
+      options: ['ihr', 'ihre', 'seine'],
+      answer: 'A',
+      feedbackAr: 'الجدة (Großmutter) مؤنثة → ضمير الملكية ihr. الاسم das Haus محايد فلا نضيف -e بعد الضمير: ihr Haus. لو كان المؤنث die لقلنا ihre.',
+      feedbackEn: 'Grandmother is feminine → possessive ihr. das Haus is neuter, so no -e after the possessive: ihr Haus. For a feminine noun it would be ihre.',
+      grammar: 'Possessivartikel', grammarLink: '../grammatik/possessivartikel/',
+      lesson: 'Lektion 4', lessonLink: '../a1/kursbuch/lektion-04/',
+      exerciseLink: '../a1/ubungsbuch/lektion-04/'
+    },
+    // Q49 (v1.2 A1) — Perfekt مع sein
+    {
+      section: 2, q: 49, type: 'choice', level: 'A1',
+      sceneEmoji: '🌳',
+      sceneAr: 'تصف أمسيتك بالأمس في الحديقة العامة.',
+      sceneEn: 'Describing yesterday evening in the park.',
+      stemAr: 'أكمل بالماضي: Wir ___ gestern im Park spaziert.',
+      stemEn: 'Complete in past tense: Wir ___ gestern im Park spaziert.',
+      options: ['sind', 'haben', 'seid'],
+      answer: 'A',
+      feedbackAr: 'أفعال الحركة والتجول تشكل Perfekt مع sein: wir sind spaziert. مع wir نستخدم sind (وليس seid التي مع ihr)، وهنا لا محل لـ haben.',
+      feedbackEn: 'Movement verbs form the perfect with sein: wir sind spaziert. With wir we use sind (seid goes with ihr); haben does not fit here.',
+      grammar: 'Perfekt', grammarLink: '../grammatik/perfekt/',
+      lesson: 'Lektion 12', lessonLink: '../a1/kursbuch/lektion-12/',
+      exerciseLink: '../a1/ubungsbuch/lektion-12/'
+    },
+    // Q50 (v1.2 A1) — Plural (text)
+    {
+      section: 2, q: 50, type: 'text', level: 'A1',
+      sceneEmoji: '👨‍👩‍👧‍👦',
+      sceneAr: 'تصف صورة عائلية كبيرة عند صديقك.',
+      sceneEn: 'Looking at a big family photo at your friend\'s place.',
+      stemAr: 'اكتب الجمع: das Kind → die ______',
+      stemEn: 'Write the plural: das Kind → die ______',
+      answer: 'Kinder',
+      acceptedAnswers: ['kinder'],
+      feedbackAr: 'جمع das Kind هو die Kinder — كثير من الأسماء المحايدة تأخذ النهاية -er مع تغيّر حرف العلة (Umlaut): das Kind → die Kinder.',
+      feedbackEn: 'The plural of das Kind is die Kinder — many neuter nouns take -er with an umlaut: das Kind → die Kinder.',
+      grammar: 'Plural', grammarLink: '../grammatik/plural/',
+      lesson: 'Lektion 3', lessonLink: '../a1/kursbuch/lektion-03/',
+      exerciseLink: '../a1/ubungsbuch/lektion-03/'
+    },
+
+    // Q51 (v1.2 A2) — Dativ مع mit
+    {
+      section: 2, q: 51, type: 'choice', level: 'A2',
+      sceneEmoji: '🚌',
+      sceneAr: 'تشرح لزملائك كيف تذهب إلى العمل كل يوم.',
+      sceneEn: 'Explaining to colleagues how you get to work every day.',
+      stemAr: 'أكمل: Ich fahre jeden Tag mit ___ Bus zur Arbeit.',
+      stemEn: 'Complete: Ich fahre jeden Tag mit ___ Bus zur Arbeit.',
+      options: ['dem', 'den', 'der'],
+      answer: 'A',
+      feedbackAr: 'حرف الجر mit يتطلب دائماً Dativ. der Bus مذكر → Dativ مذكر: dem Bus. mit dem Bus = بالباص.',
+      feedbackEn: 'The preposition mit always takes dative. der Bus is masculine → dative: dem Bus. mit dem Bus = by bus.',
+      grammar: 'Dativ', grammarLink: '../grammatik/dativ/',
+      lesson: 'A2 Lektion 4', lessonLink: '../a2/kursbuch/lektion-04/',
+      exerciseLink: '../a2/ubungsbuch/lektion-04/'
+    },
+    // Q52 (v1.2 A2) — Dativ مع helfen
+    {
+      section: 2, q: 52, type: 'choice', level: 'A2',
+      sceneEmoji: '🤝',
+      sceneAr: 'تصف كيف تساعد زميلاتك في الصف.',
+      sceneEn: 'Describing how you help your classmates.',
+      stemAr: 'أكمل: Ich helfe ___ Nachbarin gern.',
+      stemEn: 'Complete: Ich helfe ___ Nachbarin gladly.',
+      options: ['der', 'die', 'dem'],
+      answer: 'A',
+      feedbackAr: 'الفعل helfen يتطلب Dativ: helfen + Dativ = يساعد «لِ» شخص. die Nachbarin مؤنثة → Dativ المؤنث der: Ich helfe der Nachbarin.',
+      feedbackEn: 'helfen takes the dative case. die Nachbarin is feminine → feminine dative der: Ich helfe der Nachbarin.',
+      grammar: 'Dativ', grammarLink: '../grammatik/dativ/',
+      lesson: 'A2 Lektion 4', lessonLink: '../a2/kursbuch/lektion-04/',
+      exerciseLink: '../a2/ubungsbuch/lektion-04/'
+    },
+    // Q53 (v1.2 A2) — Wechselpräpositionen
+    {
+      section: 2, q: 53, type: 'choice', level: 'A2',
+      sceneEmoji: '🖼️',
+      sceneAr: 'تزين شقتك الجديدة وتعلق لوحة على الجدار.',
+      sceneEn: 'Decorating your new flat and hanging a picture on the wall.',
+      stemAr: 'أكمل: Ich hänge das Bild an ___ Wand.',
+      stemEn: 'Complete: Ich hänge das Bild an ___ Wand.',
+      options: ['die', 'dem', 'der'],
+      answer: 'A',
+      feedbackAr: 'an هنا تعبّر عن اتجاه (إلى أين؟) → Akkusativ. die Wand مؤنثة وتبقى die في Akkusativ. أما الوضع الثابت (أين؟) فيطلب Dativ: an der Wand.',
+      feedbackEn: 'an expresses direction here (where to?) → accusative. die Wand is feminine and stays die in accusative. A fixed location (where?) would take dative: an der Wand.',
+      grammar: 'Wechselpräpositionen', grammarLink: '../grammatik/wechselprapositionen/',
+      lesson: 'A2 Lektion 6', lessonLink: '../a2/kursbuch/lektion-06/',
+      exerciseLink: '../a2/ubungsbuch/lektion-06/'
+    },
+    // Q54 (v1.2 A2) — Adjektivdeklination
+    {
+      section: 2, q: 54, type: 'choice', level: 'A2',
+      sceneEmoji: '🚗',
+      sceneAr: 'صديقك يشتري سيارة جديدة ويصفها لك.',
+      sceneEn: 'Your friend bought a new car and describes it.',
+      stemAr: 'أكمل: Er hat ein ___ Auto gekauft.',
+      stemEn: 'Complete: Er hat ein ___ Auto gekauft.',
+      options: ['neues', 'neue', 'neuer'],
+      answer: 'A',
+      feedbackAr: 'الأداة ein لا تحمل نهاية للمحايد، فتحمل الصفة الإعراب بدلاً منها: ein neues Auto (das Auto محايد في Akkusativ).',
+      feedbackEn: 'ein carries no ending for neuter, so the adjective takes it instead: ein neues Auto (das Auto, neuter accusative).',
+      grammar: 'Adjektivdeklination', grammarLink: '../grammatik/adjektivdeklination/',
+      lesson: 'A2 Lektion 8', lessonLink: '../a2/kursbuch/lektion-08/',
+      exerciseLink: '../a2/ubungsbuch/lektion-08/'
+    },
+    // Q55 (v1.2 A2) — Reflexive Verben
+    {
+      section: 2, q: 55, type: 'choice', level: 'A2',
+      sceneEmoji: '🧼',
+      sceneAr: 'قبل العشاء، أخوك يغسل يديه في الحمام.',
+      sceneEn: 'Before dinner, your brother washes his hands in the bathroom.',
+      stemAr: 'أكمل: Er wäscht ___ die Hände.',
+      stemEn: 'Complete: Er wäscht ___ die Hände.',
+      options: ['sich', 'ihn', 'ihm'],
+      answer: 'A',
+      feedbackAr: 'sich waschen فعل انعكاسي: er wäscht sich die Hände. الضمير الانعكاسي للمذكر (والؤنث والمحايد) في Akkusativ هو sich.',
+      feedbackEn: 'sich waschen is reflexive: er wäscht sich die Hände. The reflexive pronoun for masculine (and feminine/neuter) in accusative is sich.',
+      grammar: 'Reflexive Verben', grammarLink: '../grammatik/reflexive-verben/',
+      lesson: 'A2 Lektion 10', lessonLink: '../a2/kursbuch/lektion-10/',
+      exerciseLink: '../a2/ubungsbuch/lektion-10/'
+    },
+    // Q56 (v1.2 A2) — Präteritum Modalverben
+    {
+      section: 2, q: 56, type: 'choice', level: 'A2',
+      sceneEmoji: '📋',
+      sceneAr: 'تحكي عن يوم عملك الطويل بالأمس.',
+      sceneEn: 'Telling about your long working day yesterday.',
+      stemAr: 'أكمل: Ich ___ gestern bis 20 Uhr arbeiten.',
+      stemEn: 'Complete: Ich ___ had to work until 8 PM yesterday.',
+      options: ['musste', 'muss', 'müsste'],
+      answer: 'A',
+      feedbackAr: 'ماضي الفعل المساعد müssen هو musste (Präteritum): ich musste arbeiten = كان عليّ أن أعمل. muss مضارع، ومüsste شرطية.',
+      feedbackEn: 'The past of müssen is musste (Präteritum): ich musste arbeiten = I had to work. muss is present, müsste conditional.',
+      grammar: 'Präteritum Modalverben', grammarLink: '../grammatik/prateritum-modalverben/',
+      lesson: 'A2 Lektion 11', lessonLink: '../a2/kursbuch/lektion-11/',
+      exerciseLink: '../a2/ubungsbuch/lektion-11/'
+    },
+    // Q57 (v1.2 A2) — Vergleiche
+    {
+      section: 2, q: 57, type: 'choice', level: 'A2',
+      sceneEmoji: '🏙️',
+      sceneAr: 'تقارن بين مدينتين زرتهما هذا العام.',
+      sceneEn: 'Comparing two cities you visited this year.',
+      stemAr: 'أكمل: München ist ___ als Bonn.',
+      stemEn: 'Complete: München ist ___ than Bonn.',
+      options: ['größer', 'groß', 'am größten'],
+      answer: 'A',
+      feedbackAr: 'المقارنة بين شيئين: صفة + er + als. groß → größer (مع Umlaut). أما am größten فهي صيغة المتفوق (superlative) ولا تناسب als.',
+      feedbackEn: 'Comparing two things: adjective + er + als. groß → größer (with umlaut). am größten is the superlative and does not fit with als.',
+      grammar: 'Vergleiche', grammarLink: '../grammatik/vergleiche/',
+      lesson: 'A2 Lektion 7', lessonLink: '../a2/kursbuch/lektion-07/',
+      exerciseLink: '../a2/ubungsbuch/lektion-07/'
+    },
+
+    // Q58 (v1.2 B1) — Adjektivdeklination محددة
+    {
+      section: 2, q: 58, type: 'choice', level: 'B1',
+      sceneEmoji: '🐕',
+      sceneAr: 'جارك الجديد يتحدث عن كلبه الذي ينبح كثيراً.',
+      sceneEn: 'Your new neighbour talks about his dog that barks a lot.',
+      stemAr: 'أكمل: ___ kleine Hund bellt viel.',
+      stemEn: 'Complete: ___ small dog barks a lot.',
+      options: ['Der kleine', 'Der kleiner', 'Dem kleiner'],
+      answer: 'A',
+      feedbackAr: 'بعد الأداة المحددة تأخذ الصفة النهاية الضعيفة -e في Nominativ مذكر: der kleine Hund. الأداة هي التي تحمل الإعراب القوي (-r).',
+      feedbackEn: 'After a definite article the adjective takes the weak ending -e in masculine nominative: der kleine Hund. The article itself carries the strong ending (-r).',
+      grammar: 'Adjektivdeklination', grammarLink: '../grammatik/adjektivdeklination/',
+      lesson: 'B1 Lektion 4', lessonLink: '../b1/kursbuch/lektion-04/',
+      exerciseLink: '../b1/ubungsbuch/lektion-04/'
+    },
+    // Q59 (v1.2 B1) — Konnektoren
+    {
+      section: 2, q: 59, type: 'choice', level: 'B1',
+      sceneEmoji: '🌧️',
+      sceneAr: 'خرجتم للمشي في الجبال رغم سوء الطقس.',
+      sceneEn: 'You went hiking despite the bad weather.',
+      stemAr: 'أكمل: Es hat geregnet, ___ sind wir wandern gegangen.',
+      stemEn: 'Complete: It rained, ___ we still went hiking.',
+      options: ['trotzdem', 'weil', 'deshalb'],
+      answer: 'A',
+      feedbackAr: 'trotzdem = رغم ذلك (ظرف يُبقي الفعل في الموضع الثاني). weil تعليل سببي، ودeshalb نتيجة — وكلاهما لا يناسب المعنى التناقضي هنا.',
+      feedbackEn: 'trotzdem = nevertheless (adverb keeping the verb in position 2). weil gives a reason, deshalb gives a result — neither fits the contrast here.',
+      grammar: 'Konnektoren', grammarLink: '../grammatik/adversative-konnektoren/',
+      lesson: 'B1 Lektion 11', lessonLink: '../b1/kursbuch/lektion-11/',
+      exerciseLink: '../b1/ubungsbuch/lektion-11/'
+    },
+    // Q60 (v1.2 B1) — Passiv Perfekt
+    {
+      section: 2, q: 60, type: 'choice', level: 'B1',
+      sceneEmoji: '🏗️',
+      sceneAr: 'يمرّ بمركز تجاري جديد قرب عملك ويسأل عن حالته.',
+      sceneEn: 'Passing a new shopping centre near work and asking about its status.',
+      stemAr: 'أكمل: Das Zentrum ___ letzte Woche eröffnet worden.',
+      stemEn: 'Complete: Das Zentrum ___ letzte Woche eröffnet worden.',
+      options: ['ist', 'wird', 'hat'],
+      answer: 'A',
+      feedbackAr: 'مبني للمجهول في Perfekt: ist + Partizip II + worden. أما wird فلمبني المجهول المضارع (بدون worden)، وhat خطأ لأن werden لا تصرف مع haben.',
+      feedbackEn: 'Passive perfect: ist + Partizip II + worden. wird belongs to the present passive (without worden), and hat is wrong because werden never combines with haben.',
+      grammar: 'Passiv', grammarLink: '../grammatik/passiv/',
+      lesson: 'B1 Lektion 9', lessonLink: '../b1/kursbuch/lektion-09/',
+      exerciseLink: '../b1/ubungsbuch/lektion-09/'
+    },
+    // Q61 (v1.2 B1) — Relativsatz mit Präposition
+    {
+      section: 2, q: 61, type: 'choice', level: 'B1',
+      sceneEmoji: '🏢',
+      sceneAr: 'تحكي عن الشركة التي تعمل فيها منذ سنوات.',
+      sceneEn: 'Talking about the company you have worked at for years.',
+      stemAr: 'أكمل: Die Firma, bei ___ ich arbeite, ist international.',
+      // الترجمة هنا ستفقد العنصر المُختبَر (ضمير الوصل Dativ بعد حرف الجر) فتبقى الجملة ألمانية
+      stemEn: 'Complete: Die Firma, bei ___ ich arbeite, ist international.',
+      options: ['der', 'die', 'dem'],
+      answer: 'A',
+      feedbackAr: 'ضمير الوصل يعود على die Firma (مؤنثة)، وحرف الجر bei يتطلب Dativ دائماً → Dativ المؤنث: der. bei der Firma = في الشركة.',
+      feedbackEn: 'The relative pronoun refers to die Firma (feminine), and bei always takes dative → feminine dative: der. bei der Firma = at the company.',
+      grammar: 'Relativsätze', grammarLink: '../grammatik/relativsatze/',
+      lesson: 'B1 Lektion 1', lessonLink: '../b1/kursbuch/lektion-01/',
+      exerciseLink: '../b1/ubungsbuch/lektion-01/'
+    },
+    // Q62 (v1.2 B1) — Infinitiv mit zu
+    {
+      section: 2, q: 62, type: 'choice', level: 'B1',
+      sceneEmoji: '🎯',
+      sceneAr: 'صديقك يحاول تغيير عاداته الصحية.',
+      sceneEn: 'Your friend is trying to change his health habits.',
+      stemAr: 'أكمل: Er versucht, jeden Morgen früher ___ .',
+      // المصدر مع zu للأفعال المنفصلة لا يُترجم دون إخفاء العنصر المُختبَر
+      stemEn: 'Complete: Er versucht, jeden Morgen früher ___ .',
+      options: ['aufzustehen', 'aufstehen', 'aufsteht'],
+      answer: 'A',
+      feedbackAr: 'مع المصدر + zu للأفعال المنفصلة تدخل zu بين البادئة والجذر: auf|stehen → aufzustehen. بعد versuchen نستخدم zu + Infinitiv.',
+      feedbackEn: 'For separable verbs, zu goes between prefix and stem: auf|stehen → aufzustehen. After versuchen we use zu + infinitive.',
+      grammar: 'Infinitiv mit zu', grammarLink: '../grammatik/infinitiv-mit-zu/',
+      lesson: 'B1 Lektion 7', lessonLink: '../b1/kursbuch/lektion-07/',
+      exerciseLink: '../b1/ubungsbuch/lektion-07/'
+    },
+    // Q63 (v1.2 B1) — Verben mit Präpositionen
+    {
+      section: 2, q: 63, type: 'choice', level: 'B1',
+      sceneEmoji: '💭',
+      sceneAr: 'تتحدث مع صديق قديم عن ذكريات طفولتكما.',
+      sceneEn: 'Chatting with an old friend about childhood memories.',
+      stemAr: 'أكمل: Ich denke oft ___ meine Kindheit.',
+      // حرف الجر الثابت an هو العنصر المُختبَر — الترجمة إلى about ستضلّل المتعلم
+      stemEn: 'Complete: Ich denke oft ___ meine Kindheit.',
+      options: ['an', 'über', 'auf'],
+      answer: 'A',
+      feedbackAr: 'denken an + Akkusativ تعبير ثابت: ich denke an dich/meine Kindheit = أفكر في… كل فعل يُحفظ بحرفه الثابت الخاص به.',
+      feedbackEn: 'denken an + accusative is a fixed expression: ich denke an dich/meine Kindheit. Every verb is learned together with its fixed preposition.',
+      grammar: 'Verben mit Präpositionen', grammarLink: '../grammatik/verben-mit-praepositionen/',
+      lesson: 'B1 Lektion 5', lessonLink: '../b1/kursbuch/lektion-05/',
+      exerciseLink: '../b1/ubungsbuch/lektion-05/'
+    },
+    // Q64 (v1.2 B1) — Zeitengebrauch seit
+    {
+      section: 2, q: 64, type: 'choice', level: 'B1',
+      sceneEmoji: '📆',
+      sceneAr: 'في مقابلة عمل يسألك الموظف عن خبرتك بالألمانية.',
+      sceneEn: 'At a job interview, the recruiter asks about your German experience.',
+      stemAr: 'أكمل: Ich lerne Deutsch ___ zwei Jahren.',
+      // seit لا يقابلها for حرفياً — الترجمة تدفع لاختيار für الخطأ فتُبقى الجملة ألمانية
+      stemEn: 'Complete: Ich lerne Deutsch ___ zwei Jahren.',
+      options: ['seit', 'vor', 'für'],
+      answer: 'A',
+      feedbackAr: 'seit + Dativ لنقطة بداية مستمرة حتى الآن مع المضارع: seit zwei Jahren lerne ich… (لا نستخدم الماضي مع seit كما في العربية أو الإنجليزية).',
+      feedbackEn: 'seit + dative marks a starting point continuing until now, with present tense: seit zwei Jahren lerne ich… (no past tense with seit).',
+      grammar: 'Zeitengebrauch', grammarLink: '../grammatik/zeitengebrauch/',
+      lesson: 'B1 Lektion 3', lessonLink: '../b1/kursbuch/lektion-03/',
+      exerciseLink: '../b1/ubungsbuch/lektion-03/'
+    },
+
+    // ── SECTION 1 WORTSCHATZ — إضافات (+10) ──
+
+    // Q65 (v1.2 A1) — Antonyme
+    {
+      section: 1, q: 65, type: 'choice', level: 'A1',
+      sceneEmoji: '🌡️',
+      sceneAr: 'في الشتاء تتحدث مع صديقك عن درجات الحرارة.',
+      sceneEn: 'In winter you talk about temperatures with your friend.',
+      stemAr: 'ما عكس كلمة "kalt"؟',
+      stemEn: 'What is the opposite of "kalt"?',
+      options: ['warm', 'kälter', 'kühl'],
+      answer: 'A',
+      feedbackAr: 'warm = دافئ وهي عكس kalt (بارد). kälter تعني «أبرد» (صيغة مقارنة)، وkühl تعني «بارد نسبياً» — ليستا عكساً.',
+      feedbackEn: 'warm is the opposite of cold. kälter means "colder" (comparative) and kühl means "cool" — neither is a true opposite.',
+      grammar: null, grammarLink: null,
+      lesson: 'Lektion 9', lessonLink: '../a1/kursbuch/lektion-09/',
+      exerciseLink: '../a1/ubungsbuch/lektion-09/'
+    },
+    // Q66 (v1.2 A1) — Kleidung
+    {
+      section: 1, q: 66, type: 'choice', level: 'A1',
+      sceneEmoji: '🧣',
+      sceneAr: 'تستعد للخروج في يوم شتوي بارد جداً.',
+      sceneEn: 'Getting ready to go out on a very cold winter day.',
+      stemAr: 'أكمل: Im Winter trage ich einen ___ , weil es kalt ist.',
+      stemEn: 'Complete: In winter I wear a ___ because it is cold.',
+      options: ['Schal', 'Teller', 'Löffel'],
+      answer: 'A',
+      feedbackAr: 'der Schal = الوشاح. في الشتاء نلبس Schal وMütze وHandschuhe. أما Teller وLöffel فهي أدوات مائدة وليست ملابس!',
+      feedbackEn: 'der Schal = scarf. In winter we wear a scarf, hat and gloves. Teller and Löffel are tableware, not clothes!',
+      grammar: null, grammarLink: null,
+      lesson: 'Lektion 14', lessonLink: '../a1/kursbuch/lektion-14/',
+      exerciseLink: '../a1/ubungsbuch/lektion-14/'
+    },
+    // Q67 (v1.2 A2) — Termin vereinbaren
+    {
+      section: 1, q: 67, type: 'choice', level: 'A2',
+      sceneEmoji: '📞',
+      sceneAr: 'تتصل بعيادة الطبيب لتحديد موعد.',
+      sceneEn: 'Calling the doctor\'s office to make an appointment.',
+      stemAr: 'أكمل: Guten Tag, ich möchte einen Termin ___ .',
+      stemEn: 'Complete: Hello, I would like to ___ an appointment.',
+      options: ['vereinbaren', 'versprechen', 'verstehen'],
+      answer: 'A',
+      feedbackAr: 'einen Termin vereinbaren = تحديد موعد — تعبير ثابت رسمي شائع جداً. versprechen = يَعِد، وverstehen = يفهم.',
+      feedbackEn: 'einen Termin vereinbaren = to arrange an appointment — a very common formal collocation. versprechen = to promise, verstehen = to understand.',
+      grammar: null, grammarLink: null,
+      lesson: 'A2 Lektion 3', lessonLink: '../a2/kursbuch/lektion-03/',
+      exerciseLink: '../a2/ubungsbuch/lektion-03/'
+    },
+    // Q68 (v1.2 A2) — Müll trennen
+    {
+      section: 1, q: 68, type: 'choice', level: 'A2',
+      sceneEmoji: '♻️',
+      sceneAr: 'في شقتك بألمانيا تتعلم نظام الفرز البيئي.',
+      sceneEn: 'In your flat in Germany you learn the recycling system.',
+      stemAr: 'أكمل: In Deutschland müssen wir den ___ trennen.',
+      stemEn: 'Complete: In Germany we must separate the ___.',
+      options: ['Müll', 'Salat', 'Strom'],
+      answer: 'A',
+      feedbackAr: 'den Müll trennen = فرز النفايات — عادة بيئية يومية في ألمانيا (ورق، بلاستيك، عضوي، زجاج…).',
+      feedbackEn: 'den Müll trennen = separating waste — a daily eco habit in Germany (paper, plastic, organic, glass…).',
+      grammar: null, grammarLink: null,
+      lesson: 'A2 Lektion 12', lessonLink: '../a2/kursbuch/lektion-12/',
+      exerciseLink: '../a2/ubungsbuch/lektion-12/'
+    },
+    // Q69 (v1.2 A2) — abheben (Trennbares Verb)
+    {
+      section: 1, q: 69, type: 'choice', level: 'A2',
+      sceneEmoji: '🏧',
+      sceneAr: 'تحتاج نقوداً نقدية فتقصد جهاز الصراف الآلي.',
+      sceneEn: 'You need cash, so you go to the ATM.',
+      stemAr: 'أكمل: Ich ___ 100 Euro vom Konto ab.',
+      stemEn: 'Complete: I withdraw 100 euros from my account.',
+      options: ['hebe', 'hebst', 'hebt'],
+      answer: 'A',
+      feedbackAr: 'abheben فعل منفصل: ich hebe … ab = أسحب نقوداً. التصريف مع ich: hebe. das Konto = الحساب البنكي.',
+      feedbackEn: 'abheben is separable: ich hebe … ab = I withdraw. Conjugation with ich: hebe. das Konto = bank account.',
+      grammar: 'Trennbare Verben', grammarLink: '../grammatik/trennbare-verben/',
+      lesson: 'A2 Lektion 2', lessonLink: '../a2/kursbuch/lektion-02/',
+      exerciseLink: '../a2/ubungsbuch/lektion-02/'
+    },
+    // Q70 (v1.2 A2) — Gesundheit
+    {
+      section: 1, q: 70, type: 'choice', level: 'A2',
+      sceneEmoji: '🤒',
+      sceneAr: 'زرت الطبيب بسبب البرد الشديد وأخذت نصيحته.',
+      sceneEn: 'You visited the doctor with a bad cold and took their advice.',
+      stemAr: 'أكمل كلام الطبيب: Sie haben eine Grippe. Sie müssen drei Tage im Bett ___ .',
+      stemEn: 'The doctor says: You have the flu. You must stay in bed for three days.',
+      options: ['bleiben', 'stellen', 'setzen'],
+      answer: 'A',
+      feedbackAr: 'im Bett bleiben = البقاء في السرير (نصيحة الطبيب الكلاسيكية). stellen/setzen تعنيان وضع شيئاً ما في مكان وليس إقامة الشخص.',
+      feedbackEn: 'im Bett bleiben = to stay in bed (the classic doctor advice). stellen/setzen mean placing something somewhere, not staying somewhere yourself.',
+      grammar: null, grammarLink: null,
+      lesson: 'A2 Lektion 13', lessonLink: '../a2/kursbuch/lektion-13/',
+      exerciseLink: '../a2/ubungsbuch/lektion-13/'
+    },
+    // Q71 (v1.2 B1) — Idiom: Daumen drücken
+    {
+      section: 1, q: 71, type: 'choice', level: 'B1',
+      sceneEmoji: '🍀',
+      sceneAr: 'صديقك سيجري امتحان القيادة غداً.',
+      sceneEn: 'Your friend takes the driving test tomorrow.',
+      stemAr: '"Ich drücke dir die Daumen!" bedeutet:',
+      stemEn: '"Ich drücke dir die Daumen!" means:',
+      options: ['Ich wünsche dir viel Glück', 'Ich drücke deine Hand', 'Ich bin enttäuscht von dir'],
+      answer: 'A',
+      feedbackAr: 'die Daumen drücken تعبير اصطلاحي = نتمنى لك التوفيق (مثل fingers crossed). المعنى ليس حرفياً أبداً!',
+      feedbackEn: 'die Daumen drücken is idiomatic = good luck / fingers crossed. The literal meaning is never intended!',
+      grammar: null, grammarLink: null,
+      lesson: 'B1 Lektion 8', lessonLink: '../b1/kursbuch/lektion-08/',
+      exerciseLink: '../b1/ubungsbuch/lektion-08/'
+    },
+    // Q72 (v1.2 B1) — Arbeitswelt: befördert
+    {
+      section: 1, q: 72, type: 'choice', level: 'B1',
+      sceneEmoji: '📈',
+      sceneAr: 'زميلك يحصل اليوم على خبر رائع من المدير.',
+      sceneEn: 'Your colleague receives great news from the boss today.',
+      stemAr: 'أكمل: Wegen seiner guten Arbeit wurde er zum Teamleiter ___ .',
+      stemEn: 'Complete: Because of his good work he was ___ team leader.',
+      options: ['befördert', 'gebildet', 'erlaubt'],
+      answer: 'A',
+      feedbackAr: 'befördern = يرقّي وظيفياً: zum Teamleiter befördert werden = يُرقّى ليصبح قائد فريق. الجملة نفسها مبني للمجهول (wurde … befördert).',
+      feedbackEn: 'befördern = to promote: zum Teamleiter befördert werden = to be promoted to team leader. The sentence itself is passive (wurde … befördert).',
+      grammar: 'Passiv', grammarLink: '../grammatik/passiv/',
+      lesson: 'B1 Lektion 10', lessonLink: '../b1/kursbuch/lektion-10/',
+      exerciseLink: '../b1/ubungsbuch/lektion-10/'
+    },
+    // Q73 (v1.2 B1) — Umwelt: erneuerbare Energien
+    {
+      section: 1, q: 73, type: 'choice', level: 'B1',
+      sceneEmoji: '🌞',
+      sceneAr: 'قرأت مقالاً عن تحول ألمانيا إلى الطاقة النظيفة.',
+      sceneEn: 'You read an article about Germany\'s clean energy transition.',
+      stemAr: 'أكمل: Solarenergie und Windkraft sind ___ Energien.',
+      stemEn: 'Complete: Solar power and wind power are ___ energies.',
+      options: ['erneuerbare', 'errechnete', 'erledigte'],
+      answer: 'A',
+      feedbackAr: 'erneuerbare Energien = الطاقات المتجددة — مصطلح أساسي في موضوع البيئة (Umwelt) ومحطات الراديو والأخبار الألمانية.',
+      feedbackEn: 'erneuerbare Energien = renewable energies — a key term for the environment topic and German news broadcasts.',
+      grammar: null, grammarLink: null,
+      lesson: 'B1 Lektion 12', lessonLink: '../b1/kursbuch/lektion-12/',
+      exerciseLink: '../b1/ubungsbuch/lektion-12/'
+    },
+    // Q74 (v1.2 B1) — aufschieben
+    {
+      section: 1, q: 74, type: 'choice', level: 'B1',
+      sceneEmoji: '⏳',
+      sceneAr: 'تناقش مع صديقك عادة تأجيل المهام الصعبة.',
+      sceneEn: 'Discussing the habit of postponing difficult tasks.',
+      stemAr: '"Ich schiebe die unangenehmen Aufgaben gern auf" bedeutet:',
+      stemEn: '"Ich schiebe die unangenehmen Aufgaben gern auf" means:',
+      options: ['Ich verzögere sie', 'Ich erledige sie sofort', 'Ich liebe solche Aufgaben'],
+      answer: 'A',
+      feedbackAr: 'aufschieben = يؤجل/يسوّف. auf|schieben فعل منفصل: ich schiebe … auf. الجذر schieben = يدفع، ومع auf تصبح الدلالة الزمنية: التأجيل.',
+      feedbackEn: 'aufschieben = to postpone. auf|schieben is separable: ich schiebe … auf. The root schieben = push; with auf it gains the temporal meaning of delaying.',
+      grammar: 'Trennbare Verben', grammarLink: '../grammatik/trennbare-verben/',
+      lesson: 'B1 Lektion 14', lessonLink: '../b1/kursbuch/lektion-14/',
+      exerciseLink: '../b1/ubungsbuch/lektion-14/'
+    },
+
+    // ── SECTION 3 SATZBAU — إضافات (+10) ──
+
+    // Q39 (v1.2 A1, order) — الزمن في المقدمة
+    {
+      section: 3, q: 39, type: 'order', level: 'A1',
+      sceneEmoji: '🧩',
+      sceneAr: 'تتعلم قاعدة الفعل في الموضع الثاني.',
+      sceneEn: 'Learning the verb-second position rule.',
+      stemAr: 'رتب الكلمات لتكوين جملة تبدأ بـ "Am":',
+      stemEn: 'Arrange the words to form a sentence starting with "Am":',
+      orderWords: ['ich', 'Kino', 'gehe', 'ins', 'Samstag', 'Am'],
+      answer: ['Am', 'Samstag', 'gehe', 'ich', 'ins', 'Kino'],
+      feedbackAr: 'عنصر الزمن في البداية → الفعل يبقى في الموضع الثاني مباشرة: Am Samstag gehe ich… ثم بقية الجملة.',
+      feedbackEn: 'Time element first → verb stays in position two right after it: Am Samstag gehe ich… then the rest.',
+      grammar: 'Satzbau', grammarLink: '../grammatik/satzbau/',
+      lesson: 'Lektion 10', lessonLink: '../a1/kursbuch/lektion-10/',
+      exerciseLink: '../a1/ubungsbuch/lektion-10/'
+    },
+    // Q40 (v1.2 A1) — موضع nicht
+    {
+      section: 3, q: 40, type: 'choice', level: 'A1',
+      sceneEmoji: '🚫',
+      sceneAr: 'صديقك يسألك إن كنت تشاهد الفيلم.',
+      sceneEn: 'Your friend asks if you are watching the film.',
+      stemAr: 'أكمل بالنفي الصحيح:',
+      stemEn: 'Choose the correct negation:',
+      options: ['Ich sehe den Film nicht.', 'Ich sehe nicht den Film.', 'Ich nicht sehe den Film.'],
+      answer: 'A',
+      feedbackAr: 'nicht تأتي في نهاية الجملة عندما ننفي الجملة كاملة أو المفعول، والفعل يبقى في الموضع الثاني: Ich sehe den Film nicht.',
+      feedbackEn: 'nicht goes to the end when negating the whole clause or object; the verb stays second: Ich sehe den Film nicht.',
+      grammar: 'Negation', grammarLink: '../grammatik/negation/',
+      lesson: 'Lektion 7', lessonLink: '../a1/kursbuch/lektion-07/',
+      exerciseLink: '../a1/ubungsbuch/lektion-07/'
+    },
+    // Q41 (v1.2 A1, order) — المصدر في النهاية مع الفعل المساعد
+    {
+      section: 3, q: 41, type: 'order', level: 'A1',
+      sceneEmoji: '🏭',
+      sceneAr: 'تحكي عن يوم عملك الطويل.',
+      sceneEn: 'Talking about your long working day.',
+      stemAr: 'رتب الكلمات لتكوين جملة صحيحة:',
+      stemEn: 'Order the words to form a correct sentence:',
+      orderWords: ['heute', 'arbeiten', 'muss', '18', 'Ich', 'Uhr', 'bis'],
+      answer: ['Ich', 'muss', 'heute', 'bis', '18', 'Uhr', 'arbeiten'],
+      feedbackAr: 'مع الفعل المساعد muss يذهب المصدر arbeiten إلى نهاية الجملة: Ich muss heute bis 18 Uhr arbeiten.',
+      feedbackEn: 'With the modal muss the infinitive arbeiten moves to the end: Ich muss heute bis 18 Uhr arbeiten.',
+      grammar: 'Satzbau', grammarLink: '../grammatik/satzbau/',
+      lesson: 'Lektion 11', lessonLink: '../a1/kursbuch/lektion-11/',
+      exerciseLink: '../a1/ubungsbuch/lektion-11/'
+    },
+    // Q42 (v1.2 A2, order) — weil والفعل في النهاية
+    {
+      section: 3, q: 42, type: 'order', level: 'A2',
+      sceneEmoji: '🌧️',
+      sceneAr: 'تفسّر لماذا ستبقى في البيت اليوم.',
+      sceneEn: 'Explaining why you will stay home today.',
+      stemAr: 'رتب الكلمات لتكوين جملة صحيحة:',
+      stemEn: 'Order the words to form a correct sentence:',
+      orderWords: ['ist', 'das', 'Wir', 'Wetter', 'bleiben', 'schlecht', 'weil', 'zu', 'Hause'],
+      answer: ['Wir', 'bleiben', 'zu', 'Hause', 'weil', 'das', 'Wetter', 'schlecht', 'ist'],
+      feedbackAr: 'بعد weil يذهب الفعل إلى نهاية الجملة الثانوية: … weil das Wetter schlecht ist. هذه أهم علامة مميزة للجمل الثانوية الألمانية.',
+      feedbackEn: 'After weil the verb goes to the end of the subordinate clause: … weil das Wetter schlecht ist. This is the key marker of German subordinate clauses.',
+      grammar: 'Nebensätze', grammarLink: '../grammatik/nebensatze/',
+      lesson: 'A2 Lektion 1', lessonLink: '../a2/kursbuch/lektion-01/',
+      exerciseLink: '../a2/ubungsbuch/lektion-01/'
+    },
+    // Q43 (v1.2 A2, order) — إطار Perfekt
+    {
+      section: 3, q: 43, type: 'order', level: 'A2',
+      sceneEmoji: '📚',
+      sceneAr: 'تصف ما اشتريته أمس.',
+      sceneEn: 'Describing what you bought yesterday.',
+      stemAr: 'رتب الكلمات لتكوين جملة بالماضي:',
+      stemEn: 'Order the words to form a past-tense sentence:',
+      orderWords: ['ein', 'hat', 'Buch', 'Gestern', 'sie', 'gekauft'],
+      answer: ['Gestern', 'hat', 'sie', 'ein', 'Buch', 'gekauft'],
+      feedbackAr: 'إطار Perfekt: الفعل المساعد hat في الموضع الثاني واسم المفعول gekauft في النهاية — بينهما تفتح «قوس الجملة».',
+      feedbackEn: 'Perfect frame: auxiliary hat in position two and participle gekauft at the end — they bracket the sentence.',
+      grammar: 'Perfekt', grammarLink: '../grammatik/perfekt/',
+      lesson: 'A2 Lektion 5', lessonLink: '../a2/kursbuch/lektion-05/',
+      exerciseLink: '../a2/ubungsbuch/lektion-05/'
+    },
+    // Q44 (v1.2 A2) — المنفصل داخل الجملة الثانوية
+    {
+      section: 3, q: 44, type: 'choice', level: 'A2',
+      sceneEmoji: '🚆',
+      sceneAr: 'تخبر صديقك متى يصل القطار، حسب جدول المواقيت.',
+      sceneEn: 'Telling your friend when the train arrives, according to the timetable.',
+      stemAr: 'أكمل: Ich glaube, dass der Zug um 8 Uhr ___ .',
+      stemEn: 'Complete: Ich glaube, dass der Zug um 8 Uhr ___ .',
+      options: ['ankommt', 'kommt an', 'ankommen'],
+      answer: 'A',
+      feedbackAr: 'داخل الجملة الثانوية لا ينفصل الفعل: يعود الجزء an ليلاصق الجذر — dass der Zug um 8 Uhr ankommt. أما kommt an فللجملة الرئيسية فقط.',
+      feedbackEn: 'Inside a subordinate clause the separable verb does not split: an reattaches — dass der Zug um 8 Uhr ankommt. kommt an belongs to main clauses only.',
+      grammar: 'Trennbare Verben', grammarLink: '../grammatik/trennbare-verben/',
+      lesson: 'A2 Lektion 2', lessonLink: '../a2/kursbuch/lektion-02/',
+      exerciseLink: '../a2/ubungsbuch/lektion-02/'
+    },
+    // Q45 (v1.2 A2) — ترتيب dass
+    {
+      section: 3, q: 45, type: 'choice', level: 'A2',
+      sceneEmoji: '💚',
+      sceneAr: 'تكتب رسالة لصديق مريض تتمنى له الشفاء.',
+      sceneEn: 'Writing a message wishing a sick friend well.',
+      stemAr: 'اختر الترتيب الصحيح بعد dass:',
+      stemEn: 'Choose the correct word order after dass:',
+      options: [
+        'Ich hoffe, dass du bald gesund wirst.',
+        'Ich hoffe, dass du wirst bald gesund.',
+        'Ich hoffe, dass bald gesund du wirst.'
+      ],
+      answer: 'A',
+      feedbackAr: 'بعد dass يتقدم الفعل wirst إلى النهاية فقط، وبقية الجملة تحافظ على ترتيبها الطبيعي: dass du bald gesund wirst.',
+      feedbackEn: 'After dass only the verb wirst moves to the very end while the rest keeps its natural order: dass du bald gesund wirst.',
+      grammar: 'Nebensätze', grammarLink: '../grammatik/nebensatze/',
+      lesson: 'A2 Lektion 1', lessonLink: '../a2/kursbuch/lektion-01/',
+      exerciseLink: '../a2/ubungsbuch/lektion-01/'
+    },
+    // Q46 (v1.2 B1, order) — جملة الوصل
+    {
+      section: 3, q: 46, type: 'order', level: 'B1',
+      sceneEmoji: '🏠',
+      sceneAr: 'تعرّف جارك الجديد على أحد الجيران.',
+      sceneEn: 'Introducing one of your neighbours to a friend.',
+      stemAr: 'رتب الكلمات لتكوين جملة صحيحة:',
+      stemEn: 'Order the words to form a correct sentence:',
+      orderWords: ['mein', 'wohnt', 'Mann', 'Der', 'dort', 'der', 'ist', 'Nachbar'],
+      answer: ['Der', 'Mann', 'der', 'dort', 'wohnt', 'ist', 'mein', 'Nachbar'],
+      feedbackAr: 'جملة الوصل der dort wohnt تنفصل بفواصل، وفعلها wohnt يأتي بعد الضمير مباشرة، ثم يستمر الحكم الرئيسي: ist mein Nachbar.',
+      feedbackEn: 'The relative clause der dort wohnt is set off by commas, its verb wohnt directly after the pronoun, then the main statement resumes: ist mein Nachbar.',
+      grammar: 'Relativsätze', grammarLink: '../grammatik/relativsatze/',
+      lesson: 'B1 Lektion 1', lessonLink: '../b1/kursbuch/lektion-01/',
+      exerciseLink: '../b1/ubungsbuch/lektion-01/'
+    },
+    // Q47 (v1.2 B1) — deshalb والفعل ثانياً
+    {
+      section: 3, q: 47, type: 'choice', level: 'B1',
+      sceneEmoji: '🌙',
+      sceneAr: 'تشرح لماذا رجعت إلى البيت مبكراً البارحة.',
+      sceneEn: 'Explaining why you went home early yesterday.',
+      stemAr: 'اختر الجملة الصحيحة:',
+      stemEn: 'Choose the correct sentence:',
+      options: [
+        'Es war spät, deshalb bin ich nach Hause gegangen.',
+        'Es war spät, deshalb ich bin nach Hause gegangen.',
+        'Es war spät, deshalb gegangen bin ich nach Hause.'
+      ],
+      answer: 'A',
+      feedbackAr: 'بعد deshalb يحتل الفعل الموضع الثاني فوراً: deshalb bin ich… الخيار الثاني يضع الفاعل قبل الفعل وهذا خطأ شائع جداً عند العرب لأن العربية لا تعرف قاعدة الموضعين.',
+      feedbackEn: 'After deshalb the verb immediately takes position two: deshalb bin ich… The second option puts the subject first — a very common mistake for learners whose native language has no verb-second rule.',
+      grammar: 'Konnektoren', grammarLink: '../grammatik/kausal-konzessivsatze/',
+      lesson: 'B1 Lektion 11', lessonLink: '../b1/kursbuch/lektion-11/',
+      exerciseLink: '../b1/ubungsbuch/lektion-11/'
+    },
+    // Q48 (v1.2 B1, order) — مبني للمجهول مضارع
+    {
+      section: 3, q: 48, type: 'order', level: 'B1',
+      sceneEmoji: '🚗',
+      sceneAr: 'تقرأ معلومات عن صناعة السيارات.',
+      sceneEn: 'Reading information about car manufacturing.',
+      stemAr: 'رتب الكلمات لتكوين جملة صحيحة:',
+      stemEn: 'Order the words to form a correct sentence:',
+      orderWords: ['gebaut', 'wird', 'Deutschland', 'Das', 'in', 'Auto'],
+      answer: ['Das', 'Auto', 'wird', 'in', 'Deutschland', 'gebaut'],
+      feedbackAr: 'المبني للمجهول المضارع: wird + اسم المفعول gebaut في النهاية. الفاعل الحقيقي غير مهم فيُحذف.',
+      feedbackEn: 'Present passive: wird + participle gebaut at the end. The real agent is unimportant and omitted.',
+      grammar: 'Passiv', grammarLink: '../grammatik/passiv/',
+      lesson: 'B1 Lektion 9', lessonLink: '../b1/kursbuch/lektion-09/',
+      exerciseLink: '../b1/ubungsbuch/lektion-09/'
+    },
+
+    // ── SECTION 4 KOMMUNIKATION — إضافات (+8) ──
+
+    // Q41 (v1.2 A1) — الطلب في المقهى
+    {
+      section: 4, q: 41, type: 'choice', level: 'A1',
+      sceneEmoji: '☕',
+      sceneAr: 'جلس في مقهى وأتى إليك النادل.',
+      sceneEn: 'You are sitting in a café and the waiter comes over.',
+      stemAr: 'ماذا تقول لطلب قهوة بلطف؟',
+      stemEn: 'What do you say to politely order a coffee?',
+      options: ['Ich möchte bitte einen Kaffee.', 'Ich habe bitte einen Kaffee.', 'Ich gehe bitte einen Kaffee.'],
+      answer: 'A',
+      feedbackAr: 'möchte + Akkusativ للتعبير عن الرغبة بأدب: Ich möchte einen Kaffee, bitte. haben/gehen لا تناسبان سياق الطلب.',
+      feedbackEn: 'möchte + accusative expresses a polite wish: Ich möchte einen Kaffee, bitte. haben/gehen do not fit an ordering context.',
+      grammar: 'Verbkonjugation', grammarLink: '../grammatik/verbkonjugation/',
+      lesson: 'Lektion 15', lessonLink: '../a1/kursbuch/lektion-15/',
+      exerciseLink: '../a1/ubungsbuch/lektion-15/'
+    },
+    // Q42 (v1.2 A1) — إنهاء الشراء
+    {
+      section: 4, q: 42, type: 'choice', level: 'A1',
+      sceneEmoji: '🛒',
+      sceneAr: 'في المتجر تسألك البائعة: Sonst noch etwas?',
+      sceneEn: 'In a shop the salesperson asks you: Sonst noch etwas?',
+      stemAr: 'لا تريد شيئاً آخر — ماذا تجيب؟',
+      stemEn: 'You want nothing else — what do you reply?',
+      options: ['Danke, das ist alles.', 'Nein danke, ich bin müde.', 'Ja, wo ist die Toilette?'],
+      answer: 'A',
+      feedbackAr: 'Danke, das ist alles = شكراً، هذا كل شيء — الردّ القياسي لإنهاء الشراء. الخياران الآخران لا يجيبان عن سؤال البائعة.',
+      feedbackEn: 'Danke, das ist alles = thanks, that is everything — the standard way to finish shopping. The other options do not answer her question.',
+      grammar: null, grammarLink: null,
+      lesson: 'Lektion 16', lessonLink: '../a1/kursbuch/lektion-16/',
+      exerciseLink: '../a1/ubungsbuch/lektion-16/'
+    },
+    // Q43 (v1.2 A2) — قبول دعوة
+    {
+      section: 4, q: 43, type: 'choice', level: 'A2',
+      sceneEmoji: '🎉',
+      sceneAr: 'دعاك صديقك إلى عشاء في بيته يوم السبت.',
+      sceneEn: 'Your friend invited you for dinner at his place on Saturday.',
+      stemAr: 'تقبل الدعوة بلطف:',
+      stemEn: 'Accept the invitation politely:',
+      options: ['Vielen Dank, gerne!', 'Nein danke, ich komme.', 'Ja, aber ich habe keine Zeit.'],
+      answer: 'A',
+      feedbackAr: 'gerne! هي كلمة القبول الأساسية بالألمانية: Vielen Dank, gerne! الخيار الثاني متناقض (يرفض ويعد بالقدوم)، والثالث يقبل ثم يرفض!',
+      feedbackEn: 'gerne! is THE German acceptance word: Vielen Dank, gerne! Option two contradicts itself (declining yet coming), option three accepts then refuses!',
+      grammar: null, grammarLink: null,
+      lesson: 'A2 Lektion 14', lessonLink: '../a2/kursbuch/lektion-14/',
+      exerciseLink: '../a2/ubungsbuch/lektion-14/'
+    },
+    // Q44 (v1.2 A2) — السؤال عن الطريق بأدب
+    {
+      section: 4, q: 44, type: 'choice', level: 'A2',
+      sceneEmoji: '🗺️',
+      sceneAr: 'تائه في مدينة ألمانية وتريد الوصول إلى المحطة.',
+      sceneEn: 'Lost in a German city, looking for the station.',
+      stemAr: 'كيف تسأل شخصاً غريباً عن الطريق بأدب؟',
+      stemEn: 'How do you politely ask a stranger for directions?',
+      options: [
+        'Entschuldigung, wie komme ich zum Bahnhof?',
+        'Hey du! Bahnhof wo?',
+        'Ich fahre jetzt zum Bahnhof. Tschüss!'
+      ],
+      answer: 'A',
+      feedbackAr: 'Entschuldigung تفتح أي طلب بأدب، ثم wie komme ich zum… للسؤال عن الطريق. zu + Dativ للمحطة: zum Bahnhof.',
+      feedbackEn: 'Entschuldigung politely opens any request, followed by wie komme ich zum… asking the way. zu + dative for the station: zum Bahnhof.',
+      grammar: null, grammarLink: null,
+      lesson: 'A2 Lektion 9', lessonLink: '../a2/kursbuch/lektion-09/',
+      exerciseLink: '../a2/ubungsbuch/lektion-09/'
+    },
+    // Q45 (v1.2 A2) — التعريف في الهاتف
+    {
+      section: 4, q: 45, type: 'choice', level: 'A2',
+      sceneEmoji: '📞',
+      sceneAr: 'تجيب على مكالمة هاتفية وتعرّف عن نفسك.',
+      sceneEn: 'Answering a phone call and introducing yourself.',
+      stemAr: 'ماذا تقول؟',
+      stemEn: 'What do you say?',
+      options: ['Hier ist Omar.', 'Ich bin der Name Omar.', 'Sprichst du Omar?'],
+      answer: 'A',
+      feedbackAr: 'Hier ist [الاسم] هي الصيغة الهاتفية القياسية للتعريف بالنفس — حرفياً «هنا عمر» وليس أنا عمر.',
+      feedbackEn: 'Hier ist [name] is the standard phone phrase for introducing yourself — literally "here is Omar", not "I am Omar".',
+      grammar: null, grammarLink: null,
+      lesson: 'A2 Lektion 15', lessonLink: '../a2/kursbuch/lektion-15/',
+      exerciseLink: '../a2/ubungsbuch/lektion-15/'
+    },
+    // Q46 (v1.2 B1) — الشكوى في المتجر
+    {
+      section: 4, q: 46, type: 'choice', level: 'B1',
+      sceneEmoji: '🔧',
+      sceneAr: 'اشتريت جهازاً وعاد إلى البيت لتكتشف أنه معطل.',
+      sceneEn: 'You bought a device and discovered at home that it is broken.',
+      stemAr: 'اختر أفضل جملة للشكوى وطلب الاستبدال:',
+      stemEn: 'Choose the best sentence to complain and ask for a replacement:',
+      options: [
+        'Ich möchte das Gerät umtauschen, es funktioniert leider nicht.',
+        'Guten Tag! Das Gerät ist sehr teuer hier.',
+        'Ich verkaufe Ihnen heute ein neues Gerät.'
+      ],
+      answer: 'A',
+      feedbackAr: 'umtauschen = يستبدل/يبدّل — الفعل الأساسي في سياق الشكوى، مع leider لتلطيف النبرة. الخياران الآخران خارج السياق تماماً.',
+      feedbackEn: 'umtauschen = exchange — the key verb for complaints, softened with leider. The other options are completely off-topic.',
+      grammar: null, grammarLink: null,
+      lesson: 'B1 Lektion 13', lessonLink: '../b1/kursbuch/lektion-13/',
+      exerciseLink: '../b1/ubungsbuch/lektion-13/'
+    },
+    // Q47 (v1.2 B1) — نقاط القوة في مقابلة العمل
+    {
+      section: 4, q: 47, type: 'choice', level: 'B1',
+      sceneEmoji: '💼',
+      sceneAr: 'في مقابلة عمل سُئلت عن نقاط قوتك.',
+      sceneEn: 'In a job interview you are asked about your strengths.',
+      stemAr: 'ما أفضل إجابة عن "Was sind Ihre Stärken?"؟',
+      stemEn: 'Which is the best answer to "Was sind Ihre Stärken?"?',
+      options: [
+        'Ich arbeite sorgfältig und lerne schnell neue Dinge.',
+        'Ich habe wirklich gar keine Stärken.',
+        'Meine Mutter sagt immer, ich bin nett.'
+      ],
+      answer: 'A',
+      feedbackAr: 'في المقابلات نذكر صفات مهنية محددة: sorgfältig (دقيق)، lerne schnell (سريع التعلم). التواضع المفرط أو الاستشهاد بالأم غير مناسبين هنا!',
+      feedbackEn: 'Interviews call for specific professional qualities: sorgfältig (thorough), lerne schnell (quick learner). Excessive modesty or citing your mother does not fit here!',
+      grammar: null, grammarLink: null,
+      lesson: 'B1 Lektion 16', lessonLink: '../b1/kursbuch/lektion-16/',
+      exerciseLink: '../b1/ubungsbuch/lektion-16/'
+    },
+    // Q48 (v1.2 B1) — اقتراح مهذب (Konjunktiv II)
+    {
+      section: 4, q: 48, type: 'choice', level: 'B1',
+      sceneEmoji: '🥾',
+      sceneAr: 'تريد اقتراح نشاط نهاية الأسبوع على مجموعتك.',
+      sceneEn: 'You want to suggest a weekend activity to your group.',
+      stemAr: 'اقترح المشي في الجبل يوم السبط بلطف:',
+      stemEn: 'Politely suggest going hiking on Saturday:',
+      options: [
+        'Wie wäre es, wenn wir am Samstag wandern gehen?',
+        'Du musst am Samstag mit mir wandern!',
+        'Wandern am Samstag? Nein, das mache ich nie.'
+      ],
+      answer: 'A',
+      feedbackAr: 'Wie wäre es, wenn…? هي صيغة الاقتراح المهذبة من Konjunktiv II (wäre). الأمر القهري أو الرفض القاطع لا يناسبان سياق الاقتراح.',
+      feedbackEn: 'Wie wäre es, wenn…? is the polite suggestion pattern from Konjunktiv II (wäre). Commands or blunt refusal do not fit a suggestion context.',
+      grammar: 'Konjunktiv II', grammarLink: '../grammatik/konjunktiv-2/',
+      lesson: 'B1 Lektion 15', lessonLink: '../b1/kursbuch/lektion-15/',
+      exerciseLink: '../b1/ubungsbuch/lektion-15/'
+    },
+
+    // ── SECTION 5 HÖRVERSTEHEN — إضافات (+6) ──
+
+    // Q38 (v1.2 A1) — استماع تعريف
+    {
+      section: 5, q: 38, type: 'choice', level: 'A1',
+      sceneEmoji: '🎧',
+      sceneAr: 'تسمع شخصاً يعرّف عن نفسه.',
+      sceneEn: 'You hear someone introducing himself.',
+      audio: true,
+      audioText: 'Hallo! Mein Name ist Tim. Ich bin zwanzig Jahre alt und ich komme aus Berlin.',
+      stemAr: 'من أين يأتي Tim؟',
+      stemEn: 'Where does Tim come from?',
+      options: ['aus Berlin', 'aus Wien', 'aus München'],
+      answer: 'A',
+      feedbackAr: 'النص يقول بوضوح: ich komme aus Berlin — أسئلة التعريف الشخصي أسهل أسئلة الاستماع وأكثرها تكراراً في الامتحانات.',
+      feedbackEn: 'The text clearly says: ich komme aus Berlin — personal introduction questions are the easiest and most common listening questions.',
+      grammar: null, grammarLink: null,
+      lesson: 'Lektion 4', lessonLink: '../a1/kursbuch/lektion-04/',
+      exerciseLink: '../a1/ubungsbuch/lektion-04/'
+    },
+    // Q39 (v1.2 A1) — استماع طعام
+    {
+      section: 5, q: 39, type: 'choice', level: 'A1',
+      sceneEmoji: '🍽️',
+      sceneAr: 'تسمع جملة على مائدة العشاء.',
+      sceneEn: 'You hear a sentence at the dinner table.',
+      audio: true,
+      audioText: 'Mmm, das Essen schmeckt sehr gut! Komm, wir essen zusammen am Tisch.',
+      stemAr: 'ماذا تفعل المتكلمة؟',
+      stemEn: 'What is the speaker doing?',
+      options: ['Sie isst gern und lädt ein.', 'Sie schläft jetzt.', 'Sie kauft im Supermarkt ein.'],
+      answer: 'A',
+      feedbackAr: 'schmecken gut + wir essen zusammen = الطعام لذيذ وهي تدعو للأكل معاً. schläft/einkaufen لا صلة لهما بالنص.',
+      feedbackEn: 'schmeckt gut + wir essen zusammen = the food tastes great and she invites everyone to eat together. Sleeping or shopping have nothing to do with the text.',
+      grammar: null, grammarLink: null,
+      lesson: 'Lektion 16', lessonLink: '../a1/kursbuch/lektion-16/',
+      exerciseLink: '../a1/ubungsbuch/lektion-16/'
+    },
+    // Q40 (v1.2 A2) — استماع قطار وأرقام
+    {
+      section: 5, q: 40, type: 'choice', level: 'A2',
+      sceneEmoji: '🚉',
+      sceneAr: 'تسمع إعلاناً في محطة القطار.',
+      sceneEn: 'You hear an announcement at the train station.',
+      audio: true,
+      audioText: 'Meine Damen und Herren, der Zug nach Köln fährt heute von Gleis sieben ab und hat zwanzig Minuten Verspätung.',
+      stemAr: 'كم دقيقة تأخر القطار؟',
+      stemEn: 'How many minutes is the train delayed?',
+      options: ['20 Minuten', '7 Minuten', '12 Minuten'],
+      answer: 'A',
+      feedbackAr: 'zwanzig Minuten Verspätung = تأخير 20 دقيقة. انتبه للفرق الصوتي بين zwanzig (20) وzwölf (12) — أشهر فخ في امتحانات الاستماع!',
+      feedbackEn: 'zwanzig Minuten Verspätung = 20 minutes delay. Beware of confusing zwanzig (20) with zwölf (12) — the most famous trap in listening exams!',
+      grammar: 'Zahlen', grammarLink: '../grammatik/kardinalzahlen/',
+      lesson: 'A2 Lektion 8', lessonLink: '../a2/kursbuch/lektion-08/',
+      exerciseLink: '../a2/ubungsbuch/lektion-08/'
+    },
+    // Q41 (v1.2 A2) — استماع إلغاء درس
+    {
+      section: 5, q: 41, type: 'choice', level: 'A2',
+      sceneEmoji: '❄️',
+      sceneAr: 'تسمع إعلاناً في المدرسة صباح يوم مثلج.',
+      sceneEn: 'You hear an announcement at school on a snowy morning.',
+      audio: true,
+      audioText: 'Achtung, wegen des starken Schneefalls beginnt der Unterricht heute erst um neun Uhr.',
+      stemAr: 'متى يبدأ الدرس اليوم؟',
+      stemEn: 'When does class start today?',
+      options: ['um 9 Uhr', 'um 8 Uhr', 'um 10 Uhr'],
+      answer: 'A',
+      feedbackAr: 'erst um neun Uhr = «فقط» الساعة التاسعة — كلمة erst تخبرنا أن البدء مؤجل إلى 9:00 بسبب الثلوج.',
+      feedbackEn: 'erst um neun Uhr = "not until" nine o\'clock — the word erst tells us the start is postponed to 9 AM because of snow.',
+      grammar: null, grammarLink: null,
+      lesson: 'A2 Lektion 12', lessonLink: '../a2/kursbuch/lektion-12/',
+      exerciseLink: '../a2/ubungsbuch/lektion-12/'
+    },
+    // Q42 (v1.2 B1) — استماع مواعيد متجر
+    {
+      section: 5, q: 42, type: 'choice', level: 'B1',
+      sceneEmoji: '🏬',
+      sceneAr: 'تسمع رسالة صوتية من متجر لعملائه.',
+      sceneEn: 'You hear a voice message from a shop to its customers.',
+      audio: true,
+      audioText: 'Liebe Kunden, unser Geschäft bleibt sonntags geschlossen. Sie erreichen uns Montag bis Samstag von neun bis neunzehn Uhr.',
+      stemAr: 'في أي يوم يكون المتجر مغلقاً؟',
+      stemEn: 'On which day is the shop closed?',
+      options: ['sonntags', 'montags', 'samstags'],
+      answer: 'A',
+      feedbackAr: 'bleibt sonntags geschlossen = يبقى مغلقاً أيام الأحد. اللافتة الذهنية: الأيام المنتهية بـ -s بعد الفعل تشير إلى التكرار الأسبوعي.',
+      feedbackEn: 'bleibt sonntags geschlossen = stays closed on Sundays. Mental note: day names ending in -s after a verb indicate weekly recurrence.',
+      grammar: null, grammarLink: null,
+      lesson: 'B1 Lektion 6', lessonLink: '../b1/kursbuch/lektion-06/',
+      exerciseLink: '../b1/ubungsbuch/lektion-06/'
+    },
+    // Q43 (v1.2 B1) — استماع اجتماع عمل
+    {
+      section: 5, q: 43, type: 'choice', level: 'B1',
+      sceneEmoji: '🏢',
+      sceneAr: 'تسمع افتتاحية اجتماع صباحي في شركة.',
+      sceneEn: 'You hear the opening of a morning meeting at a company.',
+      audio: true,
+      audioText: 'Guten Morgen allerseits. Frau Berger leitet heute die Besprechung, weil Herr Klein leider krank ist.',
+      stemAr: 'من يدير الاجتماع اليوم ولماذا؟',
+      stemEn: 'Who leads the meeting today and why?',
+      options: [
+        'Frau Berger — weil Herr Klein krank ist',
+        'Herr Klein — weil er gesund geworden ist',
+        'Niemand — die Besprechung fällt aus'
+      ],
+      answer: 'A',
+      feedbackAr: 'leitet = يدير، والسبب بعد weil: Herr Klein krank ist. انتبه: krank لا تعني أنه أصبح صحياً، والعقد لم يُلغَ بل انتقلت إدارته.',
+      feedbackEn: 'leitet = leads, and the reason follows weil: Herr Klein krank ist. Note: krank does not mean he recovered, and the meeting was not cancelled — only its leadership changed.',
+      grammar: null, grammarLink: null,
+      lesson: 'B1 Lektion 10', lessonLink: '../b1/kursbuch/lektion-10/',
+      exerciseLink: '../b1/ubungsbuch/lektion-10/'
+    },
+
+    // ── SECTION 6 LESEVERSTEHEN — إضافات (+6) ──
+
+    // Q31 (v1.2 A1) — قراءة ملاحظة
+    {
+      section: 6, q: 31, type: 'choice', level: 'A1',
+      sceneEmoji: '📝',
+      sceneAr: 'تجد ملاحظة من والدتك على باب الثلاجة.',
+      sceneEn: 'You find a note from your mother on the fridge door.',
+      passageTitle: 'Notiz',
+      passageText: 'Ben, dein Zahnarzttermin ist am Freitag um 15 Uhr. Bitte komm zehn Minuten früher. – Mama',
+      stemAr: 'متى موعد طبيب الأسنان؟',
+      stemEn: 'When is the dentist appointment?',
+      options: ['Freitag um 15 Uhr', 'Freitag um 10 Uhr', 'Montag um 15 Uhr'],
+      answer: 'A',
+      feedbackAr: 'الموعد Freitag um 15 Uhr؛ أما komm zehn Minuten früher فهي تعليمية الحضور مبكراً وليست جزءاً من الوقت — خطأ قراءة شائع.',
+      feedbackEn: 'The appointment is Friday at 3 PM; komm zehn Minuten früher is an instruction to arrive early, not part of the time — a common reading mistake.',
+      grammar: null, grammarLink: null,
+      lesson: 'Lektion 13', lessonLink: '../a1/kursbuch/lektion-13/',
+      exerciseLink: '../a1/ubungsbuch/lektion-13/'
+    },
+    // Q32 (v1.2 A1) — قراءة لافتة باب
+    {
+      section: 6, q: 32, type: 'choice', level: 'A1',
+      sceneEmoji: '🚪',
+      sceneAr: 'تصل إلى متجر فتجده مغلقاً وهناك لافتة على الباب.',
+      sceneEn: 'You arrive at a shop and find it closed with a sign on the door.',
+      passageTitle: 'Türschild',
+      passageText: 'Geschlossen wegen Urlaub! Wir sind wieder ab Montag für Sie da.',
+      stemAr: 'لماذا المتجر مغلق؟',
+      stemEn: 'Why is the shop closed?',
+      options: ['wegen Urlaub', 'wegen Krankheit', 'weil heute Sonntag ist'],
+      answer: 'A',
+      feedbackAr: 'wegen Urlaub = بسبب الإجازة. ab Montag يحدد موعد العودة ولا علاقة له بالسبب.',
+      feedbackEn: 'wegen Urlaub = due to holidays. ab Monday marks the reopening date and has nothing to do with the reason.',
+      grammar: null, grammarLink: null,
+      lesson: 'Lektion 16', lessonLink: '../a1/kursbuch/lektion-16/',
+      exerciseLink: '../a1/ubungsbuch/lektion-16/'
+    },
+    // Q33 (v1.2 A2) — قراءة رسالة تغيير موعد
+    {
+      section: 6, q: 33, type: 'choice', level: 'A2',
+      sceneEmoji: '📱',
+      sceneAr: 'وصلك رسالة من صديقتك جوليا.',
+      sceneEn: 'A message arrived from your friend Julia.',
+      passageTitle: 'Nachricht von Julia',
+      passageText: 'Hallo Amir, die Party am Samstag fällt leider aus, ich bin krank. Können wir uns stattdessen am Sonntag um 16 Uhr treffen? – Julia',
+      stemAr: 'متى يريدون اللقاء الآن؟',
+      stemEn: 'When do they want to meet now?',
+      options: ['Sonntag um 16 Uhr', 'Samstag um 16 Uhr', 'Sonntag um 6 Uhr'],
+      answer: 'A',
+      feedbackAr: 'fällt aus = تُلغى، وstattdessen = بدلاً من ذلك → اللقاء الجديد Sonntag um 16 Uhr. السبت ذُكر فقط كموعِدٍ ملغى.',
+      feedbackEn: 'fällt aus = cancelled, stattdessen = instead → the new meeting is Sunday at 4 PM. Saturday was mentioned only as the cancelled slot.',
+      grammar: null, grammarLink: null,
+      lesson: 'A2 Lektion 14', lessonLink: '../a2/kursbuch/lektion-14/',
+      exerciseLink: '../a2/ubungsbuch/lektion-14/'
+    },
+    // Q34 (v1.2 A2) — قراءة نشرة طقس
+    {
+      section: 6, q: 34, type: 'choice', level: 'A2',
+      sceneEmoji: '🌦️',
+      sceneAr: 'تقرأ نشرة طقس قصيرة لتخطط ليومك.',
+      sceneEn: 'You read a short weather report to plan your day.',
+      passageTitle: 'Wetterbericht',
+      passageText: 'Heute Nachmittag scheint die Sonne bei 20 Grad. Am Abend regnet es leicht, die Temperatur sinkt auf 12 Grad.',
+      stemAr: 'كيف سيكون الطقس مساءً؟',
+      stemEn: 'How will the weather be in the evening?',
+      options: ['leichter Regen bei 12 Grad', 'Sonne bei 20 Grad', 'Schnee bei 0 Grad'],
+      answer: 'A',
+      feedbackAr: 'Am Abend regnet es leicht bei 12 Grad — الشمس و20° خاصة بالظهيرة فقط. تمييز الأزمنة (Nachmittag/Abend) هو مهارة هذا النوع.',
+      feedbackEn: 'In the evening light rain at 12 degrees — sun and 20 degrees apply only to the afternoon. Distinguishing times of day (Nachmittag/Abend) is the core skill here.',
+      grammar: null, grammarLink: null,
+      lesson: 'A2 Lektion 12', lessonLink: '../a2/kursbuch/lektion-12/',
+      exerciseLink: '../a2/ubungsbuch/lektion-12/'
+    },
+    // Q35 (v1.2 B1) — قراءة رسالة معهد
+    {
+      section: 6, q: 35, type: 'choice', level: 'B1',
+      sceneEmoji: '🎓',
+      sceneAr: 'توصلتك رسالة رسمية من Volkshochschule.',
+      sceneEn: 'An official letter from the Volkshochschule reached you.',
+      passageTitle: 'Info der Volkshochschule',
+      passageText: 'Sehr geehrte Teilnehmerinnen und Teilnehmer, der Kurs Deutsch für den Beruf am 3. März muss leider abgesagt werden. Die Anmeldung für den Ersatzkurs ist bis zum 28. Februar möglich.',
+      stemAr: 'إلى متى يمكن التسجيل في الدورة البديلة؟',
+      stemEn: 'Until when can you register for the replacement course?',
+      options: ['bis zum 28. Februar', 'bis zum 3. März', 'bis zum 28. März'],
+      answer: 'A',
+      feedbackAr: 'der Ersatzkurs = الدورة البديلة، والتسجيل فيها bis zum 28. Februar. تاريخ 3. März هو موعد الدورة الملغاة نفسها — خلط التاريخين هو الفخ.',
+      feedbackEn: 'der Ersatzkurs = replacement course, registration until 28 February. The date 3 March belongs to the cancelled course itself — mixing up these dates is the trap.',
+      grammar: null, grammarLink: null,
+      lesson: 'B1 Lektion 6', lessonLink: '../b1/kursbuch/lektion-06/',
+      exerciseLink: '../b1/ubungsbuch/lektion-06/'
+    },
+    // Q36 (v1.2 B1) — قراءة إعلان سكن مشترك
+    {
+      section: 6, q: 36, type: 'choice', level: 'B1',
+      sceneEmoji: '🏠',
+      sceneAr: 'تبحث عن غرفة في سكن مشترك وقرأت الإعلان التالي.',
+      sceneEn: 'Looking for a room in a shared flat, you read this ad.',
+      passageTitle: 'WG-Zimmer',
+      passageText: 'Helles Zimmer (18 m²) in 3er-WG frei ab 1. April. Miete: 480 Euro inklusive Nebenkosten. Bad und Küche werden gemeinsam genutzt. Nur an Nichtraucher.',
+      stemAr: 'ماذا يشمل الإيجار الشهري؟',
+      stemEn: 'What does the monthly rent include?',
+      options: ['die Nebenkosten', 'Möbel und Frühstück', 'einen eigenen Parkplatz'],
+      answer: 'A',
+      feedbackAr: 'inklusive Nebenkosten = التكاليف الإضافية مشمولة. Bad/Küche مشتركة (gemeinsam genutzt) والإعلان يشترط Nichtraucher — كلها تفاصيل لا علاقة لها بالإيجار.',
+      feedbackEn: 'inklusive Nebenkosten = utilities included. Bathroom/kitchen are shared (gemeinsam genutzt) and the ad requires non-smokers — details unrelated to the rent amount.',
+      grammar: null, grammarLink: null,
+      lesson: 'B1 Lektion 2', lessonLink: '../b1/kursbuch/lektion-02/',
+      exerciseLink: '../b1/ubungsbuch/lektion-02/'
     }
   ];
 
@@ -3688,9 +4734,10 @@
    * مع ضمان توزيع متوازن حسب (القسم + المستوى).
    *
    * @param {number} count - عدد الأسئلة المطلوب (افتراضي 42)
+   * @param {Object} [levelTargets] - توزيع اختياري حسب المستوى، مثل { A1: 5, A2: 5, B1: 5 }
    * @returns {Array} مصفوفة الأسئلة المختارة مع إعادة ترقيم q
    */
-  function selectQuestions(count) {
+  function selectQuestions(count, levelTargets) {
     if (count == null) count = 42;
     if (count <= 0) return [];
     if (count >= QUESTIONS_BANK.length) {
@@ -3719,9 +4766,10 @@
     var levels = ['A1', 'A2', 'B1'];
 
     // التوزيع الأساسي: 3 A1, 2 A2, 2 B1 لكل قسم
-    var baseA1 = Math.floor(3);
-    var baseA2 = Math.floor(2);
-    var baseB1 = Math.floor(2);
+    // v1.2: يمكن للمستدعي تجاوزه عبر levelTargets (مثل { A1: 5, A2: 5, B1: 5 } لاختبار الـ90 سؤالاً)
+    var baseA1 = (levelTargets && typeof levelTargets.A1 === 'number') ? levelTargets.A1 : 3;
+    var baseA2 = (levelTargets && typeof levelTargets.A2 === 'number') ? levelTargets.A2 : 2;
+    var baseB1 = (levelTargets && typeof levelTargets.B1 === 'number') ? levelTargets.B1 : 2;
 
     for (var si = 0; si < sections.length; si++) {
       var s = sections[si];
