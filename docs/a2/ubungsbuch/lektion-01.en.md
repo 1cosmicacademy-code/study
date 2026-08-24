@@ -45,29 +45,23 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ja, ich bin die neue Kollegin.|Ja, ich bin die neue Kollegin|Ja, das stimmt.", "Freut mich auch! Ich bin Anna.|Freut mich auch! Ich bin Anna|Ich bin Anna. Freut mich auch!", "Ich komme aus Syrien.|Ich komme aus Syrien|Ich komme aus Ägypten|Ich komme aus Marokko|Ich komme aus dem Irak", "Ich wohne jetzt in Berlin.|Ich wohne jetzt in Berlin|Ich wohne in Berlin", "Danke schön!|Danke schön|Vielen Dank!|Vielen Dank"]'>
+
 ## Exercise 3: Complete the Dialogue ✍️
 
 **Complete the dialogue between Anna (new employee) and Herr Müller (the manager):**
 
-**Herr Müller:** Good morning! Are you the new colleague?
+> ✍️ Write the reply of Anna to each line of Herr Müller (in German).
 
-**Anna:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+| # | Herr Müller says | Your reply (Anna) |
+|---|------------------|-------------------|
+| 1 | Good morning! Are you the new colleague? | ______________ |
+| 2 | I am Hans Müller. Nice to meet you! | ______________ |
+| 3 | Where are you from, Ms. ...? | ______________ |
+| 4 | And where do you live now? | ______________ |
+| 5 | Welcome to the team! | ______________ |
 
-**Herr Müller:** I'm Hans Müller. Nice to meet you!
-
-**Anna:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Herr Müller:** Where are you from, Ms. ...?
-
-**Anna:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Herr Müller:** And where do you live now?
-
-**Anna:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Herr Müller:** Welcome to the team!
-
-**Anna:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+</div>
 
 ---
 
@@ -89,15 +83,21 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ich heiße Sarah.|Mein Name ist Sarah|Ich heiße Sarah", "Ich komme aus Ägypten.|Ich komme aus Ägypten", "Ich wohne in Kairo.|Ich wohne in Kairo|Ich wohne in Kairo in einer kleinen Wohnung", "Von Beruf bin ich Ingenieurin.|Ich bin Ingenieurin|Von Beruf bin ich Ingenieurin", "In meiner Freizeit lese ich gern Bücher.|Ich lese gern Bücher|In meiner Freizeit lese ich gern"]'>
+
 ## Exercise 5: Write About Yourself ✍️
 
-**Write a short paragraph (30-50 words) in German introducing yourself. Use the following information:**
+**Answer each point with a complete German sentence, then use your answers to build a short paragraph (30-50 words) introducing yourself:**
 
-- Your name
-- Your country / city
-- Where you live
-- Your profession (or what you study)
-- One hobby
+| # | Information | Your sentence |
+|---|-------------|---------------|
+| 1 | Your name | ______________ |
+| 2 | Your country / city | ______________ |
+| 3 | Where you live | ______________ |
+| 4 | Your profession (or what you study) | ______________ |
+| 5 | One hobby | ______________ |
+
+</div>
 
 ---
 

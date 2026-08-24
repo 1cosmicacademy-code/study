@@ -6,77 +6,94 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["die Straße|Straße", "der Platz|Platz", "die Kreuzung|Kreuzung", "die Ampel|Ampel", "die Gasse|Gasse", "die Ecke|Ecke", "die Brücke|Brücke", "der Kreisverkehr|Kreisverkehr", "der Gehweg|der Bürgersteig|Bürgersteig", "der Zebrastreifen|Zebrastreifen", "die Fußgängerzone|Fußgängerzone", "der Stadtplan|Stadtplan", "die Haltestelle|Haltestelle", "der Bahnhof|Bahnhof", "die Kirche|Kirche", "das Rathaus|Rathaus", "das Krankenhaus|Krankenhaus", "die Apotheke|Apotheke", "das Kino|Kino", "das Museum|Museum"]'>
+
 ## التمرين 1: مفردات المدينة 🖊️
 
-**صل الكلمة الألمانية بمعناها العربي أو الإنجليزي:**
+**اقرأ المعنى واكتب الكلمة الألمانية المناسبة (مع أداة التعريف):**
 
-| الكلمة الألمانية | المعنى بالعربية |
-|----------------|----------------|
-| 1. die Straße | أ. الميدان / ساحة |
-| 2. der Platz | ب. الإشارة الضوئية |
-| 3. die Kreuzung | ج. الشارع (صغير) |
-| 4. die Ampel | د. الشارع |
-| 5. die Gasse | هـ. الزاوية |
-| 6. die Ecke | و. مفترق طرق / تقاطع |
-| 7. die Brücke | ز. الجسر |
-| 8. der Kreisverkehr | ح. الدوار |
-| 9. der Gehweg / der Bürgersteig | ط. الرصيف / ممر المشاة |
-| 10. der Zebrastreifen | ي. ممر المشاة (حمار وحشي) |
-| 11. die Fußgängerzone | ك. منطقة المشاة |
-| 12. der Stadtplan | ل. خريطة المدينة |
-| 13. die Haltestelle | م. محطة (الباص / الترام) |
-| 14. der Bahnhof | ن. محطة القطار |
-| 15. die Kirche | س. الكنيسة |
-| 16. das Rathaus | ع. قاعة البلدية |
-| 17. das Krankenhaus | ف. المستشفى |
-| 18. die Apotheke | ص. الصيدلية |
-| 19. das Kino | ق. السينما |
-| 20. das Museum | ر. المتحف |
+| # | المعنى بالعربية | الإجابة |
+|---|----------------|---------|
+| 1 | الشارع | ______________ |
+| 2 | الميدان / ساحة | ______________ |
+| 3 | مفترق طرق / تقاطع | ______________ |
+| 4 | الإشارة الضوئية | ______________ |
+| 5 | الشارع (صغير) | ______________ |
+| 6 | الزاوية | ______________ |
+| 7 | الجسر | ______________ |
+| 8 | الدوار | ______________ |
+| 9 | الرصيف / ممر المشاة | ______________ |
+| 10 | ممر المشاة (حمار وحشي) | ______________ |
+| 11 | منطقة المشاة | ______________ |
+| 12 | خريطة المدينة | ______________ |
+| 13 | محطة (الباص / الترام) | ______________ |
+| 14 | محطة القطار | ______________ |
+| 15 | الكنيسة | ______________ |
+| 16 | قاعة البلدية | ______________ |
+| 17 | المستشفى | ______________ |
+| 18 | الصيدلية | ______________ |
+| 19 | السينما | ______________ |
+| 20 | المتحف | ______________ |
+
+</div>
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["konnte", "musstest", "durfte", "wollten", "solltet", "konnten", "mochte", "wolltest", "musste", "durften", "konntet", "sollten", "wollte", "durftest", "konnte"]'>
+
 ## التمرين 2: Präteritum للأفعال الناقصة (Modalverben) 🔗
 
-**حوّل الجملة من المضارع (Präsens) إلى الماضي (Präteritum):**
+**حوّل الفعل الناقص من المضارع (Präsens) إلى الماضي (Präteritum):**
 
 **مثال:**
 - Ich kann Deutsch sprechen. → Ich **konnte** Deutsch sprechen.
 - Er muss arbeiten. → Er **musste** arbeiten.
 
-**الجمل:**
-
 | # | Präsens (مضارع) | Präteritum (ماضي) |
 |---|----------------|-------------------|
-| 1 | Ich kann gut singen. | |
-| 2 | Du musst pünktlich sein. | |
-| 3 | Er darf heute nicht kommen. | |
-| 4 | Wir wollen ins Kino gehen. | |
-| 5 | Ihr sollt die Hausaufgaben machen. | |
-| 6 | Sie (pl.) können hier parken. | |
-| 7 | Ich mag Schokolade. | |
-| 8 | Du willst Arzt werden. | |
-| 9 | Er muss viel arbeiten. | |
-| 10 | Wir dürfen nicht rauchen. | |
-| 11 | Ihr könnt mich besuchen. | |
-| 12 | Sie (formal) sollen den Brief schreiben. | |
-| 13 | Ich will ein Auto kaufen. | |
-| 14 | Du darfst heute ausgehen. | |
-| 15 | Er kann gut kochen. | |
+| 1 | Ich ______ gut singen. (können) | ______________ |
+| 2 | Du ______ pünktlich sein. (müssen) | ______________ |
+| 3 | Er ______ heute nicht kommen. (dürfen) | ______________ |
+| 4 | Wir ______ ins Kino gehen. (wollen) | ______________ |
+| 5 | Ihr ______ die Hausaufgaben machen. (sollen) | ______________ |
+| 6 | Sie (pl.) ______ hier parken. (können) | ______________ |
+| 7 | Ich ______ Schokolade. (mögen) | ______________ |
+| 8 | Du ______ Arzt werden. (wollen) | ______________ |
+| 9 | Er ______ viel arbeiten. (müssen) | ______________ |
+| 10 | Wir ______ nicht rauchen. (dürfen) | ______________ |
+| 11 | Ihr ______ mich besuchen. (können) | ______________ |
+| 12 | Sie (formal) ______ den Brief schreiben. (sollen) | ______________ |
+| 13 | Ich ______ ein Auto kaufen. (wollen) | ______________ |
+| 14 | Du ______ heute ausgehen. (dürfen) | ______________ |
+| 15 | Er ______ gut kochen. (können) | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["geradeaus", "Kreuzung|die Kreuzung", "Ecke|die Ecke", "vorbei", "entlang", "bis zu", "nächste", "rechts|links", "überqueren"]'>
 
 ## التمرين 3: أكمل وصف الطريق 🔗
 
 **استخدم الكلمات في الصندوق لإكمال وصف الطريق:**
 
-| geradeaus | links | rechts | die Kreuzung | die Ampel | die Ecke |
-|-----------|-------|--------|-------------|-----------|---------|
-| überqueren | entlang | vorbei | bis zu | nächste | der Kreisverkehr |
-
-**النص:**
+> geradeaus — links — rechts — die Kreuzung — die Ampel — die Ecke — überqueren — entlang — vorbei — bis zu — nächste — der Kreisverkehr
 
 "Entschuldigung, wo ist der Bahnhof?"
-"Gehen Sie hier (1) ___________ bis (2) ___________ (3) ___________ (4) ___________ . Dort sehen Sie eine (5) ___________. Biegen Sie dann (6) ___________ ab. Gehen Sie an der Kirche (7) ___________. Nach 200 Metern kommen Sie zu einem (8) ___________. Nehmen Sie die (9) ___________ Ausfahrt. Dann sehen Sie den Bahnhof schon auf der (10) ___________ Seite. Sie müssen nur noch die Straße (11) ___________ und dann sind Sie da."
+
+| # | الجملة | الإجابة |
+|---|-------|---------|
+| 1 | Gehen Sie hier ______ bis zur nächsten Kreuzung. | ______________ |
+| 2 | An der ______ sehen Sie eine Ampel. | ______________ |
+| 3 | An der ______ biegen Sie dann rechts ab. | ______________ |
+| 4 | Gehen Sie dann an der Kirche ______. | ______________ |
+| 5 | Danach gehen Sie diese Straße ______. | ______________ |
+| 6 | Nach 200 Metern kommen Sie ______ einem Kreisverkehr. | ______________ |
+| 7 | Nehmen Sie dort die ______ Ausfahrt. | ______________ |
+| 8 | Dann sehen Sie den Bahnhof schon auf der ______ Seite. | ______________ |
+| 9 | Sie müssen nur noch die Straße ______ und dann sind Sie da. | ______________ |
+
+</div>
 
 **أسئلة إضافية:**
 
@@ -86,33 +103,38 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["Entschuldigung", "Wie komme ich", "weit", "zu Fuß", "geradeaus", "Ampel", "links|rechts", "gegenüber", "geradeaus", "links|rechts", "gegenüber", "die U-Bahn-Station|U-Bahn-Station", "neben", "Vielen Dank|Danke"]'>
+
 ## التمرين 4: حوار طلب الاتجاهات 💬
 
 **أكمل الحوار بين شخص يطلب الاتجاهات وشخص يوجهه:**
 
-| Wie komme ich | Entschuldigung | geradeaus | links / rechts | weit | zu Fuß |
-|---------------|----------------|-----------|----------------|------|--------|
-| die U-Bahn-Station | neben | gegenüber | Ampel | Kreuzung | Vielen Dank |
+> Wie komme ich — Entschuldigung — geradeaus — links — rechts — weit — zu Fuß — die U-Bahn-Station — neben — gegenüber — Ampel — Kreuzung — Vielen Dank
 
-**الحوار:**
+| # | الحوار | الكلمة الناقصة |
+|---|--------|----------------|
+| 1 | **Person A:** ______ , können Sie mir bitte helfen? | ______________ |
+| 2 | **Person A:** ______ zum Museum? | ______________ |
+| 3 | **Person B:** Ja, natürlich. Das Museum ist nicht ______ von hier. | ______________ |
+| 4 | **Person B:** Sie können ______ gehen. | ______________ |
+| 5 | **Person B:** Gehen Sie hier ______ bis zur nächsten Ampel. | ______________ |
+| 6 | **Person B:** Gehen Sie hier geradeaus bis zur nächsten ______ . | ______________ |
+| 7 | **Person B:** Dort biegen Sie ______ ab. | ______________ |
+| 8 | **Person B:** Dann sehen Sie eine große Kirche. Das Museum ist ______ der Kirche. | ______________ |
+| 9 | **Person A:** Also ______ , dann an der Kreuzung … | ______________ |
+| 10 | **Person A:** … dann an der Kreuzung ______ , | ______________ |
+| 11 | **Person A:** … und dann ist das Museum ______ der Kirche. Habe ich das richtig verstanden? | ______________ |
+| 12 | **Person B:** Ja, genau! Und wenn Sie die ______ suchen — | ______________ |
+| 13 | **Person B:** … die ist direkt ______ vom Museum. | ______________ |
+| 14 | **Person A:** ______ für Ihre Hilfe! | ______________ |
 
-**Person A:** (1) ___________, können Sie mir bitte helfen? (2) ___________ zum Museum?
-
-**Person B:** Ja, natürlich. Das Museum ist nicht (3) ___________ von hier. Sie können (4) ___________ gehen.
-
-**Person A:** Gut. Und wie genau?
-
-**Person B:** Gehen Sie hier (5) ___________ bis zur nächsten (6) ___________. Dort biegen Sie (7) ___________ ab. Dann sehen Sie eine große Kirche. Das Museum ist (8) ___________ der Kirche.
-
-**Person A:** Also (9) ___________, dann an der Kreuzung (10) ___________ und dann ist das Museum (11) ___________ der Kirche. Habe ich das richtig verstanden?
-
-**Person B:** Ja, genau! Und wenn Sie die (12) ___________ suchen — die ist direkt (13) ___________ vom Museum.
-
-**Person A:** (14) ___________ für Ihre Hilfe!
+</div>
 
 **Person B:** Bitte sehr! Viel Spaß im Museum!
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ich ging vom Bahnhof zum Museum.|Mein Weg war vom Bahnhof zum Museum.", "Zuerst ging ich geradeaus bis zur Ampel.|Zuerst ging ich geradeaus", "Ja, ich musste an der Ampel warten.|Ja, ich musste an der Ampel warten.", "Nein, ich hatte einen Stadtplan.|Ja, ich konnte jemanden fragen.", "Am Ende war ich glücklich am Museum.|Endlich kam ich am Museum an."]'>
 
 ## التمرين 5: صف مساراً في المدينة ✍️
 
@@ -121,6 +143,18 @@
 - **Modalverben im Präteritum** (konnte, musste, wollte, sollte)
 - **Richtungsangaben** (links, rechts, geradeaus)
 - **Orte in der Stadt** (Kirche, Bahnhof, Museum, Ampel, Kreuzung)
+
+**أسئلة الدليل — أجب بجملة كاملة:**
+
+| # | السؤال الدليل | جملتك |
+|---|---------------|--------|
+| 1 | من أين إلى أين كان مسارك؟ (Woher und wohin?) | ______________ |
+| 2 | ماذا فعلت أولاً؟ (Was machtest du zuerst?) | ______________ |
+| 3 | هل انتظرت عند الإشارة؟ (Musstest du an der Ampel warten?) | ______________ |
+| 4 | هل استطعت أن تسأل أحداً عن الطريق؟ (Konntest du jemanden fragen?) | ______________ |
+| 5 | كيف انتهى مسارك؟ (Wie endete dein Weg?) | ______________ |
+
+</div>
 
 ---
 

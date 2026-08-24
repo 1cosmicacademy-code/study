@@ -5,24 +5,30 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["die Nachrichten|Nachrichten", "das Fernsehen|Fernsehen", "die Zeitung|Zeitung", "das Internet|Internet", "die Sendung|Sendung", "der Radiosender|Radiosender", "der Bericht|Bericht", "die Zeitschrift|Zeitschrift", "die Nachrichtensprecherin|Nachrichtensprecherin", "der Zuschauer|Zuschauer"]'>
+
 ## Exercise 1: Media Vocabulary 🖊️
 
-**A. Match the German word with the English meaning:**
+**A. Read the meaning and write the correct German word (with the definite article):**
 
-| Word | Meaning |
-|------|---------|
-| 1. die Nachrichten | a. television |
-| 2. das Fernsehen | b. broadcast/program |
-| 3. die Zeitung | c. news |
-| 4. das Internet | d. newspaper |
-| 5. die Sendung | e. internet |
-| 6. der Radiosender | f. report |
-| 7. der Bericht | g. radio station |
-| 8. die Zeitschrift | h. magazine |
-| 9. die Nachrichtensprecherin | i. news presenter (female) |
-| 10. der Zuschauer | j. viewer |
+| # | English Meaning | Answer |
+|---|-----------------|--------|
+| 1 | news | ______________ |
+| 2 | television | ______________ |
+| 3 | newspaper | ______________ |
+| 4 | internet | ______________ |
+| 5 | broadcast/program | ______________ |
+| 6 | radio station | ______________ |
+| 7 | report | ______________ |
+| 8 | magazine | ______________ |
+| 9 | news presenter (female) | ______________ |
+| 10 | viewer | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ich denke, dass der Film spannend ist.|Ich denke, dass der Film spannend ist", "Sie sagt, dass das Wetter morgen besser wird.|Sie sagt, dass das Wetter morgen besser wird", "Wir glauben, dass die Prüfung nicht schwer ist.|Wir glauben, dass die Prüfung nicht schwer ist", "Er meint, dass die Nachrichten heute interessant sind.|Er meint, dass die Nachrichten heute interessant sind", "Ich finde, dass das Buch langweilig ist.|Ich finde, dass das Buch langweilig ist", "Sie hofft, dass der Zug pünktlich kommt.|Sie hofft, dass der Zug pünktlich kommt"]'>
 
 ## Exercise 2: Subordinate Clauses with "dass" 🔗
 
@@ -32,14 +38,20 @@
 
 **A. Connect the sentences using "dass":**
 
-1. Ich denke. + Der Film ist spannend.
-2. Sie sagt. + Das Wetter wird morgen besser.
-3. Wir glauben. + Die Prüfung ist nicht schwer.
-4. Er meint. + Die Nachrichten sind heute interessant.
-5. Ich finde. + Das Buch ist langweilig.
-6. Sie hofft. + Der Zug kommt pünktlich.
+| # | Two sentences | Combined sentence |
+|---|---------------|-------------------|
+| 1 | Ich denke. + Der Film ist spannend. | ______________ |
+| 2 | Sie sagt. + Das Wetter wird morgen besser. | ______________ |
+| 3 | Wir glauben. + Die Prüfung ist nicht schwer. | ______________ |
+| 4 | Er meint. + Die Nachrichten sind heute interessant. | ______________ |
+| 5 | Ich finde. + Das Buch ist langweilig. | ______________ |
+| 6 | Sie hofft. + Der Zug kommt pünktlich. | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ich frage mich, ob der Film gut ist.|Ich frage mich, ob der Film gut ist", "Wir wissen nicht, ob sie heute kommt.|Wir wissen nicht, ob sie heute kommt", "Ich bin unsicher, ob das richtig ist.|Ich bin unsicher, ob das richtig ist", "Sie möchte wissen, ob es Tickets gibt.|Sie möchte wissen, ob es Tickets gibt", "Er fragt, ob der Zug Verspätung hat.|Er fragt, ob der Zug Verspätung hat", "Ich verstehe nicht, ob das ernst gemeint ist.|Ich verstehe nicht, ob das ernst gemeint ist"]'>
 
 ## Exercise 3: Subordinate Clauses with "ob" 🔗
 
@@ -49,14 +61,20 @@
 
 **A. Convert the direct questions into indirect questions using "ob":**
 
-1. Ich frage mich. + Ist der Film gut?
-2. Wir wissen nicht. + Kommt sie heute?
-3. Ich bin unsicher. + Ist das richtig?
-4. Sie möchte wissen. + Gibt es Tickets?
-5. Er fragt. + Hat der Zug Verspätung?
-6. Ich verstehe nicht. + Ist das ernst gemeint?
+| # | Two sentences | Combined sentence |
+|---|---------------|-------------------|
+| 1 | Ich frage mich. + Ist der Film gut? | ______________ |
+| 2 | Wir wissen nicht. + Kommt sie heute? | ______________ |
+| 3 | Ich bin unsicher. + Ist das richtig? | ______________ |
+| 4 | Sie möchte wissen. + Gibt es Tickets? | ______________ |
+| 5 | Er fragt. + Hat der Zug Verspätung? | ______________ |
+| 6 | Ich verstehe nicht. + Ist das ernst gemeint? | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Es ist sonnig und warm.|Es ist sonnig und warm|sonnig und warm", "Es wird bewölkt.|Es wird bewölkt|bewölkt", "25 Grad|Wir haben 25 Grad.|Wir haben 25 Grad", "Am Nachmittag.|Am Nachmittag|am Nachmittag"]'>
 
 ## Exercise 4: Weather Forecast ✍️
 
@@ -65,24 +83,47 @@
 > Das Wetter am Wochenende: Am Samstag ist es sonnig und warm bei 25 Grad. Am Sonntag wird es bewölkt und am Nachmittag regnet es. Die Temperatur fällt auf 18 Grad.
 
 **Questions:**
-1. How is the weather on Saturday?
-2. How is the weather on Sunday?
-3. What temperature do we have on Saturday?
-4. When does it rain on Sunday?
+
+| # | Question | Answer (in German) |
+|---|----------|--------------------|
+| 1 | How is the weather on Saturday? | ______________ |
+| 2 | How is the weather on Sunday? | ______________ |
+| 3 | What temperature do we have on Saturday? | ______________ |
+| 4 | When does it rain on Sunday? | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ja, ich sehe abends fern.|Ja, ich sehe gern fern.", "Ja, ich nutze das Internet für Nachrichten.|Ja, ich lese Nachrichten im Internet.", "Ich mag Dokumentationen und Sport.|Ich mag Sport und Nachrichten.", "Nein, ich höre kein Radio.|Ja, ich höre manchmal Radio."]'>
 
 ## Exercise 5: Write about News and Media ✍️
 
 **A. Write 6-8 sentences about:** *Welche Medien nutzt du? (What media do you use?)*
 
-**Guiding questions:**
-- Do you watch TV? Do you read the newspaper?
-- Do you use the internet for news?
-- Which programs do you like?
-- Do you listen to the radio?
+**Guiding questions — answer each with a complete German sentence:**
+
+| # | Guide question | Your sentence |
+|---|----------------|---------------|
+| 1 | Siehst du fern? Liest du Zeitung? (Do you watch TV? Do you read the newspaper?) | ______________ |
+| 2 | Nutzt du das Internet für Nachrichten? (Do you use the internet for news?) | ______________ |
+| 3 | Welche Sendungen magst du? (Which programs do you like?) | ______________ |
+| 4 | Hörst du Radio? (Do you listen to the radio?) | ______________ |
+
+</div>
 
 **B. Write 4-6 sentences about:** *An interesting news story you heard recently:*
+
+**Guiding questions — answer each with a complete German sentence:**
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ich habe eine Nachricht über ein Fußballspiel gehört.|Ich habe eine Nachricht über das Wetter gehört.", "Sie war interessant, weil unser Team gewonnen hat.|Sie war interessant, weil das Ergebnis überraschend war."]'>
+
+| # | Guide question | Your sentence |
+|---|----------------|---------------|
+| 1 | Was für eine Nachricht war es? (What kind of news was it?) | ______________ |
+| 2 | Warum war sie interessant? (Why was it interesting?) | ______________ |
+
+</div>
 
 ---
 

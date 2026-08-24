@@ -65,45 +65,41 @@
 
 ---
 
+<div class="exercise" markdown="1" data-type="text" data-answers='["Nein, ich habe nichts vor.|Nichts Besonderes.|Nein, nichts", "Ja, gern. Ich komme mit.|Ja, ich komme mit|Gern", "Ja, das passt gut.|Ja, passt|Passt gut", "Ja, gern. Ich habe Hunger.|Gern, ich habe Hunger|Ja, gern", "Abgemacht!|Abgemacht|Bis dann!"]'>
+
 ## التمرين 4: حوار — وقت الفراغ 🎯
 
 **أكمل الحوار بين Lisa و Tom:**
 
-**Lisa:** Hallo Tom, hast du am Wochenende etwas vor?
+> ✍️ اكتب ردّاً قصيراً مناسباً لـ Tom في كل خانة (عدة صيغ مقبولة).
 
-**Tom:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+| # | Lisa تقول | ردّ Tom |
+|---|-----------|---------|
+| 1 | Hallo Tom, hast du am Wochenende etwas vor? | ______________ |
+| 2 | Ich möchte ins Kino gehen. Kommst du mit? | ______________ |
+| 3 | Der Film fängt um 19 Uhr an. Ist das okay für dich? | ______________ |
+| 4 | Super! Sollen wir vorher noch etwas essen? | ______________ |
+| 5 | Gut, dann treffen wir uns um 17:30 Uhr am Bahnhof. | ______________ |
 
-**Lisa:** Ich möchte ins Kino gehen. Kommst du mit?
-
-**Tom:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Lisa:** Der Film fängt um 19 Uhr an. Ist das okay für dich?
-
-**Tom:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Lisa:** Super! Sollen wir vorher noch etwas essen?
-
-**Tom:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Lisa:** Gut, dann treffen wir uns um 17:30 Uhr am Bahnhof.
-
-**Tom:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+</div>
 
 ---
 
+<div class="exercise" markdown="1" data-type="text" data-answers='["Ich spiele gern Fußball.|Ich lese gern.|Ich höre gern Musik.", "Meine Hobbys sind Fußball und Lesen.|Mein Hobby ist Fotografieren.", "Ja, ich spiele Tennis.|Ja, ich spiele Fußball.|Nein, ich mache keinen Sport.", "Ja, ich treffe mich oft mit Freunden.|Ja, am Wochenende.", "Ich lese lieber.|Ich sehe lieber fern."]'>
+
 ## التمرين 5: اكتب عن هواياتك ✍️
 
-**اكتب فقرة (40-60 كلمة) عن هواياتك ووقت فراغك. استخدم الأسئلة كدليل:**
+**أجب عن الأسئلة بإجابات قصيرة، ثم استخدم إجاباتك لتكوين فقرة (40-60 كلمة) على ورقتك:**
 
-- Was machst du gern in deiner Freizeit?
-- Welche Hobbys hast du?
-- Machst du Sport? Welchen?
-- Triffst du dich mit Freunden?
-- Siehst du gern fern oder liest du lieber?
+| # | السؤال | إجابتك |
+|---|--------|--------|
+| 1 | Was machst du gern in deiner Freizeit? | ______________ |
+| 2 | Welche Hobbys hast du? | ______________ |
+| 3 | Machst du Sport? Welchen? | ______________ |
+| 4 | Triffst du dich mit Freunden? | ______________ |
+| 5 | Siehst du gern fern oder liest du lieber? | ______________ |
 
-✅ **مثال للحل:**
-
-> In meiner Freizeit mache ich gern Sport. Ich spiele Tennis und gehe einmal pro Woche schwimmen. Außerdem lese ich gern Romane und höre Musik. Am Wochenende treffe ich mich oft mit Freunden. Wir kochen zusammen oder gehen spazieren. Fernsehen schaue ich selten.
+</div>
 
 ---
 

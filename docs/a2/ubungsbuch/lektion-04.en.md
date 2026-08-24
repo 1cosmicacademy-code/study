@@ -5,94 +5,103 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["die Küche|Küche", "das Schlafzimmer|Schlafzimmer", "die Miete|Miete", "der Nachbar|Nachbar", "der Balkon|Balkon", "die Wohnung|Wohnung", "das Wohnzimmer|Wohnzimmer", "der Garten|Garten"]'>
+
 ## Exercise 1: Housing Vocabulary 🖊️
 
 **Fill in the blanks with the correct word from the box:**
 
-| das Wohnzimmer | der Balkon | die Miete | der Nachbar | die Wohnung | das Schlafzimmer | der Garten | die Küche |
-|----------------|------------|----------|-------------|-------------|------------------|------------|-----------|
+> das Wohnzimmer — der Balkon — die Miete — der Nachbar — die Wohnung — das Schlafzimmer — der Garten — die Küche
 
-1. We always eat in the \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.
-2. My bed is in the \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.
-3. The \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is 800 euros including utilities.
-4. Our \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is very loud.
-5. I like to sit on the \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ in the sun.
-6. The \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ has three rooms and is bright.
-7. We watch TV in the \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.
-8. The children play in the \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | We always eat in the ______. | ______________ |
+| 2 | My bed is in the ______. | ______________ |
+| 3 | The ______ is 800 euros including utilities. | ______________ |
+| 4 | Our ______ is very loud. | ______________ |
+| 5 | I like to sit on the ______ in the sun. | ______________ |
+| 6 | The ______ has three rooms and is bright. | ______________ |
+| 7 | We watch TV in the ______. | ______________ |
+| 8 | The children play in the ______. | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Wenn ich Zeit habe, gehe ich spazieren.|Wenn ich Zeit habe, gehe ich spazieren", "Wenn meine Nachbarin laut ist, kann ich nicht schlafen.|Wenn meine Nachbarin laut ist, kann ich nicht schlafen", "Wenn es regnet, bleiben wir zu Hause.|Wenn es regnet, bleiben wir zu Hause", "Wenn ich Urlaub habe, reise ich gern.|Wenn ich Urlaub habe, reise ich gern", "Wenn man im Zentrum wohnt, ist es teurer.|Wenn man im Zentrum wohnt, ist es teurer"]'>
 
 ## Exercise 2: Wenn Sentences 🔗
 
-**Connect the two sentences using "wenn":**
+**Connect the two sentences using "wenn" and write the full combined sentence (with the comma):**
 
-1. I have time. I go for a walk.
-   → \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+| # | Two sentences | Combined sentence |
+|---|---------------|-------------------|
+| 1 | I have time. + I go for a walk. | ______________ |
+| 2 | My neighbor is loud. + I can't sleep. | ______________ |
+| 3 | It rains. + We stay at home. | ______________ |
+| 4 | I have vacation. + I like to travel. | ______________ |
+| 5 | One lives in the center. + It is more expensive. | ______________ |
 
-2. My neighbor is loud. I can't sleep.
-   → \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-3. It rains. We stay at home.
-   → \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-4. I have vacation. I like to travel.
-   → \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-5. One lives in the center. It is more expensive.
-   → \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["auf", "auf", "unter", "vor", "neben", "hinter", "zwischen"]'>
 
 ## Exercise 3: Local Prepositions ✍️
 
 **Choose the correct preposition (in, auf, unter, neben, zwischen, vor, hinter):**
 
-1. The lamp is \_\_\_\_\_\_\_\_\_\_\_ the table. (on)
-2. The book is \_\_\_\_\_\_\_\_\_\_\_ the shelf. (in/on)
-3. The dog sleeps \_\_\_\_\_\_\_\_\_\_\_ the bed. (under)
-4. The desk is \_\_\_\_\_\_\_\_\_\_\_ the window. (in front of)
-5. The bathroom is \_\_\_\_\_\_\_\_\_\_\_ the bedroom. (next to)
-6. The garage is \_\_\_\_\_\_\_\_\_\_\_ the house. (behind)
-7. The sofa is \_\_\_\_\_\_\_\_\_\_\_ the table and the cabinet. (between)
+| # | Sentence | Preposition |
+|---|----------|-------------|
+| 1 | The lamp is ______ the table. (on) | ______________ |
+| 2 | The book is ______ the shelf. (in/on) | ______________ |
+| 3 | The dog sleeps ______ the bed. (under) | ______________ |
+| 4 | The desk is ______ the window. (in front of) | ______________ |
+| 5 | The bathroom is ______ the bedroom. (next to) | ______________ |
+| 6 | The garage is ______ the house. (behind) | ______________ |
+| 7 | The sofa is ______ the table and the cabinet. (between) | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Guten Tag! Herzlich willkommen im Haus!|Herzlich willkommen!", "Kein Problem. Wenn du Hilfe brauchst, sag einfach Bescheid.|Sag einfach Bescheid", "Gerne! Übrigens gilt ab 22 Uhr Ruhe im Haus.", "Ja, genau. Die meisten Nachbarn halten sich daran.|Ja, genau.", "Bis bald!|Auf Wiederhören!"]'>
 
 ## Exercise 4: Dialogue — Neighbors 🎯
 
-**Complete the dialogue between Anna (new tenant) and Frau Klein (her neighbor):**
+**Complete the dialogue: write Frau Klein's reply to each of Anna's lines (in German):**
 
-**Anna:** Hello, I'm Anna. I've been living in the apartment next door since today.
+| # | Anna says | Your reply (Frau Klein) |
+|---|-----------|-------------------------|
+| 1 | Hello, I'm Anna. I've been living in the apartment next door since today. | ______________ |
+| 2 | Yes, I just moved in. It's still a bit chaotic. | ______________ |
+| 3 | That's very kind! If I need help, I'll let you know. | ______________ |
+| 4 | Quiet time starts at 10 PM, right? That's good to know. | ______________ |
+| 5 | Thanks for the information! See you soon! | ______________ |
 
-**Frau Klein:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Anna:** Yes, I just moved in. It's still a bit chaotic.
-
-**Frau Klein:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Anna:** That's very kind! If I need help, I'll let you know.
-
-**Frau Klein:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Anna:** Quiet time starts at 10 PM, right? That's good to know.
-
-**Frau Klein:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-**Anna:** Thanks for the information! See you soon!
-
-**Frau Klein:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+</div>
 
 ---
 
-## Exercise 5: Describe Your Apartment ✍️
+<div class="exercise" data-type="text" markdown="1" data-answers='["Küche|die Küche", "Bad|Badezimmer|das Bad", "Schlafzimmer|das Schlafzimmer", "Balkon|der Balkon", "Miete|die Miete", "ruhig|leise"]'>
 
-**Write a paragraph (50-70 words) describing your apartment or house. Use the questions as a guide:**
+## Exercise 5: Complete the Apartment Description ✍️
 
-- Do you live in an apartment or a house?
-- How many rooms are there?
-- What does your apartment have? (balcony, garden, ...)
-- What is the location like? (center, suburb, quiet, ...)
-- What are your neighbors like?
+**Complete each sentence with one word from the word box (type only the word, without the article):**
+
+> **Wortschatz:** die Küche · das Bad · das Schlafzimmer · der Balkon · die Miete · ruhig
+
+| # | Sentence | Your word |
+|---|----------|-----------|
+| 1 | Wir kochen in der ______. | ______________ |
+| 2 | Wir duschen im ______. | ______________ |
+| 3 | Wir schlafen im ______. | ______________ |
+| 4 | Vom ______ aus sehen wir den Garten. | ______________ |
+| 5 | Die ______ kostet 650 Euro im Monat. | ______________ |
+| 6 | Unsere Nachbarn sind sehr ______ (nicht laut). | ______________ |
+
+</div>
 
 ---
 

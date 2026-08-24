@@ -6,34 +6,40 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["الرأس", "العين", "الأذن", "الأنف", "الفم", "السن|الأسنان", "الرقبة|الحلق", "الكتف", "الذراع", "اليد", "الإصبع", "الظهر", "البطن|المعدة", "الساق|الرجل", "الركبة", "القدم", "إصبع القدم", "القلب", "الرئة", "المعدة"]'>
+
 ## التمرين 1: أجزاء الجسم 🖊️
 
-**اكتب اسم الجزء بالعربية والصلة بالألمانية:**
+**اكتب معنى كل جزء بالعربية في خانة الإجابة:**
 
-| الرقم | الجزء بالألمانية (مفرد) | الجزء بالألمانية (جمع) | المعنى بالعربية |
-|-------|------------------------|----------------------|----------------|
-| 1 | der Kopf | die Köpfe | |
-| 2 | das Auge | die Augen | |
-| 3 | das Ohr | die Ohren | |
-| 4 | die Nase | die Nasen | |
-| 5 | der Mund | die Münder | |
-| 6 | der Zahn | die Zähne | |
-| 7 | der Hals | die Hälse | |
-| 8 | die Schulter | die Schultern | |
-| 9 | der Arm | die Arme | |
-| 10 | die Hand | die Hände | |
-| 11 | der Finger | die Finger | |
-| 12 | der Rücken | die Rücken | |
-| 13 | der Bauch | die Bäuche | |
-| 14 | das Bein | die Beine | |
-| 15 | das Knie | die Knie | |
-| 16 | der Fuß | die Füße | |
-| 17 | der Zeh | die Zehen | |
-| 18 | das Herz | die Herzen | |
-| 19 | die Lunge | die Lungen | |
-| 20 | der Magen | die Mägen | |
+| # | الجزء بالألمانية (مفرد) | الجزء بالألمانية (جمع) | المعنى بالعربية |
+|---|--------------------------|--------------------------|------------------|
+| 1 | der Kopf | die Köpfe | ______________ |
+| 2 | das Auge | die Augen | ______________ |
+| 3 | das Ohr | die Ohren | ______________ |
+| 4 | die Nase | die Nasen | ______________ |
+| 5 | der Mund | die Münder | ______________ |
+| 6 | der Zahn | die Zähne | ______________ |
+| 7 | der Hals | die Hälse | ______________ |
+| 8 | die Schulter | die Schultern | ______________ |
+| 9 | der Arm | die Arme | ______________ |
+| 10 | die Hand | die Hände | ______________ |
+| 11 | der Finger | die Finger | ______________ |
+| 12 | der Rücken | die Rücken | ______________ |
+| 13 | der Bauch | die Bäuche | ______________ |
+| 14 | das Bein | die Beine | ______________ |
+| 15 | das Knie | die Knie | ______________ |
+| 16 | der Fuß | die Füße | ______________ |
+| 17 | der Zeh | die Zehen | ______________ |
+| 18 | das Herz | die Herzen | ______________ |
+| 19 | die Lunge | die Lungen | ______________ |
+| 20 | der Magen | die Mägen | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Könnten Sie mir bitte die Wahrheit sagen?|Könnten Sie mir bitte die Wahrheit sagen", "Könnten Sie bitte das Fenster öffnen?|Könnten Sie bitte das Fenster öffnen", "Könntest du morgen früher kommen?|Könntest du morgen früher kommen", "Könntest du mir bitte das Wasser geben?|Könntest du mir bitte das Wasser geben", "Könnten Sie bitte den Arzt rufen?|Könnten Sie bitte den Arzt rufen", "Könnten Sie sich hier bitte setzen?|Könnten Sie sich hier bitte setzen|Würden Sie sich hier bitte setzen?", "Könntest du mir bitte die Medizin bringen?|Könntest du mir bitte die Medizin bringen", "Könnten Sie bitte den Arm heben?|Könnten Sie bitte den Arm heben", "Könnten Sie bitte tief einatmen?|Könnten Sie bitte tief einatmen", "Könnten Sie bitte im Wartezimmer warten?|Könnten Sie bitte im Wartezimmer warten", "Könnten Sie bitte die Tür schließen?|Könnten Sie bitte die Tür schließen", "Könnten Sie mir bitte Ihre Zunge zeigen?|Könnten Sie mir bitte Ihre Zunge zeigen", "Könnten Sie bitte aufstehen?|Könnten Sie bitte aufstehen", "Könnten Sie bitte viel Tee trinken?|Könnten Sie bitte viel Tee trinken", "Könnten Sie bitte im Bett bleiben?|Könnten Sie bitte im Bett bleiben"]'>
 
 ## التمرين 2: Konjunktiv II — الطلبات المهذبة 🔗
 
@@ -43,34 +49,35 @@
 - "Hilf mir!" → "Könntest du mir bitte helfen?"
 - "Geben Sie mir das Rezept!" → "Könnten Sie mir bitte das Rezept geben?"
 
-**الجمل:**
+| # | الجملة | الصيغة المهذبة |
+|---|--------|-----------------|
+| 1 | "Sagen Sie mir die Wahrheit!" | ______________ |
+| 2 | "Öffnen Sie das Fenster!" | ______________ |
+| 3 | "Komm morgen früher!" | ______________ |
+| 4 | "Gib mir das Wasser!" | ______________ |
+| 5 | "Rufen Sie den Arzt!" | ______________ |
+| 6 | "Setzen Sie sich hier!" | ______________ |
+| 7 | "Bring mir die Medizin!" | ______________ |
+| 8 | "Heben Sie den Arm!" | ______________ |
+| 9 | "Atmen Sie tief ein!" | ______________ |
+| 10 | "Warten Sie im Wartezimmer!" | ______________ |
+| 11 | "Schließen Sie die Tür!" | ______________ |
+| 12 | "Zeigen Sie mir Ihre Zunge!" | ______________ |
+| 13 | "Stehen Sie auf!" | ______________ |
+| 14 | "Trinken Sie viel Tee!" | ______________ |
+| 15 | "Bleiben Sie im Bett!" | ______________ |
 
-1. "Sagen Sie mir die Wahrheit!" →
-2. "Öffnen Sie das Fenster!" →
-3. "Komm morgen früher!" →
-4. "Gib mir das Wasser!" →
-5. "Rufen Sie den Arzt!" →
-6. "Setzen Sie sich hier!" →
-7. "Bring mir die Medizin!" →
-8. "Heben Sie den Arm!" →
-9. "Atmen Sie tief ein!" →
-10. "Warten Sie im Wartezimmer!" →
-11. "Schließen Sie die Tür!" →
-12. "Zeigen Sie mir Ihre Zunge!" →
-13. "Stehen Sie auf!" →
-14. "Trinken Sie viel Tee!" →
-15. "Bleiben Sie im Bett!" →
+</div>
 
 ---
 
+> Schmerzen — Husten — Fieber — der Termin — die Versicherungskarte — tut … weh — untersuchen — die Sprechstundenhilfe — das Rezept — krankgeschrieben — die Temperatur — messen — die Zunge — der Hals — die Tablette
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["einen Termin|ein Termin", "einen Termin|ein Termin|Termin", "Versicherungskarte|die Versicherungskarte", "Wartezimmer", "tun", "Hals|der Hals", "weh", "Husten|der Husten", "Fieber|das Fieber", "untersuchen", "messe", "Temperatur|die Temperatur", "eine Tablette|Tabletten|Tablette", "ein Rezept|Rezept", "krankgeschrieben"]'>
+
 ## التمرين 3: حوار عند الطبيب 💬
 
-**أكمل الحوار بين الطبيب والمريض باستخدام الكلمات في الصندوق:**
-
-| Schmerzen | Husten | Fieber | der Termin | die Versicherungskarte |
-|-----------|--------|--------|------------|------------------------|
-| tut … weh | untersuchen | die Sprechstundenhilfe | das Rezept | krankgeschrieben |
-| die Temperatur | messen | die Zunge | der Hals | die Tablette |
+**أكمل الحوار بين الطبيب والمريض باستخدام الكلمات في الصندوق أعلاه:**
 
 **الحوار:**
 
@@ -93,33 +100,69 @@
 **Arzt:** Ja, am besten sind Sie drei Tage (15) ___________. Und trinken Sie viel Tee!
 **Patient:** Danke. Auf Wiedersehen!
 
+| # | الفراغ | الإجابة |
+|---|--------|---------|
+| 1 | Guten Morgen. Haben Sie (1) ______? | ______________ |
+| 2 | Ja, ich habe um 10:00 Uhr (2) ______ bei Dr. Müller. | ______________ |
+| 3 | Haben Sie Ihre (3) ______ dabei? | ______________ |
+| 4 | Bitte setzen Sie sich im (4) ______. | ______________ |
+| 5 | Mir (5) ______ der Kopf und der ... | ______________ |
+| 6 | ... der Kopf und der (6) ______ | ______________ |
+| 7 | ... und der (6) ______ (7) ______. | ______________ |
+| 8 | Haben Sie auch (8) ______? | ______________ |
+| 9 | Ja, ich huste viel und habe (9) ______ — 38,5 Grad. | ______________ |
+| 10 | Ich muss Sie kurz (10) ______. | ______________ |
+| 11 | Jetzt (11) ______ ich Ihre ... | ______________ |
+| 12 | ... ich Ihre (12) ______. Sagen Sie „Ahh". | ______________ |
+| 13 | Ich verschreibe Ihnen (13) ______ | ______________ |
+| 14 | ... und (14) ______. | ______________ |
+| 15 | Am besten sind Sie drei Tage (15) ______. | ______________ |
+
+</div>
+
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Schnupfen|Husten|Halsschmerzen", "Fieber|Gliederschmerzen|Husten", "Kopfschmerzen|Lichtempfindlichkeit|Schwindel", "Übelkeit|Durchfall|Erbrechen", "juckende Augen|Hautausschlag|Niesen", "Schwindel|Gliederschmerzen", "Halsschmerzen|Schluckbeschwerden"]'>
 
 ## التمرين 4: وصف الأعراض — أكمل الجدول 🔗
 
-**املأ الجدول بالأعراض المناسبة لكل مرض:**
-
-| المرض (Krankheit) | الأعراض (Symptome) |
-|-------------------|-------------------|
-| 1. Erkältung | |
-| 2. Grippe | |
-| 3. Migräne | |
-| 4. Magenschmerzen | |
-| 5. Allergie | |
-| 6. Rückenschmerzen | |
-| 7. Halsentzündung | |
+**املأ الجدول بعرض واحد على الأقل من القائمة لكل مرض:**
 
 **استخدم الكلمات التالية:** Husten, Schnupfen, Niesen, Fieber, Kopfschmerzen, Gliederschmerzen, Übelkeit, Durchfall, Erbrechen, juckende Augen, Hautausschlag, Halsschmerzen, Schluckbeschwerden, Lichtempfindlichkeit, Schwindel
 
+| المرض (Krankheit) | الأعراض (Symptome) |
+|-------------------|---------------------|
+| 1. Erkältung | ______________ |
+| 2. Grippe | ______________ |
+| 3. Migräne | ______________ |
+| 4. Magenschmerzen | ______________ |
+| 5. Allergie | ______________ |
+| 6. Rückenschmerzen | ______________ |
+| 7. Halsentzündung | ______________ |
+
+</div>
+
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Man sollte jeden Tag Obst und Gemüse essen.|Iss jeden Tag Obst und Gemüse!|Man sollte jeden Tag Obst und Gemüse essen", "Man sollte viel Wasser trinken.|Trink viel Wasser!|Man sollte viel Wasser trinken", "Man sollte regelmäßig Sport treiben.|Treib regelmäßig Sport!|Man sollte regelmäßig Sport treiben", "Man sollte genug schlafen.|Schlaf genug!|Man sollte genug schlafen", "Man sollte nicht rauchen.|Rauche nicht!|Man sollte nicht rauchen"]'>
 
 ## التمرين 5: اكتب نصائح صحية ✍️
 
-**اكتب 10 نصائح للحفاظ على الصحة. استخدم "sollen" (Konjunktiv II: "sollte") أو "Imperativ" — أو كلاهما:**
+**اكتب نصيحة كاملة عن كل موضوع (استخدم "sollen" / Konjunktiv II "sollte" أو "Imperativ")، ثم وسّعها لتكوين 10 نصائح على ورقتك:**
 
 **مثال:**
 - **Sollte:** Man sollte jeden Tag Obst und Gemüse essen.
 - **Imperativ:** Iss jeden Tag Obst und Gemüse!
+
+| # | الموضوع | نصيحتك |
+|---|---------|---------|
+| 1 | Obst und Gemüse | ______________ |
+| 2 | Wasser trinken | ______________ |
+| 3 | Sport | ______________ |
+| 4 | Schlaf | ______________ |
+| 5 | Rauchen | ______________ |
+
+</div>
 
 ---
 

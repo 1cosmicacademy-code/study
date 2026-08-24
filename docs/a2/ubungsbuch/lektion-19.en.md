@@ -8,75 +8,106 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["c", "a", "f", "g", "e", "h", "b", "d"]'>
+
 ## Exercise 1: Travel Vocabulary — Match the Word 🖊️
 
-**Match the travel word on the left with its meaning or definition on the right:**
+**Match the travel word with the letter of its definition from the box:**
 
-| Word | Definition |
-|------|-----------|
-| 1. die Reise (trip) | a. The airplane starts and lands here. |
-| 2. der Flughafen (airport) | b. You use this to pay for a bus or train ride. |
-| 3. der Koffer (suitcase) | c. A journey to another country or city. |
-| 4. das Ticket (ticket) | d. You ride through the city in this, like a taxi. |
-| 5. die Bushaltestelle (bus stop) | e. You get on or off the bus here. |
-| 6. der Fahrplan (timetable) | f. A container for clothes when traveling. |
-| 7. die Fahrkarte (train/bus ticket) | g. A card for bus, train, or flight. |
-| 8. das Taxi (taxi) | h. Shows departure times for trains and buses. |
+> a. The airplane starts and lands here — b. You use this to pay for a bus or train ride — c. A journey to another country or city — d. You ride through the city in this, like a taxi — e. You get on or off the bus here — f. A container for clothes when traveling — g. A card for bus, train, or flight — h. Shows departure times for trains and buses
+
+| # | Word | Letter |
+|---|------|--------|
+| 1 | die Reise (trip) | ______________ |
+| 2 | der Flughafen (airport) | ______________ |
+| 3 | der Koffer (suitcase) | ______________ |
+| 4 | das Ticket (ticket) | ______________ |
+| 5 | die Bushaltestelle (bus stop) | ______________ |
+| 6 | der Fahrplan (timetable) | ______________ |
+| 7 | die Fahrkarte (train/bus ticket) | ______________ |
+| 8 | das Taxi (taxi) | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ich bin nach Italien gereist.|Ich bin nach Italien gereist", "Wir sind mit dem Zug gefahren.|Wir sind mit dem Zug gefahren", "Sie hat ein Hotelzimmer gebucht.|Sie hat ein Hotelzimmer gebucht", "Er hat seinen Koffer gepackt.|Er hat seinen Koffer gepackt", "Meine Eltern haben uns in Berlin besucht.|Meine Eltern haben uns in Berlin besucht", "Du hast ein Souvenir gekauft.|Du hast ein Souvenir gekauft", "Ich habe am Strand gelegen.|Ich habe am Strand gelegen", "Wir haben viele Sehenswürdigkeiten gesehen.|Wir haben viele Sehenswürdigkeiten gesehen"]'>
 
 ## Exercise 2: Perfekt Review — Past Vacation 🔗
 
-**Transform the following sentences from Präsens to Perfekt:**
+**Transform the following sentences from Präsens to Perfekt (write the complete sentence):**
 
-1. Ich **reise** nach Italien. → I __________________ to Italy __________________.
-2. Wir **fahren** mit dem Zug. → We __________________ by train __________________.
-3. Sie **bucht** ein Hotelzimmer. → She __________________ a hotel room __________________.
-4. Er **packt** seinen Koffer. → He __________________ his suitcase __________________.
-5. Meine Eltern **besuchen** uns in Berlin. → My parents __________________ us in Berlin __________________.
-6. Du **kaufst** ein Souvenir. → You __________________ a souvenir __________________.
-7. Ich **liege** am Strand. → I __________________ on the beach __________________.
-8. Wir **sehen** viele Sehenswürdigkeiten. → We __________________ many sights __________________.
+| # | Präsens | Perfekt |
+|---|---------|---------|
+| 1 | Ich **reise** nach Italien. | ______________ |
+| 2 | Wir **fahren** mit dem Zug. | ______________ |
+| 3 | Sie **bucht** ein Hotelzimmer. | ______________ |
+| 4 | Er **packt** seinen Koffer. | ______________ |
+| 5 | Meine Eltern **besuchen** uns in Berlin. | ______________ |
+| 6 | Du **kaufst** ein Souvenir. | ______________ |
+| 7 | Ich **liege** am Strand. | ______________ |
+| 8 | Wir **sehen** viele Sehenswürdigkeiten. | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["war", "bin nach Spanien geflogen", "Hat|Gefällt", "war", "hast du dort alles gemacht|hast du alles gemacht", "habe am Strand gelegen|habe dort gelegen", "habe die Stadt besichtigt|habe sie besichtigt", "Hast", "habe viel Paella und Tapas gegessen|habe viel Paella gegessen"]'>
 
 ## Exercise 3: Travel Stories Dialogue 💬
 
-**Complete the dialogue between two friends talking about their vacation:**
+**Complete the dialogue between two friends talking about their vacation (use Perfekt):**
 
-**Lisa:** Hallo Anna! Wie __________________ deine Reise?
-**Anna:** Super! Ich __________________ nach Spanien __________________. (fliegen)
-**Lisa:** __________________ dir das Wetter?
-**Anna:** Ja, es __________________ jeden Tag schön. (sein)
-**Lisa:** Was __________________ du dort alles __________________? (machen)
-**Anna:** Ich __________________ am Strand __________________ (liegen) und __________________ die Stadt __________________. (besichtigen)
-**Lisa:** __________________ du typisch spanisches Essen? (essen)
-**Anna:** Ja, ich __________________ viel Paella und Tapas __________________. (essen)
+| # | Dialogue | Answer |
+|---|----------|--------|
+| 1 | **Lisa:** Hallo Anna! Wie __________________ deine Reise? | ______________ |
+| 2 | **Anna:** Super! Ich __________________ (nach Spanien fliegen). | ______________ |
+| 3 | **Lisa:** __________________ dir das Wetter? | ______________ |
+| 4 | **Anna:** Ja, es __________________ jeden Tag schön. (sein) | ______________ |
+| 5 | **Lisa:** Und was __________________? (du / dort alles machen) | ______________ |
+| 6 | **Anna:** Ich __________________ (am Strand liegen). | ______________ |
+| 7 | Und ich __________________ (die Stadt besichtigen). | ______________ |
+| 8 | **Lisa:** __________________ du typisch spanisches Essen? (essen) | ______________ |
+| 9 | **Anna:** Ja, ich __________________ (viel Paella und Tapas essen). | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["geradeaus|straight ahead", "links|rechts|left|right", "gegenüber|across|opposite", "um|around", "An der Kreuzung|At the intersection", "zwischen|between"]'>
 
 ## Exercise 4: Directions Exercise 🗺️
 
 **Complete the sentences with the correct preposition: (geradeaus — links — rechts — an der Kreuzung — um die Ecke — gegenüber — zwischen)**
 
-1. Go __________________ here, then you'll see the train station.
-2. Turn __________________ at the traffic light.
-3. The hotel is __________________ from the bank.
-4. The church is __________________ the corner.
-5. __________________ you have to turn left.
-6. The restaurant is located __________________ the cinema and the pharmacy.
+| # | Sentence | Preposition |
+|---|----------|-------------|
+| 1 | Go __________________ here, then you will see the train station. | ______________ |
+| 2 | Turn __________________ at the traffic light. | ______________ |
+| 3 | The hotel is __________________ from the bank. | ______________ |
+| 4 | The church is __________________ the corner. | ______________ |
+| 5 | __________________ you have to turn left. | ______________ |
+| 6 | The restaurant is located __________________ the cinema and the pharmacy. | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ich bin nach Berlin gereist.|Ich bin nach Berlin gereist|nach Berlin", "Ich bin mit dem ICE gefahren.|Ich bin mit dem ICE gefahren|mit dem ICE|mit dem Zug", "Ich bin mit meiner Freundin verreist.|Ich bin mit meiner Freundin verreist|mit meiner Freundin", "Wir haben viele Sehenswürdigkeiten besichtigt.|Wir haben viele Sehenswürdigkeiten besichtigt|viele Sehenswürdigkeiten", "Ja, die Reise hat mir sehr gut gefallen.|Ja, die Reise hat mir sehr gut gefallen|ja"]'>
 
 ## Exercise 5: Write About a Trip You Took 📝
 
 **Answer the following questions in complete sentences (3-5 sentences each) using Perfekt:**
 
-1. **Wohin bist du gereist?** (Where did you travel to?)
-2. **Wie bist du gereist?** (How did you travel?)
-3. **Mit wem warst du unterwegs?** (Who were you traveling with?)
-4. **Was hast du dort gemacht?** (What did you do there?)
-5. **Hat dir die Reise gefallen?** (Did you like the trip?)
+| # | Question | Your answer |
+|---|----------|-------------|
+| 1 | **Wohin bist du gereist?** (Where did you travel to?) | ______________ |
+| 2 | **Wie bist du gereist?** (How did you travel?) | ______________ |
+| 3 | **Mit wem warst du unterwegs?** (Who were you traveling with?) | ______________ |
+| 4 | **Was hast du dort gemacht?** (What did you do there?) | ______________ |
+| 5 | **Hat dir die Reise gefallen?** (Did you like the trip?) | ______________ |
+
+</div>
 
 ---
 

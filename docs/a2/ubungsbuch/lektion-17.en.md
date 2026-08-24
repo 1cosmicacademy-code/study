@@ -8,49 +8,68 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["b", "d", "a", "e", "c", "f"]'>
+
 ## Exercise 1: Shop Vocabulary — Match Shop to Product 🖊️
 
-**Match the shop with the product sold there:**
+**Match the shop with the letter of the product sold there:**
 
-| Shop | Product |
-|------|---------|
-| 1. die Bäckerei (bakery) | a. Medications and creams |
-| 2. die Metzgerei (butcher) | b. Rolls and cakes |
-| 3. die Apotheke (pharmacy) | c. Books and stationery |
-| 4. das Kaufhaus (department store) | d. Meat and sausages |
-| 5. die Buchhandlung (bookstore) | e. Clothing, furniture, electronics |
-| 6. der Supermarkt (supermarket) | f. Food and drinks |
+> a. Medications and creams — b. Rolls and cakes — c. Books and stationery — d. Meat and sausages — e. Clothing, furniture, electronics — f. Food and drinks
+
+| # | Shop | Letter |
+|---|------|--------|
+| 1 | die Bäckerei (bakery) | ______________ |
+| 2 | die Metzgerei (butcher) | ______________ |
+| 3 | die Apotheke (pharmacy) | ______________ |
+| 4 | das Kaufhaus (department store) | ______________ |
+| 5 | die Buchhandlung (bookstore) | ______________ |
+| 6 | der Supermarkt (supermarket) | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["neues", "alte", "großen", "rote", "billige", "schnellen", "interessantes", "guten"]'>
 
 ## Exercise 2: Adjective Declension — Complete the Sentences 🔗
 
 **Complete the sentences with the correct adjective ending:**
 
-1. Ich kaufe ein _____ (neu) Auto. (Akkusativ)
-2. Das ist der _____ (alt) Tisch von meiner Oma. (Nominativ)
-3. Ich wohne in einem _____ (groß) Haus. (Dativ)
-4. Die _____ (rot) Bluse gefällt mir sehr gut. (Nominativ)
-5. Er sucht eine _____ (billig) Wohnung. (Akkusativ)
-6. Wir fahren mit dem _____ (schnell) Zug. (Dativ)
-7. Das ist ein _____ (interessant) Buch. (Nominativ)
-8. Ich schenke meiner _____ (gut) Freundin einen Schal. (Dativ)
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | Ich kaufe ein _____ (neu) Auto. (Akkusativ) | ______________ |
+| 2 | Das ist der _____ (alt) Tisch von meiner Oma. (Nominativ) | ______________ |
+| 3 | Ich wohne in einem _____ (groß) Haus. (Dativ) | ______________ |
+| 4 | Die _____ (rot) Bluse gefällt mir sehr gut. (Nominativ) | ______________ |
+| 5 | Er sucht eine _____ (billig) Wohnung. (Akkusativ) | ______________ |
+| 6 | Wir fahren mit dem _____ (schnell) Zug. (Dativ) | ______________ |
+| 7 | Das ist ein _____ (interessant) Buch. (Nominativ) | ______________ |
+| 8 | Ich schenke meiner _____ (gut) Freundin einen Schal. (Dativ) | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["helfen", "suche|möchte|brauche", "Größe", "kostet", "anprobieren|anziehen|mitnehmen", "drüben|dort|da"]'>
 
 ## Exercise 3: Shopping Dialogue 💬
 
 **Complete the dialogue between seller and customer:**
 
-**Verkäufer:** Guten Tag! Kann ich Ihnen __________________?
-**Kunde:** Ja, ich __________________ eine blaue Jacke.
-**Verkäufer:** Welche __________________ haben Sie denn?
-**Kunde:** Ich trage Größe M.
-**Verkäufer:** Hier ist eine schöne Jacke. Sie __________________ 89 Euro.
-**Kunde:** Die gefällt mir gut. Kann ich sie __________________?
-**Verkäufer:** Ja, natürlich. Die Umkleidekabinen sind __________________.
+| # | Dialogue | Missing word |
+|---|----------|--------------|
+| 1 | **Verkäufer:** Guten Tag! Kann ich Ihnen __________________? | ______________ |
+| 2 | **Kunde:** Ja, ich __________________ eine blaue Jacke. | ______________ |
+| 3 | **Verkäufer:** Welche __________________ haben Sie denn? | ______________ |
+| 4 | **Kunde:** Ich trage Größe M.<br>**Verkäufer:** Hier ist eine schöne Jacke. Sie __________________ 89 Euro. | ______________ |
+| 5 | **Kunde:** Die gefällt mir gut. Kann ich sie __________________? | ______________ |
+| 6 | **Verkäufer:** Ja, natürlich. Die Umkleidekabinen sind __________________. | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Von 9 bis 19 Uhr|Von 9 bis 19 Uhr.|von 09:00 bis 19:00|09:00 bis 19:00|09:00 - 19:00|09:00–19:00|10 Stunden", "Nein|Nein, es ist geschlossen|Nein, es ist geschlossen.|Nein, geschlossen", "Es ist geschlossen|Es ist geschlossen.|geschlossen|Es hat nicht geöffnet|nicht geöffnet", "Montag bis Freitag|Mo-Fr|Mo–Fr|Mo - Fr"]'>
 
 ## Exercise 4: Opening and Closing Times 🕐
 
@@ -61,21 +80,31 @@
 > - Sat: 09:00 – 16:00
 > - Sun: closed
 
-1. How long is the shop open on Monday?
-2. Is the shop open on Saturday at 18:00?
-3. What are the opening hours on Sunday?
-4. On which days is the shop open the longest?
+| # | Question | Answer |
+|---|----------|--------|
+| 1 | How long is the shop open on Monday? | ______________ |
+| 2 | Is the shop open on Saturday at 18:00? | ______________ |
+| 3 | What are the opening hours on Sunday? | ______________ |
+| 4 | On which days is the shop open the longest? | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Normalerweise kaufe ich im Supermarkt um die Ecke ein.|Normalerweise kaufe ich im Supermarkt um die Ecke ein|im Supermarkt", "Ich kaufe gern frische Lebensmittel ein.|Ich kaufe gern frische Lebensmittel ein|frische Lebensmittel|Obst und Gemüse", "Ich gehe zweimal pro Woche einkaufen.|Ich gehe zweimal pro Woche einkaufen|zweimal pro Woche", "Ich kaufe lieber im Geschäft ein.|Ich kaufe lieber im Geschäft ein|im Geschäft"]'>
 
 ## Exercise 5: Write About Your Shopping Habits 📝
 
 **Answer the following questions in complete sentences (3-5 sentences each):**
 
-1. **Wo kaufst du normalerweise ein?** (Where do you usually shop?)
-2. **Was kaufst du gern ein?** (What do you like to buy?)
-3. **Wie oft gehst du einkaufen?** (How often do you go shopping?)
-4. **Kaufst du lieber online oder im Geschäft?** (Do you prefer shopping online or in-store?)
+| # | Question | Your answer |
+|---|----------|-------------|
+| 1 | **Wo kaufst du normalerweise ein?** (Where do you usually shop?) | ______________ |
+| 2 | **Was kaufst du gern ein?** (What do you like to buy?) | ______________ |
+| 3 | **Wie oft gehst du einkaufen?** (How often do you go shopping?) | ______________ |
+| 4 | **Kaufst du lieber online oder im Geschäft?** (Do you prefer shopping online or in-store?) | ______________ |
+
+</div>
 
 ---
 

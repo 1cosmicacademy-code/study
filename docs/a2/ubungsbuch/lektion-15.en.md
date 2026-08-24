@@ -5,50 +5,65 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["c", "d", "b", "a", "f", "g", "e", "h", "i", "j"]'>
+
 ## Exercise 1: Car and Travel Vocabulary 🖊️
 
-**A. Match the German word with the English meaning:**
+**A. Match the German word with the letter of its English meaning from the box:**
 
-| Word | Meaning |
-|------|---------|
-| 1. das Auto | a. highway |
-| 2. der Fahrer | b. gas station |
-| 3. die Tankstelle | c. car |
-| 4. die Autobahn | d. driver |
-| 5. der Verkehr | e. roadmap |
-| 6. die Straße | f. traffic |
-| 7. die Landkarte | g. street |
-| 8. die Reise | h. journey/trip |
-| 9. das Benzin | i. petrol/gas |
-| 10. die Panne | j. breakdown |
+> a. highway — b. gas station — c. car — d. driver — e. roadmap — f. traffic — g. street — h. journey/trip — i. petrol/gas — j. breakdown
+
+| # | Word | Letter |
+|---|------|--------|
+| 1 | das Auto | ______________ |
+| 2 | der Fahrer | ______________ |
+| 3 | die Tankstelle | ______________ |
+| 4 | die Autobahn | ______________ |
+| 5 | der Verkehr | ______________ |
+| 6 | die Straße | ______________ |
+| 7 | die Landkarte | ______________ |
+| 8 | die Reise | ______________ |
+| 9 | das Benzin | ______________ |
+| 10 | die Panne | ______________ |
+
+</div>
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["Dieses", "Diese", "Diese", "Dieser", "Diese", "Diese", "Dieser", "Dieses"]'>
+
 ## Exercise 2: Demonstrativpronomen (dieser/diese/dieses) 📖
 
+**A. Choose the correct form of "dieser/diese/dieses":**
+
+| # | Sentence | Answer |
+|---|----------|--------|
+| 1 | _________ (Dieser / Diese / Dieses) Auto ist sehr schnell. | ______________ |
+| 2 | _________ (Dieser / Diese / Dieses) Straße führt nach München. | ______________ |
+| 3 | _________ (Dieser / Diese / Dieses) Tankstelle ist geöffnet. | ______________ |
+| 4 | _________ (Dieser / Diese / Dieses) Fahrer fährt sehr vorsichtig. | ______________ |
+| 5 | _________ (Dieser / Diese / Dieses) Reise war wunderbar. | ______________ |
+| 6 | _________ (Dieser / Diese / Dieses) Landkarte ist alt. | ______________ |
+| 7 | _________ (Dieser / Diese / Dieses) Verkehr ist schrecklich! | ______________ |
+| 8 | _________ (Dieser / Diese / Dieses) Benzin ist zu teuer. | ______________ |
+
 **Rule:**
+
 | Case | Masculine (der) | Feminine (die) | Neuter (das) | Plural (die) |
 |------|------------|------------|------------|----------|
 | Nominativ | dies**er** | dies**e** | dies**es** | dies**e** |
 | Akkusativ | dies**en** | dies**e** | dies**es** | dies**e** |
 | Dativ | dies**em** | dies**er** | dies**em** | dies**en** |
 
-**A. Choose the correct form of "dieser/diese/dieses":**
-
-1. _________ (Dieser / Diese / Dieses) Auto ist sehr schnell.
-2. _________ (Dieser / Diese / Dieses) Straße führt nach München.
-3. _________ (Dieser / Diese / Dieses) Tankstelle ist geöffnet.
-4. _________ (Dieser / Diese / Dieses) Fahrer fährt sehr vorsichtig.
-5. _________ (Dieser / Diese / Dieses) Reise war wunderbar.
-6. _________ (Dieser / Diese / Dieses) Landkarte ist alt.
-7. _________ (Dieser / Diese / Dieses) Verkehr ist schrecklich!
-8. _________ (Dieser / Diese / Dieses) Benzin ist zu teuer.
+</div>
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["Auto waschen|Wir müssen das Auto waschen|das Auto waschen", "Tank füllen|Wir müssen den Tank füllen|den Tank füllen", "eine Landkarte kaufen|Landkarte kaufen|eine Landkarte", "den Koffer packen|Koffer packen|den Koffer", "ein Hotel buchen|Hotel buchen|ein Hotel"]'>
+
 ## Exercise 3: Travel Preparation ✍️
 
-**A. Read the travel preparation list and answer the questions:**
+**A. Read the travel preparation list and answer the questions in full sentences:**
 
 > **Unsere Reisevorbereitung:**
 > - Auto waschen
@@ -59,42 +74,57 @@
 > - Hotel buchen
 > - Geld wechseln
 
-**Questions:**
-1. What must we do with the car?
-2. What must we do at the gas station?
-3. What must we buy?
-4. What must we pack?
-5. What must we book?
+| # | Question | Answer |
+|---|----------|--------|
+| 1 | What must we do with the car? | ______________ |
+| 2 | What must we do at the gas station? | ______________ |
+| 3 | What must we buy? | ______________ |
+| 4 | What must we pack? | ______________ |
+| 5 | What must we book? | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Zeit", "vor", "Reise", "See", "Kilometer", "Morgen|Vormittag", "Perfekt|prima|super|toll|gut", "Landkarte|Karte", "Essen"]'>
 
 ## Exercise 4: Trip Planning Dialogue 🗣️
 
-**A. Complete the dialogue between two people planning a car trip:**
+**A. Complete the blanks in the dialogue between two people planning a car trip:**
 
-**Paul:** Hallo Lisa! Hast du am Wochenende _________ (time)?
-**Lisa:** Ja, ich habe frei. Was hast du _________ (in mind)?
-**Paul:** Ich möchte eine _________ (trip) mit dem Auto machen.
-**Lisa:** Super! **Wohin** möchtest du fahren?
-**Paul:** Wie wäre es mit dem _________ (lake) am Stadtrand?
-**Lisa:** Gute Idee! **Wie weit** ist das von hier?
-**Paul:** Ungefähr 100 _________ (kilometers). Das dauert etwa 1,5 Stunden.
-**Lisa:** Das ist nicht weit. Sollen wir am _________ (morning) um 9 Uhr losfahren?
-**Paul:** Ja, _________ (perfect)! Ich habe schon eine _________ (map) vorbereitet.
-**Lisa:** Perfekt! Ich bringe _________ (food) und Getränke mit.
+| # | Dialogue | Missing word |
+|---|----------|--------------|
+| 1 | **Paul:** Hallo Lisa! Hast du am Wochenende _________ (time)? | ______________ |
+| 2 | **Lisa:** Ja, ich habe frei. Was hast du _________ (in mind)? | ______________ |
+| 3 | **Paul:** Ich möchte eine _________ (trip) mit dem Auto machen. | ______________ |
+| 4 | **Lisa:** Super! **Wohin** möchtest du fahren?<br>**Paul:** Wie wäre es mit dem _________ (lake) am Stadtrand? | ______________ |
+| 5 | **Lisa:** Gute Idee! **Wie weit** ist das von hier?<br>**Paul:** Ungefähr 100 _________ (kilometers). Das dauert etwa 1,5 Stunden. | ______________ |
+| 6 | **Lisa:** Das ist nicht weit. Sollen wir am _________ (morning) um 9 Uhr losfahren? | ______________ |
+| 7 | **Paul:** Ja, _________ (perfect)! | ______________ |
+| 8 | **Paul:** Ich habe schon eine _________ (map) vorbereitet. | ______________ |
+| 9 | **Lisa:** Perfekt! Ich bringe _________ (food) und Getränke mit. | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ich bin ans Meer gefahren.|Ich bin nach München gefahren.|ans Meer", "Mein Vater war der Fahrer.|Ich war der Fahrer.", "Die Fahrt hat drei Stunden gedauert.|drei Stunden", "Ja, wir hatten einen Stau.|Nein, es gab keine Probleme.|Nein, es gab keine Probleme", "Das Ziel war wunderschön.|Das Ziel war schön."]'>
 
 ## Exercise 5: Write about a Car Trip ✍️
 
 **A. Write 8-10 sentences about a trip you took by car (or a trip you would like to take). Use: das Auto, der Fahrer, die Autobahn, die Reise, fahren, tanken, die Landkarte, der Stau, das Ziel**
 
-**Guiding questions:**
-- Where did you go?
-- Who was the driver?
-- How long did the trip take?
-- Were there any problems? (traffic jam, breakdown)
-- How was the destination?
+**Answer each guiding question with a complete sentence:**
+
+| # | Guiding question | Your sentence |
+|---|------------------|---------------|
+| 1 | Where did you go? | ______________ |
+| 2 | Who was the driver? | ______________ |
+| 3 | How long did the trip take? | ______________ |
+| 4 | Were there any problems? (traffic jam, breakdown) | ______________ |
+| 5 | How was the destination? | ______________ |
+
+</div>
 
 **B. Write 6-8 sentences about the advantages and disadvantages of traveling by car compared to train or plane:**
 

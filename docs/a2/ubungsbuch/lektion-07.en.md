@@ -6,120 +6,165 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["head", "eye", "ear", "nose", "mouth", "tooth|teeth", "neck|throat", "shoulder", "arm", "hand", "finger", "back", "stomach|belly", "leg", "knee", "foot", "toe", "heart", "lung", "stomach"]'>
+
 ## Exercise 1: Body Parts 🖊️
 
-**Write the German and English names of the body parts:**
+**Write the English meaning of each body part in the answer column:**
 
 | # | German (Singular) | German (Plural) | English |
 |---|-------------------|-----------------|---------|
-| 1 | der Kopf | die Köpfe | |
-| 2 | das Auge | die Augen | |
-| 3 | das Ohr | die Ohren | |
-| 4 | die Nase | die Nasen | |
-| 5 | der Mund | die Münder | |
-| 6 | der Zahn | die Zähne | |
-| 7 | der Hals | die Hälse | |
-| 8 | die Schulter | die Schultern | |
-| 9 | der Arm | die Arme | |
-| 10 | die Hand | die Hände | |
-| 11 | der Finger | die Finger | |
-| 12 | der Rücken | die Rücken | |
-| 13 | der Bauch | die Bäuche | |
-| 14 | das Bein | die Beine | |
-| 15 | das Knie | die Knie | |
-| 16 | der Fuß | die Füße | |
-| 17 | der Zeh | die Zehen | |
-| 18 | das Herz | die Herzen | |
-| 19 | die Lunge | die Lungen | |
-| 20 | der Magen | die Mägen | |
+| 1 | der Kopf | die Köpfe | ______________ |
+| 2 | das Auge | die Augen | ______________ |
+| 3 | das Ohr | die Ohren | ______________ |
+| 4 | die Nase | die Nasen | ______________ |
+| 5 | der Mund | die Münder | ______________ |
+| 6 | der Zahn | die Zähne | ______________ |
+| 7 | der Hals | die Hälse | ______________ |
+| 8 | die Schulter | die Schultern | ______________ |
+| 9 | der Arm | die Arme | ______________ |
+| 10 | die Hand | die Hände | ______________ |
+| 11 | der Finger | die Finger | ______________ |
+| 12 | der Rücken | die Rücken | ______________ |
+| 13 | der Bauch | die Bäuche | ______________ |
+| 14 | das Bein | die Beine | ______________ |
+| 15 | das Knie | die Knie | ______________ |
+| 16 | der Fuß | die Füße | ______________ |
+| 17 | der Zeh | die Zehen | ______________ |
+| 18 | das Herz | die Herzen | ______________ |
+| 19 | die Lunge | die Lungen | ______________ |
+| 20 | der Magen | die Mägen | ______________ |
+
+</div>
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["Könnten Sie mir bitte die Wahrheit sagen?|Könnten Sie mir bitte die Wahrheit sagen", "Könnten Sie bitte das Fenster öffnen?|Könnten Sie bitte das Fenster öffnen", "Könntest du morgen früher kommen?|Könntest du morgen früher kommen", "Könntest du mir bitte das Wasser geben?|Könntest du mir bitte das Wasser geben", "Könnten Sie bitte den Arzt rufen?|Könnten Sie bitte den Arzt rufen", "Könnten Sie sich hier bitte setzen?|Könnten Sie sich hier bitte setzen|Würden Sie sich hier bitte setzen?", "Könntest du mir bitte die Medizin bringen?|Könntest du mir bitte die Medizin bringen", "Könnten Sie bitte den Arm heben?|Könnten Sie bitte den Arm heben", "Könnten Sie bitte tief einatmen?|Könnten Sie bitte tief einatmen", "Könnten Sie bitte im Wartezimmer warten?|Könnten Sie bitte im Wartezimmer warten", "Könnten Sie bitte die Tür schließen?|Könnten Sie bitte die Tür schließen", "Könnten Sie mir bitte Ihre Zunge zeigen?|Könnten Sie mir bitte Ihre Zunge zeigen", "Könnten Sie bitte aufstehen?|Könnten Sie bitte aufstehen", "Könnten Sie bitte viel Tee trinken?|Könnten Sie bitte viel Tee trinken", "Könnten Sie bitte im Bett bleiben?|Könnten Sie bitte im Bett bleiben"]'>
+
 ## Exercise 2: Konjunktiv II — Polite Requests 🔗
 
-**Convert the following commands into polite Konjunktiv II requests:**
+**Convert the following commands into polite Konjunktiv II requests (in German):**
 
 **Example:**
 - "Help me!" → "Could you please help me?"
 - "Give me the prescription!" → "Could you please give me the prescription?"
 
-**Sentences:**
+| # | Command | Polite request (Konjunktiv II) |
+|---|---------|-------------------------------|
+| 1 | "Tell me the truth!" | ______________ |
+| 2 | "Open the window!" | ______________ |
+| 3 | "Come earlier tomorrow!" | ______________ |
+| 4 | "Give me the water!" | ______________ |
+| 5 | "Call the doctor!" | ______________ |
+| 6 | "Sit down here!" | ______________ |
+| 7 | "Bring me the medicine!" | ______________ |
+| 8 | "Lift your arm!" | ______________ |
+| 9 | "Breathe deeply!" | ______________ |
+| 10 | "Wait in the waiting room!" | ______________ |
+| 11 | "Close the door!" | ______________ |
+| 12 | "Show me your tongue!" | ______________ |
+| 13 | "Stand up!" | ______________ |
+| 14 | "Drink a lot of tea!" | ______________ |
+| 15 | "Stay in bed!" | ______________ |
 
-1. "Tell me the truth!" →
-2. "Open the window!" →
-3. "Come earlier tomorrow!" →
-4. "Give me the water!" →
-5. "Call the doctor!" →
-6. "Sit down here!" →
-7. "Bring me the medicine!" →
-8. "Lift your arm!" →
-9. "Breathe deeply!" →
-10. "Wait in the waiting room!" →
-11. "Close the door!" →
-12. "Show me your tongue!" →
-13. "Stand up!" →
-14. "Drink a lot of tea!" →
-15. "Stay in bed!" →
+</div>
 
 ---
+
+> Schmerzen — Husten — Fieber — der Termin — die Versicherungskarte — tut … weh — untersuchen — die Sprechstundenhilfe — das Rezept — krankgeschrieben — die Temperatur — messen — die Zunge — der Hals — die Tablette
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["einen Termin|ein Termin", "einen Termin|ein Termin|Termin", "Versicherungskarte|die Versicherungskarte", "Wartezimmer", "tun", "Hals|der Hals", "weh", "Husten|der Husten", "Fieber|das Fieber", "untersuchen", "messe", "Temperatur|die Temperatur", "eine Tablette|Tabletten|Tablette", "ein Rezept|Rezept", "krankgeschrieben"]'>
 
 ## Exercise 3: Doctor Dialogue 💬
 
-**Complete the dialogue between doctor and patient using the words in the box:**
+**Complete the dialogue between doctor and patient using the words in the box above:**
 
-| pain | cough | fever | appointment | insurance card |
-|------|-------|-------|-------------|----------------|
-| hurts | examine | receptionist | prescription | sick leave |
-| temperature | take | tongue | throat | tablet / pill |
+> ✍️ Fill in the German words in the dialogue below.
 
 **Dialogue:**
 
-**Receptionist:** Good morning. Do you have (1) ___________?
-**Patient:** Yes, I have (2) ___________ at 10:00 AM with Dr. Müller.
-**Receptionist:** Do you have your (3) ___________ with you?
-**Patient:** Yes, here it is.
-**Receptionist:** Thank you. Please have a seat in the (4) ___________. The doctor will call you in a moment.
+**Sprechstundenhilfe:** Guten Morgen. Haben Sie (1) ___________?
+**Patient:** Ja, ich habe um 10:00 Uhr (2) ___________ bei Dr. Müller.
+**Sprechstundenhilfe:** Haben Sie Ihre (3) ___________ dabei?
+**Patient:** Ja, hier bitte.
+**Sprechstundenhilfe:** Danke. Bitte setzen Sie sich im (4) ___________. Der Arzt ruft Sie gleich auf.
 
-*(A few minutes later…)*
+*(Nach ein paar Minuten…)*
 
-**Doctor:** Good day, Mr. Schulz. What seems to be the problem?
-**Patient:** Good day, Doctor. My head (5) ___________ and my (6) ___________ (7) ___________.
-**Doctor:** Do you also have a (8) ___________?
-**Patient:** Yes, I cough a lot and I have (9) ___________ — 38.5 degrees.
-**Doctor:** I need to (10) ___________ you. Please breathe in deeply. … Now I'll (11) ___________ your (12) ___________. Say "Ahh."
+**Arzt:** Guten Tag, Herr Schulz. Was fehlt Ihnen denn?
+**Patient:** Guten Tag, Herr Doktor. Mir (5) ___________ der Kopf und der (6) ___________ (7) ___________.
+**Arzt:** Haben Sie auch (8) ___________?
+**Patient:** Ja, ich huste viel und habe (9) ___________ — 38,5 Grad.
+**Arzt:** Ich muss Sie kurz (10) ___________. Bitte atmen Sie tief ein. … Jetzt (11) ___________ ich Ihre (12) ___________. Sagen Sie „Ahh".
 **Patient:** Ahhh…
-**Doctor:** Your throat is red. You have a cold. I'll prescribe you (13) ___________ and (14) ___________.
-**Patient:** Thank you very much, Doctor. Do I need to stay in bed?
-**Doctor:** Yes, it's best you take (15) ___________ for three days. And drink a lot of tea!
-**Patient:** Thank you. Goodbye!
+**Arzt:** Der Hals ist rot. Sie haben eine Erkältung. Ich verschreibe Ihnen (13) ___________ und (14) ___________.
+**Patient:** Vielen Dank, Herr Doktor. Muss ich im Bett bleiben?
+**Arzt:** Ja, am besten sind Sie drei Tage (15) ___________. Und trinken Sie viel Tee!
+**Patient:** Danke. Auf Wiedersehen!
+
+| # | Blank | Answer |
+|---|-------|--------|
+| 1 | Guten Morgen. Haben Sie (1) ______? | ______________ |
+| 2 | Ja, ich habe um 10:00 Uhr (2) ______ bei Dr. Müller. | ______________ |
+| 3 | Haben Sie Ihre (3) ______ dabei? | ______________ |
+| 4 | Bitte setzen Sie sich im (4) ______. | ______________ |
+| 5 | Mir (5) ______ der Kopf und der ... | ______________ |
+| 6 | ... der Kopf und der (6) ______ | ______________ |
+| 7 | ... und der (6) ______ (7) ______. | ______________ |
+| 8 | Haben Sie auch (8) ______? | ______________ |
+| 9 | Ja, ich huste viel und habe (9) ______ — 38,5 Grad. | ______________ |
+| 10 | Ich muss Sie kurz (10) ______. | ______________ |
+| 11 | Jetzt (11) ______ ich Ihre ... | ______________ |
+| 12 | ... ich Ihre (12) ______. Sagen Sie „Ahh". | ______________ |
+| 13 | Ich verschreibe Ihnen (13) ______ | ______________ |
+| 14 | ... und (14) ______. | ______________ |
+| 15 | Am besten sind Sie drei Tage (15) ______. | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["runny nose|cough|sore throat", "fever|body aches|cough", "headache|light sensitivity|dizziness", "nausea|diarrhea|vomiting", "itchy eyes|rash|sneezing", "dizziness|body aches", "sore throat|difficulty swallowing"]'>
 
 ## Exercise 4: Symptoms Fill — Complete the Table 🔗
 
-**Fill in the table with appropriate symptoms for each illness:**
-
-| Illness (Krankheit) | Symptoms (Symptome) |
-|--------------------|--------------------|
-| 1. Cold (Erkältung) | |
-| 2. Flu (Grippe) | |
-| 3. Migraine (Migräne) | |
-| 4. Stomach ache (Magenschmerzen) | |
-| 5. Allergy (Allergie) | |
-| 6. Back pain (Rückenschmerzen) | |
-| 7. Sore throat (Halsentzündung) | |
+**Fill in the table with at least one appropriate symptom from the list for each illness:**
 
 **Use the following words:** cough, runny nose, sneezing, fever, headache, body aches, nausea, diarrhea, vomiting, itchy eyes, rash, sore throat, difficulty swallowing, light sensitivity, dizziness
 
+| Illness (Krankheit) | Symptoms (Symptome) |
+|---------------------|---------------------|
+| 1. Cold (Erkältung) | ______________ |
+| 2. Flu (Grippe) | ______________ |
+| 3. Migraine (Migräne) | ______________ |
+| 4. Stomach ache (Magenschmerzen) | ______________ |
+| 5. Allergy (Allergie) | ______________ |
+| 6. Back pain (Rückenschmerzen) | ______________ |
+| 7. Sore throat (Halsentzündung) | ______________ |
+
+</div>
+
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Man sollte jeden Tag Obst und Gemüse essen.|Iss jeden Tag Obst und Gemüse!|Man sollte jeden Tag Obst und Gemüse essen", "Man sollte viel Wasser trinken.|Trink viel Wasser!|Man sollte viel Wasser trinken", "Man sollte regelmäßig Sport treiben.|Treib regelmäßig Sport!|Man sollte regelmäßig Sport treiben", "Man sollte genug schlafen.|Schlaf genug!|Man sollte genug schlafen", "Man sollte nicht rauchen.|Rauche nicht!|Man sollte nicht rauchen"]'>
 
 ## Exercise 5: Write Health Tips ✍️
 
-**Write 10 tips for staying healthy. Use "sollte" (Konjunktiv II of "sollen") or the imperative form — or both:**
+**Write a complete tip for each topic (use "sollte" / Konjunktiv II or the imperative), then extend it to 10 tips on your own paper:**
 
 **Example:**
 - **Sollte:** Man sollte jeden Tag Obst und Gemüse essen. (One should eat fruit and vegetables every day.)
 - **Imperative:** Iss jeden Tag Obst und Gemüse! (Eat fruit and vegetables every day!)
+
+| # | Topic | Your tip |
+|---|-------|----------|
+| 1 | Obst und Gemüse | ______________ |
+| 2 | Wasser trinken | ______________ |
+| 3 | Sport | ______________ |
+| 4 | Schlaf | ______________ |
+| 5 | Rauchen | ______________ |
+
+</div>
 
 ---
 

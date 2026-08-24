@@ -9,93 +9,97 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["die Kindheit|Kindheit", "der Wunsch|Wunsch", "die Erinnerung|Erinnerung", "das Ziel|Ziel", "die Hoffnung|Hoffnung", "der Traum|Traum"]'>
+
 ## التمرين 1: مفردات الذكريات والرغبات — املأ الفراغ 🖊️
 
-**اختر الكلمة المناسبة لكل جملة:**
+**اختر الكلمة المناسبة لكل جملة من الصندوق:**
 
-| die Erinnerung | der Wunsch | das Ziel | die Hoffnung | die Kindheit | der Traum |
-|----------------|------------|----------|--------------|--------------|-----------|
+> die Erinnerung — der Wunsch — das Ziel — die Hoffnung — die Kindheit — der Traum
 
-1. Früher, in meiner __________________, habe ich viel mit meinen Freunden gespielt.
-2. Mein größter __________________ ist eine Weltreise.
-3. Ich habe eine schöne __________________ an meinen ersten Schultag.
-4. Mein __________________ für nächstes Jahr ist, Deutsch zu lernen.
-5. Die __________________, dass alles gut wird, gibt mir Kraft.
-6. Sein __________________ ist es, eines Tages ein eigenes Haus zu haben.
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Früher, in meiner _______________, habe ich viel mit meinen Freunden gespielt. | ______________ |
+| 2 | Mein größter _______________ ist eine Weltreise. | ______________ |
+| 3 | Ich habe eine schöne _______________ an meinen ersten Schultag. | ______________ |
+| 4 | Mein _______________ für nächstes Jahr ist, Deutsch zu lernen. | ______________ |
+| 5 | Die _______________, dass alles gut wird, gibt mir Kraft. | ______________ |
+| 6 | Sein _______________ ist es, eines Tages ein eigenes Haus zu haben. | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Als ich klein war, habe ich viel mit meinem Opa gespielt.|Als ich klein war, habe ich viel mit meinem Opa gespielt", "Als wir im Urlaub waren, hat es jeden Tag geregnet.|Als wir im Urlaub waren, hat es jeden Tag geregnet", "Als ich nach Hause kam, kochte meine Mutter Abendessen.|Als ich nach Hause kam, kochte meine Mutter Abendessen", "Als sie die Nachricht hörte, freute sie sich sehr.|Als sie die Nachricht hörte, freute sie sich sehr", "Als wir uns zum ersten Mal trafen, waren wir beide sehr nervös.|Als wir uns zum ersten Mal trafen, waren wir beide sehr nervös"]'>
 
 ## التمرين 2: Nebensätze mit "als" (الجمل الثانوية مع als) 🔗
 
-**اربط الجمل باستخدام "als":**
+**اربط الجملتين في جملة واحدة باستخدام "als":**
 
-1. Ich war klein. Ich habe viel mit meinem Opa gespielt.
-   → Als ich klein ____________, ____________ ich viel mit meinem Opa ____________.
+| # | الجملتان | الجملة المركبة |
+|---|----------|-----------------|
+| 1 | Ich war klein.<br>Ich habe viel mit meinem Opa gespielt. | ______________ |
+| 2 | Wir waren im Urlaub.<br>Es hat jeden Tag geregnet. | ______________ |
+| 3 | Ich kam nach Hause.<br>Meine Mutter kochte Abendessen. | ______________ |
+| 4 | Sie hörte die Nachricht.<br>Sie freute sich sehr. | ______________ |
+| 5 | Wir trafen uns zum ersten Mal.<br>Wir waren beide sehr nervös. | ______________ |
 
-2. Wir waren im Urlaub. Es hat jeden Tag geregnet.
-   → Als wir im Urlaub ____________, ____________ es jeden Tag ____________.
-
-3. Ich kam nach Hause. Meine Mutter kochte Abendessen.
-   → Als ich nach Hause ____________, ____________ meine Mutter Abendessen.
-
-4. Sie hörte die Nachricht. Sie freute sich sehr.
-   → Als sie die Nachricht ____________, ____________ sie sich sehr.
-
-5. Wir trafen uns zum ersten Mal. Wir waren beide sehr nervös.
-   → Als wir uns zum ersten Mal ____________, ____________ wir beide sehr nervös.
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Ich würde gern ein Auto haben.|Ich würde gern ein Auto haben|Ich würde gerne ein Auto haben", "Sie würde gern in Berlin wohnen.|Sie würde gern in Berlin wohnen|Sie würde gerne in Berlin wohnen", "Wir würden gern eine Weltreise machen.|Wir würden gern eine Weltreise machen|Wir würden gerne eine Weltreise machen", "Er würde gern perfekt Deutsch sprechen.|Er würde gern perfekt Deutsch sprechen|Er würde gerne perfekt Deutsch sprechen", "Ihr würdet gern mehr Zeit haben.|Ihr würdet gern mehr Zeit haben|Ihr würdet gerne mehr Zeit haben", "Ich würde gern fliegen.|Ich würde gern fliegen|Ich würde gerne fliegen"]'>
 
 ## التمرين 3: التعبير عن الأمنيات (würde + Infinitiv) ✍️
 
-**حوّل الجمل إلى أمنيات باستخدام würde + Infinitiv:**
+**حوّل الجمل إلى أمنيات باستخدام würde + Infinitiv (اكتب الجملة كاملة):**
 
-| الجملة الأصلية | الأمنية (würde) |
-|----------------|-----------------|
-| 1. Ich habe ein Auto. | Ich __________________ gern ein Auto __________________. |
-| 2. Sie wohnt in Berlin. | Sie __________________ gern in Berlin __________________. |
-| 3. Wir machen eine Weltreise. | Wir __________________ gern eine Weltreise __________________. |
-| 4. Er spricht perfekt Deutsch. | Er __________________ gern perfekt Deutsch __________________. |
-| 5. Ihr habt mehr Zeit. | Ihr __________________ gern mehr Zeit __________________. |
-| 6. Ich kann fliegen. | Ich __________________ gern __________________ __________________. |
+| # | الجملة الأصلية | الأمنية |
+|---|----------------|---------|
+| 1 | Ich habe ein Auto. | ______________ |
+| 2 | Sie wohnt in Berlin. | ______________ |
+| 3 | Wir machen eine Weltreise. | ______________ |
+| 4 | Er spricht perfekt Deutsch. | ______________ |
+| 5 | Ihr habt mehr Zeit. | ______________ |
+| 6 | Ich kann fliegen. | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["als wir Kinder waren", "spielten", "erinnerst", "war", "machst du heute gern|machst du", "würde gern ans Meer fahren|würde gerne ans Meer fahren"]'>
 
 ## التمرين 4: حوار عن الذكريات والرغبات 💬
 
 **أكمل الحوار بين صديقين يتحدثان عن ذكرياتهما وأمنياتهما:**
 
-**Tobias:** Weißt du noch, als wir __________________ (sein) Kinder __________________ (sein)?
-**Mia:** Ja, wir __________________ (spielen) jeden Tag zusammen im Park.
-**Tobias:** __________________ (erinnern) du dich an unseren Lehrer Herrn Schmidt?
-**Mia:** Ja, er __________________ (sein) sehr nett, aber auch streng.
-**Tobias:** Was __________________ (machen) du heute gern, wenn du frei __________________ (haben)?
-**Mia:** Ich __________________ (würde) gern ans Meer __________________ (fahren).
+| # | الحوار | الإجابة |
+|---|--------|---------|
+| 1 | **Tobias:** Weißt du noch, __________________? (wir / Kinder sein) | ______________ |
+| 2 | **Mia:** Ja, wir __________________ (spielen) jeden Tag zusammen im Park. | ______________ |
+| 3 | **Tobias:** __________________ (erinnern) du dich an unseren Lehrer Herrn Schmidt? | ______________ |
+| 4 | **Mia:** Ja, er __________________ (sein) sehr nett, aber auch streng. | ______________ |
+| 5 | **Tobias:** Was __________________ (du / heute gern machen), wenn du frei hast? | ______________ |
+| 6 | **Mia:** Ich __________________ (gern / ans Meer fahren). | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Als ich klein war, habe ich sehr gern mit meinem Bruder gespielt.|Als ich klein war, habe ich sehr gern mit meinem Bruder gespielt|mit meinem Bruder gespielt", "Eine schöne Erinnerung an meine Schulzeit ist der Ausflug ins Schullandheim.|Eine schöne Erinnerung an meine Schulzeit ist der Ausflug ins Schullandheim|der Ausflug ins Schullandheim", "Wenn ich könnte, würde ich früher mit dem Deutschlernen anfangen.|Wenn ich könnte, würde ich früher mit dem Deutschlernen anfangen|früher mit dem Deutschlernen anfangen", "Mein größter Wunsch für die Zukunft ist es, eines Tages in Deutschland zu leben.|Mein größter Wunsch für die Zukunft ist es, eines Tages in Deutschland zu leben|eines Tages in Deutschland zu leben"]'>
 
 ## التمرين 5: اكتب عن ذكرياتك وأمنياتك 📝
 
 **أجب عن الأسئلة التالية بجمل كاملة (3-5 جمل لكل سؤال):**
 
-1. **Was hast du in deiner Kindheit gern gemacht?** (ماذا كنت تحب أن تفعل في طفولتك؟)
-2. **Welche schöne Erinnerung hast du an deine Schulzeit?** (ما هي الذكرى الجميلة التي لديك عن أيام المدرسة؟)
-3. **Was würdest du heute anders machen, wenn du könntest?** (ماذا ستفعل بشكل مختلف اليوم لو استطعت؟)
-4. **Welche Wünsche oder Träume hast du für die Zukunft?** (ما هي الأمنيات أو الأحلام التي لديك للمستقبل؟)
+| # | السؤال | إجابتك |
+|---|--------|---------|
+| 1 | **Was hast du in deiner Kindheit gern gemacht?** (ماذا كنت تحب أن تفعل في طفولتك؟) | ______________ |
+| 2 | **Welche schöne Erinnerung hast du an deine Schulzeit?** (ما هي الذكرى الجميلة التي لديك عن أيام المدرسة؟) | ______________ |
+| 3 | **Was würdest du heute anders machen, wenn du könntest?** (ماذا ستفعل بشكل مختلف اليوم لو استطعت؟) | ______________ |
+| 4 | **Welche Wünsche oder Träume hast du für die Zukunft?** (ما هي الأمنيات أو الأحلام التي لديك للمستقبل؟) | ______________ |
 
-✅ **مثال للحل:**
-
-1. **Was hast du in deiner Kindheit gern gemacht?**
-   Als ich klein war, habe ich sehr gern mit meinem Bruder gespielt. Wir haben oft Fußball im Garten gespielt oder sind Fahrrad gefahren. In den Sommerferien waren wir immer am See zum Schwimmen.
-
-2. **Welche schöne Erinnerung hast du an deine Schulzeit?**
-   Eine schöne Erinnerung an meine Schulzeit ist der Ausflug ins Schullandheim. Wir sind eine Woche in den Bergen gewandert und haben abends zusammen am Lagerfeuer gesessen. Das war eine tolle Zeit.
-
-3. **Was würdest du heute anders machen, wenn du könntest?**
-   Wenn ich könnte, würde ich früher mit dem Deutschlernen anfangen. Ich würde auch mehr reisen, bevor ich mit der Arbeit angefangen habe. Außerdem würde ich öfter meine Großeltern besuchen.
-
-4. **Welche Wünsche oder Träume hast du für die Zukunft?**
-   Mein größter Wunsch für die Zukunft ist es, eines Tages in Deutschland zu leben. Ich möchte meinen Master in Deutschland machen und dort arbeiten. Ich würde auch gern die ganze Welt bereisen und viele verschiedene Kulturen kennenlernen.
+</div>
 
 ---
 

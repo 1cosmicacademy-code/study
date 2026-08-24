@@ -6,99 +6,133 @@
 
 ---
 
+> أ. الحماية — ب. حادث — ج. الخطر — د. السلامة — هـ. الإصابة — و. أحذية السلامة — ز. الخوذة — ح. النظارات الواقية — ط. القفازات الواقية — ي. سترة السلامة / السترة العاكسة — ك. مخرج الطوارئ — ل. حقيبة الإسعافات الأولية — م. إنذار الحريق — ن. طفاية الحريق — س. الإسعافات الأولية — ع. القاعدة / التعليمات — ف. معدات الحماية الشخصية — ص. الحماية من الحرائق
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["د|السلامة", "ج|الخطر", "ب|حادث", "أ|الحماية", "هـ|الإصابة", "ز|الخوذة", "ح|النظارات الواقية", "ي|سترة السلامة|سترة السلامة / السترة العاكسة", "ط|القفازات الواقية", "و|أحذية السلامة", "ك|مخرج الطوارئ", "م|إنذار الحريق", "ن|طفاية الحريق", "س|الإسعافات الأولية", "ل|حقيبة الإسعافات الأولية", "ع|القاعدة|القاعدة / التعليمات", "ف|معدات الحماية الشخصية", "ص|الحماية من الحرائق"]'>
+
 ## التمرين 1: مفردات السلامة 🖊️
 
-**صل الكلمة الألمانية بمعناها العربي:**
+**صل الكلمة الألمانية بمعناها العربي (اكتب الحرف من الصندوق أعلاه، أو اكتب المعنى):**
 
-| الكلمة الألمانية | المعنى بالعربية |
-|----------------|----------------|
-| 1. die Sicherheit | أ. الحماية |
-| 2. die Gefahr | ب. حادث |
-| 3. der Unfall | ج. الخطر |
-| 4. der Schutz | د. السلامة |
-| 5. die Verletzung | هـ. الإصابة |
-| 6. der Helm | و. الإسعافات الأولية |
-| 7. die Schutzbrille | ز. الخوذة |
-| 8. die Warnweste | ح. النظارات الواقية |
-| 9. die Schutzhandschuhe | ط. القفازات الواقية |
-| 10. die Sicherheitsschuhe | ي. سترة السلامة / السترة العاكسة |
-| 11. der Notausgang | ك. مخرج الطوارئ |
-| 12. der Feueralarm | ل. حقيبة الإسعافات الأولية |
-| 13. der Feuerlöscher | م. إنذار الحريق |
-| 14. die Erste-Hilfe | ن. طفاية الحريق |
-| 15. das Erste-Hilfe-Set | س. الإسعافات الأولية |
-| 16. die Vorschrift | ع. القاعدة / التعليمات |
-| 17. die Schutzausrüstung | ف. معدات الحماية الشخصية |
-| 18. die Brandschutz | ص. الحماية من الحرائق |
+| # | الكلمة الألمانية | الربط |
+|---|------------------|-------|
+| 1 | die Sicherheit | ______________ |
+| 2 | die Gefahr | ______________ |
+| 3 | der Unfall | ______________ |
+| 4 | der Schutz | ______________ |
+| 5 | die Verletzung | ______________ |
+| 6 | der Helm | ______________ |
+| 7 | die Schutzbrille | ______________ |
+| 8 | die Warnweste | ______________ |
+| 9 | die Schutzhandschuhe | ______________ |
+| 10 | die Sicherheitsschuhe | ______________ |
+| 11 | der Notausgang | ______________ |
+| 12 | der Feueralarm | ______________ |
+| 13 | der Feuerlöscher | ______________ |
+| 14 | die Erste-Hilfe | ______________ |
+| 15 | das Erste-Hilfe-Set | ______________ |
+| 16 | die Vorschrift | ______________ |
+| 17 | die Schutzausrüstung | ______________ |
+| 18 | die Brandschutz | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["soll", "sollst", "soll", "sollen", "sollt", "sollen", "soll", "sollst", "sollen", "soll", "sollen", "sollt", "sollst", "sollen", "soll"]'>
 
 ## التمرين 2: "sollen" — يجب أن تفعل X 🖊️
 
-**املأ الفراغ بـ "sollen" في الزمن المناسب (Ich soll, du sollst, er/sie/es soll, wir sollen, ihr sollt, sie/Sie sollen):**
+**املأ الفراغ بـ "sollen" في التصريف المناسب (Ich soll, du sollst, er/sie/es soll, wir sollen, ihr sollt, sie/Sie sollen):**
 
-1. Ich ___________ jeden Tag einen Helm tragen.
-2. Du ___________ die Schutzbrille anziehen.
-3. Er ___________ vorsichtig sein.
-4. Wir ___________ den Notausgang kennen.
-5. Ihr ___________ die Vorschriften lesen.
-6. Die Arbeiter ___________ die Schutzausrüstung benutzen.
-7. _______ ich den Feuerlöscher holen?
-8. Du ___________ nicht ohne Schutzhandschuhe arbeiten.
-9. Sie (formal) ___________ den Unfall sofort melden.
-10. Er ___________ die Maschine nicht ohne Einweisung benutzen.
-11. Wir ___________ nach dem Feueralarm das Gebäude verlassen.
-12. _______ ihr die Warnweste tragen?
-13. Du ___________ jeden Morgen die Sicherheitsregeln lesen.
-14. Sie (sing., formal) ___________ den Erste-Hilfe-Kurs machen.
-15. Die Firma ___________ für genügend Sicherheitsausrüstung sorgen.
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich ______ jeden Tag einen Helm tragen. | ______________ |
+| 2 | Du ______ die Schutzbrille anziehen. | ______________ |
+| 3 | Er ______ vorsichtig sein. | ______________ |
+| 4 | Wir ______ den Notausgang kennen. | ______________ |
+| 5 | Ihr ______ die Vorschriften lesen. | ______________ |
+| 6 | Die Arbeiter ______ die Schutzausrüstung benutzen. | ______________ |
+| 7 | ______ ich den Feuerlöscher holen? | ______________ |
+| 8 | Du ______ nicht ohne Schutzhandschuhe arbeiten. | ______________ |
+| 9 | Sie (formal) ______ den Unfall sofort melden. | ______________ |
+| 10 | Er ______ die Maschine nicht ohne Einweisung benutzen. | ______________ |
+| 11 | Wir ______ nach dem Feueralarm das Gebäude verlassen. | ______________ |
+| 12 | ______ ihr die Warnweste tragen? | ______________ |
+| 13 | Du ______ jeden Morgen die Sicherheitsregeln lesen. | ______________ |
+| 14 | Sie (sing., formal) ______ den Erste-Hilfe-Kurs machen. | ______________ |
+| 15 | Die Firma ______ für genügend Sicherheitsausrüstung sorgen. | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["soll", "soll", "sollten", "solltest", "sollst", "sollen", "sollte", "sollt", "soll", "sollte"]'>
 
 ## التمرين 3: تقديم النصائح — إعطاء تعليمات السلامة 🖊️
 
 **استخدم "sollen" (يجب) أو "sollte" (ينبغي / من الأفضل) لإكمال النصائح. لاحظ الفرق: "soll" أقوى (إلزام)، "sollte" ألطف (توصية).**
 
 **مثال:**
-- Auf der Baustelle (sollen) man _________ immer einen Helm tragen. → **soll**
+- Auf der Baustelle (sollen) man ______ immer einen Helm tragen. → **soll**
 
-**الجمل:**
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Vor der Arbeit (sollen) man ______ die Maschine prüfen. | ______________ |
+| 2 | Bei Stromarbeiten (sollen) man ______ isolierte Handschuhe tragen. | ______________ |
+| 3 | Sie (sollte) ______ regelmäßig eine Pause machen. | ______________ |
+| 4 | Du (sollte) ______ nicht ohne Schutzbrille arbeiten. | ______________ |
+| 5 | Nach dem Unfall (sollen) du ______ sofort den Vorgesetzten informieren. | ______________ |
+| 6 | Wir (sollen) ______ den Erste-Hilfe-Kasten immer griffbereit haben. | ______________ |
+| 7 | Man (sollte) ______ vor dem Betreten der Baustelle einen Sicherheitskurs machen. | ______________ |
+| 8 | Ihr (sollt) ______ die Warnschilder beachten. | ______________ |
+| 9 | Der Arbeiter (soll) ______ den Notausgang nicht blockieren. | ______________ |
+| 10 | Man (sollte) ______ regelmäßig an Sicherheitsschulungen teilnehmen. | ______________ |
 
-1. Vor der Arbeit (sollen) man _________ die Maschine prüfen.
-2. Bei Stromarbeiten (sollen) man _________ isolierte Handschuhe tragen.
-3. Sie (sollte) _________ regelmäßig eine Pause machen.
-4. Du (sollte) _________ nicht ohne Schutzbrille arbeiten.
-5. Nach dem Unfall (sollen) du _________ sofort den Vorgesetzten informieren.
-6. Wir (sollen) _________ den Erste-Hilfe-Kasten immer griffbereit haben.
-7. Man (sollte) _________ vor dem Betreten der Baustelle einen Sicherheitskurs machen.
-8. Ihr (sollt) _________ die Warnschilder beachten.
-9. Der Arbeiter (soll) _________ den Notausgang nicht blockieren.
-10. Man (sollte) _________ regelmäßig an Sicherheitsschulungen teilnehmen.
+</div>
 
 ---
+
+> أ. خطر — مواد سامة — ب. ممنوع التدخين — ج. خطر عام / تحذير — د. مخرج الطوارئ — هـ. طريق الهروب إلى اليمين — و. خطر الكهرباء / صعقة كهربائية — ز. خطر الحريق / مواد قابلة للاشتعال — ح. ممنوع اللمس — ط. الإسعافات الأولية — ي. طفاية حريق
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["ب|ممنوع التدخين", "ج|خطر عام|خطر عام / تحذير", "د|مخرج الطوارئ", "هـ|طريق الهروب إلى اليمين", "ز|خطر الحريق|خطر الحريق / مواد قابلة للاشتعال", "و|خطر الكهرباء|خطر الكهرباء / صعقة كهربائية", "ح|ممنوع اللمس", "أ|مواد سامة|خطر — مواد سامة", "ط|الإسعافات الأولية", "ي|طفاية حريق"]'>
 
 ## التمرين 4: مطابقة علامات السلامة 🔗
 
-**صل علامة السلامة (الوصف) بمعناها:**
+**صل علامة السلامة (الوصف) بمعناها (اكتب الحرف من الصندوق أعلاه، أو جزءاً من المعنى):**
 
-| وصف العلامة (بالألمانية) | المعنى |
-|-------------------------|--------|
-| 1. Roter Kreis mit einem Strich | أ. خطر — مواد سامة |
-| 2. Gelbes Dreieck mit Ausrufezeichen | ب. ممنوع التدخين |
-| 3. Blaues Quadrat mit "Notausgang" | ج. خطر عام / تحذير |
-| 4. Grüner Pfeil nach rechts | د. مخرج الطوارئ |
-| 5. Rotes Quadrat mit weißer Flamme | هـ. طريق الهروب إلى اليمين |
-| 6. Gelbes Dreieck mit Blitz | و. خطر الكهرباء / صعقة كهربائية |
-| 7. Rotes Quadrat mit weißer Hand | ز. خطر الحريق / مواد قابلة للاشتعال |
-| 8. Gelbes Dreieck mit Totenkopf | ح. ممنوع اللمس |
-| 9. Blaues Quadrat mit "Erste Hilfe" | ط. الإسعافات الأولية |
-| 10. Rotes Quadrat — rot/weiß — "Feuerlöscher" | ي. طفاية حريق |
+| # | وصف العلامة (بالألمانية) | المعنى |
+|---|--------------------------|--------|
+| 1 | Roter Kreis mit einem Strich | ______________ |
+| 2 | Gelbes Dreieck mit Ausrufezeichen | ______________ |
+| 3 | Blaues Quadrat mit "Notausgang" | ______________ |
+| 4 | Grüner Pfeil nach rechts | ______________ |
+| 5 | Rotes Quadrat mit weißer Flamme | ______________ |
+| 6 | Gelbes Dreieck mit Blitz | ______________ |
+| 7 | Rotes Quadrat mit weißer Hand | ______________ |
+| 8 | Gelbes Dreieck mit Totenkopf | ______________ |
+| 9 | Blaues Quadrat mit "Erste Hilfe" | ______________ |
+| 10 | Rotes Quadrat — rot/weiß — "Feuerlöscher" | ______________ |
+
+</div>
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["Man muss einen Helm tragen.|Man soll einen Helm tragen.|Trage immer einen Helm!", "Man muss eine Schutzbrille benutzen.|Man soll eine Schutzbrille tragen.|Benutze eine Schutzbrille!", "Der Notausgang muss frei bleiben.|Halte den Notausgang frei!|Man soll den Notausgang nicht blockieren.", "Man muss die Vorschriften lesen.|Lies die Vorschriften!|Man soll die Sicherheitsvorschriften lesen.", "Man muss eine Warnweste tragen.|Ziehe eine Warnweste an!|Man soll eine Warnweste tragen."]'>
+
 ## التمرين 5: اكتب قواعد السلامة في مكان العمل ✍️
 
-**اكتب 10 قواعد للسلامة في العمل. استخدم "sollen" أو "müssen" أو Imperativ:**
+**اكتب قاعدة سلامة كاملة عن كل موضوع (استخدم "sollen" أو "müssen" أو Imperativ)، ثم وسّعها لتكوين 10 قواعد على ورقتك:**
+
+| # | الموضوع | قاعدتك |
+|---|---------|--------|
+| 1 | einen Helm tragen | ______________ |
+| 2 | eine Schutzbrille benutzen | ______________ |
+| 3 | den Notausgang frei halten | ______________ |
+| 4 | die Sicherheitsvorschriften lesen | ______________ |
+| 5 | eine Warnweste tragen | ______________ |
+
+</div>
 
 ---
 

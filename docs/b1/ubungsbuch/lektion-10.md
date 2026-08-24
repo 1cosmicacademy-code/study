@@ -8,9 +8,9 @@
 
 ## التمرين 1: مفردات الأمنيات 💭
 
-**اختر الإجابة الصحيحة:**
-
 <div class="exercise" markdown="1" data-type="choice" data-answers='["B","B","B","A","B"]'>
+
+**اختر الإجابة الصحيحة:**
 
 | # | السؤال | A | B | C |
 |---|--------|---|---|---|
@@ -26,17 +26,17 @@
 
 ## التمرين 2: Konjunktiv II mit "wenn" 🔗
 
-**أكمل الجمل بـ Konjunktiv II:**
-
 <div class="exercise" markdown="1" data-type="text" data-answers='["wäre","hätte","könnte","hätte","sollte"]'>
+
+**أكمل الجمل بـ Konjunktiv II:**
 
 | # | الجملة | الإجابة |
 |---|--------|---------|
-| 1 | Wenn ich reich _______ (sein), würde ich viel reisen. | wäre |
-| 2 | Wenn ich mehr Zeit _______ (haben), würde ich lesen. | hätte |
-| 3 | Wenn ich fliegen _______ (können), würde ich in die ganze Welt fliegen. | könnte |
-| 4 | Wenn ich die Chance _______ (haben), würde ich sie nutzen. | hätte |
-| 5 | Ich _______ (sollen) jetzt anfangen zu lernen. | sollte |
+| 1 | Wenn ich reich _______ (sein), würde ich viel reisen. | ______________ |
+| 2 | Wenn ich mehr Zeit _______ (haben), würde ich lesen. | ______________ |
+| 3 | Wenn ich fliegen _______ (können), würde ich in die ganze Welt fliegen. | ______________ |
+| 4 | Wenn ich die Chance _______ (haben), würde ich sie nutzen. | ______________ |
+| 5 | Ich _______ (sollen) jetzt anfangen zu lernen. | ______________ |
 
 </div>
 
@@ -59,29 +59,47 @@
 
 ## التمرين 4: حوار عن الأحلام 💬
 
-**أكمل الحوار:**
+<div class="exercise" data-type="text" markdown="1" data-answers='["Traum","Traum","plane","Zukunft","Wünsche","hätte","reisen","Ziele","plane"]'>
 
-| Traum | Zukunft | Ziele | planen | Wünsche | reisen |
+**أكمل الحوار بالكلمات المناسبة من الصندوق:**
 
-**Lena:** Hallo Max! Was ist dein größter _______?
-**Max:** Mein _______ ist es, Arzt zu werden. Ich _______ sorgfältig für meine _______.
-**Lena:** Das klingt toll! Hast du auch andere _______?
-**Max:** Ja! Wenn ich mehr Geld _______ (hätte), würde ich gern _______.
-**Lena:** Wohin möchtest du fahren?
-**Max:** Nach Japan und Südamerika. Aber zuerst muss ich meine _______ erreichen.
-**Lena:** Das stimmt. Ich _______ auch für meine Zukunft.
+> Traum — Zukunft — Ziele — planen — Wünsche — reisen
+
+أسطر ثابتة من الحوار:
+
+> **Lena:** Wohin möchtest du fahren?
+
+| # | المتحدث والجملة | الإجابة |
+|---|------------------|---------|
+| 1 | **Lena:** Hallo Max! Was ist dein größter _______? | ______________ |
+| 2 | **Max:** Mein _______ ist es, Arzt zu werden. | ______________ |
+| 3 | **Max:** Ich _______ sorgfältig … | ______________ |
+| 4 | **Max:** … für meine _______. | ______________ |
+| 5 | **Lena:** Das klingt toll! Hast du auch andere _______? | ______________ |
+| 6 | **Max:** Ja! Wenn ich mehr Geld _______ (hätte), … | ______________ |
+| 7 | **Max:** … würde ich gern _______. | ______________ |
+| 8 | **Max:** Nach Japan und Südamerika. Aber zuerst muss ich meine _______ erreichen. | ______________ |
+| 9 | **Lena:** Das stimmt. Ich _______ auch für meine Zukunft. | ______________ |
+
+</div>
 
 ---
 
 ## التمرين 5: اكتب عن أمنياتك ✍️
 
-**اكتب فقرة من 8-10 جمل عن أمنياتك وأحلامك. استخدم الأسئلة كمساعدة:**
+<div class="exercise" data-type="text" markdown="1" data-answers='["Mein größter Traum ist es, Arzt zu werden|Arzt zu werden", "Wenn ich mehr Zeit hätte, würde ich reisen|mehr reisen", "Meine Ziele sind ein Studium und eine gute Arbeit|eine gute Arbeit finden", "Ich würde mehr Sport machen|mehr Sport machen", "Ich lerne jeden Tag Deutsch und spare Geld|Ich spare Geld für meine Zukunft"]'>
 
-1. Was ist dein größter Traum؟ (ما هو حلمك الأكبر؟)
-2. Was würdest du tun, wenn du mehr Zeit hättest؟ (ماذا ستفعل لو كان لديك وقت أكثر؟)
-3. Was sind deine Ziele für die Zukunft؟ (ما هي أهدافك للمستقبل؟)
-4. Was würdest du ändern, wenn du die Chance hättest؟ (ماذا ستغير لو كانت لديك الفرصة؟)
-5. Wie planst du für deine Zukunft؟ (كيف تخطط لمستقبلك؟)
+**اكتب فقرة عن أمنياتك وأحلامك — أجب عن كل سؤال بجملة كاملة:**
+
+| # | السؤال الدليل | جملتك |
+|---|----------------|--------|
+| 1 | Was ist dein größter Traum؟ (ما هو حلمك الأكبر؟) | ______________ |
+| 2 | Was würdest du tun, wenn du mehr Zeit hättest؟ (ماذا ستفعل لو كان لديك وقت أكثر؟) | ______________ |
+| 3 | Was sind deine Ziele für die Zukunft؟ (ما هي أهدافك للمستقبل؟) | ______________ |
+| 4 | Was würdest du ändern, wenn du die Chance hättest؟ (ماذا ستغير لو كانت لديك الفرصة؟) | ______________ |
+| 5 | Wie planst du für deine Zukunft؟ (كيف تخطط لمستقبلك؟) | ______________ |
+
+</div>
 
 ---
 

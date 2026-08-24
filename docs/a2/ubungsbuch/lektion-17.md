@@ -8,49 +8,68 @@
 
 ---
 
+<div class="exercise" data-type="text" markdown="1" data-answers='["b", "d", "a", "e", "c", "f"]'>
+
 ## التمرين 1: مفردات المحلات — صِل المحل بالمنتج 🖊️
 
-**صِل بين المحل التجاري والمنتج الذي يباع فيه:**
+**صِل بين المحل التجاري وحرف المنتج المناسب من الصندوق:**
 
-| المحل | المنتج |
-|-------|--------|
-| 1. die Bäckerei | a. Medikamente und Cremes |
-| 2. die Metzgerei | b. Brötchen und Kuchen |
-| 3. die Apotheke | c. Bücher und Schreibwaren |
-| 4. das Kaufhaus | d. Fleisch und Wurst |
-| 5. die Buchhandlung | e. Kleidung, Möbel, Elektrogeräte |
-| 6. der Supermarkt | f. Lebensmittel und Getränke |
+> a. Medikamente und Cremes — b. Brötchen und Kuchen — c. Bücher und Schreibwaren — d. Fleisch und Wurst — e. Kleidung, Möbel, Elektrogeräte — f. Lebensmittel und Getränke
+
+| # | المحل | حرف المنتج |
+|---|-------|------------|
+| 1 | die Bäckerei | ______________ |
+| 2 | die Metzgerei | ______________ |
+| 3 | die Apotheke | ______________ |
+| 4 | das Kaufhaus | ______________ |
+| 5 | die Buchhandlung | ______________ |
+| 6 | der Supermarkt | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["neues", "alte", "großen", "rote", "billige", "schnellen", "interessantes", "guten"]'>
 
 ## التمرين 2: Adjektivdeklination — أكمل الجمل 🔗
 
 **أكمل الجمل بنهاية الصفة الصحيحة:**
 
-1. Ich kaufe ein _____ (neu) Auto. (Akkusativ)
-2. Das ist der _____ (alt) Tisch von meiner Oma. (Nominativ)
-3. Ich wohne in einem _____ (groß) Haus. (Dativ)
-4. Die _____ (rot) Bluse gefällt mir sehr gut. (Nominativ)
-5. Er sucht eine _____ (billig) Wohnung. (Akkusativ)
-6. Wir fahren mit dem _____ (schnell) Zug. (Dativ)
-7. Das ist ein _____ (interessant) Buch. (Nominativ)
-8. Ich schenke meiner _____ (gut) Freundin einen Schal. (Dativ)
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich kaufe ein _____ (neu) Auto. (Akkusativ) | ______________ |
+| 2 | Das ist der _____ (alt) Tisch von meiner Oma. (Nominativ) | ______________ |
+| 3 | Ich wohne in einem _____ (groß) Haus. (Dativ) | ______________ |
+| 4 | Die _____ (rot) Bluse gefällt mir sehr gut. (Nominativ) | ______________ |
+| 5 | Er sucht eine _____ (billig) Wohnung. (Akkusativ) | ______________ |
+| 6 | Wir fahren mit dem _____ (schnell) Zug. (Dativ) | ______________ |
+| 7 | Das ist ein _____ (interessant) Buch. (Nominativ) | ______________ |
+| 8 | Ich schenke meiner _____ (gut) Freundin einen Schal. (Dativ) | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["helfen", "suche|möchte|brauche", "Größe", "kostet", "anprobieren|anziehen|mitnehmen", "drüben|dort|da"]'>
 
 ## التمرين 3: حوار تسوق 💬
 
 **أكمل الحوار بين البائع والزبون:**
 
-**Verkäufer:** Guten Tag! Kann ich Ihnen __________________?
-**Kunde:** Ja, ich __________________ eine blaue Jacke.
-**Verkäufer:** Welche __________________ haben Sie denn?
-**Kunde:** Ich trage Größe M.
-**Verkäufer:** Hier ist eine schöne Jacke. Sie __________________ 89 Euro.
-**Kunde:** Die gefällt mir gut. Kann ich sie __________________?
-**Verkäufer:** Ja, natürlich. Die Umkleidekabinen sind __________________.
+| # | الحوار | الكلمة الناقصة |
+|---|--------|----------------|
+| 1 | **Verkäufer:** Guten Tag! Kann ich Ihnen __________________? | ______________ |
+| 2 | **Kunde:** Ja, ich __________________ eine blaue Jacke. | ______________ |
+| 3 | **Verkäufer:** Welche __________________ haben Sie denn? | ______________ |
+| 4 | **Kunde:** Ich trage Größe M.<br>**Verkäufer:** Hier ist eine schöne Jacke. Sie __________________ 89 Euro. | ______________ |
+| 5 | **Kunde:** Die gefällt mir gut. Kann ich sie __________________? | ______________ |
+| 6 | **Verkäufer:** Ja, natürlich. Die Umkleidekabinen sind __________________. | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Von 9 bis 19 Uhr|Von 9 bis 19 Uhr.|von 09:00 bis 19:00|09:00 bis 19:00|09:00 - 19:00|09:00–19:00|10 Stunden", "Nein|Nein, es ist geschlossen|Nein, es ist geschlossen.|Nein, geschlossen", "Es ist geschlossen|Es ist geschlossen.|geschlossen|Es hat nicht geöffnet|nicht geöffnet", "Montag bis Freitag|Mo-Fr|Mo–Fr|Mo - Fr"]'>
 
 ## التمرين 4: أوقات الفتح والإغلاق 🕐
 
@@ -61,35 +80,31 @@
 > - Sa: 09:00 – 16:00
 > - So: geschlossen
 
-1. Wie lange hat das Geschäft am Montag geöffnet?
-2. Ist das Geschäft am Samstagabend um 18:00 geöffnet?
-3. Wann hat das Geschäft am Sonntag geöffnet?
-4. An welchen Tagen hat das Geschäft am längsten geöffnet?
+| # | السؤال | الإجابة |
+|---|--------|---------|
+| 1 | Wie lange hat das Geschäft am Montag geöffnet? | ______________ |
+| 2 | Ist das Geschäft am Samstagabend um 18:00 geöffnet? | ______________ |
+| 3 | Wann hat das Geschäft am Sonntag geöffnet? | ______________ |
+| 4 | An welchen Tagen hat das Geschäft am längsten geöffnet? | ______________ |
+
+</div>
 
 ---
+
+<div class="exercise" data-type="text" markdown="1" data-answers='["Normalerweise kaufe ich im Supermarkt um die Ecke ein.|Normalerweise kaufe ich im Supermarkt um die Ecke ein|im Supermarkt", "Ich kaufe gern frische Lebensmittel ein.|Ich kaufe gern frische Lebensmittel ein|frische Lebensmittel|Obst und Gemüse", "Ich gehe zweimal pro Woche einkaufen.|Ich gehe zweimal pro Woche einkaufen|zweimal pro Woche", "Ich kaufe lieber im Geschäft ein.|Ich kaufe lieber im Geschäft ein|im Geschäft"]'>
 
 ## التمرين 5: اكتب عن عادات التسوق لديك 📝
 
 **أجب عن الأسئلة التالية بجمل كاملة (3-5 جمل لكل سؤال):**
 
-1. **Wo kaufst du normalerweise ein?** (أين تتسوق عادةً؟)
-2. **Was kaufst du gern ein?** (ماذا تشتري بسرور؟)
-3. **Wie oft gehst du einkaufen?** (كم مرة تتسوق؟)
-4. **Kaufst du lieber online oder im Geschäft?** (هل تفضل الشراء أونلاين أم في المتجر؟)
+| # | السؤال | إجابتك |
+|---|--------|---------|
+| 1 | **Wo kaufst du normalerweise ein?** (أين تتسوق عادةً؟) | ______________ |
+| 2 | **Was kaufst du gern ein?** (ماذا تشتري بسرور؟) | ______________ |
+| 3 | **Wie oft gehst du einkaufen?** (كم مرة تتسوق؟) | ______________ |
+| 4 | **Kaufst du lieber online oder im Geschäft?** (هل تفضل الشراء أونلاين أم في المتجر؟) | ______________ |
 
-✅ **مثال للحل:**
-
-1. **Wo kaufst du normalerweise ein?**
-   Normalerweise kaufe ich im Supermarkt um die Ecke ein. Da gibt es alles: Obst, Gemüse, Milchprodukte und Brot. Ich gehe auch gern auf den Wochenmarkt, weil das Obst dort frischer ist.
-
-2. **Was kaufst du gern ein?**
-   Ich kaufe gern frische Lebensmittel ein, besonders Obst und Gemüse. Ich kaufe auch gern Kleidung, aber das mache ich nur einmal im Monat.
-
-3. **Wie oft gehst du einkaufen?**
-   Ich gehe zweimal pro Woche einkaufen. Am Mittwoch kaufe ich nur wenige Sachen und am Samstag mache ich den Großeinkauf für die ganze Woche.
-
-4. **Kaufst du lieber online oder im Geschäft?**
-   Ich kaufe lieber im Geschäft ein, weil ich die Sachen sehen und anfassen kann. Bei Kleidung probiere ich sie gern an. Aber Bücher bestelle ich oft online, weil es dort billiger ist.
+</div>
 
 ---
 

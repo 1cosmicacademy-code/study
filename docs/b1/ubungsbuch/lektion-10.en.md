@@ -8,9 +8,9 @@
 
 ## Exercise 1: Wishes Vocabulary 💭
 
-**Choose the correct answer:**
-
 <div class="exercise" markdown="1" data-type="choice" data-answers='["B","B","B","A","B"]'>
+
+**Choose the correct answer:**
 
 | # | Question | A | B | C |
 |---|----------|---|---|---|
@@ -26,17 +26,17 @@
 
 ## Exercise 2: Konjunktiv II mit "wenn" 🔗
 
-**Complete the sentences with Konjunktiv II:**
-
 <div class="exercise" markdown="1" data-type="text" data-answers='["wäre","hätte","könnte","hätte","solltest"]'>
+
+**Complete the sentences with Konjunktiv II:**
 
 | # | Sentence | Answer |
 |---|----------|--------|
-| 1 | Wenn ich reich _______ (sein), würde ich viel reisen. | wäre |
-| 2 | Wenn ich mehr Zeit _______ (haben), würde ich lesen. | hätte |
-| 3 | Wenn ich fliegen _______ (können), würde ich in die ganze Welt fliegen. | könnte |
-| 4 | Wenn ich die Chance _______ (haben), würde ich sie nutzen. | hätte |
-| 5 | Du _______ (sollen) jetzt anfangen zu lernen. | solltest |
+| 1 | Wenn ich reich _______ (sein), würde ich viel reisen. | ______________ |
+| 2 | Wenn ich mehr Zeit _______ (haben), würde ich lesen. | ______________ |
+| 3 | Wenn ich fliegen _______ (können), würde ich in die ganze Welt fliegen. | ______________ |
+| 4 | Wenn ich die Chance _______ (haben), würde ich sie nutzen. | ______________ |
+| 5 | Du _______ (sollen) jetzt anfangen zu lernen. | ______________ |
 
 </div>
 
@@ -59,29 +59,47 @@
 
 ## Exercise 4: Dreams Dialogue 💬
 
-**Complete the dialogue:**
+<div class="exercise" data-type="text" markdown="1" data-answers='["Traum","Traum","plane","Zukunft","Wünsche","hätte","reisen","Ziele","plane"]'>
 
-| Traum | Zukunft | Ziele | planen | Wünsche | reisen |
+**Complete the dialogue with the appropriate words from the box:**
 
-**Lena:** Hallo Max! Was ist dein größter _______?
-**Max:** Mein _______ ist es, Arzt zu werden. Ich _______ sorgfältig für meine _______.
-**Lena:** Das klingt toll! Hast du auch andere _______?
-**Max:** Ja! Wenn ich mehr Geld _______ (hätte), würde ich gern _______.
-**Lena:** Wohin möchtest du fahren?
-**Max:** Nach Japan und Südamerika. Aber zuerst muss ich meine _______ erreichen.
-**Lena:** Das stimmt. Ich _______ auch für meine Zukunft.
+> Traum — Zukunft — Ziele — planen — Wünsche — reisen
+
+Fixed lines from the dialogue:
+
+> **Lena:** Wohin möchtest du fahren?
+
+| # | Speaker & Sentence | Answer |
+|---|---------------------|--------|
+| 1 | **Lena:** Hallo Max! Was ist dein größter _______? | ______________ |
+| 2 | **Max:** Mein _______ ist es, Arzt zu werden. | ______________ |
+| 3 | **Max:** Ich _______ sorgfältig … | ______________ |
+| 4 | **Max:** … für meine _______. | ______________ |
+| 5 | **Lena:** Das klingt toll! Hast du auch andere _______? | ______________ |
+| 6 | **Max:** Ja! Wenn ich mehr Geld _______ (hätte), … | ______________ |
+| 7 | **Max:** … würde ich gern _______. | ______________ |
+| 8 | **Max:** Nach Japan und Südamerika. Aber zuerst muss ich meine _______ erreichen. | ______________ |
+| 9 | **Lena:** Das stimmt. Ich _______ auch für meine Zukunft. | ______________ |
+
+</div>
 
 ---
 
 ## Exercise 5: Write About Your Wishes ✍️
 
-**Write a paragraph of 8-10 sentences about your wishes and dreams. Use the questions as guidance:**
+<div class="exercise" data-type="text" markdown="1" data-answers='["Mein größter Traum ist es, Arzt zu werden|Arzt zu werden", "Wenn ich mehr Zeit hätte, würde ich reisen|mehr reisen", "Meine Ziele sind ein Studium und eine gute Arbeit|eine gute Arbeit finden", "Ich würde mehr Sport machen|mehr Sport machen", "Ich lerne jeden Tag Deutsch und spare Geld|Ich spare Geld für meine Zukunft"]'>
 
-1. Was ist dein größter Traum? (What is your biggest dream?)
-2. Was würdest du tun, wenn du mehr Zeit hättest? (What would you do if you had more time?)
-3. Was sind deine Ziele für die Zukunft? (What are your goals for the future?)
-4. Was würdest du ändern, wenn du die Chance hättest? (What would you change if you had the chance?)
-5. Wie planst du für deine Zukunft? (How do you plan for your future?)
+**Write a paragraph about your wishes and dreams — answer each guiding question with a full sentence:**
+
+| # | Guiding Question | Your Sentence |
+|---|-------------------|---------------|
+| 1 | Was ist dein größter Traum? (What is your biggest dream?) | ______________ |
+| 2 | Was würdest du tun, wenn du mehr Zeit hättest? (What would you do if you had more time?) | ______________ |
+| 3 | Was sind deine Ziele für die Zukunft? (What are your goals for the future?) | ______________ |
+| 4 | Was würdest du ändern, wenn du die Chance hättest? (What would you change if you had the chance?) | ______________ |
+| 5 | Wie planst du für deine Zukunft? (How do you plan for your future?) | ______________ |
+
+</div>
 
 ---
 
