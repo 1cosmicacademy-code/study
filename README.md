@@ -43,6 +43,14 @@ For editing guidelines, specs, and full deployment instructions see **[DEVELOPME
 
 ---
 
+## 📄 الترخيص / License
+
+هذا المشروع مرخّص بموجب رخصة [MIT](LICENSE) — يمكنك استخدام الكود والمحتوى وتعديله وإعادة نشره بحرية، حتى لأغراض تجارية، مع الإبقاء على إشعار الحقوق. (فيديوهات الدروس المدمجة ملك قنوات أصحابها على يوتيوب ولا تغطيها الرخصة.)
+
+This project is licensed under the [MIT License](LICENSE) — free to use, modify, and redistribute, even commercially, provided the copyright notice is retained. (Embedded lesson videos belong to their respective YouTube channels and are not covered by the license.)
+
+---
+
 ## 📮 تواصل / Contact
 
 📧 [1Cosmicacademy@gmail.com](mailto:1Cosmicacademy@gmail.com)
