@@ -1,0 +1,25 @@
+{#-
+  Override لقالب Material: إضافة رابط «عن الموقع» بجانب حقوق النشر
+  في تذييل كل صفحة. الملصق يتكيف مع لغة الصفحة الحالية (/en/ = إنجليزي).
+-#}
+<div class="md-copyright">
+  {% if config.copyright %}
+    <div class="md-copyright__highlight">
+      {{ config.copyright }}
+      &nbsp;·&nbsp;
+      {% set page_url = (page.url | string) if page is defined and page.url is defined else '' %}
+      {% if page_url.startswith('en') %}
+        {% set about_label = 'About' %}
+      {% else %}
+        {% set about_label = 'عن الموقع' %}
+      {% endif %}
+      <a href="{{ 'about/' | url }}">{{ about_label }}</a>
+    </div>
+  {% endif %}
+  {% if not config.extra.generator == false %}
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  {% endif %}
+</div>

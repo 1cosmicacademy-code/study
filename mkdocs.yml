@@ -1,10 +1,11 @@
 site_name: تعلم الألمانية | Learn German
 site_description: موقع تعلم اللغة الألمانية للمبتدئين — Integrationskurs A1–B1
-site_author: Ahmad Sharf
+site_author: Ahmad Delta
 site_url: https://study-german.pages.dev
 
 theme:
   name: material
+  custom_dir: overrides
   language: ar
   font: false  # SEC-013: self-hosted via assets/stylesheets/fonts.css
   favicon: assets/images/favicon.svg
@@ -41,7 +42,7 @@ extra:
       link: /en/
       lang: en
 
-copyright: Copyright &copy; 2026 Ahmad Sharf
+copyright: Copyright &copy; 2026 Ahmad Delta
 
 extra_css:
   # fonts.css أُزيل: لم يُنشأ قط والموقع يعمل بخطوط النظام (كان يعطي 404)
@@ -201,6 +202,7 @@ plugins:
             ⚡ Intensive Track: ⚡ Intensive Track
             🔥 Turbo Track: 🔥 Turbo Track
             📝 Level Assessment: 📝 Level Assessment
+            عن الموقع: About
             Lektion 18 - Beim Amt: Lesson 18 - Beim Amt
             '1. Verben 1 — الأفعال 1': '1. Verben 1 — Verbs 1'
             '2. Sätze und Fragen — الجمل والأسئلة': '2. Sätze und Fragen — Sentences and Questions'
@@ -577,3 +579,4 @@ nav:
     - ⚡ Intensive Track: plan/intensive.md
     - 🔥 Turbo Track: plan/turbo.md
   - 📝 Level Assessment: einstufungstest/index.md
+  - عن الموقع: about.md
