@@ -1,5 +1,7 @@
 [build]
-  command = "python3 -m mkdocs build"
+  # فحص اتساق nav + ثنائية اللغة + روابط بنك الأسئلة قبل البناء —
+  # رمز خروج غير صفري يوقف النشر
+  command = "python3 scripts/verify-nav.py && python3 -m mkdocs build"
   publish = "site/"
 
 [build.environment]
