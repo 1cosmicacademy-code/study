@@ -4,7 +4,6 @@
 
 <div class="video-container" data-video-id="F_cjyH7TiE8"></div>
 
-<!-- video-curator-rationale: شرح عربي لـ indem/sodass بنفس منهج B1 (9:31، 13.1 ألف مشاهدة، مطابقة موضوعية كاملة) -->
 ---
 
 ## 1. 🎯 المفردات الجديدة

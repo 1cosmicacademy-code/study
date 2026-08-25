@@ -9,7 +9,6 @@ An instructional video explaining this grammar topic with practical examples.
 
 <div class="video-container" data-video-id="SYWra2Qzch4"></div>
 
-
 ## 🎯 Lesson Goals
 
 - Form superlative adjectives and adverbs
@@ -44,7 +43,6 @@ An instructional video explaining this grammar topic with practical examples.
 - **Er ist am freundlichsten von allen.** *(He is the friendliest of all.)*
 - **Das ist am interessantesten.** *(That is the most interesting.)*
 
-
 ---
 
 ---
@@ -63,7 +61,6 @@ An instructional video explaining this grammar topic with practical examples.
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<!-- exercise-fixer: E10+E03 — converted numbered lines into a table inside the div and added markdown="1"; forms verified against the lesson table (irregular am besten, am teuersten, am kleinsten) -->
 <div class="exercise" markdown="1" data-answers='["am besten", "am teuersten", "am kleinsten"]'>
 | # | Question | Answer |
 |---|----------|--------|
@@ -74,7 +71,6 @@ An instructional video explaining this grammar topic with practical examples.
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<!-- exercise-fixer: E10+E03 — same structural fix; forms correct per -esten rule for stems ending in -t/-n and -lich adjectives -->
 <div class="exercise" markdown="1" data-answers='["am lautesten", "am schnellsten", "am freundlichsten"]'>
 | # | Question | Answer |
 |---|----------|--------|

@@ -4,8 +4,6 @@
 
 <div class="video-container" data-video-id="vhL6C2ubVCo"></div>
 
-<!-- video-curator-rationale: Highest Score among gate-passing English candidates covering the lesson's temporal connectors (Score = 368,270 = 284,070 × (1+0.3×0.99)) — während/bevor explained in English, named A2 series Lesson 17, 10:05, embeddable -->
-
 ---
 
 ## 1. 🎯 New Vocabulary

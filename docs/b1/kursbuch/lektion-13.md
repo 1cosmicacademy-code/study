@@ -4,8 +4,6 @@
 
 <div class="video-container" data-video-id="0vjE-XopATY"></div>
 
-<!-- video-curator-rationale: أعلى Score عربي في هذه الدفعة (581,313 = 447,211 × (1+0.3×11719/11724)) — شرح الماضي البسيط Präteritum بالعربية، سلسلة A2 مسماة، 9:06 دقائق، قابل للتضمين -->
-
 ---
 
 ## 1. 🎯 المفردات الجديدة

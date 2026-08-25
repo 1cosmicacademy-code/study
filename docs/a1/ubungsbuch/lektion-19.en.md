@@ -66,7 +66,6 @@
 
 </div>
 
-<!-- exercise-fixer: exercise was text-type with fragment answers ("mit dem Zug", "Wo") that the exact-match checker rejects — converted to multiple choice -->
 <div class="exercise" data-type="choice" markdown="1" data-answers='["A","A","B","C","A","B","C","A"]'>
 
 ## 🏆 Exercise 4: Choose the Correct Translation
@@ -141,7 +140,6 @@
 
 ---
 
-<!-- exercise-fixer: exercise was text-type with fragment answers ("nach Berlin", "mit dem Bus") that the exact-match checker rejects — converted to multiple choice -->
 <div class="exercise" data-type="choice" markdown="1" data-answers='["A","B","A","C","A","B"]'>
 
 ## 🔗 Exercise 8: Choose the Correct Word Order

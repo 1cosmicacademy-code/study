@@ -4,8 +4,6 @@
 
 <div class="video-container" data-video-id="6CtW6EvAV4A"></div>
 
-<!-- video-curator-rationale: Highest Score among gate-passing English candidates (550,932 = 425,241 × (1+0.3×8243/8367)) — relative pronouns in German explained in English, matches the lesson's pronoun table, named A2 series, 11:02, embeddable -->
-
 ---
 
 ## 1. 🎯 New Vocabulary

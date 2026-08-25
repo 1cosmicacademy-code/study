@@ -9,7 +9,6 @@
 
 <div class="video-container" data-video-id="VA-nxlQx9Wg"></div>
 
-
 ## 🎯 أهداف الدرس
 
 - فهم كيفية تكوين الأسماء المركبة في الألمانية
@@ -40,7 +39,6 @@
 - *der Staubsauger* — *Staub* (غبار) + *Sauger* (ممسك) → مكنسة كهربائية
 - *die Kindergärten* — *Kinder* (أطفال) + *Gärten* (حدائق) → رياض الأطفال
 
-
 ---
 
 ---
@@ -59,7 +57,6 @@
 
 ✏️ **ترجم الجملة إلى الألمانية:**
 
-<!-- exercise-fixer: E10+E03 — تحويل الأسئلة المرقمة إلى جدول داخل div وإضافة markdown="1" حتى يُصيَّر الجدول ويعمل التمرين؛ الإجابات مطابقة لأمثلة الدرس نفسه (Wohnzimmer, Sonnenblume, Staubsauger, Kindergarten) -->
 <div class="exercise" markdown="1" data-answers='["Wohnzimmer", "Sonnenblume", "Staubsauger", "Kindergarten"]'>
 | # | السؤال | الإجابة |
 |---|--------|---------|
@@ -71,7 +68,6 @@
 
 ✏️ **ترجم الجملة إلى الألمانية:**
 
-<!-- exercise-fixer: E10+E03 — نفس الإصلاح البنيوي؛ الإجابات دلالياً صحيحة (Kraft = قوة، Wasch+Maschine، Geschwindigkeit+Begrenzung = سرعة + حد) -->
 <div class="exercise" markdown="1" data-answers='["Kraftfahrzeug", "Fahrrad", "Waschmaschine", "Geschwindigkeitsbegrenzung"]'>
 | # | السؤال | الإجابة |
 |---|--------|---------|

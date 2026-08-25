@@ -11,7 +11,6 @@
 
 <div class="video-container" data-video-id="r01D7YT_ypQ"></div>
 
-
 ## 🎯 أهداف الدرس
 
 - فهم **Satzklammer** (القوس الفعلي) في جمل Modalverben, Perfekt, و trennbare Verben
@@ -215,7 +214,6 @@ TE — KA — MO — LO
 
 > التفاصيل الكاملة في موضوع [Temporal- und Lokalangaben](temporal-lokal-angaben.md).
 
-
 ---
 
 ---
@@ -234,7 +232,6 @@ TE — KA — MO — LO
 
 ✏️ **أكمل الفعل الناقص:** اكتب كلمة واحدة فقط في كل خانة.
 
-<!-- exercise-fixer: كانت التعليمة "ترجم الجملة" مع جمل ألمانية مكتملة، والإجابات بأقواس [muss] لا يقبلها المقارن النصي — حُوّلت الجمل إلى فراغات والإجابات إلى الكلمة المجردة المطابقة -->
 <div class="exercise" markdown="1" data-answers='["muss","hat","rufen","Kannst","ist"]'>
 | # | الجملة | الإجابة |
 |---|--------|---------|

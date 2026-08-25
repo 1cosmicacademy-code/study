@@ -97,7 +97,6 @@
 
 **Put the words in order to make a correct sentence:**
 
-<!-- exercise-fixer: was a printed static table (no interactive div unlike the Arabic version) — converted to an interactive text exercise -->
 <div class="exercise" markdown="1" data-answers='["Der Apfel kostet 50 Cent.","Ich möchte ein Kilo Äpfel.","Haben Sie Milch?","Was macht das zusammen?","Kann ich mit Karte zahlen?","Ich brauche eine Tüte.","Der Supermarkt ist geschlossen."]'>
 | # | Words | Correct Sentence |
 |---|-------|------------------|

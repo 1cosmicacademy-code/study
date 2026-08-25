@@ -4,7 +4,6 @@
 
 <div class="video-container" data-video-id="yYIkvSa3uBg"></div>
 
-<!-- video-curator-rationale: شرح عربي لقاعدة je…desto/umso الأساسية في الدرس (6:36، 26 ألف مشاهدة، الأعلى Score بين المطابقين) -->
 ---
 
 ## 1. 🎯 المفردات الجديدة

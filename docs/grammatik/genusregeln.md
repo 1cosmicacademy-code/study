@@ -9,7 +9,6 @@
 
 <div class="video-container" data-video-id="wT-USHbJiCU"></div>
 
-
 ## 🎯 أهداف الدرس
 
 - التعرف على الجنس الثلاثة للأسماء الألمانية (der männlich, die weiblich, das neutral).
@@ -44,7 +43,6 @@
 - **das** Buch — الكتاب (محايد) ✅
 - **die** Lehrerin — المعلمة (مؤنث بالرغم من **-in** تدل على مذكر) ⚠️
 
-
 ---
 
 ---
@@ -62,7 +60,6 @@
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<!-- exercise-fixer: E10+E03 — تحويل القائمة المرقمة إلى جدول داخل div وإضافة markdown="1" حتى يُصيَّر الجدول ويعمل التمرين؛ الإجابات دلالياً صحيحة (der Baum, die Lampe, das Auto, die Schule, der Freund) -->
 <div class="exercise" markdown="1" data-answers='["der","die","das","die","der"]'>
 | # | الاسم | الإجابة |
 |---|--------|---------|
@@ -75,7 +72,6 @@
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<!-- exercise-fixer: E10+E03 — نفس الإصلاح البنيوي؛ الإجابات دلالياً صحيحة (die Stadt, das Kind, der Computer, die Blume, das Meer) -->
 <div class="exercise" markdown="1" data-answers='["die","das","der","die","das"]'>
 | # | الاسم | الإجابة |
 |---|--------|---------|

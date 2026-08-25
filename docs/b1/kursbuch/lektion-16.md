@@ -4,7 +4,6 @@
 
 <div class="video-container" data-video-id="hLJVZHCRx7c"></div>
 
-<!-- video-curator-rationale: الأعلى Score بين المرشحين العربيين المطابقين (Temporalsätze B1، 12:55، 29 ألف مشاهدة) -->
 ---
 
 ## 1. 🎯 المفردات الجديدة

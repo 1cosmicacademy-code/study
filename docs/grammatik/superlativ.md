@@ -9,7 +9,6 @@
 
 <div class="video-container" data-video-id="68NXd5RAGFA"></div>
 
-
 ## 🎯 أهداف الدرس
 
 - تكوين صيغ التفضيل للصفات والظروف
@@ -44,7 +43,6 @@
 - Er ist **am freundlichsten** von allen. *(هو الأكثر ودية بين الجميع.)*
 - Das ist **am interessantesten**. *(هذا هو الأكثر إثارة للاهتمام.)*
 
-
 ---
 
 ---
@@ -63,7 +61,6 @@
 
 ✏️ **رتّب الكلمات لتكوين جملة صحيحة:**
 
-<!-- exercise-fixer: E10+E03 — تحويل الأسطر إلى جدول داخل div وإضافة markdown="1"؛ الصيغ صحيحة وفق جدول الدرس (am besten شاذة، am teuersten، am kleinsten) -->
 <div class="exercise" markdown="1" data-answers='["am besten", "am teuersten", "am kleinsten"]'>
 | # | السؤال | الإجابة |
 |---|--------|---------|
@@ -74,7 +71,6 @@
 
 ✏️ **رتّب الكلمات لتكوين جملة صحيحة:**
 
-<!-- exercise-fixer: E10+E03 — نفس الإصلاح البنيوي؛ الصيغ صحيحة (am lautesten، am schnellsten، am freundlichsten) وفق قاعدة -est- للجذور المنتهية بـ -t/-n وصفات -lich -->
 <div class="exercise" markdown="1" data-answers='["am lautesten", "am schnellsten", "am freundlichsten"]'>
 | # | السؤال | الإجابة |
 |---|--------|---------|

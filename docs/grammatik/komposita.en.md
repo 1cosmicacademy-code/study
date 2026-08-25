@@ -9,7 +9,6 @@ An instructional video explaining this grammar topic with practical examples.
 
 <div class="video-container" data-video-id="996NJ2axTV0"></div>
 
-
 ## 🎯 Lesson Goals
 
 - Understand how German forms compound nouns and why they are useful
@@ -40,7 +39,6 @@ An instructional video explaining this grammar topic with practical examples.
 - *der Staubsauger* — *Staub* (dust) + *Sauger* (sucker) → vacuum cleaner
 - *die Kindergärten* — *Kinder* (children) + *Gärten* (gardens) → kindergartens
 
-
 ---
 
 ---
@@ -59,7 +57,6 @@ An instructional video explaining this grammar topic with practical examples.
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<!-- exercise-fixer: E10+E03 — converted numbered questions into a table inside the div and added markdown="1"; answers match the lesson examples (Wohnzimmer, Sonnenblume, Staubsauger, Kindergarten) -->
 <div class="exercise" markdown="1" data-answers='["Wohnzimmer", "Sonnenblume", "Staubsauger", "Kindergarten"]'>
 | # | Question | Answer |
 |---|----------|--------|
@@ -71,7 +68,6 @@ An instructional video explaining this grammar topic with practical examples.
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<!-- exercise-fixer: E10+E03 — same structural fix; answers semantically correct (Kraft = power, Wasch+Maschine from lesson example, Geschwindigkeit+Begrenzung = speed + limit) -->
 <div class="exercise" markdown="1" data-answers='["Kraftfahrzeug", "Fahrrad", "Waschmaschine", "Geschwindigkeitsbegrenzung"]'>
 | # | Question | Answer |
 |---|----------|--------|

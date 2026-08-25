@@ -4,7 +4,6 @@
 
 <div class="video-container" data-video-id="EFFL3WFP8MM"></div>
 
-<!-- video-curator-rationale: شرح عربي مطابق تماماً لموضوع الدرس Partizipien als Adjektive بمستوى B1 (12:28، 13.6 ألف مشاهدة) -->
 ---
 
 ## 1. 🎯 المفردات الجديدة

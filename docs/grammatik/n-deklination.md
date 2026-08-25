@@ -5,8 +5,6 @@
 فيديو تعليمي يشرح هذه القاعدة بشكل مبسط مع أمثلة تطبيقية.
 
 <div class="video-container" data-video-id="FZ_Jq0NYe2U"></div>
-<!-- video-curator-rationale: استبدال 7dCuh5F25co المعطل للتضمين (oEmbed 401). فيديو عربي مطابق لموضوع تصريف n مع الأسماء المذكرة الضعيفة، 8:03، 217,606 مشاهدة، أعلى Score بين المرشحين العرب | Score=282887 | تاريخ 2026-08-23 -->
-
 
 ## 🎯 أهداف الدرس
 
@@ -54,7 +52,6 @@
 - **der Name** → **den Namen**, **dem Namen**, **des Namens**
 - **der Herr** → **den Herrn**, **dem Herrn**, **des Herrn**
 
-
 ---
 
 ---
@@ -72,7 +69,6 @@
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<!-- exercise-fixer: E10+E03 — تحويل الأسطر إلى جدول داخل div وإضافة markdown="1" وحذف الشرطة المائلة للفصل بين الأسطر (لا حاجة لها داخل خلايا الجدول)؛ الإجابات صحيحة نحوياً: Akkusativ den/einen Studenten، Dativ dem Studenten، Genitiv des Studenten، Akkusativ den Namen -->
 <div class="exercise" markdown="1" data-answers='["den Studenten","einen Studenten","dem Studenten","des Studenten","den Namen"]'>
 | # | الجملة | الإجابة |
 |---|--------|---------|

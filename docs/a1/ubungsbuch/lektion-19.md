@@ -66,7 +66,6 @@
 
 </div>
 
-<!-- exercise-fixer: كان التمرين نصياً بإجابات شظايا ("mit dem Zug"، "Wo") لا يقبلها المقارن النصي — حُوّل إلى اختيار من متعدد -->
 <div class="exercise" data-type="choice" markdown="1" data-answers='["A","A","B","C","A","B","C","A"]'>
 
 ## 🏆 التمرين 4: اختر الترجمة الصحيحة
@@ -141,7 +140,6 @@
 
 ---
 
-<!-- exercise-fixer: كان التمرين نصياً بإجابات شظايا ("nach Berlin"، "mit dem Bus") لا يقبلها المقارن النصي — حُوّل إلى اختيار من متعدد -->
 <div class="exercise" data-type="choice" markdown="1" data-answers='["A","B","A","C","A","B"]'>
 
 ## 🔗 التمرين 8: اختر الترتيب الصحيح

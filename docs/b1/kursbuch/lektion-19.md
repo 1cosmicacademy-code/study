@@ -4,7 +4,6 @@
 
 <div class="video-container" data-video-id="w4fRLxiZT1k"></div>
 
-<!-- video-curator-rationale: الأعلى Score بين الشروح العربية للروابط المزدوجة Doppelkonjunktionen (13:17، 37.7 ألف مشاهدة) -->
 ---
 
 ## 1. 🎯 المفردات الجديدة

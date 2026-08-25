@@ -4,8 +4,6 @@
 
 <div class="video-container" data-video-id="sRTPVZovYNY"></div>
 
-<!-- video-curator-rationale: Score = 128,833 = 99,343 × (1+0.3×2363/2387) — شرح عربي للجمل الموصولة في Nominativ وAkkusativ مطابق لتمارين الدرس، من سلسلة A2 مسماة، 6:00 دقائق، قابل للتضمين. بديلا Mira الأعلى Score استُبعدا لتجاوز 15 دقيقة (18:12 و15:01) -->
-
 ---
 
 ## 1. 🎯 المفردات جديدة

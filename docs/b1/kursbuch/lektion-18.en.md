@@ -4,7 +4,6 @@
 
 <div class="video-container" data-video-id="rk_EokULiT8"></div>
 
-<!-- video-curator-rationale: English B1/B2 lesson covering exactly Partizip I vs II as adjectives (8:13, 102K views, top full-match score) -->
 ---
 
 ## 1. 🎯 New Vocabulary

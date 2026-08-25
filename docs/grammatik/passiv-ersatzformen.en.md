@@ -8,7 +8,6 @@
 An instructional video explaining this grammar topic with practical examples.
 
 <div class="video-container" data-video-id="-ZAGeuSb6-U"></div>
-<!-- video-curator-rationale: English lesson on Passiversatz (passive substitutes) from the same official series used by other English pages on this site; 10:10, 96,955 views; B2 label matches this topic's natural B1/B2 boundary | Score=126041 | تاريخ 2026-08-23 -->
 
 ## 💡 Why Use Passive Substitutes?
 

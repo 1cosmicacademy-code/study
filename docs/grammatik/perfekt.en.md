@@ -9,7 +9,6 @@ An instructional video explaining this grammar topic with practical examples.
 
 <div class="video-container" data-video-id="cWFjOK9sfBw"></div>
 
-
 ## 💡 When do we use Perfekt?
 
 | Usage | Example |
@@ -221,7 +220,6 @@ prefix + ge + verb stem + t/en
 </div>
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<!-- exercise-fixer: E04 — one answer for five translation questions; added the four missing answers per Perfekt rules (haben/sein) and the lesson example "Sie ist um 8 Uhr aufgestanden", with no-terminal-punctuation alternatives via | -->
 <div class="exercise" markdown="1" data-answers='["Hast du gegessen?|Hast du gegessen","Wir sind ins Kino gegangen.|Wir sind ins Kino gegangen","Er hat einen Brief geschrieben.|Er hat einen Brief geschrieben","Was hast du getrunken?|Was hast du getrunken","Sie ist um 7 Uhr aufgestanden.|Sie ist um 7 Uhr aufgestanden"]'>
 | # | Sentence | Answer |
 |---|----------|--------|
@@ -232,7 +230,6 @@ prefix + ge + verb stem + t/en
 | 5 | She got up at 7 o'clock. | |
 </div>
 ---
-
 
 ---
 

@@ -4,8 +4,6 @@
 
 <div class="video-container" data-video-id="Jx-CxV4XFK4"></div>
 
-<!-- video-curator-rationale: أعلى Score بين المرشحين العرب (279,728 = 215,779 × (1+0.3×7004/7090)) — الفرق بين als و wenn بالعربية، سلسلة A2 مسماة، 12:43 دقيقة، قابل للتضمين -->
-
 ---
 
 ## 1. 🎯 المفردات جديدة

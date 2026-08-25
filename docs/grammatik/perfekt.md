@@ -9,7 +9,6 @@
 
 <div class="video-container" data-video-id="dNY85buE-R0"></div>
 
-
 ## 💡 متى نستخدم Perfekt؟
 
 | الاستخدام | مثال |
@@ -221,7 +220,6 @@ ge- + جذر الفعل (معدل) + -en
 </div>
 ✏️ **ترجم الجملة إلى الألمانية:**
 
-<!-- exercise-fixer: E04 — كانت الإجابة واحدة لخمسة أسئلة ترجمة؛ أُضيفت الإجابات الأربع الناقصة وفق قواعد Perfekt (haben/sein) ومثال الدرس "Sie ist um 8 Uhr aufgestanden"، مع بدائل بلا ترقيم ختامي عبر الفاصل | -->
 <div class="exercise" markdown="1" data-answers='["Hast du gegessen?|Hast du gegessen","Wir sind ins Kino gegangen.|Wir sind ins Kino gegangen","Er hat einen Brief geschrieben.|Er hat einen Brief geschrieben","Was hast du getrunken?|Was hast du getrunken","Sie ist um 7 Uhr aufgestanden.|Sie ist um 7 Uhr aufgestanden"]'>
 | # | الجملة | الإجابة |
 |---|--------|---------|
@@ -232,7 +230,6 @@ ge- + جذر الفعل (معدل) + -en
 | 5 | هي استيقظت الساعة 7. | |
 </div>
 ---
-
 
 ---
 

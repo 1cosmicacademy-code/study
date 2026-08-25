@@ -4,8 +4,6 @@
 
 <div class="video-container" data-video-id="Rl1f9qLfob4"></div>
 
-<!-- video-curator-rationale: Highest Score among gate-passing English candidates (501,553 = 387,483 × (1+0.3×8261/8419)) — English explanation of Indirekte Fragesätze with ob, named A2 series, 10:46, embeddable -->
-
 ---
 
 ## 1. 🎯 New Vocabulary

@@ -9,7 +9,6 @@ An instructional video explaining this grammar topic with practical examples.
 
 <div class="video-container" data-video-id="IFsEX4ZY6bc"></div>
 
-
 ## 🎯 Lesson Goals
 
 - Identify the three grammatical genders of German nouns.
@@ -44,7 +43,6 @@ German nouns are masculine (der), feminine (die) or neuter (das). The gender is 
 - **das** Buch — the book (neut.) ✅
 - **die** Lehrerin — the female teacher (fem.) ⚠️ (note the suffix **-in** marks femininity).
 
-
 ---
 
 ---
@@ -62,7 +60,6 @@ German nouns are masculine (der), feminine (die) or neuter (das). The gender is 
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<!-- exercise-fixer: E10+E03 — converted numbered lines into a table inside the div and added markdown="1"; existing answers verified correct (der Baum, die Lampe, das Auto, die Schule, der Freund) -->
 <div class="exercise" markdown="1" data-answers='["der","die","das","die","der"]'>
 | # | Noun | Answer |
 |---|--------|---------|
@@ -75,7 +72,6 @@ German nouns are masculine (der), feminine (die) or neuter (das). The gender is 
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<!-- exercise-fixer: E10+E03 — same structural fix; existing answers verified correct (die Stadt, das Kind, der Computer, die Blume, das Meer) -->
 <div class="exercise" markdown="1" data-answers='["die","das","der","die","das"]'>
 | # | Noun | Answer |
 |---|--------|---------|

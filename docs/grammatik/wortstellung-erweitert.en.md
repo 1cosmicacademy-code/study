@@ -11,7 +11,6 @@ An instructional video explaining this grammar topic with practical examples.
 
 <div class="video-container" data-video-id="NDrNwaDwqJA"></div>
 
-
 ## 🎯 Lesson Goals
 
 - Understand the **Satzklammer** (verbal bracket) in sentences with Modalverben, Perfekt, and separable verbs
@@ -214,7 +213,6 @@ TE — KA — MO — LO
 
 > Full details in [Temporal- und Lokalangaben](temporal-lokal-angaben.md).
 
-
 ---
 
 ---
@@ -233,7 +231,6 @@ TE — KA — MO — LO
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<!-- exercise-fixer: sentences were complete with bracketed answers [muss] that the text checker rejects — converted to blanks with the single-word answer matching data-answers -->
 <div class="exercise" markdown="1" data-answers='["muss","hat","rufen","Kannst","ist"]'>
 | # | Sentence | Answer |
 |---|----------|--------|

@@ -9,7 +9,6 @@ An instructional video explaining this grammar topic with practical examples.
 
 <div class="video-container" data-video-id="rk_EokULiT8"></div>
 
-
 ## 🎯 Lesson Objectives
 
 - Learn how the German present participle (Partizip I) functions as an adjective.
@@ -41,7 +40,6 @@ The present participle (Partizip I) is formed by adding **-end** (or **-ierend**
 - **der spielende Hund** — the playing dog
 - **die lernende Schülerin** — the learning schoolgirl
 
-
 ---
 
 ---
@@ -60,7 +58,6 @@ The present participle (Partizip I) is formed by adding **-end** (or **-ierend**
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<!-- exercise-fixer: latent E04 alongside E10+E03 — converted numbered lines into a table inside the div and added markdown="1"; added the missing 4th answer "lachende": attributive participle takes the adjective ending -e per the lesson printed example "das lachende Kind" -->
 <div class="exercise" markdown="1" data-answers='["lachend","spielend","lernend","lachende"]'>
 | # | Question | Answer |
 |---|----------|--------|

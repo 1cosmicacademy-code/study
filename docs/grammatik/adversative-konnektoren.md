@@ -8,7 +8,6 @@
 فيديو تعليمي يشرح هذه القاعدة بشكل مبسط مع أمثلة تطبيقية.
 
 <div class="video-container" data-video-id="ULMEZg4SmNM"></div>
-<!-- video-curator-rationale: شرح عربي خطوة بخطوة للتمييز aber/sondern (جوهر هذا الدرس) مع nicht nur...sondern auch، 12:46، 31,534 مشاهدة، A2/B1/B2 | Score=40994 | تاريخ 2026-08-23 -->
 
 ## 💡 البنية الأساسية
 

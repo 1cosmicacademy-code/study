@@ -8,7 +8,6 @@
 An instructional video explaining this grammar topic with practical examples.
 
 <div class="video-container" data-video-id="G9_UU6KOuHY"></div>
-<!-- video-curator-rationale: English explanation of Konjunktiv I / reported speech, 10:19, B1 level, exact topic match. Views 9,713 slightly below the 10,000 threshold — documented exception: rare topic at this level, best language+topic+level match available | Score=12626 | تاريخ 2026-08-23 -->
 
 ## 💡 From Direct to Indirect Speech
 

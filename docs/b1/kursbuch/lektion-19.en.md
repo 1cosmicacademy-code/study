@@ -4,7 +4,6 @@
 
 <div class="video-container" data-video-id="l7dMGaUwadw"></div>
 
-<!-- video-curator-rationale: B1-labelled English lesson on entweder...oder — the lesson's core paired connector (11:22, 13K views) -->
 ---
 
 ## 1. 🎯 New Vocabulary

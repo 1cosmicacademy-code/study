@@ -9,7 +9,6 @@
 
 <div class="video-container" data-video-id="t7_MhTgqX8k"></div>
 
-
 ## 🎯 أهداف الدرس
 
 - فهم كيفية تحويل الفعل إلى اسم فاعل (Partizip I) واستخدامه كصفة.
@@ -39,7 +38,6 @@ Partizip I (المصدر الفاعلي) يتكون بإضافة **-end** إلى
 - **der spielende Hund** – الكلب اللعّاب
 - **die lernende Schülerin** – الطالبة المتعلمة
 
-
 ---
 
 ---
@@ -58,7 +56,6 @@ Partizip I (المصدر الفاعلي) يتكون بإضافة **-end** إلى
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
-<!-- exercise-fixer: E10+E03 + E04 كامن — تحويل الأسطر إلى جدول داخل div وإضافة markdown="1"؛ وأُضيفت إجابة الصف الرابع "lachende" لأن الصفة قبل الاسم تأخذ النهاية -e حسب مثال الدرس المطبوع نفسه "das lachende Kind" -->
 <div class="exercise" markdown="1" data-answers='["lachend","spielend","lernend","lachende"]'>
 | # | السؤال | الإجابة |
 |---|--------|---------|

@@ -4,7 +4,6 @@
 
 <div class="video-container" data-video-id="IIoctPf6N7I"></div>
 
-<!-- video-curator-rationale: Highest-score English B1 explanation of je...desto (7:30, 149K views, lingoni) -->
 ---
 
 ## 1. 🎯 New Vocabulary

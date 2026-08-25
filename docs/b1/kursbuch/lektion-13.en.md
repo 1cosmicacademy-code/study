@@ -4,8 +4,6 @@
 
 <div class="video-container" data-video-id="3w_daBRBZHU"></div>
 
-<!-- video-curator-rationale: Highest Score among gate-passing English candidates (Score = 477,459 = 368,866 × (1+0.3×0.98)) — Präteritum of modal verbs explained in English, matching the lesson's core grammar section, named A2 series, 11:18, embeddable -->
-
 ---
 
 ## 1. 🎯 New Vocabulary

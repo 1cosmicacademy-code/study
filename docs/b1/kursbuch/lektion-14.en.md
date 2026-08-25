@@ -4,8 +4,6 @@
 
 <div class="video-container" data-video-id="T3gxG9oAT04"></div>
 
-<!-- video-curator-rationale: Highest Score among gate-passing English candidates (Score = 599,455 = 462,613 × (1+0.3×0.99)) — als/wenn/ob/wann explained in English by lingoni GERMAN, named A2 level, 5:59, embeddable -->
-
 ---
 
 ## 1. 🎯 New Vocabulary

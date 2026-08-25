@@ -4,7 +4,6 @@
 
 <div class="video-container" data-video-id="DGK6LC76X1c"></div>
 
-<!-- video-curator-rationale: Highest-score English B1 explanation of indem / dadurch, dass (10:17, 198K views) -->
 ---
 
 ## 1. 🎯 New Vocabulary

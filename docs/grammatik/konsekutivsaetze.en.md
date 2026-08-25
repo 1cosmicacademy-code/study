@@ -8,7 +8,6 @@
 An instructional video explaining this grammar topic with practical examples.
 
 <div class="video-container" data-video-id="WeJJC7eO66c"></div>
-<!-- video-curator-rationale: English B1 lesson on sodass / so...dass matching this lesson's core patterns; 9:24, 12,451 views | Score=16186 | تاريخ 2026-08-23 -->
 
 ## 💡 Basic Structure
 

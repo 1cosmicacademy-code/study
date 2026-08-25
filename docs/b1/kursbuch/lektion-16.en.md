@@ -4,7 +4,6 @@
 
 <div class="video-container" data-video-id="T3coer0N7L0"></div>
 
-<!-- video-curator-rationale: Highest score among English-explained candidates covering bevor/nachdem/während at B1 (14:14, 61K views) -->
 ---
 
 ## 1. 🎯 New Vocabulary

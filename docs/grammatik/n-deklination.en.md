@@ -6,7 +6,6 @@ An instructional video explaining this grammar topic with practical examples.
 
 <div class="video-container" data-video-id="9iR3puB9ay0"></div>
 
-
 ## 🎯 Lesson goals
 
 - Recognise weak masculine nouns that add **-n / -en** in every case except Nominative.
@@ -53,7 +52,6 @@ Weak masculine nouns (often called **n‑declension** nouns) end in **-(e)n** in
 - **der Name** → **den Namen**, **dem Namen**, **des Namens**
 - **der Herr** → **den Herrn**, **dem Herrn**, **des Herrn**
 
-
 ---
 
 ---
@@ -71,7 +69,6 @@ Weak masculine nouns (often called **n‑declension** nouns) end in **-(e)n** in
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<!-- exercise-fixer: E10+E03 — converted numbered lines into a table inside the div, added markdown="1" and dropped trailing line-break backslashes; answers grammatically correct: Accusative den/einen Studenten, Dative dem Studenten, Genitive des Studenten, Accusative den Namen -->
 <div class="exercise" markdown="1" data-answers='["den Studenten","einen Studenten","dem Studenten","des Studenten","den Namen"]'>
 | # | Sentence | Answer |
 |---|----------|--------|
