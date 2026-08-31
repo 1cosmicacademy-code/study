@@ -60,6 +60,10 @@
       yourAnswer:      en ? 'Your answer:' : 'إجابتك:',
       explanation:     en ? 'Explanation:' : 'الشرح:',
       retake:          en ? '🔄 Retake Test' : '🔄 إعادة الاختبار',
+      savePdf:         en ? '📄 Save as PDF' : '📄 احفظ كـ PDF',
+      savePdfBusy:     en ? '⏳ Generating PDF…' : '⏳ جاري إنشاء PDF…',
+      savePdfError:    en ? '❌ Failed to generate PDF. Please try again.' : '❌ تعذّر إنشاء ملف PDF. حاول مرة أخرى.',
+      savePdfFilename: en ? 'einstufungstest-result.pdf' : 'einstufungstest-result.pdf',
       studyNowTitle:   en ? '📚 What should you study now?' : '📚 ماذا تدرس الآن؟',
       choicesLabel:    en ? 'Choices' : 'الخيارات',
 
@@ -1331,6 +1335,7 @@
     // ── 7. أزرار ──
     html += '<div class="level-d2-actions">';
     html += '<button class="level-retry-btn">' + escapeHtml(txt.retake) + '</button>';
+    html += '<button class="level-save-pdf-btn" type="button">' + escapeHtml(txt.savePdf) + '</button>';
     html += '</div>';
 
     container.innerHTML = html;
@@ -1339,6 +1344,13 @@
     if (retryBtn) {
       retryBtn.addEventListener('click', function () {
         resetTest();
+      });
+    }
+
+    var savePdfBtn = container.querySelector('.level-save-pdf-btn');
+    if (savePdfBtn) {
+      savePdfBtn.addEventListener('click', function () {
+        generateReportPdf(savePdfBtn);
       });
     }
 
@@ -1353,6 +1365,150 @@
     answeredCurrent = false;
     container.className = 'level-assessment';
     showIntro();
+  }
+
+  // ── توليد PDF لصفحة النتائج ──
+
+  /**
+   * يلتقط .level-assessment (صفحة النتائج بأكملها) كصورة عبر html2canvas،
+   * ثم يضعها في PDF متعدد الصفحات عبر jsPDF، ويعيد حساب إحداثيات كل
+   * الروابط (.level-link و .level-recommendation-btn) ليضعها كمناطق
+   * قابلة للنقر في الـ PDF عبر pdf.link() — فتحافظ على تجربة النقر
+   * الأصلية حتى داخل ملف PDF المحمَّل.
+   *
+   * يستخدم window.html2canvas و window.jspdf.jsPDF المحمَّلين عبر
+   * extra_javascript في mkdocs.yml. التحميل متأخر (lazy): لو ضغط
+   * المستخدم الزر قبل اكتمال تحميل CDN، ننتظر حتى يجهزا.
+   */
+  function generateReportPdf(triggerBtn) {
+    var txt = l10n();
+    var dashboard = document.querySelector('.level-assessment.level-dashboard-view');
+    if (!dashboard) return;
+
+    // 1. تأكد من تحميل المكتبتين
+    if (typeof window.html2canvas !== 'function' || !window.jspdf || !window.jspdf.jsPDF) {
+      // إعادة المحاولة بعد 200ms (CDN قد يكون بطيئاً في أول تحميل)
+      if (triggerBtn) {
+        triggerBtn.disabled = true;
+        triggerBtn.textContent = txt.savePdfBusy;
+      }
+      setTimeout(function () {
+        generateReportPdf(triggerBtn);
+      }, 200);
+      return;
+    }
+
+    // 2. تعطيل الزر بصرياً
+    if (triggerBtn) {
+      triggerBtn.disabled = true;
+      var originalLabel = triggerBtn.textContent;
+      triggerBtn.textContent = txt.savePdfBusy;
+      triggerBtn.dataset.originalLabel = originalLabel;
+    }
+
+    // 3. أصل المسار النسبي إلى URL مطلق — pdf.link() يتطلب URL كاملاً
+    function toAbsoluteUrl(href) {
+      try {
+        return new URL(href, window.location.href).href;
+      } catch (e) {
+        return null;
+      }
+    }
+
+    // 4. احسب إحداثيات الروابط داخل الـ dashboard قبل الالتقاط
+    //    نحتاج bounding rect نسبة إلى الـ dashboard نفسه
+    var dashRect = dashboard.getBoundingClientRect();
+    var linkNodes = dashboard.querySelectorAll('a.level-link, a.level-recommendation-btn');
+    var linkCoords = [];
+    for (var i = 0; i < linkNodes.length; i++) {
+      var a = linkNodes[i];
+      var href = a.getAttribute('href');
+      if (!href || href.charAt(0) === '#') continue;
+      var abs = toAbsoluteUrl(href);
+      if (!abs) continue;
+      var r = a.getBoundingClientRect();
+      if (r.width === 0 || r.height === 0) continue;
+      linkCoords.push({
+        url: abs,
+        // إحداثيات نسبة إلى حافة الـ dashboard (0..1)
+        relX: (r.left - dashRect.left) / dashRect.width,
+        relY: (r.top - dashRect.top) / dashRect.height,
+        relW: r.width / dashRect.width,
+        relH: r.height / dashRect.height
+      });
+    }
+
+    // 5. التقط الـ dashboard كصورة عالية الدقة
+    window.html2canvas(dashboard, {
+      scale: 2,
+      useCORS: true,
+      backgroundColor: getComputedStyle(dashboard).backgroundColor || '#FFFFFF',
+      logging: false
+    }).then(function (canvas) {
+      var jsPDF = window.jspdf.jsPDF;
+      var pdf = new jsPDF({ unit: 'pt', format: 'a4', orientation: 'portrait' });
+
+      // A4 بالـ points: 595.28 × 841.89
+      var pageW = pdf.internal.pageSize.getWidth();
+      var pageH = pdf.internal.pageSize.getHeight();
+      var margin = 18; // pt
+      var contentW = pageW - margin * 2;
+      var contentH = pageH - margin * 2;
+
+      // 6. قسّم الصورة الطويلة على صفحات A4 مع الحفاظ على نسبة العرض
+      var imgW = contentW;
+      var imgH = (canvas.height * imgW) / canvas.width;
+
+      var imgData = canvas.toDataURL('image/png');
+      var heightLeft = imgH;
+      var position = margin;
+
+      pdf.addImage(imgData, 'PNG', margin, position, imgW, imgH);
+      heightLeft -= contentH;
+
+      while (heightLeft > 0) {
+        position = margin - (imgH - heightLeft);
+        pdf.addPage();
+        pdf.addImage(imgData, 'PNG', margin, position, imgW, imgH);
+        heightLeft -= contentH;
+      }
+
+      // 7. ضع الروابط في كل صفحة كمناطق قابلة للنقر
+      //    الإحداثيات هنا بالنسبة إلى الصفحة الحالية (0..pageW, 0..pageH)
+      var totalPages = pdf.internal.getNumberOfPages();
+      for (var p = 1; p <= totalPages; p++) {
+        pdf.setPage(p);
+        // الإزاحة الرأسية للصفحة الحالية = موضع بداية الصورة - هوامش
+        var pageOffsetY = -(p - 1) * contentH;
+        for (var j = 0; j < linkCoords.length; j++) {
+          var L = linkCoords[j];
+          // حوّل الإحداثيات النسبية (داخل الـ dashboard) إلى نقاط داخل الصفحة
+          var px = margin + L.relX * imgW;
+          var py = margin + L.relY * imgH + pageOffsetY;
+          var pw = L.relW * imgW;
+          var ph = L.relH * imgH;
+          // ارسم فقط إذا كان الرابط يتقاطع مع الصفحة الحالية
+          if (py + ph < margin || py > pageH - margin) continue;
+          pdf.link(px, py, pw, ph, { url: L.url });
+        }
+      }
+
+      // 8. حمِّل الملف
+      pdf.save(txt.savePdfFilename);
+    }).catch(function (err) {
+      // eslint-disable-next-line no-console
+      console.error('Einstufungstest PDF: failed —', err);
+      alert(txt.savePdfError);
+    }).then(function () {
+      // 9. أعد تفعيل الزر
+      if (triggerBtn) {
+        triggerBtn.disabled = false;
+        if (triggerBtn.dataset.originalLabel) {
+          triggerBtn.textContent = triggerBtn.dataset.originalLabel;
+          delete triggerBtn.dataset.originalLabel;
+        }
+      }
+    });
   }
 
   // ── الإقلاع ──

@@ -1632,6 +1632,34 @@
   box-shadow: 0 8px 24px rgba(245, 158, 11, 0.30);
 }
 
+/* v3.0: زر حفظ النتيجة كـ PDF — يماثل retry بصرياً بلون مختلف للتمييز */
+.level-save-pdf-btn {
+  display: inline-block;
+  margin-inline-start: 12px;
+  padding: 14px 48px;
+  font-size: 1rem;
+  font-weight: 700;
+  font-family: inherit;
+  color: #FFFFFF;
+  background: linear-gradient(135deg, #10B981 0%, #34D399 100%);
+  border: none;
+  border-radius: 60px;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(16, 185, 129, 0.25);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.level-save-pdf-btn:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(16, 185, 129, 0.30);
+}
+
+.level-save-pdf-btn:disabled {
+  opacity: 0.7;
+  cursor: wait;
+  transform: none;
+}
+
 .level-recommendation-btn {
   display: inline-block;
   margin-top: 8px;

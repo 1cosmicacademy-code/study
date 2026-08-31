@@ -49,6 +49,13 @@ extra_css:
   - assets/stylesheets/extra.css
 
 extra_javascript:
+  # html2canvas + jsPDF — لتوليد تقرير PDF مطابق بصرياً لصفحة نتائج فحص المستوى
+  # html2canvas يلتقط DOM كصورة (تطابق بصري حرفي)، jsPDF يضعها في PDF ويضيف
+  # روابط نشطة فوقها عبر pdf.link() لتبقى الـ <a href> قابلة للنقر في الـ PDF.
+  # الترتيب إلزامي: html2canvas → jsPDF → level-test.js (يستخدمهما داخل generateReportPdf()).
+  # SRI hash من cdnjs يضمن عدم التلاعب بالمكتبات (SEC-019).
+  - https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js#sha512-BNaRQnYJYiPSqHHDb58B0yaPfCu+Wgds8Gp/gU33kqBtgNS4tSPHuGibyoeqMV/TJlSKda6FXzoEyYGjTe+vXA==
+  - https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js#sha512-qZvrmS2ekKPF2mSznTQsxqPgnpkI4DNTlrdUmTzrDgektczlKNRRhy5X5AAOnx5S09ydFYWWNSfcEqDTTHgtNA==
   - assets/js/video-switcher.js
   - assets/js/exercise-checker.js
   - assets/js/question-bank.js
