@@ -92,28 +92,28 @@
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
 <div class="exercise" markdown="1" data-answers='["bin","hast","hat","haben","werden","bleibt","gehen","kommen"]'>
-| # | الجملة (اكتب الفعل المناسب) |
-|---|--------------------------------|
-| 1 | Ich ___ (sein) Lehrer. |
-| 2 | Du ___ (haben) einen Stift. |
-| 3 | Er ___ (sein) glücklich. |
-| 4 | Wir ___ (haben) keine Hunde. |
-| 5 | Sie ___ (werden) müde. |
-| 6 | Ich ___ (bleiben) zu Hause. |
-| 7 | Wir ___ (gehen) ins Kino. |
-| 8 | Ihr ___ (kommen) aus Hamburg. |
+| # | الجملة | الإجابة |
+|---|--------|---------|
+| 1 | Ich ___ (sein) Lehrer. | |
+| 2 | Du ___ (haben) einen Stift. | |
+| 3 | Er ___ (sein) glücklich. | |
+| 4 | Wir ___ (haben) keine Hunde. | |
+| 5 | Sie ___ (werden) müde. | |
+| 6 | Ich ___ (bleiben) zu Hause. | |
+| 7 | Wir ___ (gehen) ins Kino. | |
+| 8 | Ihr ___ (kommen) aus Hamburg. | |
 </div>
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
 <div class="exercise" markdown="1" data-answers='["ist","habe","wird","bleibt","gehen","kommen"]'>
-| # | أكمل الجملة (اختيار من القائمة) |
-|---|-----------------------------------|
-| 1 | Das Wetter ___ schön. |
-| 2 | Ich ___ ein Auto. |
-| 3 | Er ___ Arzt. |
-| 4 | Sie ___ im Park. |
-| 5 | Wir ___ spazieren. |
-| 6 | Ihr ___ nach Berlin. |
+| # | أكمل الجملة (اختيار من القائمة) | الإجابة |
+|---|-----------------------------------|--------|
+| 1 | Das Wetter ___ schön. | |
+| 2 | Ich ___ ein Auto. | |
+| 3 | Er ___ Arzt. | |
+| 4 | Sie ___ im Park. | |
+| 5 | Wir ___ spazieren. | |
+| 6 | Ihr ___ nach Berlin. | |
 </div>
 

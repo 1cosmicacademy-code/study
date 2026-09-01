@@ -92,28 +92,28 @@ These verbs can take **Akkusativ** or **Dativ** objects depending on the verb an
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
 <div class="exercise" markdown="1" data-answers='["bin","hast","hat","haben","werden","bleibt","gehen","kommen"]'>
-| # | Sentence (fill the verb) |
-|---|---------------------------|
-| 1 | Ich ___ (sein) Lehrer. |
-| 2 | Du ___ (haben) einen Stift. |
-| 3 | Er ___ (sein) glücklich. |
-| 4 | Wir ___ (haben) keine Hunde. |
-| 5 | Sie ___ (werden) müde. |
-| 6 | Ich ___ (bleiben) zu Hause. |
-| 7 | Wir ___ (gehen) ins Kino. |
-| 8 | Ihr ___ (kommen) aus Hamburg. |
+| # | Sentence (fill the verb) | Answer |
+|---|---------------------------|--------|
+| 1 | Ich ___ (sein) Lehrer. | |
+| 2 | Du ___ (haben) einen Stift. | |
+| 3 | Er ___ (sein) glücklich. | |
+| 4 | Wir ___ (haben) keine Hunde. | |
+| 5 | Sie ___ (werden) müde. | |
+| 6 | Ich ___ (bleiben) zu Hause. | |
+| 7 | Wir ___ (gehen) ins Kino. | |
+| 8 | Ihr ___ (kommen) aus Hamburg. | |
 </div>
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
 <div class="exercise" markdown="1" data-answers='["ist","habe","wird","bleibt","gehen","kommen"]'>
-| # | Choose the correct verb |
-|---|---------------------------|
-| 1 | Das Wetter ___ schön. |
-| 2 | Ich ___ ein Auto. |
-| 3 | Er ___ Arzt. |
-| 4 | Sie ___ im Park. |
-| 5 | Wir ___ spazieren. |
-| 6 | Ihr ___ nach Berlin. |
+| # | Choose the correct verb | Answer |
+|---|---------------------------|--------|
+| 1 | Das Wetter ___ schön. | |
+| 2 | Ich ___ ein Auto. | |
+| 3 | Er ___ Arzt. | |
+| 4 | Sie ___ im Park. | |
+| 5 | Wir ___ spazieren. | |
+| 6 | Ihr ___ nach Berlin. | |
 </div>
 
