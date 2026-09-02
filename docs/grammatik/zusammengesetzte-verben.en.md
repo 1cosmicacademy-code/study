@@ -72,11 +72,11 @@ Compound verbs consist of a **prefix** + **verb stem**.
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
 <div class="exercise" markdown="1" data-answers='["aufstehen","einladen","verstehen","bekommen"]'>
-| # | Rewrite the sentence with the correct verb form |
-|---|---------------------------------------------------|
-| 1 | Um 8 Uhr ___ I. |
-| 2 | My mother ___ the guests. |
-| 3 | I ___ the task not. |
-| 4 | We ___ a letter. |
+| # | Rewrite the sentence with the correct verb form | |
+|---|---------------------------------------------------|--|
+| 1 | Um 8 Uhr ___ I. | |
+| 2 | My mother ___ the guests. | |
+| 3 | I ___ the task not. | |
+| 4 | We ___ a letter. | |
 </div>
 

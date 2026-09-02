@@ -13,7 +13,7 @@ An instructional video explaining this grammar topic with practical examples.
 ## 🎯 Lesson Goals
 
 - Recognize verbs that undergo a vowel change (Umlaut) in the present tense.
-- Conjugate these verbs correctly for **ich** and **du**.
+- Conjugate these verbs correctly for **du** and **er/sie/es**.
 - Apply the rule in everyday sentences.
 
 ---
@@ -59,26 +59,26 @@ The vowel change occurs only for **ich** and **du** forms. All other persons kee
 
 ✏️ **Choose the correct option:**
 
-<div class="exercise" markdown="1" data-answers='["fahre","läufst","siehst","schläfst","liest"]'>
-| # | Fill the correct verb (present, ich/du) |
-|---|--------------------------------------|
-| 1 | Ich ___ (fahren) zum Markt. |
-| 2 | Du ___ (laufen) im Park. |
-| 3 | Er ___ (sehen) das Bild. |
-| 4 | Sie ___ (schlafen) früh. |
-| 5 | Wir ___ (lesen) die Zeitung. |
+<div class="exercise" markdown="1" data-answers='["fahre","läufst","sieht","schlafen","lesen"]'>
+| # | Fill the correct verb for the subject | |
+|---|--------------------------------------|-|
+| 1 | Ich ___ (fahren) zum Markt. | |
+| 2 | Du ___ (laufen) im Park. | |
+| 3 | Er ___ (sehen) das Bild. | |
+| 4 | Sie ___ (schlafen) früh. | |
+| 5 | Wir ___ (lesen) die Zeitung. | |
 </div>
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
-<div class="exercise" markdown="1" data-answers='["fährt","läufst","sieht","schlafen","liest"]'>
-| # | Choose the correct form (subject varies) |
-|---|------------------------------------------|
-| 1 | Er ___ (fahren) schnell. |
-| 2 | Du ___ (laufen) jeden Tag. |
-| 3 | Sie ___ (sehen) den Himmel. |
-| 4 | Wir ___ (schlafen) lange. |
-| 5 | Ihr ___ (lesen) das Buch. |
+<div class="exercise" markdown="1" data-answers='["fährt","läufst","sieht","schlafen","lest"]'>
+| # | Choose the correct form for the pronoun | |
+|---|-----------------------------------------|-|
+| 1 | Er ___ (fahren) schnell. | |
+| 2 | Du ___ (laufen) jeden Tag. | |
+| 3 | Sie ___ (sehen) den Himmel. | |
+| 4 | Wir ___ (schlafen) lange. | |
+| 5 | Ihr ___ (lesen) das Buch. | |
 </div>
 
 
@@ -97,7 +97,7 @@ The vowel change occurs only for **ich** and **du** forms. All other persons kee
 
 ## ✅ Summary
 
-- Vowel change (Umlaut) only affects **ich** and **du**.
+- Vowel change (Umlaut) affects **du** and **er/sie/es**, not **ich**.
 - Remember the three typical patterns **a→ä**, **o→ö**, **u→ü**.
 - Practice with daily activities to internalize the forms.
 

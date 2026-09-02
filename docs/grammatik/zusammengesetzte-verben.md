@@ -74,11 +74,11 @@
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
 <div class="exercise" markdown="1" data-answers='["aufstehen","einladen","verstehen","bekommen"]'>
-| # | أعد كتابة الجملة مع الفعل في موضعه الصحيح |
-|---|-------------------------------------------|
-| 1 | Um 8 Uhr ___ ich. |
-| 2 | Meine Mutter ___ die Gäste. |
-| 3 | Ich ___ die Aufgabe nicht. |
-| 4 | Wir ___ einen Brief. |
+| # | أعد كتابة الجملة مع الفعل في موضعه الصحيح | |
+|---|---------------------------------------------|--|
+| 1 | Um 8 Uhr ___ ich. | |
+| 2 | Meine Mutter ___ die Gäste. | |
+| 3 | Ich ___ die Aufgabe nicht. | |
+| 4 | Wir ___ einen Brief. | |
 </div>
 

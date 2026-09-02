@@ -72,22 +72,22 @@ The Past Perfect (Plusquamperfekt) is built with:
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
 <div class="exercise" markdown="1" data-answers='["hatte","war","hatte","war"]'>
-| # | Sentence (fill the missing auxiliary) |
-|---|-------------------------------------------|
-| 1 | Ich ______ das Buch ______ (lesen). |
-| 2 | Sie ______ nach Berlin ______ (fliegen). |
-| 3 | Wir ______ das Essen ______ (kochen). |
-| 4 | Er ______ das Spiel ______ (gewinnen). |
+| # | Sentence (fill the missing auxiliary) | |
+|---|------------------------------------------|--|
+| 1 | Ich ______ das Buch ______ (lesen). | |
+| 2 | Sie ______ nach Berlin ______ (fliegen). | |
+| 3 | Wir ______ das Essen ______ (kochen). | |
+| 4 | Er ______ das Spiel ______ (gewinnen). | |
 </div>
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
 <div class="exercise" markdown="1" data-answers='["hatte gelesen","war gegangen","hatte gebaut","war gewesen"]'>
-| # | Complete the sentence with the correct Plusquamperfekt |
-|---|-----------------------------------------------|
-| 1 | Ich ______ das Buch. |
-| 2 | Sie ______ nach Berlin. |
-| 3 | Wir ______ das Haus. |
-| 4 | Er ______ beim Arzt. |
+| # | Complete the sentence with the correct Plusquamperfekt | |
+|---|---------------------------------------------------------|--|
+| 1 | Ich ______ das Buch. | |
+| 2 | Sie ______ nach Berlin. | |
+| 3 | Wir ______ das Haus. | |
+| 4 | Er ______ beim Arzt. | |
 </div>
 

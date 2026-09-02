@@ -64,22 +64,22 @@ A verb may be tightly linked with a preposition that determines the case and the
 <div class="exercise" markdown="1" data-answers='["an","auf","mit","für","über"]'>
 | # | Sentence (missing preposition) | Answer |
 |---|-------------------------------|--------|
-| 1 | Ich denke ____ dich. (about) |
-| 2 | Wir freuen uns ____ das Konzert. (looking forward) |
-| 3 | Er spricht ____ seiner Mutter. (with) |
-| 4 | Sie interessiert sich ____ Geschichte. (interested in) |
-| 5 | Sie beschwert sich ____ das Essen. (complain about) |
+| 1 | Ich denke ____ dich. (about) | |
+| 2 | Wir freuen uns ____ das Konzert. (looking forward) | |
+| 3 | Er spricht ____ seiner Mutter. (with) | |
+| 4 | Sie interessiert sich ____ Geschichte. (interested in) | |
+| 5 | Sie beschwert sich ____ das Essen. (complain about) | |
 </div>
 
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
 <div class="exercise" markdown="1" data-answers='["an","auf","mit","für","über"]'>
-| # | Complete the German sentence with the correct preposition |
-|---|------------------------------------------------------------|
-| 1 | Ich denke ____ den Erfolg. |
-| 2 | Wir warten ____ den Zug. |
-| 3 | Er fährt ____ dem Auto. |
-| 4 | Sie ist gespannt ____ das Ergebnis. |
-| 5 | Er ärgert sich ____ das Wetter. |
+| # | Complete the German sentence with the correct preposition | |
+|---|----------------------------------------------------------------|--|
+| 1 | Ich denke ____ den Erfolg. | |
+| 2 | Wir warten ____ den Zug. | |
+| 3 | Er fährt ____ dem Auto. | |
+| 4 | Sie ist gespannt ____ das Ergebnis. | |
+| 5 | Er ärgert sich ____ das Wetter. | |
 </div>
 

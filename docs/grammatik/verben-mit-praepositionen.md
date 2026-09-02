@@ -72,12 +72,12 @@
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
 <div class="exercise" markdown="1" data-answers='["an","auf","mit","für","über"]'>
-| # | Complete the sentence in German using the correct preposition |
-|---|----------------------------------------------------------|
-| 1 | Ich denke ____ den Erfolg. |
-| 2 | Wir warten ____ den Zug. |
-| 3 | Er fährt ____ dem Auto. |
-| 4 | Sie ist gespannt ____ das Ergebnis. |
-| 5 | Er ärgert sich ____ das Wetter. |
+| # | Complete the sentence in German using the correct preposition | |
+|---|-------------------------------------------------------------------|--|
+| 1 | Ich denke ____ den Erfolg. | |
+| 2 | Wir warten ____ den Zug. | |
+| 3 | Er fährt ____ dem Auto. | |
+| 4 | Sie ist gespannt ____ das Ergebnis. | |
+| 5 | Er ärgert sich ____ das Wetter. | |
 </div>
 

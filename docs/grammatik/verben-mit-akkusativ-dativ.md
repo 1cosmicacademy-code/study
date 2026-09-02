@@ -53,24 +53,24 @@
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
 <div class="exercise" markdown="1" data-answers='["dem Mann","die Blume","dem Kind","dem Freund","das Heft","dem Chef"]'>
-| # | أكمل الجملة بالمفعول المناسب |
-|---|------------------------------|
-| 1 | Ich gebe ___ das Buch. |
-| 2 | Er schenkt ___ eine Rose. |
-| 3 | Wir helfen ___. |
-| 4 | Du zeigst ___ das Bild. |
-| 5 | Sie bringt ___ das Heft. |
-| 6 | Ich schreibe ___ eine E‑Mail. |
+| # | أكمل الجملة بالمفعول المناسب | |
+|---|-------------------------------|--|
+| 1 | Ich gebe ___ das Buch. | |
+| 2 | Er schenkt ___ eine Rose. | |
+| 3 | Wir helfen ___. | |
+| 4 | Du zeigst ___ das Bild. | |
+| 5 | Sie bringt ___ das Heft. | |
+| 6 | Ich schreibe ___ eine E‑Mail. | |
 </div>
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
 <div class="exercise" markdown="1" data-answers='["dem Mann","dem Kind","der Frau"]'>
-| # | اختر الجملة التي تتطلب Dativ فقط |
-|---|------------------------------|
-| 1 | Ich helfe ___ (die Frau). |
-| 2 | Ich gebe ___ (der Mann). |
-| 3 | Ich schenke ___ (das Kind). |
+| # | اختر الجملة التي تتطلب Dativ فقط | |
+|---|------------------------------------|--|
+| 1 | Ich helfe ___ (die Frau). | |
+| 2 | Ich gebe ___ (der Mann). | |
+| 3 | Ich schenke ___ (das Kind). | |
 </div>
 
 

@@ -69,22 +69,22 @@
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
 <div class="exercise" markdown="1" data-answers='["hatte","war","hatte","war"]'>
-| # | الجملة (املاة الفعل من فعل العبد) |
-|---|--------------------------------------------------------|
-| 1 | Ich ______ das Buch ______ (lesen). |
-| 2 | Sie ______ nach Berlin ______ (fliegen). |
-| 3 | Wir ______ das Essen ______ (kochen). |
-| 4 | Er ______ das Spiel ______ (gewinnen). |
+| # | الجملة (املاة الفعل من فعل العبد) | |
+|---|--------------------------------------|--|
+| 1 | Ich ______ das Buch ______ (lesen). | |
+| 2 | Sie ______ nach Berlin ______ (fliegen). | |
+| 3 | Wir ______ das Essen ______ (kochen). | |
+| 4 | Er ______ das Spiel ______ (gewinnen). | |
 </div>
 
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
 <div class="exercise" markdown="1" data-answers='["hatte gelesen","war gegangen","hatte gebaut","war gewesen"]'>
-| # | اكمل الجملة بالصيغة الصحيحة للـ Plusquamperfekt |
-|---|------------------------------------------|
-| 1 | Ich ______ das Buch. |
-| 2 | Sie ______ nach Berlin. |
-| 3 | Wir ______ das Haus. |
-| 4 | Er ______ beim Arzt. |
+| # | اكمل الجملة بالصيغة الصحيحة للـ Plusquamperfekt | |
+|---|---------------------------------------------------|--|
+| 1 | Ich ______ das Buch. | |
+| 2 | Sie ______ nach Berlin. | |
+| 3 | Wir ______ das Haus. | |
+| 4 | Er ______ beim Arzt. | |
 </div>
 

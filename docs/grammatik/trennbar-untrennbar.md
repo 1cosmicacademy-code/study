@@ -54,12 +54,12 @@ Er ruft ___ an? (السؤال)
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
 <div class="exercise" markdown="1" data-answers='["rufe","auf","verstehen","bekommt"]'>
-| # | الجملة (اكتب الفعل المناسب) |
-|---|-------------------------------|
-| 1 | Ich ___ dich ___? (rufen) |
-| 2 | Er ___ früh ___. (aufstehen) |
-| 3 | Wir ___ das Problem nicht. (verstehen) |
-| 4 | Sie ___ ein Geschenk. (bekommen) |
+| # | الجملة (اكتب الفعل المناسب) | |
+|---|------------------------------|--|
+| 1 | Ich ___ dich ___? (rufen) | |
+| 2 | Er ___ früh ___. (aufstehen) | |
+| 3 | Wir ___ das Problem nicht. (verstehen) | |
+| 4 | Sie ___ ein Geschenk. (bekommen) | |
 </div>
 
 

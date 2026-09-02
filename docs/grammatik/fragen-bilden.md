@@ -65,27 +65,27 @@ _مثال_: **Hast du Zeit?** — هل لديك وقت؟
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
 <div class="exercise" markdown="1" data-answers='["Wer","Was","Wo","Wann","Wie","Warum"]'>
-| # | أكمل السؤال باستخدام أداة الاستفهام المناسبة |
-|---|----------------------------------------|
-| 1 | ___ kommt aus Deutschland? |
-| 2 | ___ kostet das Buch? |
-| 3 | ___ ist die Schule? |
-| 4 | ___ beginnt die Stunde? |
-| 5 | ___ geht es dir? |
-| 6 | ___ lernst du Deutsch? |
+| # | أكمل السؤال باستخدام أداة الاستفهام المناسبة | |
+|---|---------------------------------------------|--|
+| 1 | ___ kommt aus Deutschland? | |
+| 2 | ___ kostet das Buch? | |
+| 3 | ___ ist die Schule? | |
+| 4 | ___ beginnt die Stunde? | |
+| 5 | ___ geht es dir? | |
+| 6 | ___ lernst du Deutsch? | |
 </div>
 
 ✏️ **ترجم الجملة إلى الألمانية:**
 
 <div class="exercise" markdown="1" data-answers='["Bist","Hast","Kommt","Geht","Kann","Musst"]'>
-| # | حول الجملة إلى سؤال نعم/لا |
-|---|------------------------------|
-| 1 | Du bist müde. |
-| 2 | Du hast einen Stift. |
-| 3 | Er kommt später. |
-| 4 | Wir gehen nach Hause. |
-| 5 | Ich kann schwimmen. |
-| 6 | Wir müssen lernen. |
+| # | حول الجملة إلى سؤال نعم/لا | |
+|---|-------------------------------|--|
+| 1 | Du bist müde. | |
+| 2 | Du hast einen Stift. | |
+| 3 | Er kommt später. | |
+| 4 | Wir gehen nach Hause. | |
+| 5 | Ich kann schwimmen. | |
+| 6 | Wir müssen lernen. | |
 </div>
 
 

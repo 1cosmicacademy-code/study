@@ -62,10 +62,10 @@ An instructional video explaining this grammar topic with practical examples.
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
 <div class="exercise" markdown="1" data-answers='["Nobody","Nothing","Never"]'>
-| # | English sentence (replace with German negation) |
-|---|-----------------------------------------------|
-| 1 | **____** knows the answer. |
-| 2 | **____** was left on the table. |
-| 3 | **____** have I been late. |
+| # | English sentence (replace with German negation) | |
+|---|---------------------------------------------------|--|
+| 1 | **____** knows the answer. | |
+| 2 | **____** was left on the table. | |
+| 3 | **____** have I been late. | |
 </div>
 

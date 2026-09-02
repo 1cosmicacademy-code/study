@@ -61,10 +61,10 @@
 ✏️ **أكمل الفراغ بالكلمة الصحيحة:** اكتب كلمة واحدة فقط في كل خانة.
 
 <div class="exercise" markdown="1" data-answers='["Niemand","Nichts","Nie"]'>
-| # | الجملة (العربي) |
-|---|-----------------------------------|
-| 1 | **____** knows the answer. |
-| 2 | **____** was left on the table. |
-| 3 | **____** have I been late. |
+| # | الجملة (العربي) | |
+|---|------------------|--|
+| 1 | **____** knows the answer. | |
+| 2 | **____** was left on the table. | |
+| 3 | **____** have I been late. | |
 </div>
 

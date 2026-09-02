@@ -70,12 +70,12 @@ Ich verstehe das Problem nicht.
 ✏️ **Fill in the blank with the correct word:** Write only one word in each field.
 
 <div class="exercise" markdown="1" data-answers='["rufe","auf","verstehen","bekommt"]'>
-| # | Sentence (fill in the verb) |
-|---|----------------------------|
-| 1 | Ich ___ dich ___? (rufen) |
-| 2 | Er ___ früh ___. (aufstehen) |
-| 3 | Wir ___ das Problem nicht. (verstehen) |
-| 4 | Sie ___ ein Geschenk. (bekommen) |
+| # | Sentence (fill in the verb) | |
+|---|-----------------------------|--|
+| 1 | Ich ___ dich ___? (rufen) | |
+| 2 | Er ___ früh ___. (aufstehen) | |
+| 3 | Wir ___ das Problem nicht. (verstehen) | |
+| 4 | Sie ___ ein Geschenk. (bekommen) | |
 </div>
 
 
