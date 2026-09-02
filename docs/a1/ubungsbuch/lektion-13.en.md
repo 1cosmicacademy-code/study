@@ -76,14 +76,14 @@
 
 <div class="exercise" markdown="1" data-answers='["Fieber","Husten","Schnupfen","Kopfschmerzen","Halsschmerzen","Erkältung"]'>
 
-| # | Sentence |
-|---|----------|
-| 1 | Ich habe _____________. (high temperature — 39°) |
-| 2 | Ich habe _____________. (cough) |
-| 3 | Ich habe _____________. (runny nose) |
-| 4 | Ich habe _____________. (pain in the head — headache) |
-| 5 | Ich habe _____________. (pain in the throat) |
-| 6 | Ich habe eine _____________. (a cold — all symptoms together) |
+| # | Sentence | |
+|---|----------|-|
+| 1 | Ich habe _____________. (high temperature — 39°) | |
+| 2 | Ich habe _____________. (cough) | |
+| 3 | Ich habe _____________. (runny nose) | |
+| 4 | Ich habe _____________. (pain in the head — headache) | |
+| 5 | Ich habe _____________. (pain in the throat) | |
+| 6 | Ich habe eine _____________. (a cold — all symptoms together) | |
 
 </div>
 

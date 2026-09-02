@@ -31,14 +31,14 @@
 
 <div class="exercise" markdown="1" data-answers='["am","am","Am","Am","Am","Am"]'>
 
-| # | Sentence |
-|---|----------|
-| 1 | Ich habe _____ Montag Zeit. |
-| 2 | Der Termin ist _____ Dienstag. |
-| 3 | _____ Mittwoch habe ich einen Arzttermin. |
-| 4 | _____ Freitagabend gehe ich ins Kino. |
-| 5 | _____ Sonntag schlafe ich lange. |
-| 6 | _____ Samstag um 10 Uhr habe ich einen Kurs. |
+| # | Sentence | |
+|---|----------|-|
+| 1 | Ich habe _____ Montag Zeit. | |
+| 2 | Der Termin ist _____ Dienstag. | |
+| 3 | _____ Mittwoch habe ich einen Arzttermin. | |
+| 4 | _____ Freitagabend gehe ich ins Kino. | |
+| 5 | _____ Sonntag schlafe ich lange. | |
+| 6 | _____ Samstag um 10 Uhr habe ich einen Kurs. | |
 
 </div>
 
